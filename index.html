@@ -6768,6 +6768,76 @@ QA(2,4,7,'n',[["Según el art. 22 de la ley de capitalidad, ¿qué tipo de órga
 QA(9,0,0,'n',[["En un depósito abierto de petróleo crudo que está ardiendo, ¿qué fenómeno se produce cuando el agua del fondo entra en ebullición y provoca el rebosamiento del crudo?","Boilover","Slopover, por la espuma formada al añadir agua en la superficie","Flashover, por la ignición simultánea de los gases de la superficie","Backdraft, por la entrada súbita de oxígeno en un recinto cerrado"]]);
 QA(35,3,1,'n',[["¿Qué caracteriza a un forjado reticular?","Es bidireccional, con nervios en dos direcciones y casetones aligerantes entre ellos","Es unidireccional, con viguetas paralelas y bovedillas cerámicas entre ellas","Es una losa maciza de hormigón de canto constante, sin ningún tipo de aligeramiento","Es un forjado de madera formado por un entramado de vigas y tableros"],["En un muro de contención, ¿cómo se denomina la parte de la zapata situada bajo el terreno contenido y opuesta a la puntera?","Talón","Coronación","Fuste","Intradós"],["¿Cuál de los siguientes materiales NO es un conglomerante hidráulico?","Yeso","Cemento Portland","Cal hidráulica","Cemento de aluminato de calcio"]]);
 
+// Preguntas para las tarjetas nuevas (v36). Se localiza cada tarjeta por su título.
+(function(){
+const qaT=(tm,title,d,rows)=>{const t=T.find(x=>x.id==tm);
+ for(let li=0;li<t.L.length;li++)for(let ci=0;ci<t.L[li].c.length;ci++){const c=t.L[li].c[ci];
+  if(c.t===title){rows.forEach(r=>c.q.push([r[0],r.slice(1,5),0,d]));return}}
+ throw new Error('tarjeta no encontrada: '+tm+' '+title)};
+
+qaT(14,'Línea de vida horizontal','n',[
+ ["En una línea de vida horizontal provisional, ¿cómo se realiza el tránsito?","Con un dispositivo de enganche que se desliza por la cuerda tensada","Con un descensor autoblocante fijado directamente al anclaje","Sujetando el mosquetón a la cuerda sin ningún dispositivo","Trepando por la cuerda con la ayuda de un polipasto"],
+ ["¿Qué diferencia a la línea de vida horizontal fija de la provisional?","La fija es una instalación permanente de cable de acero y de uso repetido","La fija se monta con cuerda textil y se retira después de cada uso","La fija no necesita anclajes de sujeción","La provisional es de acero y la fija es de cuerda textil"]]);
+
+qaT(21,'Ángulos y altura libre de la 4x4','n',[
+ ["¿Cómo se denomina el ángulo máximo que puede formar el suelo con la parte delantera del vehículo sin tocarla?","Ángulo de ataque","Ángulo de salida","Ángulo ventral","Ángulo de vadeo"],
+ ["¿Qué mide la profundidad de vadeo de un vehículo 4x4?","La altura máxima de agua que puede atravesar","La distancia entre los ejes delantero y trasero","El ángulo de inclinación lateral máximo","La profundidad de las ruedas en el barro"],
+ ["¿Cómo se llama la distancia desde el suelo hasta el punto más bajo del vehículo?","Altura libre","Altura de carga","Altura de vadeo","Altura del techo"]]);
+
+qaT(23,'Fusibles, climatización e indicadores','n',[
+ ["¿Qué ocurre con un fusible cuando la intensidad que circula supera su valor nominal?","Se funde y corta el circuito","Se calienta y limita la intensidad","Desvía la corriente hacia la masa","Aumenta su resistencia sin cortar el paso"],
+ ["En el sistema de climatización, ¿qué elemento comprime el refrigerante?","El compresor","El condensador","El evaporador","El termostato"],
+ ["¿Qué informa el indicador de presión de aceite del cuadro de instrumentos?","La presión del circuito de lubricación","El nivel de refrigerante","La tensión de la batería","La temperatura de los gases de escape"]]);
+
+qaT(23,'Limpiaparabrisas','n',[
+ ["¿De dónde se alimenta el equipo motor del limpiaparabrisas?","De la batería, a través de un fusible","Directamente del alternador, sin protección","Del motor de arranque","De un generador hidráulico"]]);
+
+qaT(26,'Equipos de protección individual','n',[
+ ["¿Qué EPI deben usarse, como mínimo, durante la maniobra de una grúa móvil?","Casco y calzado de seguridad, y guantes para el estrobado","Solo chaleco reflectante","Mascarilla y gafas de soldadura","Únicamente protectores auditivos"]]);
+
+qaT(24,'Presión de inflado','n',[
+ ["Si la presión de un neumático es inferior a la normal, ¿qué ocurre?","Se calienta y se desgasta más, sobre todo por los hombros o bordes","Se reduce el consumo de combustible","Aumenta la estabilidad del vehículo","Mejora la adherencia con el pavimento mojado"],
+ ["¿Cuándo debe comprobarse la presión de inflado?","Con frecuencia y con los neumáticos fríos","Solo cada 10.000 km","Siempre con los neumáticos calientes tras la marcha","Únicamente en la inspección técnica del vehículo"],
+ ["¿Qué debe hacerse con el aumento de presión que sufre el neumático durante el rodaje?","No corregirlo, porque es normal","Descargar aire hasta la presión inicial","Reducirlo a la mitad","Revisar la válvula de inmediato"]]);
+
+qaT(24,'Nuevas tecnologías de frenado','d',[
+ ["¿Qué sistema aumenta la presión de frenado en una frenada de urgencia?","BAS","ESP","EBV","ABS"],
+ ["¿Qué sistema reparte la frenada entre el eje delantero y el trasero según la masa que recae sobre cada uno?","EBV","ESP","BAS","EBS"],
+ ["¿Qué sistema mejora el seguimiento de la trayectoria actuando sobre los frenos o el motor?","ESP","BAS","EBV","EBS"]]);
+
+qaT(16,'Definición y etiqueta de los RTP','n',[
+ ["Según la Ley 20/1986, ¿qué define a un residuo tóxico y peligroso?","Contener sustancias en cantidades que supongan riesgo para la salud o el medio ambiente, y que su productor destine al abandono","Ser un producto nuevo que aún no se ha vendido","Ser cualquier residuo urbano doméstico","Estar envasado en recipientes de vidrio"],
+ ["¿Qué dimensiones mínimas tiene la etiqueta de un residuo tóxico y peligroso?","10 × 10 cm","5 × 5 cm","20 × 15 cm","15 × 15 cm"],
+ ["¿Qué letra de la etiqueta indica el riesgo comburente?","O","C","F","T"]]);
+
+qaT(18,'Proporcionador con tubo de succión','n',[
+ ["¿Qué hace el tubo de succión de un proporcionador?","Aspira el espumógeno del bidón y lo mezcla con el agua","Expulsa la espuma ya formada hacia la lanza","Enfría el bidón de concentrado","Filtra el agua antes de la bomba"],
+ ["¿Qué porcentajes de mezcla puede ajustar el proporcionador con tubo de succión?","1 %, 3 % o 6 %","0,5 %, 1 % y 2 %","10 %, 20 % y 30 %","2 %, 4 % y 8 %"]]);
+
+qaT(4,'Art. 26: funcionarios en prácticas','n',[
+ ["Según el EBEP, ¿cuál es el mínimo de las retribuciones de los funcionarios en prácticas?","Las del subgrupo o grupo al que aspiran a ingresar","El salario mínimo interprofesional","Las del grupo más bajo de la Administración","Las que fije cada convocatoria, sin mínimo legal"]]);
+
+qaT(4,'Art. 51: personal laboral','n',[
+ ["¿Qué rige la jornada, los permisos y las vacaciones del personal laboral según el art. 51 del EBEP?","La legislación laboral correspondiente","El propio EBEP, sin ninguna remisión","Un reglamento municipal exclusivo","La Ley 39/2015 de Procedimiento Administrativo"]]);
+
+qaT(10,'Peso específico relativo','n',[
+ ["¿Cuál es la sustancia patrón para la densidad relativa y el peso específico relativo?","El agua a 4 ºC y 1 atmósfera","El aire a 20 ºC","El mercurio a 0 ºC","El aceite mineral a 15 ºC"]]);
+
+qaT(10,'Minimización del golpe de ariete','n',[
+ ["¿Cómo se reduce el golpe de ariete en una instalación?","Abriendo y cerrando de forma lenta y controlada","Cerrando de golpe para cortar el caudal","Aumentando al máximo la presión de la bomba","Abriendo de golpe para aliviar la presión"]]);
+
+qaT(9,'Espumas: ventajas e inconvenientes','d',[
+ ["¿Qué ocurre si la espuma se prepara con más espumógeno del recomendado por el fabricante?","Resulta antieconómica y la espuma es más espesa, con peor fluidez","Mejora la autonomía de la espuma","Aumenta su eficacia en fuegos de clase D","No tiene ninguna consecuencia"]]);
+
+qaT(9,'Polvos: ventajas e inconvenientes','n',[
+ ["¿Hasta qué tensión pueden usarse los polvos extintores en presencia de corriente eléctrica?","1.000 V (baja tensión)","230 V","400 V","10.000 V"],
+ ["¿Qué ocurre con los polvos en metales activos que desprenden oxígeno?","Se descomponen y reavivan la combustión","Extinguen la reacción en cadena sin residuos","Forman una capa aislante que sofoca el fuego","Se licúan y enfrían el metal"]]);
+
+qaT(9,'Halones: ventajas e inconvenientes','d',[
+ ["¿Qué inconveniente ambiental tienen los halones?","Dañan gravemente la capa de ozono","Generan lluvia ácida al extinguir","Son inflamables y reavivan el fuego","Aumentan la contaminación acústica"],
+ ["¿Para qué clases de fuego se pueden utilizar los halones?","Clases A, B y C","Solo clase D","Solo clase A","Solo clases E y D"]]);
+})();
+
 (function(){
 function add(id,nv,title,cards){T.find(function(x){return x.id==id}).L.push({nv:nv,t:title,c:cards})}
 add(2,2,'Ampliación: atribuciones del Alcalde',[
@@ -7313,7 +7383,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v35 · 3 dic 2026';
+const APP_VER='v36 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
