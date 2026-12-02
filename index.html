@@ -6721,6 +6721,9 @@ QA(2,4,5,'d',[["Según el art. 19 de la ley de capitalidad, ¿qué principio rig
 QA(2,4,6,'d',[["Según el art. 21 de la ley de capitalidad, ¿qué régimen de incompatibilidades se aplica a los órganos directivos?","La Ley 53/1984","El Estatuto Básico del Empleado Público","La Ley 7/1985, de Bases de Régimen Local","La Ley 39/2015, de Procedimiento Administrativo Común"]]);
 QA(2,4,7,'n',[["Según el art. 22 de la ley de capitalidad, ¿qué tipo de órganos tienen los Distritos?","Órganos de gestión desconcentrada","Órganos de gobierno autónomos","Órganos judiciales","Consejos ciudadanos con poder ejecutivo"]]);
 
+QA(9,0,0,'n',[["En un depósito abierto de petróleo crudo que está ardiendo, ¿qué fenómeno se produce cuando el agua del fondo entra en ebullición y provoca el rebosamiento del crudo?","Boilover","Slopover, por la espuma formada al añadir agua en la superficie","Flashover, por la ignición simultánea de los gases de la superficie","Backdraft, por la entrada súbita de oxígeno en un recinto cerrado"]]);
+QA(35,3,1,'n',[["¿Qué caracteriza a un forjado reticular?","Es bidireccional, con nervios en dos direcciones y casetones aligerantes entre ellos","Es unidireccional, con viguetas paralelas y bovedillas cerámicas entre ellas","Es una losa maciza de hormigón de canto constante, sin ningún tipo de aligeramiento","Es un forjado de madera formado por un entramado de vigas y tableros"],["En un muro de contención, ¿cómo se denomina la parte de la zapata situada bajo el terreno contenido y opuesta a la puntera?","Talón","Coronación","Fuste","Intradós"],["¿Cuál de los siguientes materiales NO es un conglomerante hidráulico?","Yeso","Cemento Portland","Cal hidráulica","Cemento de aluminato de calcio"]]);
+
 (function(){
 function add(id,nv,title,cards){T.find(function(x){return x.id==id}).L.push({nv:nv,t:title,c:cards})}
 add(2,2,'Ampliación: atribuciones del Alcalde',[
@@ -7266,7 +7269,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v31 · 2 dic 2026';
+const APP_VER='v32 · 2 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
