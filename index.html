@@ -3577,6 +3577,25 @@ T16.L.push({nv:1,t:'Residuos tóxicos peligrosos',c:[{q:[],t:'Definición y etiq
 add(18,3,{t:'Proporcionador con tubo de succión',x:'Se conecta a la línea de la lanza o de la bomba y el <b>tubo de succión</b> se introduce directamente en el bidón de espumógeno, que aspira y mezcla con el agua en la proporción ajustada (1 %, 3 % o 6 %, según el espumógeno).'});
 })();
 
+// Tarjetas nuevas (v35): huecos de los temas 4, 9 y 10 frente al Anexo III, con datos de los PDFs del temario
+(function(){
+const grp=(tm,re)=>{const t=T.find(x=>x.id==tm);const l=t.L.find(g=>re.test(g.t));if(!l)throw new Error('grupo no encontrado '+tm+' '+re);return l};
+const add=(tm,re,card)=>grp(tm,re).c.push(Object.assign({q:[]},card));
+// Tema 4 (EBEP)
+add(4,/Derechos retributivos/,{t:'Art. 26: funcionarios en prácticas',x:'Las Administraciones Públicas fijan las retribuciones de los <b>funcionarios en prácticas</b>, que como mínimo se corresponderán con las del subgrupo o grupo al que aspiran a ingresar.'});
+add(4,/Jornada, permisos/,{t:'Art. 51: personal laboral',x:'La jornada, los permisos y las vacaciones del <b>personal laboral</b> se rigen por lo establecido en el propio capítulo y por la <b>legislación laboral</b> que le sea de aplicación.'});
+// Tema 10 (hidráulica)
+add(10,/Propiedades/,{t:'Peso específico relativo',x:'La <b>densidad relativa</b> y el <b>peso específico relativo</b> se obtienen comparando los valores absolutos con los de una sustancia patrón. La sustancia patrón es el <b>agua a 4 ºC y 1 atmósfera</b>.'});
+add(10,/Hidrodinámica|Hidrodinamica/,{t:'Minimización del golpe de ariete',x:'El golpe de ariete produce un incremento súbito de la presión que se traduce en una reacción brusca de la instalación. Para reducirlo se aconseja que las <b>aperturas y cierres</b> se hagan de forma <b>lenta y controlada</b>, aumentando el tiempo de maniobra, de modo que la variación de caudal no sea brusca y la instalación absorba el esfuerzo progresivamente.'});
+// Tema 9 (agentes extintores): nuevo grupo con ventajas e inconvenientes
+const T9=T.find(x=>x.id==9);
+T9.L.push({nv:1,t:'Ventajas e inconvenientes de los agentes',c:[
+{q:[],t:'Espumas: ventajas e inconvenientes',x:'Son el agente más eficaz en fuegos de <b>clase B</b> y también actúan en clase A. <b>Inconvenientes</b>: usar más espumógeno del indicado por el fabricante resulta antieconómico y da espumas demasiado espesas, con peor fluidez y menor autonomía; una mezcla muy diluida da una espuma menos eficaz. Los espumógenos de media y alta expansión se mezclan al 1 %–3 %; los de baja y media, entre el 3 % y el 6 %.'},
+{q:[],t:'Polvos: ventajas e inconvenientes',x:'<b>Ventajas</b>: son dieléctricos, así que pueden usarse con corriente eléctrica si la tensión no supera 1.000 V (baja tensión). <b>Inconvenientes</b>: no son adecuados si hay equipos delicados implicados, y en metales activos que desprenden oxígeno (clase D) se descomponen y reavivan la combustión.'},
+{q:[],t:'Halones: ventajas e inconvenientes',x:'<b>Ventajas</b>: sirven para fuegos de clases A, B y C; son muy limpios y no dañan los equipos delicados; y se pueden usar en presencia de corriente eléctrica si se evita la formación de arcos. <b>Inconvenientes</b>: dañan gravemente la capa de ozono (su fabricación está prohibida en la UE), y si no extinguen en poco tiempo pueden generar gases tóxicos, por lo que hay que calibrar bien las instalaciones.'}
+]});
+})();
+
 // helper: QA(tema,li,ci,dif,[[pregunta,correcta,d1,d2,d3],...]) añade preguntas de 4 opciones a una tarjeta
 function QA(tm,li,ci,d,L){const c=T.find(x=>x.id==tm).L[li].c[ci];L.forEach(r=>c.q.push([r[0],r.slice(1,5),0,d]))}
 
@@ -7294,7 +7313,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v34 · 2 dic 2026';
+const APP_VER='v35 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
