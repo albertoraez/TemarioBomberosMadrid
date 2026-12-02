@@ -3562,6 +3562,21 @@ add(23,3,{t:'Limpiaparabrisas',x:'El <b>equipo motor de limpiaparabrisas</b> es 
 add(26,2,{t:'Equipos de protección individual',x:'Durante la maniobra, el personal usa los EPI que indique la evaluación de riesgos. Como mínimo, casco y calzado de seguridad, y guantes para el estrobado de cargas.'});
 })();
 
+// Tarjetas nuevas (v34): epígrafes del Anexo III (tema 24) con contenido del manual DGT
+(function(){
+const add=(tm,li,card)=>{const t=T.find(x=>x.id==tm);t.L[li].c.push(Object.assign({q:[]},card))};
+add(24,1,{t:'Presión de inflado',x:'Los neumáticos deben ir siempre inflados a la presión que recomienda el fabricante según la masa que soportan, por eso suele ser distinta en el eje delantero y en el trasero. Conviene comprobarla con frecuencia y con los neumáticos <b>fríos</b>; el aumento de presión durante la marcha es normal y no debe corregirse. Con presión <b>baja</b> el neumático se calienta y se desgasta más deprisa por los hombros, aumenta el riesgo de reventón, se pierde estabilidad y se consume más combustible. Con presión <b>alta</b> se reduce la superficie de contacto y la adherencia.'});
+add(24,3,{t:'Nuevas tecnologías de frenado',x:'<b>ESP</b> (Electronic Stability Program): mejora el seguimiento de la trayectoria actuando sobre los frenos o el motor para evitar derrapes. <b>BAS</b> (Brake Assistance System): aumenta la presión de frenado en una frenada de urgencia. <b>EBV</b> (Electronic Brake Variation): reparte la frenada entre el eje delantero y el trasero según la masa que recae sobre cada uno. <b>EBS</b> (Electronically controlled Brake System): activa a la vez los cilindros de freno de todos los ejes, de forma inmediata y uniforme.'});
+})();
+
+// Tarjetas nuevas (v34): epígrafes del Anexo III (temas 16 y 18) con contenido de los manuales del temario
+(function(){
+const add=(tm,li,card)=>{const t=T.find(x=>x.id==tm);t.L[li].c.push(Object.assign({q:[]},card))};
+const T16=T.find(x=>x.id==16);
+T16.L.push({nv:1,t:'Residuos tóxicos peligrosos',c:[{q:[],t:'Definición y etiqueta de los RTP',x:'La <b>Ley 20/1986</b> define los residuos tóxicos y peligrosos como los materiales que, resultado de un proceso de producción o consumo, su productor destina al abandono y que contienen sustancias en cantidades o concentraciones que representan un riesgo para la salud o el medio ambiente. Llevan una <b>etiqueta</b> de al menos 10 × 10 cm con: el código de identificación del residuo, el nombre, dirección y teléfono del titular, la fecha de envasado y la naturaleza de los riesgos (<b>E</b> explosivo, <b>O</b> comburente, <b>F</b> inflamable, <b>T</b> tóxico, <b>Sn</b> nocivo, <b>Si</b> irritante, <b>C</b> corrosivo).'}]});
+add(18,3,{t:'Proporcionador con tubo de succión',x:'Se conecta a la línea de la lanza o de la bomba y el <b>tubo de succión</b> se introduce directamente en el bidón de espumógeno, que aspira y mezcla con el agua en la proporción ajustada (1 %, 3 % o 6 %, según el espumógeno).'});
+})();
+
 // helper: QA(tema,li,ci,dif,[[pregunta,correcta,d1,d2,d3],...]) añade preguntas de 4 opciones a una tarjeta
 function QA(tm,li,ci,d,L){const c=T.find(x=>x.id==tm).L[li].c[ci];L.forEach(r=>c.q.push([r[0],r.slice(1,5),0,d]))}
 
@@ -7279,7 +7294,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v33 · 2 dic 2026';
+const APP_VER='v34 · 2 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
