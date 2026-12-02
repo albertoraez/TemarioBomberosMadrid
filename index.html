@@ -3552,6 +3552,16 @@ T.push({id:35,b:2,n:'CTE DB-SI: instalaciones, intervención y estructura',s:'C�
 ['¿Cuándo se considera un sector «bajo rasante»?',['Cuando la evacuación debe salvar una altura ascendente de 1,5 m o más','Cuando está en el sótano','Cuando no tiene ventanas'],0]]}]}
 ]});
 
+// Tarjetas nuevas (v33): solo epígrafes del Anexo III de la convocatoria (BOAM 9.919)
+(function(){
+const add=(tm,li,card)=>{const t=T.find(x=>x.id==tm);t.L[li].c.push(Object.assign({q:[]},card))};
+add(14,6,{t:'Línea de vida horizontal',x:'Una <b>línea de vida horizontal provisional</b> se monta tensando una cuerda entre dos anclajes; el tránsito se hace con un dispositivo de enganche que se desliza por ella. La <b>fija</b> es una instalación permanente de cable de acero, de uso repetido, y se revisa periódicamente.'});
+add(21,3,{t:'Ángulos y altura libre de la 4x4',x:'<b>Ángulo de ataque</b>: máximo que puede formar el suelo con la parte delantera sin tocarla. <b>Ángulo de salida</b>: lo mismo para la parte trasera. <b>Ángulo ventral</b>: el que puede formar el suelo con la parte central. <b>Altura libre</b>: distancia desde el suelo hasta el punto más bajo del vehículo. <b>Profundidad de vadeo</b>: altura máxima de agua que puede atravesar.'});
+add(23,3,{t:'Fusibles, climatización e indicadores',x:'<b>Fusibles</b>: protegen los circuitos; se funden si la intensidad supera su valor nominal. <b>Climatización</b>: el compresor del aire acondicionado comprime el refrigerante, que se enfría en el condensador. <b>Indicadores</b>: en el cuadro de instrumentos informan de temperatura, presión de aceite, carga de la batería y nivel de combustible.'});
+add(23,3,{t:'Limpiaparabrisas',x:'El <b>equipo motor de limpiaparabrisas</b> es un motor eléctrico que mueve los brazos mediante un sistema de varillaje. Se alimenta desde la batería a través de un fusible y se controla con un mando en el habitáculo.'});
+add(26,2,{t:'Equipos de protección individual',x:'Durante la maniobra, el personal usa los EPI que indique la evaluación de riesgos. Como mínimo, casco y calzado de seguridad, y guantes para el estrobado de cargas.'});
+})();
+
 // helper: QA(tema,li,ci,dif,[[pregunta,correcta,d1,d2,d3],...]) añade preguntas de 4 opciones a una tarjeta
 function QA(tm,li,ci,d,L){const c=T.find(x=>x.id==tm).L[li].c[ci];L.forEach(r=>c.q.push([r[0],r.slice(1,5),0,d]))}
 
@@ -7269,7 +7279,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v32 · 2 dic 2026';
+const APP_VER='v33 · 2 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
