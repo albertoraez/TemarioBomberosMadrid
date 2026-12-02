@@ -7133,6 +7133,9 @@ T.forEach(t=>t.L.forEach((l,li)=>l.c.forEach((c,ci)=>{
   const o={id,tema:t.id,li,ci,nv:l.nv,lt:l.t,t:c.t,x:c.x,i:c.i,ic:c.ic,q:c.q.map((q,qi)=>({p:q[0],o:q[1],c:q[2],d:q[3]||'n',qid:id+'-'+qi}))};
   CARDS.push(o);CM[id]=o;
 })));
+// Orden de bloques dentro de cada tema: N1, luego N2, luego N3 (estable). No cambia los ids (tema-grupo-tarjeta).
+const GO={};T.forEach(t=>{GO[t.id]=t.L.map((l,li)=>li).sort((a,b)=>(t.L[a].nv||0)-(t.L[b].nv||0)||a-b)});
+CARDS.sort((a,b)=>a.tema-b.tema||GO[a.tema].indexOf(a.li)-GO[a.tema].indexOf(b.li)||a.ci-b.ci);
 const QS=[];CARDS.forEach(c=>c.q.forEach((q,qi)=>QS.push({...q,qi,card:c})));
 const ROUTE=T.map(t=>t.id).sort((a,b)=>a-b);
 
@@ -7383,7 +7386,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v36 · 3 dic 2026';
+const APP_VER='v37 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -7470,8 +7473,8 @@ function renderTemario(){
   if(TMV){const t=TM[TMV],s=temaStats(TMV);
     el.innerHTML=`<header class="full"><button class="back" id="tm-back">‹ Temario</button><h1>Tema ${t.id}. ${esc(t.n)}</h1><p class="sub">${esc(t.s)}</p></header>
     <div class="card full"><div class="row between"><b>${s.n-s.cnt[0]} de ${s.n} tarjetas vistas · ${s.q} preguntas</b><button class="btn small primary" id="tm-go">Estudiar este tema</button></div>${TBX.some(x=>x.tm===t.id)?`<button class="btn small" id="tm-tab">📋 Tablas resumen de este tema (${TBX.filter(x=>x.tm===t.id).length})</button>`:''}<div class="bar mk">${[4,3,2,1].map(m=>`<i style="width:${100*s.cnt[m]/s.n}%;background:var(--m${m})"></i>`).join('')}</div></div>
-    <div class="card full" style="gap:0">${t.L.map((l,li)=>{const cc=CARDS.filter(c=>c.tema===t.id&&c.li===li);const sv=cc.filter(c=>cs(c.id)).length;
-      return `<details class="lesson"${li===0?' open':''}><summary><span class="tag n${l.nv}">N${l.nv}</span>${esc(l.t)}<span class="ct">${sv}/${cc.length}</span></summary><div class="cards">${cc.map(c=>{const m=mastery(c.id);return `<div class="ficha mini tap" data-c="${c.id}" style="border-left-color:var(--m${m||0})"><h3>${esc(c.t)}</h3><div class="tx">${c.x}</div><span class="note">${['Sin ver todavía','Recién vista','Empezada','Bien','Dominada'][m]}</span></div>`}).join('')}</div></details>`}).join('')}</div>`;
+    <div class="card full" style="gap:0">${GO[t.id].map((li,k)=>{const l=t.L[li];const cc=CARDS.filter(c=>c.tema===t.id&&c.li===li);const sv=cc.filter(c=>cs(c.id)).length;
+      return `<details class="lesson"${k===0?' open':''}><summary><span class="tag n${l.nv}">N${l.nv}</span>${esc(l.t)}<span class="ct">${sv}/${cc.length}</span></summary><div class="cards">${cc.map(c=>{const m=mastery(c.id);return `<div class="ficha mini tap" data-c="${c.id}" style="border-left-color:var(--m${m||0})"><h3>${esc(c.t)}</h3><div class="tx">${c.x}</div><span class="note">${['Sin ver todavía','Recién vista','Empezada','Bien','Dominada'][m]}</span></div>`}).join('')}</div></details>`}).join('')}</div>`;
     $('#tm-back').onclick=()=>{TMV=null;renderTemario()};
     {const b=$('#tm-tab');if(b)b.onclick=()=>showTablas(t.id,'temario')}
     {const ids=CARDS.filter(c=>c.tema===t.id).map(c=>c.id);$$('#tm-list .ficha.tap').forEach(f=>f.onclick=()=>openViewer(ids,ids.indexOf(f.dataset.c)))}
