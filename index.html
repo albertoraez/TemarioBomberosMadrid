@@ -7283,6 +7283,7 @@ function mkQ(card,qi,form){const q=card.q[qi%card.q.length];
   const it={card,q,form,opts:idx.map(i=>q.o[i]),corr:idx.indexOf(q.c)};
   if(form==='vf'){const w=q.o.map((_,i)=>i).filter(i=>i!==q.c);it.truth=Math.random()<.5;it.prop=it.truth?q.o[q.c]:q.o[w[Math.floor(Math.random()*w.length)]]}
   return it}
+const OPTDEP=/\b(estos|estas|siguientes|cuál de|cual de|cuáles de|cuales de)\b/i;
 function pickForm(){return S.set.vf&&Math.random()<.3?'vf':'mc'}
 function revForm(){const rf=S.set.rf||'mix';if(rf==='fc')return 'fc';if(rf==='mc')return pickForm();return Math.random()<.5?'fc':pickForm()}
 
@@ -7360,6 +7361,7 @@ function renderItem(){
     $('#go').onclick=next;return;
   }
   const Qi=mkQ(c,it.qi,it.form);it.Qi=Qi;
+  if(it.form==='fc'&&OPTDEP.test(Qi.q.p)){it.form='mc';Qi.form='mc'}
   if(it.form==='fc'){
     stage.innerHTML=ctx+`<p class="note">Piensa la respuesta y luego destápala.</p><div class="qq">${esc(Qi.q.p)}</div><div class="fc-a" hidden><span class="lbl">Respuesta</span><b>${esc(Qi.q.o[Qi.q.c])}</b></div>`;
     panel.innerHTML=`<button class="btn primary block" id="fc-show">Mostrar respuesta</button><p class="hint keys">Espacio para destapar</p>`;
@@ -7467,7 +7469,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v42 · 3 dic 2026';
+const APP_VER='v43 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
