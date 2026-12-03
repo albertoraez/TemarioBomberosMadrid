@@ -252,6 +252,10 @@ body.studying #tabs{display:none}
 .st-list{display:flex;flex-direction:column}
 .st-row{padding:8px 4px;border-bottom:1px solid var(--line);cursor:pointer;color:var(--ink)}
 .st-mini{font-size:.75rem;color:var(--muted)}
+.rep-link{border:0;background:none;color:var(--muted);font-size:12px;text-decoration:underline;padding:4px 2px;margin-left:auto;cursor:pointer}
+#rep-dlg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:70;display:flex;align-items:center;justify-content:center;padding:16px}
+.rep-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;width:min(92vw,420px);display:flex;flex-direction:column;gap:10px;color:var(--ink)}
+.rep-box textarea{min-height:110px;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;background:var(--bg);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -1529,7 +1533,7 @@ T.push({id:9,b:2,n:"Teoría del fuego",s:"Combustión, triángulo y tetraedro, c
 {"t":"Exteriores e interiores","x":"<b>Fuegos exteriores</b>: visibles desde fuera, se alimentan del aire exterior y se propagan rápido. Unos <b>2/3 del calor</b> pasan al ambiente y <b>1/3 por radiación</b>.<br><b>Fuegos interiores</b>: no se manifiestan fuera; consumen el oxígeno interior y crean brasas y alta presión de gases tóxicos y combustibles.","q":[["En un fuego exterior, ¿qué fracción aproximada del calor se transmite por radiación?",["Una tercera parte","Dos terceras partes","La mitad"],0]]}]},
 {nv:2,t:"Transmisión del calor",c:[
 {"t":"Conducción","x":"Transferencia por <b>contacto molecular directo</b>, sobre todo en sólidos. Necesita materia: <b>no hay conducción en el vacío</b>.<br>El calor se conduce mejor en sólidos que en líquidos, y en líquidos mejor que en gases. Influyen la superficie de contacto, la diferencia de temperatura, el espesor y la conductividad térmica.","q":[["¿Por qué mecanismo no puede transmitirse el calor en el vacío?",["Conducción","Radiación","Ninguno: todos necesitan materia"],0]],"i":"img/t09-conduccion.webp","ic":"Transmisión por conducción"},
-{"t":"Convección","x":"Se da en <b>fluidos</b> (líquidos y gases): el fluido caliente se expande, pierde densidad y <b>asciende</b>; el frío baja.<br>Es la que más influye en la estrategia de intervención. En pendiente acelera el fuego <b>cuesta arriba</b>; cuesta abajo solo actúa la radiación y el fuego avanza más lento.","q":[["¿Qué mecanismo de transmisión probablemente tiene más influencia al definir la estrategia de intervención?",["Convección","Conducción","Radiación"],0]]},
+{"t":"Convección","x":"Transmisión por el movimiento de un <b>fluido</b> (líquidos y gases): el aire caliente se expande, pierde densidad y <b>asciende</b>, y el aire fresco ocupa su lugar y realimenta el foco con oxígeno.<br>Convierte los combustibles aéreos en disponibles, puede hacer que un fuego de superficie pase a <b>fuego de copas</b> y arrastra pavesas. Por eso <b>probablemente</b> es el mecanismo que más influye al definir la estrategia de intervención. En pendiente acelera el fuego <b>cuesta arriba</b>.","q":[["¿Qué mecanismo de transmisión probablemente tiene más influencia al definir la estrategia de intervención?",["Convección","Conducción","Radiación"],0]]},
 {"t":"Radiación","x":"Transmisión mediante <b>ondas electromagnéticas</b>; no necesita medio material (calor del sol).<br>Se propaga en línea recta a la velocidad de la luz y en todas direcciones. En la combustión las emisiones son sobre todo <b>infrarrojas</b>.","q":[["La radiación térmica de una combustión ocupa principalmente la región del…",["Infrarrojo","Ultravioleta","Visible"],0]]}]},
 {nv:2,t:"Mecanismos de extinción",c:[
 {"t":"Los cuatro mecanismos","x":"Cada uno ataca un componente del tetraedro:<br><b>Desalimentación</b> → combustible.<br><b>Sofocación</b> → comburente.<br><b>Enfriamiento</b> → calor.<br><b>Inhibición</b> → reacción en cadena.","q":[["¿Qué mecanismo de extinción actúa sobre la reacción en cadena?",["Inhibición","Sofocación","Desalimentación"],0],["Cerrar la llave de paso de una tubería de gas en llamas es un ejemplo de…",["Desalimentación directa","Sofocación","Inhibición"],0]]},
@@ -4646,7 +4650,7 @@ QA(9,8,0,'n',[
 ["¿En qué estado de la materia se conduce mejor el calor?","Sólidos","Gases","Líquidos","El vacío"]]);
 QA(9,8,1,'n',[
 ["¿En qué medios se produce la transmisión de calor por convección?","Fluidos","Sólidos","El vacío","Metales"],
-["¿Qué mecanismo de transmisión del calor influye más en la estrategia de intervención?","La estrategia de intervención","La toxicidad","El color del humo","La densidad"]]);
+["¿Qué mecanismo de transmisión del calor probablemente influye más al definir la estrategia de intervención?","Convección","Conducción","Radiación","Conducción y radiación por igual"]]);
 QA(9,8,2,'n',[
 ["¿Mediante qué se transmite el calor por radiación?","Electromagnéticas, sin medio material","Mecánicas","Sonoras","Longitudinales"],
 ["¿Qué tipo de emisiones predominan en la radiación de una combustión?","Infrarrojas","Ultravioleta","Visibles","Gamma"]]);
@@ -7348,19 +7352,47 @@ function finishCard(id){
   else if(s){if(r.fail){s.st=Math.max(0,s.st-2);s.due=d+1}else{s.st=Math.min(s.st+1,IV.length);s.due=d+IV[s.st-1]}s.qi=(s.qi||0)+1}
   save();
 }
+let REPCUR=null;
+function repLink(){return SB.u?'<button class="rep-link" data-rep="1" type="button">Reportar un error</button>':''}
+function openReport(){
+  if(!SB.u||!REPCUR)return;
+  const old=$('#rep-dlg');if(old)old.remove();
+  const d=document.createElement('div');d.id='rep-dlg';
+  d.innerHTML=`<div class="rep-box" role="dialog" aria-label="Reportar un error"><b>Reportar un error</b>
+    <p class="note">${esc(REPCUR.t)}${REPCUR.q?'<br>'+esc(REPCUR.q):''}</p>
+    <textarea id="rep-txt" maxlength="1000" placeholder="Qué está mal y cómo debería ser"></textarea>
+    <div class="row"><button class="btn small" id="rep-no">Cancelar</button><button class="btn small primary" id="rep-ok">Enviar</button></div>
+    <p class="note" id="rep-msg"></p></div>`;
+  document.body.appendChild(d);
+  $('#rep-no').onclick=()=>d.remove();
+  $('#rep-ok').onclick=async()=>{
+    const txt=$('#rep-txt').value.trim();
+    if(txt.length<3){$('#rep-msg').textContent='Escribe al menos unas palabras.';return}
+    $('#rep-ok').disabled=true;$('#rep-msg').textContent='Enviando…';
+    try{
+      const r=await SB.c.from('temario_reportes').insert({user_id:SB.u.id,email:SB.u.email||null,card_id:REPCUR.id,card_title:REPCUR.t,question:REPCUR.q,message:txt,app_ver:APP_VER});
+      if(r.error)throw r.error;
+      d.remove();toast('Gracias, reporte enviado');
+    }catch(e){$('#rep-ok').disabled=false;$('#rep-msg').textContent='No se pudo enviar. Inténtalo más tarde.'}
+  };
+  $('#rep-txt').focus();
+}
+document.addEventListener('click',e=>{if(e.target.closest('[data-rep]'))openReport()});
 function renderItem(){
   const it=SES.Q[SES.i];const stage=$('#st-stage'),panel=$('#st-panel');
   const done=SES.i,tot=SES.Q.length;$('#st-bar i').style.width=(100*done/tot)+'%';$('#st-left').textContent=(tot-done)+'';
   SES.ans=null;
   if(!it){endStudy();return}
   const c=it.card,t=TM[c.tema];
-  const ctx=`<div class="ctx"><span class="tag ${it.rev?'rev':(it.k==='learn'?'new':'')}">${it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span></div>`;
+  REPCUR={id:c.id,t:c.t,q:null};
+  const ctx=`<div class="ctx"><span class="tag ${it.rev?'rev':(it.k==='learn'?'new':'')}">${it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span>${repLink()}</div>`;
   if(it.k==='learn'){
     stage.innerHTML=ctx+`<div class="ficha pop"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
     panel.innerHTML=`<button class="btn primary block" id="go">Entendido, pregúntame</button><p class="hint keys">Pulsa Intro para seguir</p>`;
     $('#go').onclick=next;return;
   }
   const Qi=mkQ(c,it.qi,it.form);it.Qi=Qi;
+  REPCUR.q=Qi.q.p;
   if(it.form==='fc'&&OPTDEP.test(Qi.q.p)){it.form='mc';Qi.form='mc'}
   if(it.form==='fc'){
     stage.innerHTML=ctx+`<p class="note">Piensa la respuesta y luego destápala.</p><div class="qq">${esc(Qi.q.p)}</div><div class="fc-a" hidden><span class="lbl">Respuesta</span><b>${esc(Qi.q.o[Qi.q.c])}</b></div>`;
@@ -7469,7 +7501,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v43 · 3 dic 2026';
+const APP_VER='v44 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
