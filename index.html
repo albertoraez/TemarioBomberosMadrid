@@ -224,6 +224,30 @@ body.studying #tabs{display:none}
 .pj{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pj>div{display:flex;flex-direction:column;gap:6px}
 .opt.pj-b{min-height:50px;font-size:14.5px;padding:8px 10px;justify-content:center;text-align:center}.opt.pj-b.done{opacity:.5}.opt.pj-b.sel{border-color:var(--accent);background:var(--accent-soft)}
 .tb{width:100%;border-collapse:collapse;font-size:14.5px}.tb th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;padding:4px 6px;border-bottom:1px solid var(--line)}.tb td{padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}.tb tr:last-child td{border-bottom:0}
+
+/* estadísticas de tiempo */
+.st-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:8px 0}
+.st-kpi{background:var(--card,#fff);border:1px solid var(--line,#e5e5e5);border-radius:10px;padding:10px}
+.st-kpi b{display:block;font-size:1.15rem}
+.st-kpi span{font-size:.75rem;opacity:.7}
+.st-h{margin:16px 0 6px;font-size:1rem}
+.st-bars{display:flex;align-items:flex-end;gap:3px;height:120px;border-bottom:1px solid var(--line,#ddd)}
+.st-bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.st-bar i{display:block;width:100%;background:var(--acc,#2a6);border-radius:3px 3px 0 0;min-height:2px}
+.st-bar em{font-size:.6rem;font-style:normal;opacity:.6;height:14px}
+.st-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 8px}
+.st-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.st-wd{text-align:center;font-size:.7rem;opacity:.6}
+.st-cell{aspect-ratio:1;border:1px solid var(--line,#e5e5e5);border-radius:6px;background:#f3f3f3;font-size:.8rem;cursor:pointer;padding:0}
+.st-cell:disabled{opacity:.35;cursor:default}
+.st-cell.l1{background:#d6f0dc}.st-cell.l2{background:#a6e0b3}.st-cell.l3{background:#5cc87e;color:#fff}.st-cell.l4{background:#1f9d4a;color:#fff}
+.st-cell.today{outline:2px solid var(--acc,#2a6)}
+.st-cell.sel{box-shadow:inset 0 0 0 2px #333}
+.st-day{margin:12px 0;padding:10px;border-radius:10px;background:var(--card,#fff);border:1px solid var(--line,#e5e5e5)}
+.st-split{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:.9rem}
+.st-list{display:flex;flex-direction:column}
+.st-row{padding:8px 4px;border-bottom:1px solid var(--line,#eee);cursor:pointer}
+.st-mini{font-size:.75rem;opacity:.7}
 </style>
 </head>
 <body>
@@ -342,6 +366,10 @@ body.studying #tabs{display:none}
       <input id="sr-q" type="search" placeholder="Ej.: lecho de frenado, 22 días, fading…" autocomplete="off">
       <div id="sr-res" style="display:flex;flex-direction:column;gap:8px"></div></div>
   </section>
+  <section class="view" id="v-stats"><div class="scroll">
+    <header class="full"><button class="back" id="st-back">‹ Ajustes</button><h1>Estadísticas de tiempo</h1><p class="sub" id="st-sub"></p></header>
+    <div id="st-body"></div>
+  </div></section>
   <div id="vw"><div class="topbar"><button class="x" id="vw-x">‹ Atrás</button><span class="bar"></span><span class="left" id="vw-n"></span></div>
     <div class="stage"><div class="stage-in" id="vw-st"></div></div>
     <div class="panel"><div class="panel-in nav"><button class="btn" id="vw-p" aria-label="Anterior">←</button><button class="btn" id="vw-nx" aria-label="Siguiente">→</button></div></div></div>
@@ -7435,7 +7463,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v38 · 3 dic 2026';
+const APP_VER='v39 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -7637,7 +7665,7 @@ function applyTheme(){const r=document.documentElement;if(S.set.theme==='auto')r
 
 // ---------- navegación ----------
 function showView(v){$$('.view').forEach(x=>{if(x.id!=='test-run')x.classList.toggle('on',x.id==='v-'+v)});
-  const tab={home:'home',study:'home',prac:'home',test:'test',temario:'temario',search:'search',set:'set'}[v];$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab))}
+  const tab={home:'home',study:'home',prac:'home',test:'test',temario:'temario',search:'search',set:'set',stats:'set'}[v];$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab))}
 $$('#tabs button[data-tab]').forEach(b=>b.onclick=()=>{
   const v=b.dataset.tab;
   if(v==='home'&&SES){resumeStudy();return}   // Hoy: vuelve a la sesión en curso
@@ -7656,19 +7684,90 @@ addEventListener('pagehide',()=>{if(SES)saveSES();save()});
 // Cuenta segundos solo en Hoy (sesión), Test y Practicar, con la app visible y con actividad reciente (3 min)
 let LASTACT=Date.now();['pointerdown','keydown','touchstart'].forEach(e=>document.addEventListener(e,()=>{LASTACT=Date.now()},{passive:true}));
 function fmtMin(m){return m>=60?`${Math.floor(m/60)} h ${String(m%60).padStart(2,'0')} min`:`${m} min`}
-function minOf(d){return Math.round(((S.time||{})[d]||0)/60)}
+// Modelo: S.time[día][dispositivo] = {h: segundos en Hoy, t: en Test, p: en Practicar}.
+// Cada dispositivo suma lo suyo; al sincronizar se toma el máximo por dispositivo y se suma entre dispositivos.
+const DEV=(()=>{try{let d=localStorage.getItem('temario-dev');if(!d){d=Math.random().toString(36).slice(2,10);localStorage.setItem('temario-dev',d)}return d}catch(e){return 'local'}})();
+function dayNorm(x){if(!x)return {};if(typeof x==='number')return {legacy:{h:x,t:0,p:0}};return x}
+function dayRec(d){return dayNorm((S.time||{})[d])}
+function daySplit(d){const r=dayRec(d),o={h:0,t:0,p:0};for(const k in r){o.h+=r[k].h||0;o.t+=r[k].t||0;o.p+=r[k].p||0}return o}
+function daySecs(d){const o=daySplit(d);return o.h+o.t+o.p}
+function minOf(d){return Math.round(daySecs(d)/60)}
+let TPEND=0;
 setInterval(()=>{
   if(document.hidden||Date.now()-LASTACT>180000)return;
-  if(!(SES||(TR&&!TR.done)||PR))return;
-  const d=today();S.time=S.time||{};S.time[d]=(S.time[d]||0)+1;
-  if(S.time[d]%60===0){save();const el=$('#s-time');if(el)el.textContent=minOf(d)}
+  const mode=SES?'h':(TR&&!TR.done)?'t':PR?'p':null;
+  if(!mode)return;
+  const d=today();S.time=S.time||{};const r=S.time[d]=dayRec(d);
+  const dv=r[DEV]=r[DEV]||{h:0,t:0,p:0};dv[mode]++;
+  if(++TPEND%60===0){save();const el=$('#s-time');if(el)el.textContent=minOf(d)}
 },1000);
 function renderTime(){
   const days=[];for(let k=6;k>=0;k--)days.push(today()-k);
   const wk=days.reduce((a,d)=>a+minOf(d),0);
   const name=d=>new Date(d*86400000).toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short'});
-  $('#set-time').innerHTML=`<p class="note">Esta semana: <b>${fmtMin(wk)}</b></p>`+days.slice().reverse().map(d=>`<div class="row between"><span>${d===today()?'Hoy':name(d)}</span><b>${fmtMin(minOf(d))}</b></div>`).join('');
+  $('#set-time').innerHTML=`<p class="note">${SB.u?'Guardado en tu cuenta de Google ('+esc(SB.u.email||'')+')':'Sin iniciar sesión: el tiempo se guarda solo en este navegador. Inicia sesión con Google para tenerlo en tu cuenta.'}</p>
+    <p class="note">Hoy: <b>${fmtMin(minOf(today()))}</b> · Esta semana: <b>${fmtMin(wk)}</b></p>
+    <button class="btn small" id="set-stats">Ver estadísticas de tiempo</button>`;
+  $('#set-stats').onclick=()=>{showView('stats');renderStats()};
 }
+// ---------- estadísticas de tiempo ----------
+let STM=null,SDAY=null;
+const MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const dKey=(y,m,dd)=>Math.round(Date.UTC(y,m,dd)/86400000);
+const dParts=d=>{const x=new Date(d*86400000);return {y:x.getUTCFullYear(),m:x.getUTCMonth(),dd:x.getUTCDate(),wd:(x.getUTCDay()+6)%7}};
+const dLabel=d=>{const p=dParts(d);return `${p.dd} de ${MESES[p.m]} de ${p.y}`};
+function sumDays(a,b){let s=0;for(let d=a;d<=b;d++)s+=daySecs(d);return s}
+function activeDays(){return Object.keys(S.time||{}).map(Number).filter(d=>daySecs(d)>0).sort((a,b)=>a-b)}
+function lvl(m){return m<=0?0:m<30?1:m<60?2:m<120?3:4}
+const minsOf=s=>Math.round(s/60);
+function renderStats(){
+  const t0=today(),pt=dParts(t0);
+  if(!STM)STM={y:pt.y,m:pt.m};
+  const act=activeDays(),first=act.length?act[0]:t0;
+  const tot=act.reduce((a,d)=>a+daySecs(d),0);
+  const wkS=sumDays(t0-6,t0);
+  const mStart=dKey(pt.y,pt.m,1),mDays=t0-mStart+1;
+  const monS=sumDays(mStart,t0);
+  const weeks=Math.max(1,(t0-first+1)/7);
+  const avg=(s,n)=>n?fmtMin(minsOf(s/n)):'–';
+  $('#st-sub').textContent=SB.u?'Guardado en tu cuenta de Google':'Solo en este navegador. Inicia sesión con Google para guardarlo en tu cuenta.';
+  const kpi=(v,l)=>`<div class="st-kpi"><b>${v}</b><span>${l}</span></div>`;
+  let h=`<div class="st-kpis">${kpi(fmtMin(minOf(t0)),'hoy')}${kpi(fmtMin(minsOf(wkS)),'últimos 7 días')}${kpi(fmtMin(minsOf(monS)),'este mes')}${kpi(fmtMin(minsOf(tot)),'total')}</div>`;
+  h+=`<div class="st-kpis">${kpi(avg(tot,act.length),'media por día con estudio')}${kpi(avg(monS,mDays),'media diaria este mes (incluye días sin estudio)')}${kpi(avg(tot,weeks),'media semanal desde el primer día')}${kpi(act.length,'días con estudio')}</div>`;
+  // gráfico de los últimos 30 días
+  const last=[];for(let k=29;k>=0;k--)last.push(t0-k);
+  const mx=Math.max(60,...last.map(d=>minOf(d)));
+  h+=`<h3 class="st-h">Últimos 30 días</h3><div class="st-bars">${last.map((d,k)=>{const m=minOf(d);return `<div class="st-bar" title="${dLabel(d)}: ${fmtMin(m)}"><i style="height:${Math.round(100*m/mx)}%"></i><em>${k%5===0?dParts(d).dd:''}</em></div>`}).join('')}</div>`;
+  // calendario del mes elegido
+  const dim=dKey(STM.y,STM.m+1,0)-dKey(STM.y,STM.m,1)+1;
+  const off=dParts(dKey(STM.y,STM.m,1)).wd;
+  const canNext=(STM.y*12+STM.m)<(pt.y*12+pt.m);
+  h+=`<div class="st-nav"><button class="btn small" data-act="prev">‹ Mes anterior</button><b>${MESES[STM.m]} ${STM.y}</b><button class="btn small" data-act="next" ${canNext?'':'disabled'}>Mes siguiente ›</button></div>`;
+  h+=`<div class="st-cal">${['L','M','X','J','V','S','D'].map(x=>`<span class="st-wd">${x}</span>`).join('')}`;
+  for(let i=0;i<off;i++)h+=`<span></span>`;
+  for(let dd=1;dd<=dim;dd++){const d=dKey(STM.y,STM.m,dd),m=minOf(d);
+    h+=`<button class="st-cell l${lvl(m)}${d===t0?' today':''}${SDAY===d?' sel':''}" data-day="${d}" ${d>t0?'disabled':''}>${dd}</button>`}
+  h+=`</div>`;
+  // detalle del día elegido (por defecto hoy si estamos en este mes)
+  const sd=SDAY!=null?SDAY:(STM.y===pt.y&&STM.m===pt.m?t0:null);
+  if(sd!=null){const o=daySplit(sd);
+    h+=`<div class="st-day"><b>${dLabel(sd)}</b><div class="st-split"><span>Hoy <b>${fmtMin(minsOf(o.h))}</b></span><span>Test <b>${fmtMin(minsOf(o.t))}</b></span><span>Practicar <b>${fmtMin(minsOf(o.p))}</b></span><span>Total <b>${fmtMin(minOf(sd))}</b></span></div></div>`}
+  // lista día a día del mes elegido
+  const mAct=act.filter(d=>{const p=dParts(d);return p.y===STM.y&&p.m===STM.m}).reverse();
+  h+=`<h3 class="st-h">Día a día · ${MESES[STM.m]} ${STM.y}</h3>`;
+  h+=mAct.length?`<div class="st-list">${mAct.map(d=>{const o=daySplit(d);return `<div class="row between st-row" data-day="${d}"><span>${dParts(d).dd} ${MESES[STM.m].slice(0,3)}</span><span class="st-mini">Hoy ${minsOf(o.h)} · Test ${minsOf(o.t)} · Prac ${minsOf(o.p)} min</span><b>${fmtMin(minOf(d))}</b></div>`}).join('')}</div>`:`<p class="note">Sin estudio registrado este mes.</p>`;
+  // resumen por mes (todos los meses con estudio)
+  const byM={};act.forEach(d=>{const p=dParts(d),k=p.y*12+p.m;(byM[k]=byM[k]||{y:p.y,m:p.m,s:0,n:0});byM[k].s+=daySecs(d);byM[k].n++});
+  const ms=Object.values(byM).sort((a,b)=>(b.y*12+b.m)-(a.y*12+a.m));
+  h+=`<h3 class="st-h">Por mes</h3>`+(ms.length?`<div class="st-list">${ms.map(x=>`<div class="row between st-row" data-m="${x.y}-${x.m}"><span>${MESES[x.m]} ${x.y}</span><span class="st-mini">${x.n} días · media ${fmtMin(minsOf(x.s/x.n))} por día</span><b>${fmtMin(minsOf(x.s))}</b></div>`).join('')}</div>`:'<p class="note">Todavía no hay tiempo registrado.</p>');
+  $('#st-body').innerHTML=h;
+}
+$('#st-body').onclick=e=>{const t=e.target.closest('[data-act],[data-day],[data-m]');if(!t||t.disabled)return;
+  if(t.dataset.act){const dl=t.dataset.act==='prev'?-1:1;let y=STM.y,m=STM.m+dl;if(m<0){m=11;y--}if(m>11){m=0;y++}STM={y,m};SDAY=null}
+  else if(t.dataset.day){SDAY=+t.dataset.day}
+  else if(t.dataset.m){const [y,m]=t.dataset.m.split('-').map(Number);STM={y,m};SDAY=null}
+  renderStats()};
+$('#st-back').onclick=()=>{showView('set');renderSet();renderTime()};
 function confirmLeave(){return true}
 $('#b-study').onclick=()=>startStudy();
 $('#b-more').onclick=()=>moreBlock();
@@ -7745,7 +7844,9 @@ function mergeS(a,b){const o=deep(DEF,a);b=deep(DEF,b);
   if(b.daily.d>o.daily.d)o.daily=b.daily;else if(b.daily.d===o.daily.d){o.daily.nw=Math.max(o.daily.nw,b.daily.nw);o.daily.extra=Math.max(o.daily.extra,b.daily.extra)}
   if((b.streak.last||0)>(o.streak.last||0)||(b.streak.last===o.streak.last&&b.streak.n>o.streak.n))o.streak=b.streak;
   for(const k in b.notes){const x=o.notes[k],y=b.notes[k];if(!x||(y.at||0)>(x.at||0))o.notes[k]=y}
-  for(const k in (b.time||{}))o.time[k]=Math.max(o.time[k]||0,b.time[k]||0);
+  for(const d in (b.time||{})){const x=dayNorm(o.time[d]),y=dayNorm(b.time[d]);
+    for(const dev in y){const a=x[dev]||{h:0,t:0,p:0},c=y[dev]||{};x[dev]={h:Math.max(a.h,c.h||0),t:Math.max(a.t,c.t||0),p:Math.max(a.p,c.p||0)}}
+    o.time[d]=x}
   if((b.at||0)>(o.at||0))o.set=b.set;o.at=Math.max(o.at||0,b.at||0);return o}
 function sbUI(m){const u=SB.u;$('#sb-in').hidden=!!u;$('#sb-sync').hidden=!u;$('#sb-out').hidden=!u;
   $('#sb-msg').textContent=m||(u?'Sesión iniciada como '+(u.email||'usuario')+'. Tu progreso se sincroniza automáticamente.':'Inicia sesión con Google para guardar tu progreso en la nube y tenerlo igual en el móvil y el PC.')}
