@@ -7353,13 +7353,14 @@ function finishCard(id){
   save();
 }
 let REPCUR=null;
+const plainTxt=h=>String(h||'').replace(/<[^>]+>/g,' ').replace(/&gt;/g,'>').replace(/&lt;/g,'<').replace(/\s+/g,' ').trim();
 function repLink(){return SB.u?'<button class="rep-link" data-rep="1" type="button">Reportar un error</button>':''}
 function openReport(){
   if(!SB.u||!REPCUR)return;
   const old=$('#rep-dlg');if(old)old.remove();
   const d=document.createElement('div');d.id='rep-dlg';
   d.innerHTML=`<div class="rep-box" role="dialog" aria-label="Reportar un error"><b>Reportar un error</b>
-    <p class="note">${esc(REPCUR.t)}${REPCUR.q?'<br>'+esc(REPCUR.q):''}</p>
+    <p class="note">${esc(REPCUR.t)}${REPCUR.mode?'<br>'+esc(REPCUR.mode):''}${REPCUR.q?'<br>'+esc(REPCUR.q):''}</p>
     <textarea id="rep-txt" maxlength="1000" placeholder="Qué está mal y cómo debería ser"></textarea>
     <div class="row"><button class="btn small" id="rep-no">Cancelar</button><button class="btn small primary" id="rep-ok">Enviar</button></div>
     <p class="note" id="rep-msg"></p></div>`;
@@ -7370,7 +7371,7 @@ function openReport(){
     if(txt.length<3){$('#rep-msg').textContent='Escribe al menos unas palabras.';return}
     $('#rep-ok').disabled=true;$('#rep-msg').textContent='Enviando…';
     try{
-      const r=await SB.c.from('temario_reportes').insert({user_id:SB.u.id,email:SB.u.email||null,card_id:REPCUR.id,card_title:REPCUR.t,question:REPCUR.q,message:txt,app_ver:APP_VER});
+      const r=await SB.c.from('temario_reportes').insert({user_id:SB.u.id,email:SB.u.email||null,card_id:REPCUR.id,card_title:REPCUR.t,question:REPCUR.q,mode:REPCUR.mode,detail:REPCUR.detail,message:txt,app_ver:APP_VER});
       if(r.error)throw r.error;
       d.remove();toast('Gracias, reporte enviado');
     }catch(e){$('#rep-ok').disabled=false;$('#rep-msg').textContent='No se pudo enviar. Inténtalo más tarde.'}
@@ -7384,15 +7385,20 @@ function renderItem(){
   SES.ans=null;
   if(!it){endStudy();return}
   const c=it.card,t=TM[c.tema];
-  REPCUR={id:c.id,t:c.t,q:null};
+  REPCUR={id:c.id,t:c.t,q:null,mode:'',detail:''};
   const ctx=`<div class="ctx"><span class="tag ${it.rev?'rev':(it.k==='learn'?'new':'')}">${it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span>${repLink()}</div>`;
   if(it.k==='learn'){
+    REPCUR.mode='Ficha (tarjeta)';REPCUR.detail=`Tema ${c.tema} · ${c.lt}\nTexto que se veía: ${plainTxt(c.x).slice(0,600)}`;
     stage.innerHTML=ctx+`<div class="ficha pop"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
     panel.innerHTML=`<button class="btn primary block" id="go">Entendido, pregúntame</button><p class="hint keys">Pulsa Intro para seguir</p>`;
     $('#go').onclick=next;return;
   }
   const Qi=mkQ(c,it.qi,it.form);it.Qi=Qi;
   REPCUR.q=Qi.q.p;
+  {const base=`Tema ${c.tema} · ${c.lt}\nTexto de la tarjeta: ${plainTxt(c.x).slice(0,600)}`;
+   if(it.form==='fc'){REPCUR.mode='Repaso tipo tarjeta (ver respuesta)';REPCUR.detail=base+`\nRespuesta mostrada: ${Qi.q.o[Qi.q.c]}`}
+   else if(it.form==='vf'){REPCUR.mode='Verdadero/falso';REPCUR.detail=base+`\nAfirmación: ${Qi.prop}\nCorrecta: ${Qi.truth?'Verdadero':'Falso'}`}
+   else{REPCUR.mode='Test';REPCUR.detail=base+`\nOpciones: ${Qi.opts.join(' | ')}\nCorrecta: ${Qi.opts[Qi.corr]}`}}
   if(it.form==='fc'&&OPTDEP.test(Qi.q.p)){it.form='mc';Qi.form='mc'}
   if(it.form==='fc'){
     stage.innerHTML=ctx+`<p class="note">Piensa la respuesta y luego destápala.</p><div class="qq">${esc(Qi.q.p)}</div><div class="fc-a" hidden><span class="lbl">Respuesta</span><b>${esc(Qi.q.o[Qi.q.c])}</b></div>`;
@@ -7501,7 +7507,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v44 · 3 dic 2026';
+const APP_VER='v45 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
