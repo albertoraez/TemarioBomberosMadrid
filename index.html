@@ -253,7 +253,7 @@ body.studying #tabs{display:none}
 .st-row{padding:8px 4px;border-bottom:1px solid var(--line);cursor:pointer;color:var(--ink)}
 .st-mini{font-size:.75rem;color:var(--muted)}
 .rep-link{border:0;background:none;color:var(--muted);font-size:12px;text-decoration:underline;padding:4px 2px;margin-left:auto;cursor:pointer}
-#rep-dlg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:70;display:flex;align-items:center;justify-content:center;padding:16px}
+#rep-dlg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:500;display:flex;align-items:center;justify-content:center;padding:16px}
 .rep-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;width:min(92vw,420px);display:flex;flex-direction:column;gap:10px;color:var(--ink)}
 .rep-box textarea{min-height:110px;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;background:var(--bg);color:var(--ink)}
 </style>
@@ -7507,7 +7507,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v45 · 3 dic 2026';
+const APP_VER='v46 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -7555,7 +7555,8 @@ function renderTQ(){
   $('#tr-bar i').style.width=(100*TR.i/N)+'%';$('#tr-left').textContent=(TR.i+1)+'/'+N;
   const c=it.card;
   const locked=TR.mode==='now'&&it.a!==null;
-  $('#tr-stage').innerHTML=`<div class="ctx"><span class="tag">Pregunta ${TR.i+1}</span><span>Tema ${c.tema} · ${esc(TM[c.tema].n)}</span></div><div class="qq">${esc(it.q.p)}</div>`+
+  REPCUR={id:c.id,t:c.t,q:it.q.p,mode:'Test ('+(TR.mode==='now'?'con corrección inmediata':'corrección al final')+')',detail:`Tema ${c.tema} · ${c.lt}\nOpciones: ${it.opts.join(' | ')}\nCorrecta: ${it.opts[it.corr]}\nTexto de la tarjeta: ${plainTxt(c.x).slice(0,600)}`};
+  $('#tr-stage').innerHTML=`<div class="ctx"><span class="tag">Pregunta ${TR.i+1}</span><span>Tema ${c.tema} · ${esc(TM[c.tema].n)}</span>${repLink()}</div><div class="qq">${esc(it.q.p)}</div>`+
     (locked?`<div class="fb ${it.a===it.corr?'ok':'bad'}">${it.a===it.corr?'¡Correcto!':'No es así. Correcta: '+esc(it.opts[it.corr])}</div><div class="ficha mini"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`:'');
   const cl=i=>locked?(i===it.corr?' good':(i===it.a?' wrong':' dim')):(i===it.a?' sel':'');
   $('#tr-panel').innerHTML=it.opts.map((o,i)=>`<button class="opt${cl(i)}" data-i="${i}"><span class="k">${'ABC'[i]}</span><span>${esc(o)}</span></button>`).join('')+
@@ -7615,7 +7616,8 @@ function renderTemario(){
 let VW=null;const CBI={};CARDS.forEach(c=>CBI[c.id]=c);
 function openViewer(ids,i){VW={ids,i:Math.max(0,i)};$('#vw').classList.add('on');drawViewer()}
 function drawViewer(){const c=CBI[VW.ids[VW.i]];
-  $('#vw-st').innerHTML=`<div class="ctx"><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span></div><div class="ficha"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
+  REPCUR={id:c.id,t:c.t,q:null,mode:'Tarjeta (Temario)',detail:`Tema ${c.tema} · ${c.lt}\nTexto que se veía: ${plainTxt(c.x).slice(0,600)}`};
+  $('#vw-st').innerHTML=`<div class="ctx"><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span>${repLink()}</div><div class="ficha"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
   $('#vw-n').textContent=(VW.i+1)+'/'+VW.ids.length;$('#vw-p').disabled=VW.i===0;$('#vw-nx').disabled=VW.i===VW.ids.length-1;$('#vw .stage').scrollTop=0}
 function closeViewer(){VW=null;$('#vw').classList.remove('on')}
 $('#vw-x').onclick=closeViewer;$('#vw-p').onclick=()=>{if(VW.i>0){VW.i--;drawViewer()}};$('#vw-nx').onclick=()=>{if(VW.i<VW.ids.length-1){VW.i++;drawViewer()}};
