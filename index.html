@@ -7463,7 +7463,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v40 · 3 dic 2026';
+const APP_VER='v41 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -7675,6 +7675,15 @@ $$('#tabs button[data-tab]').forEach(b=>b.onclick=()=>{
 // Código fonético: ventana flotante, no es una pestaña
 $('#tab-fon').onclick=()=>{$('#fon').hidden=!$('#fon').hidden};
 $('#fon-x').onclick=()=>{$('#fon').hidden=true};
+(()=>{const f=$('#fon'),hd=f.querySelector('.fon-hd');let drag=null;
+  hd.style.cursor='move';hd.style.touchAction='none';hd.style.userSelect='none';
+  hd.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;const r=f.getBoundingClientRect();drag={dx:e.clientX-r.left,dy:e.clientY-r.top};hd.setPointerCapture(e.pointerId)});
+  hd.addEventListener('pointermove',e=>{if(!drag)return;const w=f.offsetWidth,h=f.offsetHeight;
+    const x=Math.min(Math.max(0,e.clientX-drag.dx),innerWidth-w),y=Math.min(Math.max(0,e.clientY-drag.dy),innerHeight-h);
+    f.style.left=x+'px';f.style.top=y+'px';f.style.right='auto';f.style.bottom='auto';f.style.justifyContent='flex-start'});
+  const end=()=>{drag=null};hd.addEventListener('pointerup',end);hd.addEventListener('pointercancel',end);
+  addEventListener('resize',()=>{if(f.style.left){const w=f.offsetWidth,h=f.offsetHeight;f.style.left=Math.min(parseFloat(f.style.left),innerWidth-w)+'px';f.style.top=Math.min(parseFloat(f.style.top),innerHeight-h)+'px'}});
+})();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#fon').hidden=true});
 // Guardar la sesión al ocultar o cerrar la página
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(SES)saveSES();save()}});
