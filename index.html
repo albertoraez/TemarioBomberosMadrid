@@ -406,7 +406,7 @@ body.studying #tabs{display:none}
         <div class="row"><button class="btn small" id="set-exp">Copiar copia de seguridad</button><button class="btn small" id="set-imp">Pegar copia</button></div>
         <textarea id="set-box" placeholder="Aquí aparece o se pega la copia de seguridad" hidden></textarea>
         <button class="btn small" id="set-imp-ok" hidden>Restaurar esta copia</button>
-        <button class="btn small danger" id="set-reset">Borrar todo el progreso</button>
+        <button class="btn small" id="set-reset" style="background:#c62828;border-color:#c62828;color:#fff">Borrar todo el progreso</button><div id="set-reset-box" hidden style="margin-top:10px;padding:12px;border:2px solid #c62828;border-radius:10px"></div>
       </div>
       <div class="card">
         <h2>Cómo funciona Hoy</h2>
@@ -7463,7 +7463,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v39 · 3 dic 2026';
+const APP_VER='v40 · 3 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -7795,7 +7795,18 @@ $$('#set-rf button').forEach(b=>b.onclick=()=>{S.set.rf=b.dataset.v;save();rende
 $('#set-exp').onclick=async()=>{const box=$('#set-box');box.hidden=false;box.value=btoa(unescape(encodeURIComponent(JSON.stringify(S))));box.select();try{await navigator.clipboard.writeText(box.value);toast('Copia copiada al portapapeles')}catch(e){toast('Selecciona el texto y cópialo')}};
 $('#set-imp').onclick=()=>{const box=$('#set-box');box.hidden=false;box.value='';box.focus();$('#set-imp-ok').hidden=false};
 $('#set-imp-ok').onclick=()=>{try{const j=JSON.parse(decodeURIComponent(escape(atob($('#set-box').value.trim()))));if(!j.cards)throw 0;S=deep(DEF,j);save();applyTheme();toast('Progreso restaurado');$('#set-imp-ok').hidden=true;$('#set-box').hidden=true;renderSet()}catch(e){toast('Esa copia no es válida')}};
-$('#set-reset').onclick=()=>{const b=$('#set-reset');if(!b.dataset.sure){b.dataset.sure=1;b.textContent='Pulsa otra vez para borrarlo todo';setTimeout(()=>{b.dataset.sure='';b.textContent='Borrar todo el progreso'},3000);return}S=JSON.parse(JSON.stringify(DEF));save();applyTheme();b.dataset.sure='';b.textContent='Borrar todo el progreso';toast('Progreso borrado');renderSet()};
+function resetStep(n){const box=$('#set-reset-box');box.hidden=false;
+  if(n===1){box.innerHTML='<p><b>¿Borrar todo el progreso?</b><br>Se borrarán las tarjetas estudiadas, los tests, las notas y el tiempo de estudio. No se puede deshacer.</p><div class="row"><button class="btn small" id="rs-no">Cancelar</button><button class="btn small" id="rs-yes" style="background:#c62828;border-color:#c62828;color:#fff">Sí, seguir</button></div>';
+    $('#rs-no').onclick=resetClose;$('#rs-yes').onclick=()=>resetStep(2);return}
+  const a=2+Math.floor(Math.random()*8),b=2+Math.floor(Math.random()*8),r=a*b+a+b;
+  box.innerHTML=`<p><b>Confirmación final</b><br>Para confirmar, resuelve: ¿cuánto es ${a} × ${b} + ${a} + ${b}?</p><div class="row"><input id="rs-ans" type="number" inputmode="numeric" style="width:90px"><button class="btn small" id="rs-no">Cancelar</button><button class="btn small" id="rs-go" disabled style="background:#c62828;border-color:#c62828;color:#fff">Borrar todo</button></div><p class="note" id="rs-err"></p>`;
+  const inp=$('#rs-ans'),go=$('#rs-go');
+  inp.oninput=()=>{go.disabled=(+inp.value!==r)};
+  inp.focus();$('#rs-no').onclick=resetClose;
+  go.onclick=()=>{if(+inp.value!==r){$('#rs-err').textContent='Respuesta incorrecta';return}resetClose();S=JSON.parse(JSON.stringify(DEF));save();applyTheme();toast('Progreso borrado');renderSet()};
+}
+function resetClose(){const box=$('#set-reset-box');box.hidden=true;box.innerHTML=''}
+$('#set-reset').onclick=()=>resetStep(1);
 document.addEventListener('keydown',e=>{
   if(e.target.tagName==='TEXTAREA'||e.target.tagName==='INPUT')return;
   if(!$('#cele').hidden&&(e.key==='Enter'||e.key==='Escape')){$('#cele').hidden=true;e.preventDefault();return}
