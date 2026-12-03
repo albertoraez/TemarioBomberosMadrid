@@ -7677,7 +7677,7 @@ $('#tab-fon').onclick=()=>{$('#fon').hidden=!$('#fon').hidden};
 $('#fon-x').onclick=()=>{$('#fon').hidden=true};
 (()=>{const f=$('#fon'),hd=f.querySelector('.fon-hd');let drag=null;
   hd.style.cursor='move';hd.style.touchAction='none';hd.style.userSelect='none';
-  hd.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;const r=f.getBoundingClientRect();drag={dx:e.clientX-r.left,dy:e.clientY-r.top};hd.setPointerCapture(e.pointerId)});
+  hd.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;const c=f.firstElementChild;const r=c.getBoundingClientRect();f.style.width=r.width+'px';f.style.left=r.left+'px';f.style.top=r.top+'px';f.style.right='auto';f.style.bottom='auto';f.style.justifyContent='flex-start';drag={dx:e.clientX-r.left,dy:e.clientY-r.top};hd.setPointerCapture(e.pointerId)});
   hd.addEventListener('pointermove',e=>{if(!drag)return;const w=f.offsetWidth,h=f.offsetHeight;
     const x=Math.min(Math.max(0,e.clientX-drag.dx),innerWidth-w),y=Math.min(Math.max(0,e.clientY-drag.dy),innerHeight-h);
     f.style.left=x+'px';f.style.top=y+'px';f.style.right='auto';f.style.bottom='auto';f.style.justifyContent='flex-start'});
