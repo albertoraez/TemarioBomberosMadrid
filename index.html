@@ -287,40 +287,82 @@ body.studying #tabs{display:none}
 @media (min-width:900px){#v-home h1{font-size:34px}}
 
 /* visor PDF */
+.pdf-lk{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:2px 9px;font-size:12px;font-weight:600;white-space:nowrap}
+.pdf-row{margin-top:8px}
+body.pv-open{overflow:hidden}
 #pdfv{position:fixed;inset:0;z-index:300;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0)}
 #pdfv[hidden]{display:none}
-.pv-top{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--surface)}
+.pv-top{display:flex;align-items:center;gap:6px;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--surface)}
 .pv-top b{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
-.pv-top #pv-n{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
-.pv-b{border:1px solid var(--line);background:var(--surface);border-radius:8px;min-width:36px;height:34px;padding:0 10px;font-weight:600;color:var(--ink)}
-#pv-sc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
-#pv-pages{display:flex;flex-direction:column;align-items:center;gap:10px;padding:10px 8px 40px;min-width:min-content}
-.pv-pg{position:relative;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.pv-pgn{display:flex;align-items:center;gap:3px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+#pv-pi{width:42px;height:32px;text-align:center;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+.pv-b{border:1px solid var(--line);background:var(--surface);border-radius:8px;min-width:34px;height:34px;padding:0 9px;font-weight:600;color:var(--ink);font-size:15px;flex:none}
+#pv-x{font-size:22px;line-height:1}
+#pv-search{display:flex;align-items:center;gap:6px;padding:6px 10px;border-bottom:1px solid var(--line);background:var(--surface)}
+#pv-search[hidden]{display:none}
+#pv-q{flex:1;min-width:0;height:34px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--bg);color:var(--ink);font:inherit}
+#pv-qn{font-size:13px;color:var(--muted);white-space:nowrap}
+#pv-sc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+#pv-pages{display:flex;flex-direction:column;align-items:center;gap:10px;padding:10px 8px 160px;min-width:min-content}
+.pv-pg{position:relative;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25);flex:none}
 .pv-pg canvas{position:absolute;inset:0}
-.pv-hl{position:absolute;inset:0;pointer-events:none}
-.pv-hl i{position:absolute;mix-blend-mode:multiply;border-radius:2px}
-.pv-hl i.has-n{border-bottom:2px dotted rgba(0,0,0,.6)}
-.c-y{background:rgba(255,226,60,.55)}.c-g{background:rgba(110,220,120,.5)}.c-b{background:rgba(100,170,255,.45)}.c-p{background:rgba(255,120,190,.45)}
+.pv-an{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.pv-an rect.bg{opacity:.42;mix-blend-mode:multiply}
+.pv-an .prev rect.bg{opacity:.3}
+.pv-an path.mk{mix-blend-mode:multiply}
+.pv-pins{position:absolute;inset:0;pointer-events:none}
+.pv-pin{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50% 50% 50% 4px;border:2px solid #fff;background:var(--c);box-shadow:0 2px 6px rgba(0,0,0,.35);font-size:14px;padding:0;line-height:1}
+.pv-pin.sm{width:20px;height:20px;font-size:11px;transform:translate(-30%,-70%);color:#222}
+#pdfv:not([data-m="read"]) .pv-pg{touch-action:none;-webkit-touch-callout:none}
+#pdfv[data-m="pen"] .pv-pg,#pdfv[data-m="note"] .pv-pg{cursor:crosshair}
+#pdfv[data-m="hl"] .pv-pg{cursor:text}
+#pdfv[data-m="erase"] .pv-pg{cursor:cell}
 .textLayer{position:absolute;inset:0;overflow:hidden;line-height:1;text-size-adjust:none;-webkit-text-size-adjust:none;forced-color-adjust:none;transform-origin:0 0}
-.textLayer span,.textLayer br{color:transparent;position:absolute;white-space:pre;cursor:text;transform-origin:0% 0%}
+.textLayer span,.textLayer br{color:transparent;position:absolute;white-space:pre;cursor:inherit;transform-origin:0% 0%}
+#pdfv[data-m="read"] .textLayer span{cursor:text}
 .textLayer ::selection{background:rgba(0,90,255,.3)}
+.pv-an rect.pvhit{fill:#ff9500;opacity:.35;mix-blend-mode:multiply}
+.pv-an rect.pvhit.cur{opacity:.7;stroke:#ff5a00;stroke-width:2}
 .textLayer .endOfContent{display:block;position:absolute;inset:100% 0 0;z-index:-1;cursor:default;user-select:none}
-#pv-tool{position:fixed;z-index:310;display:flex;gap:6px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:6px 8px;box-shadow:0 4px 16px rgba(0,0,0,.25)}
-#pv-tool[hidden]{display:none}
-.sw{width:30px;height:30px;border-radius:50%;border:2px solid rgba(0,0,0,.15);padding:0}
-.sw.y{background:#ffe23c}.sw.g{background:#6edc78}.sw.b{background:#64aaff}.sw.p{background:#ff78be}
+#pv-tools{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:302;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 24px rgba(0,0,0,.25);padding:6px;display:flex;flex-direction:column;gap:6px;width:max-content;max-width:calc(100% - 16px)}
+.pv-modes{display:flex;align-items:stretch;gap:2px;overflow-x:auto;scrollbar-width:none}
+.pv-modes button{flex:none;border:0;background:none;border-radius:12px;padding:5px 8px;font-size:11px;font-weight:600;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:1px;min-width:50px}
+.pv-modes button span{font-size:19px;line-height:1.1}
+.pv-modes button.on{background:var(--accent-soft,rgba(200,30,30,.12));color:var(--ink)}
+.pv-modes button:disabled{opacity:.35}
+.pv-modes .sep{width:1px;background:var(--line);margin:4px 3px;flex:none}
+#pv-opts{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:2px 4px 0}
+#pv-opts:empty{display:none}
+.pv-hint{font-size:12px;color:var(--muted);text-align:center;max-width:360px}
+.pv-sws{display:flex;gap:6px;flex-wrap:wrap}
+.sw{width:28px;height:28px;border-radius:50%;border:2px solid rgba(0,0,0,.12);padding:0;background:var(--c);flex:none}
 .sw.on{outline:3px solid var(--ink);outline-offset:1px}
-.pv-tn{border:0;background:none;font-weight:700;color:var(--ink);padding:4px 6px}
-#pv-panel{position:absolute;left:0;right:0;bottom:0;max-height:70%;overflow:auto;z-index:305;padding:10px;display:flex;justify-content:center}
+.pv-seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.pv-seg button{border:0;background:none;padding:6px 10px;font-size:13px;font-weight:600;color:var(--muted)}
+.pv-seg button+button{border-left:1px solid var(--line)}
+.pv-seg button.on{background:var(--ink);color:var(--bg)}
+#pv-tool{position:fixed;z-index:310;display:flex;gap:6px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:6px 8px;box-shadow:0 4px 16px rgba(0,0,0,.25);max-width:calc(100vw - 16px);flex-wrap:wrap;justify-content:center}
+#pv-tool[hidden]{display:none}
+#pv-tool .sep{width:1px;height:22px;background:var(--line)}
+#pv-tool button:not(.sw){border:0;background:none;font-weight:700;color:var(--ink);padding:4px 6px;font-size:14px}
+#pv-panel{position:absolute;left:0;right:0;bottom:0;max-height:75%;overflow:auto;z-index:305;padding:10px 10px calc(10px + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;align-items:flex-end}
 #pv-panel[hidden]{display:none}
-.pv-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;width:min(640px,100%);display:flex;flex-direction:column;gap:10px;box-shadow:0 -4px 20px rgba(0,0,0,.25);color:var(--ink)}
-.pv-card textarea{min-height:90px;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;background:var(--bg);color:var(--ink)}
-.pv-q{margin:0;padding:8px 10px;border-radius:8px;color:#222}
+.pv-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;width:min(640px,100%);display:flex;flex-direction:column;gap:10px;box-shadow:0 -4px 24px rgba(0,0,0,.3);color:var(--ink)}
+.pv-card textarea{min-height:90px;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;background:var(--bg);color:var(--ink);resize:vertical}
+.pv-q{margin:0;padding:8px 10px;border-radius:8px;color:#222;background:color-mix(in srgb,var(--c) 40%,#fff);font-size:14px;max-height:120px;overflow:auto}
+.pv-filt{display:flex;gap:6px;flex-wrap:wrap}
+.pv-filt button{border:1px solid var(--line);background:none;border-radius:16px;padding:4px 10px;font-size:12px;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:5px}
+.pv-filt button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pv-filt i{width:10px;height:10px;border-radius:50%}
+.pv-lst{display:flex;flex-direction:column;max-height:45vh;overflow:auto}
 .pv-it{display:flex;gap:10px;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:10px 2px;color:var(--ink);font-size:14px}
 .pv-it em{display:block;color:var(--muted);font-style:normal;margin-top:4px}
+.pv-it small{color:var(--muted)}
 .pv-it .dot{flex:none;width:12px;height:12px;border-radius:50%;margin-top:4px}
+.btn.danger-l{color:#d33}
 .pv-msg{max-width:520px;padding:30px 16px;text-align:center;color:var(--muted)}
-.pdf-list{display:flex;flex-direction:column;gap:4px;font-size:13px;margin-top:6px}
+@media (max-width:420px){.pv-modes button{min-width:44px;padding:5px 5px;font-size:10px}.pv-top{gap:4px;padding:8px 6px}.pv-b{min-width:32px;padding:0 6px}#pv-notes .lb{display:none}}
+@media (min-width:421px){#pv-notes .ic{display:none}}
 </style>
 </head>
 <body>
@@ -444,9 +486,11 @@ body.studying #tabs{display:none}
     <header class="full"><button class="back" id="st-back">‹ Ajustes</button><h1>Estadísticas de tiempo</h1><p class="sub" id="st-sub"></p></header>
     <div id="st-body"></div>
   </div></section>
-  <div id="pdfv" hidden><div class="pv-top"><button class="x" id="pv-x">‹ Cerrar</button><b id="pv-t"></b><span id="pv-n"></span><button class="pv-b" id="pv-zm" aria-label="Alejar">−</button><button class="pv-b" id="pv-zp" aria-label="Acercar">+</button><button class="pv-b" id="pv-notes">Notas</button></div>
+  <div id="pdfv" hidden data-m="read"><div class="pv-top"><button class="pv-b" id="pv-x" aria-label="Cerrar">‹</button><b id="pv-t"></b><span class="pv-pgn"><input id="pv-pi" inputmode="numeric" aria-label="Página">/<span id="pv-pt"></span></span><button class="pv-b" id="pv-zm" aria-label="Alejar">−</button><button class="pv-b" id="pv-zp" aria-label="Acercar">+</button><button class="pv-b" id="pv-find" aria-label="Buscar">🔍</button><button class="pv-b" id="pv-notes" aria-label="Subrayados y notas"><span class="ic">🗒️</span><span class="lb">Notas</span></button></div>
+    <div id="pv-search" hidden><input id="pv-q" placeholder="Buscar en el PDF…" enterkeyhint="search"><span id="pv-qn"></span><button class="pv-b" id="pv-qp" aria-label="Anterior">↑</button><button class="pv-b" id="pv-qd" aria-label="Siguiente">↓</button><button class="pv-b" id="pv-qx" aria-label="Cerrar búsqueda">✕</button></div>
     <div id="pv-sc"><div id="pv-pages"></div></div>
-    <div id="pv-tool" hidden><button data-c="y" class="sw y" aria-label="Amarillo"></button><button data-c="g" class="sw g" aria-label="Verde"></button><button data-c="b" class="sw b" aria-label="Azul"></button><button data-c="p" class="sw p" aria-label="Rosa"></button><button data-act="note" class="pv-tn">+ Nota</button></div>
+    <div id="pv-tools"><div id="pv-opts"></div><div class="pv-modes"><button data-m="read"><span>✋</span>Leer</button><button data-m="hl"><span>🖍️</span>Subrayar</button><button data-m="pen"><span>✏️</span>Lápiz</button><button data-m="note"><span>📝</span>Nota</button><button data-m="erase"><span>🧽</span>Borrar</button><i class="sep"></i><button id="pv-undo" aria-label="Deshacer"><span>↶</span>Deshacer</button><button id="pv-redo" aria-label="Rehacer"><span>↷</span>Rehacer</button></div></div>
+    <div id="pv-tool" hidden></div>
     <div id="pv-panel" hidden></div></div>
   <div id="vw"><div class="topbar"><button class="x" id="vw-x">‹ Atrás</button><span class="bar"></span><span class="left" id="vw-n"></span></div>
     <div class="stage"><div class="stage-in" id="vw-st"></div></div>
@@ -495,7 +539,6 @@ body.studying #tabs{display:none}
       </div>
       <div class="card">
         <h2>PDF del temario</h2>
-        <p class="note">Los PDF se guardan en tu cuenta de Google (almacenamiento privado: solo los ves tú). Súbelos una vez y los tendrás en todos tus dispositivos, con tus subrayados y notas.</p>
         <div id="set-pdf"></div>
         <input type="file" id="pdf-in" accept="application/pdf" multiple hidden>
       </div>
@@ -7164,13 +7207,13 @@ var TB=[
 ['Traslado de domicilio','1']]},
 {tm:5,t:'Prescripción de faltas y sanciones',h:['Qué','Prescribe en'],r:[
 ['Falta leve','6 meses'],['Falta grave','2 años'],['Falta muy grave','3 años'],
-['Sanción leve','1 año'],['Sanción grave','2 años']]},
+['Sanción leve','1 año'],['Sanción grave','2 años'],['Sanción muy grave','3 años']]},
 {tm:9,t:'Colores del humo',h:['Color','Indica'],r:[
 ['Negro','Gran carga térmica y poco oxígeno'],['Amarillo','Azufre'],['Amarillo verdoso','Cloro'],
 ['Violeta','Yodo'],['Azul','Hidrocarburos']]},
 {tm:9,t:'Gases del incendio: rangos de inflamabilidad',h:['Gas','Rango'],r:[
 ['Monóxido de carbono (CO)','12,5 % a 74 %'],['Ácido cianhídrico (HCN)','5 % a 40 %'],
-['Sulfuro de hidrógeno (H₂S)','4,5 % a 45 %'],['GLP','2 % a 9 %']]},
+['Sulfuro de hidrógeno (H₂S)','4,5 % a 45 %'],['GLP','2 % a 9 %']],n:'Ojo: el manual da para el CO un 12,5 % en el texto y un 15,5 % en su Tabla 3. El dato correcto (y el que se pregunta) es 12,5 % a 74 %.'},
 {tm:9,t:'Gasolina, gasoil y butano',h:['Dato','Valor'],r:[
 ['Punto de inflamación de la gasolina','−39 ºC'],['Punto de inflamación del gasoil','60 ºC'],
 ['Autoinflamación del gasoil','330 ºC'],['Autoinflamación del butano','287 ºC']]},
@@ -7376,6 +7419,9 @@ var MN={
 "31|Las 4 H":{r:"<b>Falta aire, falta sangre, falla el potasio, falla la temperatura:</b> hipoxia, hipovolemia, hipo/hiperpotasemia e hipo/hipertermia."}
 };for(var k in A)if(!MN[k])MN[k]=A[k]})();
 
+// página del PDF de cada tarjeta (generado comparando el texto de la tarjeta con el PDF)
+const CPG={"1-0-0":[4,"Artículo 1."],"1-0-1":[4,"Artículo 2."],"1-0-2":[5,"Artículo 7."],"1-0-3":[5,"Artículo 9."],"1-1-0":[5,"Artículo 10."],"1-1-1":[6,"Artículo 14."],"1-1-2":[7,"Artículo 17."],"1-1-3":[7,"Artículo 18."],"1-1-4":[7,"Artículo 20."],"1-2-0":[8,"Artículo 24."],"1-2-1":[8,"Artículo 25."],"1-2-2":[9,"Artículo 28."],"1-2-3":[10,"Artículo 33."],"1-3-0":[11,"Artículo 137."],"1-3-1":[11,"Artículo 138."],"1-3-2":[11,"Artículo 139."],"1-3-3":[11,"Artículo 140."],"1-3-4":[11,"Artículo 141."],"1-3-5":[12,"Artículo 142."],"1-3-6":[12,"Artículo 143."],"1-4-0":[15,"Artículo 8."],"1-4-1":[15,"Artículo 9."],"1-4-2":[16,"Artículo 22."],"1-4-3":[17,"Artículo 34."],"1-4-4":[17,"Artículo 35."],"2-0-0":[4,"Artículo 11."],"2-0-1":[5,"Artículo 12."],"2-0-2":[6,"Artículo 15."],"2-0-3":[7,"Artículo 16."],"2-0-4":[9,"Artículo 18."],"2-1-0":[9,"Artículo 19."],"2-1-1":[10,"Artículo 20."],"2-1-2":[11,"voto de calidad"],"2-1-3":[11,"Artículo 22."],"2-1-4":[12,"Artículo 23."],"2-2-0":[13,"Artículo 25."],"2-2-1":[14,"Artículo 26."],"2-2-2":[14,"Artículo 26."],"2-2-3":[14,"Artículo 26."],"2-2-4":[16,"Artículo 54."],"2-2-5":[17,"Artículo 92."],"2-3-0":[20,"Artículo 7."],"2-3-1":[21,"Artículo 9."],"2-3-2":[21,"Artículo 11."],"2-3-3":[22,"Mayoría absoluta"],"2-5-0":[23,"Artículo 14."],"2-4-0":[23,"Artículo 14."],"2-4-1":[23,"Artículo 14."],"2-4-2":[24,"Artículo 15."],"2-4-3":[24,"Artículo 16."],"2-4-4":[25,"proyectos"],"2-4-5":[26,"Artículo 19."],"2-4-6":[26,"Artículo 21."],"2-4-7":[26,"Artículo 22."],"3-0-0":[5,"Artículo 2."],"3-0-1":[15,"Artículo 56."],"3-0-2":[15,"Artículo 57."],"3-0-3":[15,"Artículo 58."],"3-0-4":[16,"Artículo 59."],"3-1-0":[6,"Artículo 20."],"3-1-1":[8,"prevención y extinción de incendios"],"3-1-2":[9,"Artículo 21."],"3-1-3":[10,"Sustitutos del contribuyente"],"3-2-0":[11,"Artículo 28."],"3-2-1":[11,"Artículo 29."],"3-2-2":[12,"Artículo 30."],"3-3-0":[13,"Artículo 41."],"3-3-1":[9,"protección civil"],"3-3-2":[14,"Artículo 43."],"3-3-3":[14,"Artículo 44."],"4-0-0":[7,"Artículo 1."],"4-0-1":[7,"Artículo 2."],"4-0-2":[7,"Artículo 3."],"4-0-3":[8,"Artículo 4."],"4-1-0":[8,"Artículo 8."],"4-1-1":[9,"Artículo 9."],"4-1-2":[9,"Artículo 10."],"4-1-3":[10,"Artículo 11."],"4-1-4":[10,"Artículo 12."],"4-1-5":[10,"Artículo 13."],"4-2-0":[11,"Artículo 14."],"4-2-1":[11,"Artículo 15."],"4-2-2":[12,"Artículo 16."],"4-2-3":[12,"Artículo 17."],"4-2-4":[13,"Artículo 19."],"4-2-5":[13,"Artículo 20."],"4-3-0":[13,"Artículo 21."],"4-3-1":[14,"Artículo 22."],"4-3-2":[14,"Artículo 23."],"4-3-3":[14,"Artículo 24."],"4-3-4":[14,"Artículo 25."],"4-3-5":[15,"Artículo 28."],"4-3-6":[15,"Artículo 30."],"4-3-7":[14,"Artículo 26."],"4-4-0":[16,"Artículo 47."],"4-4-1":[17],"4-4-2":[17,"Traslado de domicilio"],"4-4-3":[17,"Lactancia"],"4-4-6":[17,"Guarda legal"],"4-4-4":[19,"Artículo 50."],"4-4-5":[19,"Artículo 51."],"4-5-0":[19,"Artículo 52."],"4-5-1":[19,"Artículo 53."],"4-5-2":[20,"eficacia, economía y eficiencia"],"4-5-3":[20,"Artículo 54."],"5-0-0":[21,"Artículo 55."],"5-0-1":[21,"Artículo 56."],"5-0-2":[22,"Artículo 62."],"5-1-0":[23,"Artículo 63."],"5-1-1":[23,"Artículo 64."],"5-1-2":[23,"Artículo 65."],"5-1-3":[23,"Artículo 66."],"5-1-4":[24,"voluntaria"],"5-1-5":[24,"Artículo 68."],"5-2-0":[25,"Artículo 72."],"5-2-1":[26,"Artículo 74."],"5-2-2":[26,"Artículo 75."],"5-2-3":[26,"Artículo 76."],"5-2-4":[26,"Artículo 77."],"5-3-0":[27,"Artículo 85."],"5-3-1":[27,"Artículo 86."],"5-3-2":[28,"Artículo 87."],"5-3-3":[29,"Artículo 88."],"5-3-4":[30,"voluntaria por interés particular"],"5-3-5":[30,"Agrupación familiar"],"5-3-6":[31],"5-3-7":[31,"Artículo 90."],"5-3-8":[31,"Artículo 91."],"5-4-0":[32],"5-4-1":[32,"Artículo 94."],"5-4-2":[32,"Artículo 95."],"5-4-3":[33,"huelga"],"5-4-4":[33,"Artículo 96."],"5-4-5":[33,"Artículo 97."],"5-4-6":[34,"Artículo 98."],"5-4-7":[34,"Artículo 98."],"6-0-0":[7,"Artículo 1."],"6-0-1":[8,"Artículo 2."],"6-0-2":[8,"Artículo 3."],"6-0-3":[9,"intereses legítimos"],"6-0-4":[9,"Artículo 5."],"6-1-0":[10,"Artículo 13."],"6-1-1":[11,"Artículo 14."],"6-1-2":[12,"Registro Electrónico General"],"6-1-3":[12,"registro electrónico"],"6-1-4":[14,"Artículo 21."],"6-1-5":[15,"Artículo 24."],"6-2-0":[16,"Artículo 53."],"6-2-1":[17,"instructor"],"6-2-2":[17,"Artículo 54."],"6-2-3":[18,"Artículo 57."],"6-3-0":[18,"Artículo 58."],"6-3-1":[19,"Petición razonada"],"6-3-2":[19,"Artículo 62."],"6-3-3":[21,"hechos, razones y petición"],"6-4-0":[22,"Artículo 69."],"6-4-1":[23,"Artículo 70."],"6-4-2":[23,"Artículo 71."],"6-4-3":[24,"Artículo 74."],"6-5-0":[24,"Artículo 75."],"6-5-1":[24,"Artículo 76."],"6-5-2":[25,"Artículo 77."],"6-5-3":[25,"Artículo 77."],"6-5-4":[25,"Artículo 79."],"6-6-0":[26,"Artículo 82."],"6-6-1":[27,"Artículo 83."],"6-6-2":[27,"Artículo 84."],"6-6-3":[27,"Artículo 85."],"6-6-4":[28,"Artículo 86."],"6-7-0":[28,"Artículo 87."],"6-7-1":[28,"Artículo 88."],"6-7-2":[29,"Artículo 89."],"6-8-0":[30,"Artículo 93."],"6-8-1":[30,"Artículo 95."],"6-9-0":[31,"Artículo 97."],"6-9-1":[31,"Artículo 98."],"6-9-2":[31,"Artículo 99."],"6-9-3":[32,"Artículo 101."],"6-9-4":[32,"Artículo 103."],"6-10-0":[32],"7-0-0":[2,"Ley Orgánica 3/2007, de 22 de marzo"],"7-0-1":[3,"Artículo 1."],"7-0-2":[3,"Artículo 2."],"7-1-0":[4,"Artículo 3."],"7-1-1":[4,"Artículo 5."],"7-1-2":[4,"Artículo 6."],"7-2-0":[4,"Artículo 7."],"7-2-1":[5,"embarazo o la maternidad"],"7-3-0":[5,"nulos y sin efecto"],"7-3-1":[5],"7-4-0":[7,"Objeto"],"7-4-1":[8],"7-4-2":[8,"Acoso discriminatorio"],"7-5-0":[15,"objetivo general"],"7-5-1":[16,"Línea 1. La institución"],"8-0-0":[7,"Objeto"],"8-0-1":[7,"Artículo 3."],"8-0-2":[8,"Artículo 4."],"8-0-3":[8,"Artículo 4."],"8-1-0":[9,"Artículo 9."],"8-1-1":[11,"Artículo 12."],"8-2-0":[12,"Artículo 14."],"8-2-1":[13,"Evitar"],"8-3-0":[13,"Artículo 16."],"8-3-1":[14,"Artículo 17."],"8-3-2":[15,"directamente a cada trabajador"],"8-4-0":[16,"derecho a interrumpir"],"8-4-1":[16,"Artículo 22."],"8-5-0":[17,"Artículo 29."],"8-6-0":[18,"Artículo 30."],"8-6-1":[19,"primeros auxilios y planes de emergencia"],"8-6-2":[20],"8-7-0":[20,"con la debida antelación"],"8-7-1":[21,"Artículo 35."],"8-7-2":[23,"aun fuera de su jornada"],"8-8-0":[24,"Artículo 38."],"8-8-1":[24,"Artículo 39."],"8-8-2":[25,"Artículo 41."],"9-0-0":[7,"UNE 23026"],"9-0-1":[19,"DRAE"],"9-0-2":[5,"gases inertes"],"9-0-3":[7,"Química"],"9-0-4":[8,"Exotérmica"],"9-1-0":[19,"combustible"],"9-1-1":[19],"9-1-2":[23,"radicales libres"],"9-1-3":[23,"hollín"],"9-1-4":[22,"energía mínima"],"9-2-0":[25],"9-2-1":[25,"clase A"],"9-2-2":[24,"pirólisis"],"9-2-3":[24],"9-3-0":[11,"humo es el principal factor de riesgo"],"9-3-1":[11,"Blanco"],"9-3-2":[12,"Interna"],"9-3-3":[13,"calor"],"9-3-4":[14,"K = ºC + 273,15"],"9-13-0":[41,"clase B"],"9-13-1":[42,"Ventajas"],"9-13-2":[43,"Ventajas"],"9-4-0":[16,"más ligero que el aire"],"9-4-1":[16,"Más pesado que el aire"],"9-4-2":[16,"almendras amargas"],"9-4-3":[17,"huevos podridos"],"9-4-4":[18,"Fosgeno"],"9-5-0":[20,"punto de ignición o de incendio"],"9-5-1":[21],"9-5-2":[21],"9-5-3":[22,"índice crítico de oxígeno"],"9-6-0":[10,"Combustiones de aportación"],"9-6-1":[10,"Latente"],"9-6-2":[26,"Lenta"],"9-6-3":[26,"Completa"],"9-7-0":[25,"Foco plano"],"9-7-1":[25,"pequeño"],"9-7-2":[28,"Conato"],"9-7-3":[28,"Inicio"],"9-7-4":[27,"Fuegos exteriores"],"9-8-0":[29,"contacto molecular directo"],"9-8-1":[30,"fluido"],"9-8-2":[30,"ondas electromagnéticas"],"9-9-0":[44,"Desalimentación"],"9-9-1":[33,"Directa"],"9-9-2":[33,"Separación completa"],"9-9-3":[33,"método más empleado"],"9-9-4":[34,"acción catalítica negativa"],"9-14-0":[25],"9-14-1":[25,"gas ciudad"],"9-14-2":[12,"Cinética"],"9-10-0":[34,"entre 1.500 y 1.700 veces"],"9-10-1":[34,"enfriamiento"],"9-10-2":[41,"Pulverizada o neblina"],"9-10-3":[41,"conductora"],"9-10-4":[35,"Humectantes"],"9-11-0":[36,"Espumógeno"],"9-11-1":[37,"Baja"],"9-11-2":[37,"Base proteínica"],"9-11-3":[41],"9-12-0":[38,"bicarbonato sódico o potásico"],"9-12-1":[38,"antibrasa"],"9-12-2":[39,"grafito pulverizado"],"9-12-3":[39,"Dieléctrico"],"9-12-4":[40,"Halones"],"10-0-0":[5,"Masa"],"10-0-1":[5],"10-0-2":[5,"cohesión molecular"],"10-0-3":[6,"misma velocidad que la frontera"],"10-0-4":[7],"10-0-5":[7,"gotas"],"10-0-6":[5,"densidad relativa"],"10-1-0":[8,"pascal"],"10-1-1":[8],"10-1-2":[9,"aumenta con la profundidad"],"10-1-3":[9,"prensa hidráulica"],"10-1-4":[9],"10-2-0":[10,"Laminar"],"10-2-1":[11,"Ecuación de continuidad"],"10-2-2":[11,"energía total"],"10-2-3":[20,"0,9 y 0,98"],"10-2-4":[12,"aspiración"],"10-2-5":[12,"pulso de Zhukowski"],"10-2-6":[21],"10-3-0":[15,"energía hidráulica"],"10-3-1":[15,"caudal"],"10-3-2":[16,"10,33 m"],"10-3-3":[16,"eyector de gases"],"10-3-4":[17,"por debajo de la presión de vapor"],"10-3-5":[17,"En paralelo"],"10-5-0":[9,"en reposo"],"10-4-0":[18,"PB = PL + HG + PC"],"10-4-1":[19,"Continuas"],"10-4-2":[18],"10-4-3":[20,"intersección"],"10-4-4":[20,"diámetro de la lanza"],"10-4-5":[21,"180º"],"11-0-0":[6,"crecimiento"],"11-0-1":[7,"combustible"],"11-0-2":[7,"ley de Stefan-Boltzmann"],"11-0-3":[8],"11-0-4":[8],"11-1-0":[9],"11-1-1":[9,"oxígeno disponible"],"11-1-2":[11],"11-2-0":[11,"rollover"],"11-2-1":[11],"11-2-2":[12,"el escenario más frecuente"],"11-2-3":[13],"11-2-4":[14,"Deflagración"],"11-2-5":[14,"infraventilado en recinto confinado"],"11-2-6":[14,"fuente de ignición"],"11-3-0":[15,"Carga de combustible"],"11-3-1":[15,"Tasa de pirólisis"],"11-3-2":[17,"infraventilados"],"11-3-3":[17,"Incendio de contenido"],"11-3-4":[18,"menor altura"],"11-3-5":[18,"Confinamiento"],"11-4-0":[19],"11-4-1":[27,"Ruta fría"],"11-4-2":[20,"sinérgico"],"11-4-3":[20,"parámetros respiratorios"],"11-5-0":[21,"enfriamiento"],"11-5-1":[22,"1.600 veces"],"11-5-2":[23,"fina"],"11-6-0":[29,"reducir la temperatura"],"11-6-1":[25,"volumen"],"11-6-2":[26,"flotabilidad"],"11-6-3":[27,"Bidireccional"],"11-6-4":[28,"Natural"],"11-6-5":[30],"11-6-6":[31,"5 Pa"],"12-0-0":[43,"Ataque indirecto"],"12-0-1":[33],"12-0-2":[35,"localizado visualmente"],"12-0-3":[37,"se contrae"],"12-0-4":[40],"12-0-5":[42],"12-1-0":[34,"15º a 30º"],"12-1-1":[36,"0º a 15º"],"12-1-2":[40],"12-1-3":[41,"Ataque exterior ofensivo"],"12-1-4":[37],"12-2-0":[44,"único"],"12-2-1":[45,"Disponible"],"12-2-2":[45],"12-3-0":[47,"cortinas de bloqueo de humo"],"12-3-1":[64,"entornada al ancho de la manguera"],"12-3-2":[47,"propio incendio"],"12-3-3":[49],"12-3-4":[50,"túneles y garajes"],"12-3-5":[51,"Térmicos"],"12-4-0":[52,"Defensiva"],"12-4-1":[53,"Abrir la salida de gases"],"12-4-2":[54,"cajas de escalera"],"12-4-3":[57,"dardo"],"12-4-4":[58,"Barómetro de entrada"],"12-5-0":[65,"Paramento de referencia"],"12-5-1":[66,"Método de barrido"],"12-5-2":[67,"por la misma ventana"],"12-5-3":[67],"13-0-0":[5,"sin control"],"13-0-1":[5,"Forestal"],"13-0-2":[5,"cuarta generación"],"13-0-3":[6,"Conato"],"13-0-4":[6,"Suelo o subsuelo"],"13-1-0":[7,"Origen"],"13-1-1":[7,"Dedo"],"13-1-2":[7,"Circular"],"13-1-3":[8,"Topográfico"],"13-1-4":[8,"comunidades autónomas"],"13-2-0":[9,"baja"],"13-2-1":[9,"continuidad"],"13-2-2":[9,"cuesta arriba"],"13-2-3":[9,"salto de fuego"],"13-3-0":[10,"topografía"],"13-3-1":[10,"factor topográfico más importante"],"13-3-2":[10,"Solana"],"13-4-0":[11,"06:00 h"],"13-4-1":[11],"13-4-2":[13,"Ascendentes"],"13-4-3":[14,"Foehn"],"13-4-4":[15,"nocturna o de radiación"],"13-4-5":[16,"Tormenta ígnea"],"13-7-0":[16,"Incendio"],"13-5-0":[17,"Fino"],"13-5-1":[17,"muerto"],"13-5-2":[17,"endotérmica"],"13-5-3":[18,"total"],"13-5-4":[18],"13-5-5":[18,"Modelo 1"],"13-5-6":[19,"Medianamente inflamables"],"13-6-0":[19,"Longitud de llama"],"13-6-1":[20,"Lineal"],"13-6-2":[20,"Legítimos"],"13-6-3":[20,"Blanco"],"13-6-4":[20],"14-0-0":[7,"Retención"],"14-0-1":[7,"por debajo"],"14-0-2":[7,"duplicar o triplicar"],"14-0-3":[8,"peso"],"14-1-0":[8,"Alma"],"14-1-1":[8,"Dinámica"],"14-1-2":[9,"Simple"],"14-1-3":[9,"prueba del bucle"],"14-2-0":[10,"altura"],"14-2-1":[11,"0 y 2"],"14-2-2":[11],"14-2-3":[12,"Estático"],"14-3-0":[13,"Cuerda de tracción"],"14-3-1":[13,"Sistema de Anclajes de Seguridad"],"14-3-2":[14,"En línea"],"14-3-3":[15,"mayor"],"14-4-0":[17,"Chicote"],"14-4-1":[17,"Ocho por chicote"],"14-4-2":[19,"Ocho por seno"],"14-4-3":[20,"Machard"],"14-7-0":[64,"1,5 m"],"14-7-1":[36,"de frente"],"14-7-2":[38,"UNE-EN 1147"],"14-7-3":[34,"tracción"],"14-5-0":[22,"Ventaja mecánica (VM)"],"14-5-1":[23,"Simples"],"14-5-2":[25,"descender"],"14-6-0":[31,"anticaídas"],"14-6-1":[50,"suspensión inerte"],"14-6-2":[33,"fija"],"15-0-0":[6,"en serie"],"15-0-1":[6,"Superconductores"],"15-0-2":[6],"15-0-3":[7,"Serie"],"15-0-4":[8,"Continua"],"15-0-5":[9],"15-1-0":[23],"15-1-1":[10,"hilo de guarda"],"15-1-2":[11,"Elevadoras"],"15-1-3":[12,"baja tensión"],"15-2-0":[15,"Acometida"],"15-2-1":[16,"Diferencial"],"15-2-2":[16,"sumando las potencias"],"15-3-0":[17,"Directo"],"15-3-1":[17,"Clase A"],"15-3-2":[18,"Abrir con corte visible"],"15-3-3":[18,"66.000 V"],"15-6-0":[9,"Alta tensión"],"15-6-1":[13],"15-6-2":[28,"corte del suministro"],"15-4-0":[23],"15-4-1":[22],"15-4-2":[22,"50 V"],"15-4-3":[23,"1.000 Hz"],"15-5-0":[28,"Solicitar el corte"],"15-5-1":[28,"vez y media la altura del poste"],"15-5-2":[29],"15-5-3":[30,"fusibles de la CGP"],"16-0-0":[53],"16-0-1":[21],"16-1-0":[53,"1,5 cm"],"16-1-1":[55],"16-1-2":[56,"1203"],"16-1-3":[57,"bultos"],"16-6-0":[8,"Átomo"],"16-6-1":[10,"regresivos"],"16-6-2":[13,"Densidad"],"16-6-4":[14,"Viscosidad"],"16-6-3":[16,"Ácidos"],"16-9-0":[20,"Ley 20/1986"],"16-2-0":[58,"NFPA 704"],"16-2-1":[61,"Rojo"],"16-3-0":[49],"16-3-1":[62,"Caja"],"16-3-2":[59,"adelantar qué productos"],"16-7-0":[18],"16-7-1":[18,"TLV/TWA"],"16-8-0":[21,"300 kPa (3 bar)"],"16-8-5":[53,"TDAA"],"16-8-1":[55],"16-8-2":[28,"Botellas"],"16-8-3":[49],"16-8-4":[50,"estallido"],"16-10-0":[85,"gas natural"],"16-4-0":[50,"Incendio externo"],"16-4-1":[50,"onda de presión"],"16-5-0":[63,"Color básico"],"16-5-1":[64,"ojiva"],"17-0-0":[6,"No son EPI"],"17-0-1":[10,"Artículo 4."],"17-0-2":[9,"elegir"],"17-0-3":[21,"utilizar y cuidar"],"17-0-4":[29,"Categoría I"],"17-1-0":[37],"17-1-1":[37,"21 %"],"17-1-2":[38],"17-2-0":[39],"17-2-1":[39,"físicos"],"17-2-2":[40],"17-2-3":[39,"Adsorción"],"17-3-0":[40,"queda sin protección"],"17-3-1":[41,"regenera"],"17-3-2":[41,"A demanda"],"17-4-0":[42,"estanqueidad"],"17-4-1":[42,"EN 136"],"17-4-2":[43,"hermeticidad"],"17-8-0":[24,"clasificación I"],"17-8-1":[26,"universal"],"17-5-0":[45,"Pulmoautomático"],"17-5-1":[46,"Bodyguard"],"17-5-2":[46,"200 o 300 bar"],"17-5-3":[45,"100 min"],"17-5-4":[47,"categoría III"],"17-6-0":[51],"17-6-1":[51,"escape"],"17-6-2":[52,"partículas no tóxicas"],"17-7-0":[6,"INSST"],"17-7-1":[10,"evaluación de riesgos"],"17-7-2":[13,"compatibles"],"17-7-3":[17,"fabricante"],"18-0-0":[4,"Gases tóxicos"],"18-0-1":[4,"manguera"],"18-0-2":[4,"Lino"],"18-0-3":[5,"UNE 23091"],"18-0-4":[6,"recogida simple"],"18-1-0":[7],"18-1-1":[7,"impulsión"],"18-1-2":[8,"dos mangueras de 70 mm"],"18-2-0":[8,"velocidad"],"18-2-1":[9,"NFPA 1964"],"18-2-2":[10],"18-2-3":[10,"Acortinador"],"18-3-0":[11,"tensión superficial"],"18-3-1":[11,"Químicos"],"18-3-2":[13],"18-3-3":[14,"Proporcionador"],"18-3-4":[13,"tubo de succión"],"18-4-0":[15,"Columna de hidrante"],"18-4-1":[16,"doble efecto"],"18-4-2":[16,"contrafuegos"],"18-4-3":[18],"19-0-0":[5,"APRAT"],"19-0-1":[11,"prioridad de paso"],"19-0-2":[13,"Sanitarios"],"19-1-0":[16,"Zona caliente"],"19-1-1":[19,"fuera de la plataforma"],"19-1-2":[20,"100 m"],"19-1-3":[31,"desde el inicio"],"19-2-0":[37,"inconscientes"],"19-2-1":[38,"el abordaje seguro del sanitario"],"19-3-0":[40,"Activa"],"19-3-1":[42,"Unidad de control (ECU)"],"19-3-2":[44],"19-3-3":[46,"SIPS"],"19-4-0":[46,"tensa el cinturón"],"19-4-1":[49,"ROPS"],"19-4-2":[50,"unidad de control"],"19-5-0":[51,"estabilización"],"19-5-1":[52,"Cuñas"],"19-5-2":[52,"Sobre un lateral"],"19-5-3":[53,"Estabilización de emergencia"],"20-0-0":[9,"tercera causa de muerte"],"20-0-1":[10,"informar al mando"],"20-1-0":[14],"20-1-1":[15],"20-1-2":[15,"masivas exanguinantes"],"20-1-3":[16],"20-2-0":[20,"Persona atrapada"],"20-2-1":[23,"ojos de mapache"],"20-3-0":[28,"Entorno seguro"],"20-3-1":[29],"20-3-2":[31],"20-5-0":[52,"Reconocimiento perimetral"],"20-4-0":[35],"20-4-1":[37],"20-4-2":[41],"21-0-0":[14],"21-0-1":[15,"100 y 600 V"],"21-0-2":[19,"fuera de las zonas de corte"],"21-0-3":[20,"arco eléctrico"],"21-1-0":[23],"21-1-1":[25,"conmutador"],"21-1-2":[30,"sobrepresión"],"21-2-0":[32,"zona segura"],"21-2-1":[35,"frontal"],"21-2-2":[37,"Fuga de gas"],"21-4-0":[51,"Subida"],"21-4-1":[52,"Vadeo"],"21-3-0":[45],"21-3-1":[47],"21-3-2":[48,"Tracción permanente"],"21-3-3":[49,"Arena"],"21-3-4":[48,"Ángulo de ataque"],"22-0-0":[12,"Automóvil"],"22-0-1":[17],"22-0-2":[20,"Resistencia aerodinámica"],"22-1-0":[27,"Encendido provocado"],"22-1-1":[28,"Fijos"],"22-1-2":[33,"Distribución"],"22-1-3":[35],"22-1-4":[178,"total"],"22-1-5":[44,"Motor eléctrico"],"22-2-0":[50,"carburante"],"22-2-1":[52,"secos"],"22-2-2":[55,"Turbocompresor"],"22-2-3":[60],"22-3-0":[13,"Estructura metálica"],"22-3-1":[14,"dos largueros y varios travesaños"],"22-3-2":[20,"presión"],"22-3-3":[22,"forma exterior de la carrocería"],"22-4-0":[31,"Pistón"],"22-4-1":[33,"válvulas"],"22-4-2":[34,"En línea"],"22-4-3":[35,"22/1 a 24/1"],"22-4-4":[47],"22-5-0":[61],"22-5-1":[62,"Gasolina"],"23-0-0":[66,"catalizador"],"23-0-1":[68],"23-0-2":[70],"23-0-3":[72],"23-1-0":[81],"23-1-1":[84,"valvulinas"],"23-1-2":[86],"23-2-0":[92,"culata"],"23-2-1":[91,"termostato"],"23-4-0":[68],"23-4-1":[84,"0 a 70"],"23-4-2":[92,"radiador"],"23-4-3":[104,"12 V"],"23-4-4":[106,"Alternador"],"23-3-0":[101,"12 V"],"23-3-1":[104,"motor de arranque"],"23-3-2":[106,"correa"],"23-3-3":[55],"23-3-4":[98,"equipo motor de limpiaparabrisas"],"24-0-0":[117,"propulsión doble"],"24-0-1":[118,"progresiva y elástica"],"24-0-2":[117],"24-1-0":[139,"Llanta"],"24-1-1":[141],"24-1-2":[143],"24-1-3":[143,"fríos"],"24-2-0":[148,"ruedas directrices"],"24-2-1":[13,"muelles"],"24-4-0":[125,"Embrague"],"24-4-1":[128,"Árbol de transmisión"],"24-4-2":[135,"sostener la masa del vehículo"],"24-4-7":[143,"Presión"],"24-4-3":[152,"directrices"],"24-4-4":[157,"amortiguadores"],"24-4-5":[161,"servicio"],"24-4-6":[170],"24-5-0":[178],"24-5-1":[178,"Par motor"],"24-5-2":[177,"Inyección directa"],"24-5-3":[176,"Bastidor"],"24-5-4":[176],"24-5-5":[177,"Sistema de frenado"],"24-5-6":[176,"Cámaras de agua"],"24-5-7":[176,"Batería"],"24-3-0":[161,"neumático"],"24-3-1":[164,"Compresor"],"24-3-2":[167],"24-3-3":[170],"25-0-0":[2],"25-0-1":[2,"Coche de Primera Salida"],"25-0-2":[3,"COBO (Coche Bomba)"],"25-1-0":[7],"25-1-1":[10,"55 m"],"25-1-2":[11,"BR70"],"25-1-3":[13,"Colchones de salvamento"],"25-2-0":[14,"4.500 l"],"25-2-1":[15,"Tanque pequeño"],"25-3-0":[19],"25-3-1":[21,"Gran Desagüe"],"25-3-2":[23,"enjambres"],"25-4-0":[28,"Grúa"],"25-4-1":[29,"35 t"],"25-4-2":[31,"UALI"],"26-0-0":[2,"ITC MIE-AEM-4"],"26-0-1":[3,"Superestructura"],"26-0-2":[3,"Sobreesfuerzos"],"26-1-0":[4,"tablas de carga"],"26-1-1":[5,"Sobre estabilizadores"],"26-1-2":[5],"26-2-0":[5,"por exceso"],"26-2-1":[6,"cantoneras"],"26-2-2":[7],"26-2-3":[9],"26-3-0":[8,"gran superficie"],"26-3-1":[9],"26-4-0":[14,"precisa, simple, amplia"],"26-4-1":[5,"Alto"],"26-4-2":[5,"Izar"],"26-4-3":[5],"27-0-0":[6],"27-0-1":[7,"Máquina"],"27-0-2":[8,"Eslinga"],"27-1-0":[11,"Según su construcción"],"27-1-1":[11,"alta"],"27-1-2":[12,"Verde 2.000"],"27-2-0":[13,"hélice"],"27-2-1":[14,"eslabón maestro"],"27-3-0":[16,"de lira (omega)"],"27-3-1":[16,"clase"],"27-6-0":[26],"27-6-1":[27,"Sobrecarga"],"27-6-2":[29,"Casco"],"27-7-0":[23],"27-4-0":[19,"50 km/h"],"27-4-1":[20],"27-4-2":[21,"bateas"],"27-4-3":[22,"cierre hacia el exterior"],"27-5-0":[23],"27-5-1":[24,"arandelas separadoras"],"27-5-2":[25,"sistema de retención"],"28-0-0":[13,"visibilidad"],"28-0-1":[14,"EN 471"],"28-0-2":[17,"150 m"],"28-3-0":[88],"28-3-1":[44,"Emergencia"],"28-3-2":[46],"28-3-3":[50,"reacción"],"28-3-4":[53,"bloqueo"],"28-1-0":[21,"vehículo"],"28-1-1":[23,"Convencionales"],"28-1-2":[28,"balizamiento"],"28-1-3":[31],"28-2-0":[32,"Seguridad pasiva de la vía"],"28-2-1":[35],"28-2-2":[36,"Amortiguadores de impacto"],"28-4-0":[56,"inercial (centrífuga)"],"28-4-1":[63,"Subvirador"],"28-4-2":[57,"no hacer nada"],"28-4-3":[64,"Ackermann"],"28-4-4":[76,"A la derecha"],"28-5-0":[80,"Rotura de la dirección"],"28-5-1":[82,"Fallo del freno de servicio"],"28-5-2":[86],"28-5-3":[87,"preseñalización"],"28-6-0":[92,"Camión"],"28-6-1":[98,"chasis"],"28-6-2":[109,"Motocicletas"],"29-0-0":[7,"Artículo 1."],"29-0-1":[8,"Artículo 10."],"29-0-2":[8,"Artículo 11."],"29-0-3":[9,"Artículo 12."],"29-0-4":[9,"Artículo 13."],"29-0-6":[10,"cinturón"],"29-0-5":[10,"Artículo 14."],"29-1-0":[11,"Artículo 15."],"29-1-7":[12,"Artículo 17."],"29-1-1":[12,"Artículo 20."],"29-1-2":[13,"titular de la vía"],"29-1-3":[13,"Artículo 22."],"29-1-4":[14,"señalización"],"29-1-5":[14,"Artículo 25."],"29-1-6":[15,"obstruyendo"],"29-1-8":[15,"Artículo 28."],"29-2-0":[15,"Artículo 30."],"29-2-6":[16,"Artículo 32."],"29-2-1":[16,"Artículo 33."],"29-2-5":[17,"Artículo 35."],"29-2-2":[17,"Artículo 37."],"29-2-3":[18,"Artículo 39."],"29-2-4":[18,"Artículo 40."],"29-3-0":[19,"Artículo 41."],"29-3-1":[19,"Artículo 43."],"29-3-2":[20,"Artículo 45."],"29-3-3":[21],"29-4-0":[22,"Artículo 59."],"29-4-1":[23,"Artículo 61."],"29-4-2":[24],"29-4-3":[24,"Artículo 64."],"29-4-4":[24,"Artículo 65."],"29-4-5":[25,"Artículo 66."],"29-4-6":[26,"Artículo 69."],"29-4-8":[26,"Artículo 71."],"29-4-7":[27,"Artículo 73."],"29-5-0":[27,"Artículo 74."],"29-5-1":[28,"límites de velocidad"],"29-5-2":[28,"No mantener la distancia de seguridad"],"29-5-3":[29,"Artículo 77."],"29-5-4":[30,"Artículo 78."],"29-5-5":[30,"Artículo 80."],"29-5-6":[31,"Artículo 81."],"29-5-7":[33,"Artículo 85."],"29-5-8":[6,"Artículo 88."],"29-6-0":[37,"Artículo 379."],"29-6-1":[37,"Artículo 379."],"29-6-2":[37,"Artículo 380."],"29-6-3":[37,"Artículo 381."],"29-7-0":[37,"Artículo 382."],"29-7-1":[37,"Artículo 382."],"29-7-2":[38,"Artículo 383."],"29-7-3":[38,"Artículo 384."],"29-7-4":[38,"Artículo 385."],"29-7-5":[38,"385 bis"],"30-0-0":[3,"Usuarios"],"30-0-1":[4,"Artículo 5."],"30-3-0":[12,"Artículo 20."],"30-3-1":[13,"síntomas"],"30-3-2":[13,"segunda prueba"],"30-3-3":[14,"medicamentos"],"30-5-0":[21,"Artículo 67."],"30-5-1":[22,"Artículo 68."],"30-5-2":[22,"Artículo 69."],"30-5-3":[23,"Artículo 70."],"30-1-0":[5,"muy grave"],"30-1-1":[8],"30-1-2":[8,"Artículo 15."],"30-2-0":[9,"Artículo 18."],"30-2-1":[12,"no homologados"],"30-4-0":[17,"auxilio prestando servicio"],"30-4-1":[19,"Artículo 50."],"30-4-2":[20,"Artículo 54."],"30-6-0":[24,"recorrido mínimo"],"30-6-1":[25,"Artículo 91."],"30-6-2":[26,"freno de estacionamiento"],"30-6-3":[29],"30-7-0":[33],"30-7-1":[33,"Artículo 12."],"30-7-2":[33,"Jefatura Provincial de Tráfico"],"30-8-0":[42],"30-8-1":[43],"30-8-2":[45,"Servicio"],"30-8-3":[48],"31-0-0":[3,"vía aérea, respiración y circulación"],"31-0-1":[3,"16.000"],"31-0-2":[4,"Reconocimiento precoz y pedir ayuda"],"31-0-3":[4],"31-1-0":[5,"segura"],"31-1-1":[5,"lengua"],"31-1-2":[6],"31-1-3":[6,"pierna flexionada"],"31-1-4":[7],"31-2-0":[8,"compresiones"],"31-2-1":[9,"500-600 ml (6-7 ml/kg)"],"31-2-2":[10,"signos evidentes de vida"],"31-2-3":[10,"DESA"],"31-2-4":[11,"ILCOR"],"31-3-0":[12,"comiendo o bebiendo"],"31-4-0":[14,"respiratorio"],"31-4-1":[15,"no respira"],"31-4-2":[16,"un tercio"],"31-4-3":[17,"Lactante"],"31-5-0":[17,"lengua"],"31-5-1":[18],"31-5-2":[20,"gafas nasales"],"31-5-3":[21],"31-6-0":[23,"Hipoxia"],"31-6-1":[24,"Taponamiento cardiaco"],"31-6-2":[25],"31-6-3":[25,"Embarazadas"],"31-7-0":[124,"extrahospitalaria"],"32-0-0":[27],"32-0-1":[28],"32-2-0":[31,"seguridad"],"32-2-1":[32,"menos de 30 segundos"],"32-2-2":[32,"control cervical"],"32-1-0":[29],"32-1-1":[30,"Frontal"],"32-3-0":[34,"posible lesionado medular"],"32-3-1":[34,"blandos"],"32-3-2":[35,"lateralización"],"32-3-3":[37,"Tablero espinal"],"32-3-4":[38,"Colchón de vacío"],"32-4-0":[38,"mentón"],"32-4-1":[39,"cabeza"],"32-4-2":[40,"dos rescatadores"],"32-5-0":[41,"Costillas"],"32-5-1":[42,"Contusión pulmonar"],"32-5-2":[43,"A tensión"],"32-5-3":[43,"Hemotórax"],"32-6-0":[44,"shock hipovolémico"],"32-6-1":[45,"Evisceración"],"32-7-0":[47],"32-7-1":[47,"priapismo"],"32-8-0":[51],"32-9-0":[53,"Fractura"],"32-9-1":[55,"shock hemorrágico"],"32-15-0":[72,"superficiales"],"32-10-0":[58],"32-10-1":[59,"decúbito lateral izquierdo"],"32-10-2":[62],"32-11-0":[65,"controlar la hemorragia"],"32-11-1":[66,"Secundarias"],"32-11-2":[69],"32-12-0":[71],"32-12-1":[73],"32-12-2":[74,"Arterial"],"32-13-0":[75,"Regla de los 9 (Wallace)"],"32-13-1":[77,"Oxígeno a alto flujo"],"32-13-2":[76,"asesino silencioso"],"32-13-3":[76,"trayecto"],"32-14-0":[78,"Hipotermia"],"32-14-1":[79,"golpe de calor"],"33-0-0":[83],"33-0-1":[87,"nunca el pulgar"],"33-8-0":[126],"33-8-1":[128,"español"],"33-8-2":[130],"33-1-0":[89,"opresivo"],"33-1-1":[90,"placa de ateroma"],"33-2-0":[92,"Extrasístole"],"33-2-1":[93,"edemas"],"33-2-2":[94,"breve"],"33-3-0":[96],"33-3-1":[97,"anticonceptivos"],"33-3-2":[98,"Hipovolémico"],"33-3-3":[99,"taquicardia"],"33-4-0":[100,"laringe"],"33-4-1":[103,"musculatura accesoria"],"33-4-2":[103,"hipoxemia"],"33-4-3":[105,"Asma"],"33-5-0":[108,"estupor"],"33-5-1":[108,"convulsión febril"],"33-5-2":[110,"tiempo-dependiente"],"33-5-3":[111,"Síndrome meníngeo"],"33-5-4":[112,"20 minutos"],"33-6-0":[115,"hipoxemia"],"33-6-1":[116,"Dilatación"],"33-6-2":[117,"parto prematuro"],"33-6-3":[119,"Meconio"],"33-6-4":[120,"APGAR"],"33-9-0":[126],"33-7-0":[123,"hora"],"34-0-0":[3,"Artículo 1."],"34-0-1":[4,"Artículo 2."],"34-0-2":[4,"salvamento"],"34-1-0":[5,"Servicios Especiales"],"34-1-1":[6,"Escala Técnica"],"34-1-2":[7],"34-2-0":[10,"Suboficial"],"34-2-1":[10,"Cabo conductor"],"34-2-2":[11],"34-6-0":[23],"34-6-1":[23,"Policía Municipal"],"34-6-2":[24,"colindantes"],"34-6-3":[25],"34-7-0":[27,"servicio público"],"34-7-1":[28],"34-7-2":[28,"Protección"],"34-7-3":[29],"34-3-0":[11,"sin dilación"],"34-3-1":[13],"34-3-2":[16,"Parte"],"34-3-3":[17,"Parte de siniestro"],"34-4-0":[18,"ataque a fuego"],"34-4-1":[19,"permanente"],"34-4-2":[21,"Jefe de Guardia"],"34-5-0":[22],"35-0-0":[3,"SI 4 instalaciones"],"35-0-1":[6,"alto"],"35-2-0":[7,"3,5 m"],"35-2-1":[7,"23 m"],"35-2-2":[8,"columna seca"],"35-2-3":[8,"1,20 m"],"35-1-0":[6,"15 m"],"35-1-1":[4,"Residencial Vivienda"],"35-1-2":[4,"Residencial Público"],"35-1-3":[5,"Comercial"],"35-1-4":[6,"25 mm"],"35-3-0":[9,"acciones indirectas"],"35-3-1":[10,"Vivienda unifamiliar"],"35-3-2":[11,"carpas"],"35-4-0":[17,"Altura de evacuación"],"35-4-1":[13,"630 kg"],"35-4-2":[15,"Escalera protegida"],"35-4-3":[20,"Sector de incendio"]};
+
 </script>
 <script>
 "use strict";
@@ -7410,7 +7456,7 @@ const ROUTE=T.map(t=>t.id).sort((a,b)=>a-b);
 // ---------- estado ----------
 const KEY='tbm-v1';
 const CL={doc:null,busy:false,dirty:false,t:0};
-const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'esp',cb:{},min:20,rf:'mix'},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{}};
+const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'esp',cb:{},min:20,rf:'mix'},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{}};
 let S=load();
 function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.cards)return deep(DEF,j)}catch(e){}return JSON.parse(JSON.stringify(DEF))}
 function deep(d,j){const o=JSON.parse(JSON.stringify(d));for(const k in j){o[k]=(j[k]&&typeof j[k]==='object'&&!Array.isArray(j[k])&&d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))?Object.assign(o[k],j[k]):j[k]}return o}
@@ -7584,6 +7630,7 @@ function finishCard(id){
 }
 let REPCUR=null;
 const plainTxt=h=>String(h||'').replace(/<[^>]+>/g,' ').replace(/&gt;/g,'>').replace(/&lt;/g,'<').replace(/\s+/g,' ').trim();
+function pdfLink(c){const k=PDFT[c.tema];if(!k)return '';const g=(typeof CPG!=='undefined'&&CPG[c.id])||null;return `<button class="pdf-lk" data-pdf="${c.id}" type="button">📄 PDF${g?' · pág. '+g[0]:''}</button>`}
 function repLink(){return SB.u?'<button class="rep-link" data-rep="1" type="button">Reportar un error</button>':''}
 function openReport(){
   if(!SB.u||!REPCUR)return;
@@ -7616,7 +7663,7 @@ function renderItem(){
   if(!it){endStudy();return}
   const c=it.card,t=TM[c.tema];
   REPCUR={id:c.id,t:c.t,q:null,mode:'',detail:''};
-  const ctx=`<div class="ctx"><span class="tag ${it.pre?'pre':it.rev?'rev':(it.k==='learn'?'new':'')}">${it.pre?'Antes de leer':it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span>${repLink()}</div>`;
+  const ctx=`<div class="ctx"><span class="tag ${it.pre?'pre':it.rev?'rev':(it.k==='learn'?'new':'')}">${it.pre?'Antes de leer':it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span>${it.k==='learn'?pdfLink(c):''}${repLink()}</div>`;
   if(it.k==='learn'){
     REPCUR.mode='Ficha (tarjeta)';REPCUR.detail=`Tema ${c.tema} · ${c.lt}\nTexto que se veía: ${plainTxt(c.x).slice(0,600)}`;
     stage.innerHTML=ctx+`<div class="ficha pop"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
@@ -7682,7 +7729,7 @@ function answer(ok,btn,idk){
   const b=document.createElement('button');b.className='btn primary block';b.id='go';b.textContent=it.pre?'Ver la tarjeta':'Continuar';b.onclick=next;panel.appendChild(b);
   setTimeout(()=>fbBox.scrollIntoView({behavior:'smooth',block:'nearest'}),50);
 }
-function cardHTML(c){return `<div class="ficha mini"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`}
+function cardHTML(c){return `<div class="ficha mini"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}<div class="pdf-row">${pdfLink(c)}</div></div>`}
 // frase de la tarjeta que contiene la respuesta, resaltada
 function keySentence(c,right){
   if(/<table/i.test(c.x))return '';
@@ -7768,7 +7815,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v48 · 4 dic 2026';
+const APP_VER='v49 · 4 dic 2026';
 $('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -7879,7 +7926,7 @@ let VW=null;const CBI={};CARDS.forEach(c=>CBI[c.id]=c);
 function openViewer(ids,i){VW={ids,i:Math.max(0,i)};$('#vw').classList.add('on');drawViewer()}
 function drawViewer(){const c=CBI[VW.ids[VW.i]];
   REPCUR={id:c.id,t:c.t,q:null,mode:'Tarjeta (Temario)',detail:`Tema ${c.tema} · ${c.lt}\nTexto que se veía: ${plainTxt(c.x).slice(0,600)}`};
-  $('#vw-st').innerHTML=`<div class="ctx"><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span>${repLink()}</div><div class="ficha"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
+  $('#vw-st').innerHTML=`<div class="ctx"><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span>${pdfLink(c)}${repLink()}</div><div class="ficha"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
   $('#vw-n').textContent=(VW.i+1)+'/'+VW.ids.length;$('#vw-p').disabled=VW.i===0;$('#vw-nx').disabled=VW.i===VW.ids.length-1;$('#vw .stage').scrollTop=0}
 function closeViewer(){VW=null;$('#vw').classList.remove('on')}
 $('#vw-x').onclick=closeViewer;$('#vw-p').onclick=()=>{if(VW.i>0){VW.i--;drawViewer()}};$('#vw-nx').onclick=()=>{if(VW.i<VW.ids.length-1){VW.i++;drawViewer()}};
@@ -7926,7 +7973,7 @@ function retoEnd(){PR.done=true;clearInterval(PR.tk);const best=S.prac.reto||0,n
 // Parejas
 function tbAvail(){const seen=new Set(CARDS.filter(c=>cs(c.id)).map(c=>c.tema));const a=TBX.filter(t=>seen.has(t.tm));return a.length?a:TBX}
 function startPj(ti){const tb=ti!=null?TBX[ti]:pick(tbAvail());if(!tb)return;openPrac();
-  const rows=shuf(tb.r).slice(0,5);PR={k:'pj',tb,ti:TBX.indexOf(tb),rows,L:shuf(rows.map((_,i)=>i)),R:shuf(rows.map((_,i)=>i)),sel:null,done:new Set(),err:0,t0:Date.now()};
+  const rows=[],sl=new Set(),sr=new Set();for(const r of shuf(tb.r)){if(rows.length>=5)break;if(sl.has(r[0])||sr.has(r[1]))continue;rows.push(r);sl.add(r[0]);sr.add(r[1])}PR={k:'pj',tb,ti:TBX.indexOf(tb),rows,L:shuf(rows.map((_,i)=>i)),R:shuf(rows.map((_,i)=>i)),sel:null,done:new Set(),err:0,t0:Date.now()};
   PR.tk=setInterval(pjTick,500);pjTick();pjDraw()}
 function pjTick(){if(PR&&PR.k==='pj'&&!PR.end)prTop(PR.done.size/2/PR.rows.length,(PR.done.size/2)+'/'+PR.rows.length,fmt((Date.now()-PR.t0)/1000))}
 function pjDraw(){const P=PR,b=(s,i,txt)=>`<button class="opt pj-b${P.done.has(s+i)?' good done':''}${P.sel&&P.sel.s===s&&P.sel.i===i?' sel':''}" data-s="${s}" data-i="${i}">${esc(txt)}</button>`;
@@ -7944,7 +7991,7 @@ function pjEnd(){const P=PR;P.end=true;clearInterval(P.tk);const sec=Math.round(
   $('#pr-panel').innerHTML=`<div class="row"><button class="btn block" id="pr-same">Repetir</button><button class="btn primary block" id="pr-again">Otra tabla</button></div><button class="btn block small" id="pr-out">Volver</button>`;
   $('#pr-same').onclick=()=>startPj(P.ti);$('#pr-again').onclick=()=>startPj();$('#pr-out').onclick=closePrac}
 // Tablas resumen
-function tbHtml(t){return `<table class="tb"><thead><tr><th>${esc(t.h[0])}</th><th>${esc(t.h[1])}</th></tr></thead><tbody>${t.r.map(r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b></td></tr>`).join('')}</tbody></table>`}
+function tbHtml(t){return `<table class="tb"><thead><tr><th>${esc(t.h[0])}</th><th>${esc(t.h[1])}</th></tr></thead><tbody>${t.r.map(r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b></td></tr>`).join('')}</tbody></table>${t.n?`<p class="note tb-n">${esc(t.n)}</p>`:''}`}
 function showTablas(tm,back){openPrac(back);PR={k:'tab'};prTop(0,'','');const list=TBX.map((t,i)=>({t,i})).filter(x=>tm==null||x.t.tm===tm);
   $('#pr-stage').innerHTML=`<h2 class="pj-t">Tablas resumen${tm!=null?' · Tema '+tm:''}</h2><p class="note">Datos que se suelen confundir, puestos juntos para compararlos. Con cualquiera puedes jugar a las parejas.</p>`+
     list.map(({t,i})=>`<div class="card"><div class="row between"><b>${esc(t.t)}</b><span class="note">Tema ${t.tm}</span></div>${tbHtml(t)}<button class="btn small" data-pj="${i}">🧩 Jugar a parejas</button></div>`).join('');
@@ -8030,108 +8077,288 @@ function renderTime(){
   $('#set-stats').onclick=()=>{showView('stats');renderStats()};
 }
 
-// ---------- PDF del temario (almacenamiento privado de Supabase + pdf.js) ----------
-const PDFS={"T01": {"t": [1], "n": "Constitución y Estatuto de Autonomía", "p": 17}, "T02": {"t": [2], "n": "Régimen local y Ley de Capitalidad", "p": 26}, "T03": {"t": [3], "n": "Haciendas Locales", "p": 16}, "T04-05": {"t": [4, 5], "n": "Estatuto Básico del Empleado Público", "p": 34}, "T06": {"t": [6], "n": "Ley 39/2015 de Procedimiento Administrativo", "p": 32}, "T07": {"t": [7], "n": "Igualdad: LO 3/2007, Ley 4/2023 y III Plan", "p": 16}, "T08": {"t": [8], "n": "Prevención de Riesgos Laborales", "p": 26}, "T09": {"t": [9], "n": "Teoría del fuego", "p": 44}, "T10": {"t": [10], "n": "Hidráulica", "p": 22}, "T11-12": {"t": [11, 12], "n": "Incendios de interior y ventilación", "p": 93}, "T13": {"t": [13], "n": "Incendios de vegetación", "p": 54}, "T14": {"t": [14], "n": "Rescate en altura", "p": 64}, "T15": {"t": [15], "n": "Riesgo eléctrico", "p": 35}, "T16": {"t": [16], "n": "NRBQ", "p": 128}, "T17": {"t": [17], "n": "EPI y protección respiratoria", "p": 53}, "T18": {"t": [18], "n": "Equipos y herramientas de extinción", "p": 18}, "T19": {"t": [19], "n": "Rescate en accidentes de tráfico (I)", "p": 57}, "T20": {"t": [20], "n": "Rescate en accidentes de tráfico (II)", "p": 57}, "T21": {"t": [21], "n": "Nuevas tecnologías y técnicas de conducción", "p": 53}, "T22-24": {"t": [22, 23, 24], "n": "Mecánica y entretenimiento del automóvil", "p": 182}, "T25": {"t": [25], "n": "Vehículos del Ayuntamiento de Madrid", "p": 32}, "T26": {"t": [26], "n": "Grúas móviles y señales gestuales", "p": 18}, "T27": {"t": [27], "n": "Útiles de elevación de cargas", "p": 30}, "T28": {"t": [28], "n": "Cuestiones de seguridad vial (DGT)", "p": 110}, "T29": {"t": [29], "n": "Ley de Tráfico y Código Penal", "p": 38}, "T30": {"t": [30], "n": "Reglamentos de Circulación, Conductores y Vehículos", "p": 48}, "T31-33": {"t": [31, 32, 33], "n": "Soporte vital básico y atención sanitaria", "p": 134}, "T34": {"t": [34], "n": "Reglamento del Cuerpo y Protección Civil", "p": 29}, "T35": {"t": [35], "n": "Código Técnico de la Edificación (DB-SI)", "p": 23}};
+// ---------- PDF del temario (publicados en la web + visor con subrayado, lápiz y notas) ----------
+const PDFS={"T01": {"t": [1], "n": "Constitución y Estatuto de Autonomía"}, "T02": {"t": [2], "n": "Régimen local y Ley de Capitalidad"}, "T03": {"t": [3], "n": "Haciendas Locales"}, "T04-05": {"t": [4, 5], "n": "Estatuto Básico del Empleado Público"}, "T06": {"t": [6], "n": "Ley 39/2015 de Procedimiento Administrativo"}, "T07": {"t": [7], "n": "Igualdad: LO 3/2007, Ley 4/2023 y III Plan"}, "T08": {"t": [8], "n": "Prevención de Riesgos Laborales"}, "T09": {"t": [9], "n": "Teoría del fuego"}, "T10": {"t": [10], "n": "Hidráulica"}, "T11-12": {"t": [11, 12], "n": "Incendios de interior y ventilación"}, "T13": {"t": [13], "n": "Incendios de vegetación"}, "T14": {"t": [14], "n": "Rescate en altura"}, "T15": {"t": [15], "n": "Riesgo eléctrico"}, "T16": {"t": [16], "n": "NRBQ"}, "T17": {"t": [17], "n": "EPI y protección respiratoria"}, "T18": {"t": [18], "n": "Equipos y herramientas de extinción"}, "T19": {"t": [19], "n": "Rescate en accidentes de tráfico (I)"}, "T20": {"t": [20], "n": "Rescate en accidentes de tráfico (II)"}, "T21": {"t": [21], "n": "Nuevas tecnologías y técnicas de conducción"}, "T22-24": {"t": [22, 23, 24], "n": "Mecánica y entretenimiento del automóvil"}, "T25": {"t": [25], "n": "Vehículos del Ayuntamiento de Madrid"}, "T26": {"t": [26], "n": "Grúas móviles y señales gestuales"}, "T27": {"t": [27], "n": "Útiles de elevación de cargas", "priv": 1}, "T28": {"t": [28], "n": "Cuestiones de seguridad vial (DGT)"}, "T29": {"t": [29], "n": "Ley de Tráfico y Código Penal"}, "T30": {"t": [30], "n": "Reglamentos de Circulación, Conductores y Vehículos"}, "T31-33": {"t": [31, 32, 33], "n": "Soporte vital básico y atención sanitaria"}, "T34": {"t": [34], "n": "Reglamento del Cuerpo y Protección Civil"}, "T35": {"t": [35], "n": "Código Técnico de la Edificación (DB-SI)"}};
 const PDFT={};Object.entries(PDFS).forEach(([k,v])=>v.t.forEach(t=>PDFT[t]=k));
-const PDFB='temario-pdf',PJS='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+const PDFB='temario-pdf',PDFV=1,PJS='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+const PCOL={y:'#ffd60a',g:'#4cd964',b:'#4aa3ff',p:'#ff5fb0',o:'#ff9f0a',r:'#ff3b30',k:'#1d1d1f'};
+const PCN={y:'amarillo',g:'verde',b:'azul',p:'rosa',o:'naranja',r:'rojo',k:'negro'};
+const PWD=[['Fino',.0022,1],['Medio',.0045,1],['Grueso',.008,1],['Marcador',.016,.38]];
 let PV=null;
+function pvo(){let o;try{o=JSON.parse(localStorage.getItem('tbm-pv'))}catch(e){}return Object.assign({m:'read',c:'y',st:'bg',w:1},o||{})}
+let PVO=pvo();function pvoSave(){try{localStorage.setItem('tbm-pv',JSON.stringify(PVO))}catch(e){}}
 function pdfLib(){return new Promise((ok,ko)=>{if(window.pdfjsLib)return ok(pdfjsLib);const sc=document.createElement('script');sc.src=PJS+'pdf.min.js';sc.onload=()=>{pdfjsLib.GlobalWorkerOptions.workerSrc=PJS+'pdf.worker.min.js';ok(pdfjsLib)};sc.onerror=ko;document.head.appendChild(sc)})}
-// caché local (IndexedDB) para no descargar cada vez
 function idb(){return new Promise((ok,ko)=>{const r=indexedDB.open('temario-pdf',1);r.onupgradeneeded=()=>r.result.createObjectStore('f');r.onsuccess=()=>ok(r.result);r.onerror=ko})}
 async function idbGet(k){try{const d=await idb();return await new Promise(ok=>{const q=d.transaction('f').objectStore('f').get(k);q.onsuccess=()=>ok(q.result||null);q.onerror=()=>ok(null)})}catch(e){return null}}
-async function idbPut(k,v){try{const d=await idb();d.transaction('f','readwrite').objectStore('f').put(v,k)}catch(e){}}
+async function idbPut(k,v){try{const d=await idb();await new Promise(ok=>{const t=d.transaction('f','readwrite');t.objectStore('f').put(v,k);t.oncomplete=ok;t.onerror=ok})}catch(e){}}
+async function idbKeys(){try{const d=await idb();return await new Promise(ok=>{const q=d.transaction('f').objectStore('f').getAllKeys();q.onsuccess=()=>ok(q.result||[]);q.onerror=()=>ok([])})}catch(e){return []}}
+async function idbClear(){try{const d=await idb();await new Promise(ok=>{const t=d.transaction('f','readwrite');t.objectStore('f').clear();t.oncomplete=ok;t.onerror=ok})}catch(e){}}
 async function pdfData(key){
-  const c=await idbGet(key);if(c&&c.buf)return c.buf;
+  const c=await idbGet(key);if(c&&c.buf&&(PDFS[key].priv||c.v===PDFV))return c.buf;
+  if(!PDFS[key].priv){try{const r=await fetch('pdf/'+key+'.pdf?v='+PDFV);if(r.ok){const buf=await r.arrayBuffer();await idbPut(key,{buf,v:PDFV,at:Date.now()});return buf}}catch(e){}if(c&&c.buf)return c.buf;throw new Error('net')}
   if(!SB.u)throw new Error('login');
   const r=await SB.c.storage.from(PDFB).download(SB.u.id+'/'+key+'.pdf');
-  if(r.error)throw r.error;const buf=await r.data.arrayBuffer();idbPut(key,{buf,at:Date.now()});return buf}
-async function openPdf(key){
+  if(r.error)throw new Error('priv');const buf=await r.data.arrayBuffer();await idbPut(key,{buf,at:Date.now()});return buf}
+const pvL=()=>PV?(S.pdfh[PV.key]||[]).filter(h=>!h.del):[];
+const pvK=h=>h.k||'h';
+const pvCl=o=>JSON.parse(JSON.stringify(o));
+async function openPdf(key,go){
   if(!key){toast('Este tema no tiene PDF');return}
-  const v=$('#pdfv');v.hidden=false;$('#pv-t').textContent=PDFS[key].n;$('#pv-n').textContent='Cargando…';$('#pv-pages').innerHTML='';$('#pv-panel').hidden=true;
+  const v=$('#pdfv');v.hidden=false;document.body.classList.add('pv-open');
+  $('#pv-t').textContent=PDFS[key].n;$('#pv-pt').textContent='…';$('#pv-pi').value='';$('#pv-pages').innerHTML='<div class="pv-msg">Cargando el PDF…</div>';$('#pv-panel').hidden=true;$('#pv-search').hidden=true;
+  PV={key,doc:null,z:1,un:[],re:[],tp:new Map(),act:null,txt:{},q:'',hits:[],hi:-1,cur:1};pvTools();
+  if(SB.u)sbSync().then(pvRedrawAll);
+  PV.poll=setInterval(()=>{if(SB.u&&!PV.act)sbSync().then(pvRedrawAll)},20000);
   try{
-    const [lib,buf]=await Promise.all([pdfLib(),pdfData(key)]);
-    const doc=await lib.getDocument({data:new Uint8Array(buf.slice(0))}).promise;
-    PV={key,doc,z:1,io:null};pvLayout();
+    const [lib,buf]=await Promise.all([pdfLib(),pdfData(key)]);if(!PV||PV.key!==key)return;
+    PV.doc=await lib.getDocument({data:new Uint8Array(buf.slice(0))}).promise;
+    $('#pv-pt').textContent=PV.doc.numPages;
+    const lp=(S.pdfp||{})[key];PV.go=go?go[0]:(lp&&lp.p||1);PV.cur=PV.go;$('#pv-pi').value=PV.go;await pvLayout();
+    if(go&&go[1]){$('#pv-search').hidden=false;$('#pv-q').value=go[1];setTimeout(()=>PV&&pvSearch(go[1]),600)}
   }catch(e){
-    $('#pv-n').textContent='';
-    $('#pv-pages').innerHTML=`<div class="pv-msg">${e&&e.message==='login'?'Inicia sesión con Google (en Ajustes) para ver tus PDF.':'No se encuentra el PDF de este tema en tu cuenta. Súbelo desde <b>Ajustes → PDF del temario</b>.'}</div>`;
+    const m=e&&e.message;$('#pv-pt').textContent='';
+    $('#pv-pages').innerHTML=`<div class="pv-msg">${m==='login'?'Este PDF se guarda en tu cuenta privada. Inicia sesión con Google (en Ajustes) para verlo.':m==='priv'?'Este PDF no está publicado en la web. Súbelo una vez a tu cuenta desde <b>Ajustes → PDF del temario</b>.':'No se ha podido descargar el PDF. Comprueba la conexión (o guárdalos sin conexión desde Ajustes).'}</div>`;
   }
 }
-function pvClose(){$('#pdfv').hidden=true;if(PV&&PV.io)PV.io.disconnect();PV=null;$('#pv-tool').hidden=true}
+function pvClose(){if(!PV)return;clearInterval(PV.poll);if(PV.io)PV.io.disconnect();
+  if(PV.doc){S.pdfp=S.pdfp||{};const o=S.pdfp[PV.key];if(!o||o.p!==PV.cur){S.pdfp[PV.key]={p:PV.cur,at:Date.now()};save()}}
+  try{PV.doc&&PV.doc.destroy()}catch(e){}PV=null;$('#pdfv').hidden=true;$('#pv-tool').hidden=true;document.body.classList.remove('pv-open');if(SB.u&&SB.dirty)sbSync()}
+function pvW(){return Math.min($('#pv-sc').clientWidth-16,1000)*PV.z}
 async function pvLayout(){
   const box=$('#pv-pages');box.innerHTML='';if(PV.io)PV.io.disconnect();
-  const W=Math.min($('#pv-sc').clientWidth-16,1000)*PV.z;
-  const p1=await PV.doc.getPage(1);const v1=p1.getViewport({scale:1});
-  for(let i=1;i<=PV.doc.numPages;i++){const d=document.createElement('div');d.className='pv-pg';d.dataset.p=i;d.style.width=W+'px';d.style.height=(W*v1.height/v1.width)+'px';box.appendChild(d)}
-  PV.io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){pvRender(+e.target.dataset.p);$('#pv-n').textContent=e.target.dataset.p+'/'+PV.doc.numPages}}),{root:$('#pv-sc'),rootMargin:'600px 0px'});
+  const W=pvW();const p1=await PV.doc.getPage(1);const v1=p1.getViewport({scale:1});
+  const fr=document.createDocumentFragment();
+  for(let i=1;i<=PV.doc.numPages;i++){const d=document.createElement('div');d.className='pv-pg';d.dataset.p=i;d.style.width=W+'px';d.style.height=(W*v1.height/v1.width)+'px';fr.appendChild(d)}
+  box.appendChild(fr);
+  PV.io=new IntersectionObserver(es=>es.forEach(e=>{const n=+e.target.dataset.p;if(e.isIntersecting)pvRender(n);else pvUnload(n)}),{root:$('#pv-sc'),rootMargin:'1200px 0px'});
   $$('#pv-pages .pv-pg').forEach(d=>PV.io.observe(d));
-  if(PV.go){const g=box.querySelector(`[data-p="${PV.go}"]`);PV.go=null;g&&g.scrollIntoView()}
+  if(PV.go){pvGo(PV.go);PV.go=null}
 }
+function pvPage(n){return $(`#pv-pages .pv-pg[data-p="${n}"]`)}
+function pvGo(n,smooth){const g=pvPage(n);if(g)g.scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'})}
+function pvUnload(n){const d=pvPage(n);if(!d||!d.dataset.r)return;d.dataset.r='';d.innerHTML=''}
 async function pvRender(n){
-  const d=$(`#pv-pages [data-p="${n}"]`);if(!d||d.dataset.r)return;d.dataset.r=1;
-  const pg=await PV.doc.getPage(n);const W=parseFloat(d.style.width);const vp0=pg.getViewport({scale:1});const sc=W/vp0.width;const vp=pg.getViewport({scale:sc});
-  d.style.height=vp.height+'px';
-  const cv=document.createElement('canvas');const dpr=Math.min(2,window.devicePixelRatio||1);cv.width=vp.width*dpr;cv.height=vp.height*dpr;cv.style.width=vp.width+'px';cv.style.height=vp.height+'px';
-  d.appendChild(cv);await pg.render({canvasContext:cv.getContext('2d'),viewport:pg.getViewport({scale:sc*dpr})}).promise;
-  const hl=document.createElement('div');hl.className='pv-hl';d.appendChild(hl);
-  const tl=document.createElement('div');tl.className='textLayer';tl.style.setProperty('--scale-factor',sc);d.appendChild(tl);
-  try{await pdfjsLib.renderTextLayer({textContentSource:await pg.getTextContent(),container:tl,viewport:vp}).promise}catch(e){}
-  pvDrawHl(n);
+  const d=pvPage(n);if(!d||d.dataset.r)return;const tok=Math.random().toString(36);d.dataset.r=tok;
+  const pg=await PV.doc.getPage(n);if(d.dataset.r!==tok)return;
+  const W=parseFloat(d.style.width);const sc=W/pg.getViewport({scale:1}).width;const vp=pg.getViewport({scale:sc});d.style.height=vp.height+'px';
+  const cv=document.createElement('canvas');const dpr=Math.min(2,window.devicePixelRatio||1);cv.width=Math.floor(vp.width*dpr);cv.height=Math.floor(vp.height*dpr);cv.style.width=vp.width+'px';cv.style.height=vp.height+'px';
+  const an=document.createElementNS('http://www.w3.org/2000/svg','svg');an.setAttribute('class','pv-an');
+  const tl=document.createElement('div');tl.className='textLayer';tl.style.setProperty('--scale-factor',sc);
+  const pins=document.createElement('div');pins.className='pv-pins';
+  d.innerHTML='';d.append(cv,an,tl,pins);
+  try{await pg.render({canvasContext:cv.getContext('2d'),viewport:pg.getViewport({scale:sc*dpr})}).promise}catch(e){}
+  if(d.dataset.r!==tok)return;
+  try{const tc=await pg.getTextContent();if(d.dataset.r!==tok)return;await pdfjsLib.renderTextLayer({textContentSource:tc,container:tl,viewport:vp}).promise}catch(e){}
+  pvDraw(n);
 }
-function pvList(){return (S.pdfh[PV.key]||[]).filter(h=>!h.del)}
-function pvDrawHl(n){const d=$(`#pv-pages [data-p="${n}"]`);if(!d)return;const hl=d.querySelector('.pv-hl');if(!hl)return;
-  hl.innerHTML=pvList().filter(h=>h.p===n).map(h=>h.r.map(r=>`<i class="c-${h.c}${h.n?' has-n':''}" data-h="${h.id}" style="left:${r[0]*100}%;top:${r[1]*100}%;width:${r[2]*100}%;height:${r[3]*100}%"></i>`).join('')).join('')}
-function pvSel(){const s=window.getSelection();if(!s||s.isCollapsed||!PV)return null;const rg=s.getRangeAt(0);
-  const d=(rg.startContainer.parentElement||rg.startContainer).closest&&(rg.startContainer.nodeType===1?rg.startContainer:rg.startContainer.parentElement).closest('.pv-pg');if(!d)return null;
-  const b=d.getBoundingClientRect();const rs=[...rg.getClientRects()].filter(r=>r.width>1&&r.height>1&&r.top>=b.top-2&&r.bottom<=b.bottom+2)
-    .map(r=>[(r.left-b.left)/b.width,(r.top-b.top)/b.height,r.width/b.width,r.height/b.height]);
-  if(!rs.length)return null;return {p:+d.dataset.p,r:rs,t:s.toString().slice(0,500),rect:rg.getBoundingClientRect()}}
-function pvToolShow(){const x=pvSel();const t=$('#pv-tool');if(!x){t.hidden=true;return}PV.sel=x;t.hidden=false;
-  let top=x.rect.top-52;if(top<60)top=x.rect.bottom+10;top=Math.max(60,Math.min(innerHeight-60,top));t.style.top=top+'px';t.style.left=Math.max(8,Math.min(innerWidth-t.offsetWidth-8,x.rect.left+x.rect.width/2-t.offsetWidth/2))+'px'}
-function pvSave(h){h.at=Date.now();const L=S.pdfh[PV.key]=S.pdfh[PV.key]||[];const i=L.findIndex(x=>x.id===h.id);if(i>=0)L[i]=h;else L.push(h);save();pvDrawHl(h.p)}
-function pvAdd(c,note){const x=PV.sel;if(!x)return;const h={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),p:x.p,r:x.r,t:x.t,c,n:note||''};pvSave(h);window.getSelection().removeAllRanges();$('#pv-tool').hidden=true;return h}
-function pvEdit(id){const h=pvList().find(x=>x.id===id);if(!h)return;const P=$('#pv-panel');P.hidden=false;
-  P.innerHTML=`<div class="pv-card"><div class="row between"><b>Subrayado · pág. ${h.p}</b><button class="x" id="pe-x">✕</button></div><p class="pv-q c-${h.c}">${esc(h.t)}</p>
-  <div class="row">${['y','g','b','p'].map(c=>`<button class="sw ${c}${c===h.c?' on':''}" data-c="${c}"></button>`).join('')}</div>
-  <textarea id="pe-n" placeholder="Escribe una nota…">${esc(h.n||'')}</textarea>
-  <div class="row"><button class="btn small" id="pe-del">Borrar subrayado</button><button class="btn small primary" id="pe-ok">Guardar</button></div></div>`;
-  P.querySelectorAll('.sw').forEach(b=>b.onclick=()=>{h.c=b.dataset.c;P.querySelectorAll('.sw').forEach(x=>x.classList.toggle('on',x===b))});
-  $('#pe-x').onclick=()=>P.hidden=true;
-  $('#pe-ok').onclick=()=>{h.n=$('#pe-n').value.trim();pvSave(h);P.hidden=true};
-  $('#pe-del').onclick=()=>{h.del=1;pvSave(h);P.hidden=true}}
-function pvNotes(){const P=$('#pdfv #pv-panel');const L=pvList().sort((a,b)=>a.p-b.p);P.hidden=false;
-  P.innerHTML=`<div class="pv-card"><div class="row between"><b>Subrayados y notas (${L.length})</b><button class="x" id="pn-x">✕</button></div>${L.length?L.map(h=>`<button class="pv-it" data-go="${h.p}" data-h="${h.id}"><span class="dot c-${h.c}"></span><span><small>pág. ${h.p}</small><br>${esc(h.t.slice(0,140))}${h.n?`<em>📝 ${esc(h.n)}</em>`:''}</span></button>`).join(''):'<p class="note">Selecciona texto en el PDF para subrayarlo con un color o añadir una nota.</p>'}</div>`;
-  $('#pn-x').onclick=()=>P.hidden=true;
-  P.querySelectorAll('.pv-it').forEach(b=>b.onclick=()=>{P.hidden=true;const g=$(`#pv-pages [data-p="${b.dataset.go}"]`);g&&g.scrollIntoView({behavior:'smooth'})})}
-$('#pv-x').onclick=pvClose;
-$('#pv-zp').onclick=()=>{if(!PV)return;PV.go=+($('#pv-n').textContent.split('/')[0])||1;PV.z=Math.min(3,PV.z+.25);pvLayout()};
-$('#pv-zm').onclick=()=>{if(!PV)return;PV.go=+($('#pv-n').textContent.split('/')[0])||1;PV.z=Math.max(.5,PV.z-.25);pvLayout()};
-$('#pv-notes').onclick=()=>PV&&pvNotes();
-document.addEventListener('selectionchange',()=>{if(PV){clearTimeout(PV.st);PV.st=setTimeout(pvToolShow,250)}});
+function pvRedrawAll(){if(!PV)return;$$('#pv-pages .pv-pg').forEach(d=>{if(d.dataset.r)pvDraw(+d.dataset.p)})}
+function pvSvg(h,W,H){const c=PCOL[h.c]||PCOL.y,k=pvK(h);
+  if(k==='h'){const st=h.st||'bg';return h.r.map(r=>{const x=r[0]*W,y=r[1]*H,w=r[2]*W,hh=r[3]*H;
+    if(st==='ul')return `<rect x="${x}" y="${y+hh*.86}" width="${w}" height="${Math.max(1.6,hh*.13)}" fill="${c}" data-h="${h.id}"/>`;
+    if(st==='st')return `<rect x="${x}" y="${y+hh*.46}" width="${w}" height="${Math.max(1.4,hh*.1)}" fill="${c}" data-h="${h.id}"/>`;
+    return `<rect class="bg" x="${x}" y="${y}" width="${w}" height="${hh}" rx="2" fill="${c}" data-h="${h.id}"/>`}).join('')}
+  if(k==='d'){const pw=PWD[h.w]||PWD[1];const p=h.pts.map((q,i)=>(i?'L':'M')+(q[0]*W).toFixed(1)+' '+(q[1]*H).toFixed(1)).join('');
+    return `<path d="${p}${h.pts.length===1?'l0.1 0':''}" stroke="${c}" stroke-width="${Math.max(1,pw[1]*W)}" stroke-opacity="${pw[2]}" fill="none" stroke-linecap="round" stroke-linejoin="round" ${pw[2]<1?'class="mk"':''}/>`}
+  return ''}
+function pvDraw(n){const d=pvPage(n);if(!d||!d.dataset.r)return;const an=d.querySelector('.pv-an'),pins=d.querySelector('.pv-pins');if(!an)return;
+  const W=d.clientWidth,H=d.clientHeight;an.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const L=pvL().filter(h=>h.p===n);
+  an.innerHTML=L.map(h=>pvSvg(h,W,H)).join('')+'<g class="prev"></g>';if(PV.q)pvMarkHits(n);
+  pins.innerHTML=L.map(h=>{const k=pvK(h);
+    if(k==='n')return `<button class="pv-pin" data-h="${h.id}" style="left:${h.x*100}%;top:${h.y*100}%;--c:${PCOL[h.c]}" aria-label="Nota">📝</button>`;
+    if(h.n&&(k==='h'||k==='d')){let x,y;if(k==='h'){const r=h.r[h.r.length-1];x=r[0]+r[2];y=r[1]}else{const q=h.pts[h.pts.length-1];x=q[0];y=q[1]}
+      return `<button class="pv-pin sm" data-h="${h.id}" style="left:${x*100}%;top:${y*100}%;--c:${PCOL[h.c]}" aria-label="Ver nota">✎</button>`}
+    return ''}).join('');
+}
+// --- guardar, deshacer, rehacer y sincronizar ---
+function pvPut(h){h.at=Date.now();const L=S.pdfh[PV.key]=S.pdfh[PV.key]||[];const i=L.findIndex(x=>x.id===h.id);if(i>=0)L[i]=h;else L.push(h)}
+function pvChanged(p){save();pvDraw(p);pvUR();clearTimeout(PV.st2);PV.st2=setTimeout(()=>{if(SB.u)sbSync()},2500)}
+function pvDo(before,after){pvPut(after);PV.un.push([before?pvCl(before):null,pvCl(after)]);if(PV.un.length>100)PV.un.shift();PV.re=[];pvChanged(after.p)}
+function pvUndo(){if(!PV)return;const x=PV.un.pop();if(!x)return;const r=x[0]?pvCl(x[0]):Object.assign(pvCl(x[1]),{del:1});pvPut(r);PV.re.push(x);pvChanged(r.p);toast('Deshecho')}
+function pvRedo(){if(!PV)return;const x=PV.re.pop();if(!x)return;pvPut(pvCl(x[1]));PV.un.push(x);pvChanged(x[1].p)}
+function pvUR(){if(!PV)return;$('#pv-undo').disabled=!PV.un.length;$('#pv-redo').disabled=!PV.re.length}
+const pvId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const r4=v=>+(+v).toFixed(4);
+// --- geometría ---
+function pvMerge(rs){rs.sort((a,b)=>a[1]-b[1]||a[0]-b[0]);const o=[];
+  for(const r of rs){if(r[3]>.08||r[2]<.002)continue;const l=o[o.length-1];
+    if(l&&Math.abs((l[1]+l[3]/2)-(r[1]+r[3]/2))<Math.max(l[3],r[3])*.5&&r[0]<=l[0]+l[2]+.012&&r[0]+r[2]>=l[0]-.012){const x1=Math.min(l[0],r[0]),x2=Math.max(l[0]+l[2],r[0]+r[2]),y1=Math.min(l[1],r[1]),y2=Math.max(l[1]+l[3],r[1]+r[3]);l[0]=x1;l[2]=x2-x1;l[1]=y1;l[3]=y2-y1}
+    else o.push(r.slice())}
+  return o.map(r=>r.map(r4))}
+function pvRangeRects(rg,d){const b=d.getBoundingClientRect();return pvMerge([...rg.getClientRects()].filter(r=>r.width>1&&r.height>1&&r.top>=b.top-2&&r.bottom<=b.bottom+2).map(r=>[(r.left-b.left)/b.width,(r.top-b.top)/b.height,r.width/b.width,r.height/b.height]))}
+function caretAt(x,y){if(document.caretRangeFromPoint){const r=document.caretRangeFromPoint(x,y);return r&&{n:r.startContainer,o:r.startOffset}}if(document.caretPositionFromPoint){const p=document.caretPositionFromPoint(x,y);return p&&{n:p.offsetNode,o:p.offset}}return null}
+function caretNear(d,x,y){const c=caretAt(x,y);if(c&&c.n&&c.n.nodeType===3&&d.contains(c.n)&&c.n.parentElement.closest('.textLayer'))return c;
+  let best=null,bd=1e9;d.querySelectorAll('.textLayer span').forEach(s=>{const t=s.firstChild;if(!t||t.nodeType!==3||!t.length)return;const r=s.getBoundingClientRect();
+    const dy=y<r.top?r.top-y:y>r.bottom?y-r.bottom:0,dx=x<r.left?r.left-x:x>r.right?x-r.right:0,dd=dy*4+dx;
+    if(dd<bd){bd=dd;best={n:t,o:x>=r.right?t.length:x<=r.left?0:Math.round(t.length*(x-r.left)/r.width)}}});
+  return bd<40?best:null}
+function pvRange(a,b){const r=document.createRange(),r2=document.createRange();const ca=Math.min(a.o,a.n.length),cb=Math.min(b.o,b.n.length);
+  r.setStart(a.n,ca);r.collapse(true);r2.setStart(b.n,cb);r2.collapse(true);
+  if(r.compareBoundaryPoints(Range.START_TO_START,r2)<=0)r.setEnd(b.n,cb);else{r.setStart(b.n,cb);r.setEnd(a.n,ca)}return r}
+function pvHit(n,x,y,W){const tol=14/W;let best=null;
+  for(const h of pvL()){if(h.p!==n)continue;const k=pvK(h);
+    if(k==='h'&&h.r.some(r=>x>=r[0]-.003&&x<=r[0]+r[2]+.003&&y>=r[1]-.004&&y<=r[1]+r[3]+.004))best=h;
+    else if(k==='d'){for(let i=0;i<h.pts.length;i++){const a=h.pts[i],b=h.pts[i+1]||a;const dx=b[0]-a[0],dy=b[1]-a[1],L2=dx*dx+dy*dy;let t=L2?((x-a[0])*dx+(y-a[1])*dy)/L2:0;t=Math.max(0,Math.min(1,t));
+      if(Math.hypot(x-(a[0]+t*dx),y-(a[1]+t*dy))<tol+(PWD[h.w]||PWD[1])[1]/2){best=h;break}}}
+    else if(k==='n'&&Math.abs(x-h.x)<tol*1.6&&Math.abs(y-h.y)<tol*1.6)best=h}
+  return best}
+// --- herramientas ---
+function pvTools(){const m=PVO.m;$('#pdfv').dataset.m=m;
+  $$('#pv-tools .pv-modes [data-m]').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
+  const sw=`<div class="pv-sws">${Object.keys(PCOL).map(c=>`<button class="sw${c===PVO.c?' on':''}" data-c="${c}" style="--c:${PCOL[c]}" aria-label="${PCN[c]}"></button>`).join('')}</div>`;
+  let o='';
+  if(m==='read')o='<span class="pv-hint">Selecciona texto para subrayarlo · toca un subrayado o un dibujo para editarlo</span>';
+  else if(m==='hl')o=sw+`<div class="pv-seg">${[['bg','Fondo'],['ul','Subrayar'],['st','Tachar']].map(([k,t])=>`<button data-st="${k}" class="${PVO.st===k?'on':''}">${t}</button>`).join('')}</div>`;
+  else if(m==='pen')o=sw+`<div class="pv-seg">${PWD.map((w,i)=>`<button data-w="${i}" class="${PVO.w===i?'on':''}">${w[0]}</button>`).join('')}</div>`;
+  else if(m==='note')o=sw+'<span class="pv-hint">Toca donde quieras pegar la nota</span>';
+  else o='<span class="pv-hint">Toca o arrastra sobre lo que quieras borrar</span>';
+  $('#pv-opts').innerHTML=o;pvUR()}
+$('#pv-tools').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!PV)return;
+  if(b.dataset.m){PVO.m=b.dataset.m;if(PVO.m!=='read')getSelection().removeAllRanges();$('#pv-tool').hidden=true}
+  else if(b.dataset.c)PVO.c=b.dataset.c;else if(b.dataset.st)PVO.st=b.dataset.st;else if(b.dataset.w)PVO.w=+b.dataset.w;
+  else if(b.id==='pv-undo')return pvUndo();else if(b.id==='pv-redo')return pvRedo();else return;
+  pvoSave();pvTools()});
+// --- dibujo con el dedo, el ratón o el lápiz ---
+const pvRel=(A,x,y)=>[(x-A.b.left)/A.b.width,(y-A.b.top)/A.b.height];
+function pvCancel(){if(!PV||!PV.act)return;const d=PV.act.d.querySelector('.prev');if(d)d.innerHTML='';PV.act=null}
+const pg$=$('#pv-pages');
+pg$.addEventListener('pointerdown',e=>{if(!PV||!PV.doc)return;
+  if(e.pointerType==='touch'){PV.tp.set(e.pointerId,[e.clientX,e.clientY]);if(PV.tp.size>=2){pvCancel();return}}
+  if(e.target.closest('.pv-pin'))return;
+  const d=e.target.closest('.pv-pg');if(!d||!d.dataset.r)return;const m=PVO.m;if(m==='read')return;
+  e.preventDefault();try{d.setPointerCapture(e.pointerId)}catch(_){}
+  const A=PV.act={m,d,p:+d.dataset.p,b:d.getBoundingClientRect(),id:e.pointerId,x0:e.clientX,y0:e.clientY};
+  if(m==='pen')A.pts=[pvRel(A,e.clientX,e.clientY)];
+  if(m==='hl')A.c0=caretNear(d,e.clientX,e.clientY);
+  if(m==='erase')pvEraseAt(A,e.clientX,e.clientY)});
+pg$.addEventListener('pointermove',e=>{if(!PV)return;
+  if(e.pointerType==='touch'&&PV.tp.has(e.pointerId)){const o=PV.tp.get(e.pointerId);PV.tp.set(e.pointerId,[e.clientX,e.clientY]);
+    if(PV.tp.size>=2&&PVO.m!=='read'){const sc=$('#pv-sc');sc.scrollTop-=(e.clientY-o[1])/PV.tp.size;sc.scrollLeft-=(e.clientX-o[0])/PV.tp.size;return}}
+  const A=PV.act;if(!A||A.id!==e.pointerId)return;const pv=A.d.querySelector('.prev');const W=A.b.width,H=A.b.height;
+  if(A.m==='pen'){const q=pvRel(A,e.clientX,e.clientY),l=A.pts[A.pts.length-1];if(Math.hypot(q[0]-l[0],q[1]-l[1])>.0025)A.pts.push(q);
+    pv.innerHTML=pvSvg({k:'d',c:PVO.c,w:PVO.w,pts:A.pts},W,H)}
+  else if(A.m==='hl'){const c1=caretNear(A.d,e.clientX,e.clientY);
+    if(A.c0&&c1){A.rg=pvRange(A.c0,c1);A.r=pvRangeRects(A.rg,A.d)}
+    else{const a=pvRel(A,A.x0,A.y0),b=pvRel(A,e.clientX,e.clientY);A.rg=null;A.r=[[Math.min(a[0],b[0]),Math.min(a[1],b[1]),Math.abs(a[0]-b[0]),Math.abs(a[1]-b[1])].map(r4)]}
+    pv.innerHTML=pvSvg({k:'h',c:PVO.c,st:PVO.st,r:A.r},W,H)}
+  else if(A.m==='erase')pvEraseAt(A,e.clientX,e.clientY)});
+function pvUp(e){if(!PV)return;PV.tp.delete(e.pointerId);const A=PV.act;if(!A||A.id!==e.pointerId)return;PV.act=null;const pv=A.d.querySelector('.prev');if(pv)pv.innerHTML='';
+  if(e.type==='pointercancel')return;
+  if(A.m==='pen'&&A.pts.length){pvDo(null,{id:pvId(),k:'d',p:A.p,c:PVO.c,w:PVO.w,pts:A.pts.map(q=>q.map(r4))})}
+  else if(A.m==='hl'&&A.r&&A.r.length&&(A.r[0][2]>.004||A.r.length>1)){const t=A.rg?A.rg.toString().replace(/\s+/g,' ').trim().slice(0,600):'';pvDo(null,{id:pvId(),k:'h',p:A.p,c:PVO.c,st:PVO.st,r:A.r,t})}
+  else if(A.m==='note'&&Math.hypot(e.clientX-A.x0,e.clientY-A.y0)<12){const q=pvRel(A,e.clientX,e.clientY);pvEdit({id:pvId(),k:'n',p:A.p,x:r4(q[0]),y:r4(q[1]),c:PVO.c,n:''},true)}}
+pg$.addEventListener('pointerup',pvUp);pg$.addEventListener('pointercancel',pvUp);
+function pvEraseAt(A,cx,cy){const q=pvRel(A,cx,cy);const h=pvHit(A.p,q[0],q[1],A.b.width);if(h){const b=pvCl(h);h.del=1;pvDo(b,h)}}
+// --- selección de texto (modo leer) ---
+function pvSel(){const s=getSelection();if(!s||s.isCollapsed||!s.rangeCount||!PV)return null;const rg=s.getRangeAt(0);const el=rg.startContainer.nodeType===1?rg.startContainer:rg.startContainer.parentElement;
+  const d=el&&el.closest('.pv-pg');if(!d)return null;const rs=pvRangeRects(rg,d);if(!rs.length)return null;return {p:+d.dataset.p,r:rs,t:s.toString().replace(/\s+/g,' ').trim().slice(0,600),rect:rg.getBoundingClientRect()}}
+function pvToolShow(){const t=$('#pv-tool');if(!PV||PVO.m!=='read'){t.hidden=true;return}const x=pvSel();if(!x){t.hidden=true;return}PV.sel=x;
+  t.innerHTML=Object.keys(PCOL).filter(c=>c!=='k').map(c=>`<button class="sw" data-c="${c}" style="--c:${PCOL[c]}" aria-label="${PCN[c]}"></button>`).join('')+
+    `<span class="sep"></span><button data-st="ul" title="Subrayar">U̲</button><button data-st="st" title="Tachar">S̶</button><button data-act="note">+ Nota</button><button data-act="copy">Copiar</button>`;
+  t.hidden=false;let top=x.rect.top-58;if(top<64)top=x.rect.bottom+12;top=Math.max(64,Math.min(innerHeight-130,top));t.style.top=top+'px';
+  t.style.left=Math.max(8,Math.min(innerWidth-t.offsetWidth-8,x.rect.left+x.rect.width/2-t.offsetWidth/2))+'px'}
+function pvAddSel(c,st,note){const x=PV.sel;if(!x)return;const h={id:pvId(),k:'h',p:x.p,r:x.r,t:x.t,c,st:st||'bg',n:''};pvDo(null,h);getSelection().removeAllRanges();$('#pv-tool').hidden=true;if(note)pvEdit(h)}
+document.addEventListener('selectionchange',()=>{if(PV){clearTimeout(PV.ss);PV.ss=setTimeout(pvToolShow,250)}});
 $('#pv-tool').addEventListener('pointerdown',e=>e.preventDefault());
-$('#pv-tool').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.c)pvAdd(b.dataset.c);else{const h=pvAdd('y');h&&pvEdit(h.id)}};
-$('#pv-pages').addEventListener('click',e=>{if(!PV)return;const s=window.getSelection();if(s&&!s.isCollapsed)return;
-  const d=e.target.closest('.pv-pg');if(!d)return;const b=d.getBoundingClientRect();const x=(e.clientX-b.left)/b.width,y=(e.clientY-b.top)/b.height;
-  const h=pvList().find(h=>h.p===+d.dataset.p&&h.r.some(r=>x>=r[0]&&x<=r[0]+r[2]&&y>=r[1]&&y<=r[1]+r[3]));if(h)pvEdit(h.id)});
-document.addEventListener('keydown',e=>{if(PV&&e.key==='Escape'&&e.target.tagName!=='TEXTAREA')pvClose()});
-// Ajustes: subir y ver qué PDF hay en la cuenta
+$('#pv-tool').onclick=e=>{const b=e.target.closest('button');if(!b||!PV)return;
+  if(b.dataset.c)pvAddSel(b.dataset.c,PVO.st==='bg'?'bg':'bg');else if(b.dataset.st)pvAddSel(PVO.c==='k'?'r':PVO.c,b.dataset.st);
+  else if(b.dataset.act==='note')pvAddSel(PVO.c==='k'?'y':PVO.c,'bg',1);
+  else if(b.dataset.act==='copy'){navigator.clipboard&&navigator.clipboard.writeText(PV.sel.t);toast('Texto copiado');getSelection().removeAllRanges();$('#pv-tool').hidden=true}};
+pg$.addEventListener('click',e=>{if(!PV)return;const pin=e.target.closest('.pv-pin');
+  if(pin){const h=pvL().find(x=>x.id===pin.dataset.h);if(!h)return;if(PVO.m==='erase'){const b=pvCl(h);h.del=1;pvDo(b,h)}else pvEdit(h);return}
+  if(PVO.m!=='read')return;const s=getSelection();if(s&&!s.isCollapsed)return;
+  const d=e.target.closest('.pv-pg');if(!d)return;const b=d.getBoundingClientRect();const h=pvHit(+d.dataset.p,(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height,b.width);if(h)pvEdit(h)});
+// --- editor de un subrayado, dibujo o nota ---
+function pvEdit(h,isNew){const P=$('#pv-panel');P.hidden=false;const k=pvK(h);const e=pvCl(h);
+  const ttl=k==='h'?'Subrayado':k==='d'?'Dibujo':'Nota';
+  P.innerHTML=`<div class="pv-card"><div class="row between"><b>${ttl} · pág. ${h.p}</b><button class="x" id="pe-x" aria-label="Cerrar">✕</button></div>
+  ${k==='h'&&h.t?`<p class="pv-q" style="--c:${PCOL[h.c]}">${esc(h.t)}</p>`:''}
+  <div class="pv-sws">${Object.keys(PCOL).map(c=>`<button class="sw${c===e.c?' on':''}" data-c="${c}" style="--c:${PCOL[c]}" aria-label="${PCN[c]}"></button>`).join('')}</div>
+  ${k==='h'?`<div class="pv-seg">${[['bg','Fondo'],['ul','Subrayar'],['st','Tachar']].map(([s,t])=>`<button data-st="${s}" class="${(e.st||'bg')===s?'on':''}">${t}</button>`).join('')}</div>`:''}
+  ${k==='d'?`<div class="pv-seg">${PWD.map((w,i)=>`<button data-w="${i}" class="${(e.w??1)===i?'on':''}">${w[0]}</button>`).join('')}</div>`:''}
+  <textarea id="pe-n" placeholder="${k==='n'?'Escribe la nota…':'Añade una nota (opcional)…'}">${esc(h.n||'')}</textarea>
+  <div class="row between">${isNew?'<span></span>':'<button class="btn small danger-l" id="pe-del">Borrar</button>'}<div class="row">${k==='h'&&h.t?'<button class="btn small" id="pe-cp">Copiar texto</button>':''}<button class="btn small primary" id="pe-ok">Guardar</button></div></div></div>`;
+  P.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{e.c=b.dataset.c;P.querySelectorAll('[data-c]').forEach(x=>x.classList.toggle('on',x===b))});
+  P.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{e.st=b.dataset.st;P.querySelectorAll('[data-st]').forEach(x=>x.classList.toggle('on',x===b))});
+  P.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{e.w=+b.dataset.w;P.querySelectorAll('[data-w]').forEach(x=>x.classList.toggle('on',x===b))});
+  $('#pe-x').onclick=()=>P.hidden=true;
+  if($('#pe-cp'))$('#pe-cp').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(h.t);toast('Texto copiado')};
+  $('#pe-ok').onclick=()=>{e.n=$('#pe-n').value.trim();P.hidden=true;if(k==='n'&&!e.n){if(!isNew){const b=pvCl(h);e.del=1;pvDo(b,e)}return}pvDo(isNew?null:h,e)};
+  if($('#pe-del'))$('#pe-del').onclick=()=>{e.del=1;pvDo(h,e);P.hidden=true};
+  if(k==='n'||isNew)setTimeout(()=>$('#pe-n').focus(),50)}
+// --- lista de subrayados y notas ---
+function pvNotes(f){const P=$('#pv-panel');f=f||'all';const A=pvL().sort((a,b)=>a.p-b.p||(a.r?a.r[0][1]:a.y||0)-(b.r?b.r[0][1]:b.y||0));const L=A.filter(h=>f==='all'||(f==='n'?h.n:h.c===f));
+  const used=[...new Set(A.map(h=>h.c))];
+  P.hidden=false;P.innerHTML=`<div class="pv-card"><div class="row between"><b>Subrayados y notas (${A.length})</b><button class="x" id="pn-x" aria-label="Cerrar">✕</button></div>
+  ${A.length?`<div class="pv-filt"><button data-f="all" class="${f==='all'?'on':''}">Todo</button><button data-f="n" class="${f==='n'?'on':''}">Con nota</button>${used.map(c=>`<button data-f="${c}" class="${f===c?'on':''}"><i style="background:${PCOL[c]}"></i>${PCN[c]}</button>`).join('')}</div>`:''}
+  <div class="pv-lst">${L.length?L.map(h=>{const k=pvK(h);return `<button class="pv-it" data-go="${h.p}" data-h="${h.id}"><span class="dot" style="background:${PCOL[h.c]}"></span><span><small>pág. ${h.p}${k==='d'?' · dibujo':k==='n'?' · nota':h.st==='ul'?' · subrayado':h.st==='st'?' · tachado':''}</small>${k==='h'&&h.t?'<br>'+esc(h.t.slice(0,160)):''}${h.n?`<em>📝 ${esc(h.n)}</em>`:''}</span></button>`}).join(''):'<p class="note">Aún no hay nada. Usa 🖍 para subrayar (o selecciona texto), ✏️ para dibujar y 📝 para pegar notas.</p>'}</div>
+  ${A.length?'<button class="btn small" id="pn-cp">Copiar todo como texto</button>':''}</div>`;
+  $('#pn-x').onclick=()=>P.hidden=true;
+  P.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>pvNotes(b.dataset.f));
+  P.querySelectorAll('.pv-it').forEach(b=>b.onclick=()=>{P.hidden=true;pvGo(+b.dataset.go,true)});
+  if($('#pn-cp'))$('#pn-cp').onclick=()=>{const t=`${PDFS[PV.key].n}\n\n`+A.map(h=>{const k=pvK(h);return `· Pág. ${h.p} (${PCN[h.c]})${k==='h'&&h.t?': «'+h.t+'»':k==='d'?': dibujo':''}${h.n?'\n   Nota: '+h.n:''}`}).join('\n');navigator.clipboard&&navigator.clipboard.writeText(t);toast('Copiado al portapapeles')}}
+// --- buscar en el PDF ---
+async function pvPageTxt(n){if(PV.txt[n]==null){const pg=await PV.doc.getPage(n);const tc=await pg.getTextContent();PV.txt[n]=nrm(tc.items.map(i=>i.str).join(' '))}return PV.txt[n]}
+async function pvSearch(q){q=nrm(q.trim());PV.q=q;PV.hits=[];PV.hi=-1;$$('#pv-pages .pv-an .hits').forEach(g=>g.innerHTML='');
+  if(q.length<2){$('#pv-qn').textContent='';return}$('#pv-qn').textContent='Buscando…';const tok=PV.qt=Math.random();
+  for(let n=1;n<=PV.doc.numPages;n++){const t=await pvPageTxt(n);if(PV.qt!==tok)return;let i=t.indexOf(q),c=0;while(i>=0){PV.hits.push(n);c++;i=t.indexOf(q,i+q.length)}}
+  $$('#pv-pages .pv-pg').forEach(d=>{if(d.dataset.r)pvMarkHits(+d.dataset.p)});
+  if(!PV.hits.length){$('#pv-qn').textContent='0 resultados';return}const k=PV.hits.findIndex(p=>p>=PV.cur);pvHitGo(k<0?0:k)}
+function pvMarkHits(n){const d=pvPage(n);if(!d||!d.dataset.r)return;const an=d.querySelector('.pv-an');if(!an)return;let g=an.querySelector('.hits');if(!g){g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','hits');an.prepend(g)}
+  if(!PV.q){g.innerHTML='';return}const b=d.getBoundingClientRect(),sx=d.clientWidth/b.width,sy=d.clientHeight/b.height;let o='',k=0;
+  d.querySelectorAll('.textLayer span').forEach(s=>{const t=s.firstChild;if(!t||t.nodeType!==3)return;const nt=nrm(t.data);let i=nt.indexOf(PV.q);
+    while(i>=0&&i+PV.q.length<=t.length){const rg=document.createRange();rg.setStart(t,i);rg.setEnd(t,i+PV.q.length);
+      const sr=s.getBoundingClientRect();[...rg.getClientRects()].forEach(r0=>{const l=Math.max(r0.left,sr.left),rr=Math.min(r0.right,sr.right);if(rr-l<1)return;const r={left:l,width:Math.min(rr-l,PV.q.length*r0.height*.62),top:r0.top,height:r0.height};o+=`<rect class="pvhit" data-k="${k}" x="${(r.left-b.left)*sx}" y="${(r.top-b.top)*sy}" width="${r.width*sx}" height="${r.height*sy}" rx="2"/>`});k++;i=nt.indexOf(PV.q,i+PV.q.length)}});
+  g.innerHTML=o}
+function pvHitGo(i){if(!PV.hits.length)return;PV.hi=(i+PV.hits.length)%PV.hits.length;const n=PV.hits[PV.hi];$('#pv-qn').textContent=`${PV.hi+1}/${PV.hits.length}`;
+  let k=0;for(let j=0;j<PV.hi;j++)if(PV.hits[j]===n)k++;
+  pvGo(n);setTimeout(()=>{const d=pvPage(n);if(!d)return;pvMarkHits(n);$$('#pv-pages rect.pvhit.cur').forEach(s=>s.classList.remove('cur'));const hs=[...d.querySelectorAll('rect.pvhit')];const ks=[...new Set(hs.map(h=>h.dataset.k))];const kk=ks[Math.min(k,ks.length-1)];const cur=hs.filter(h=>h.dataset.k===kk);cur.forEach(h=>h.classList.add('cur'));if(cur[0]){const sc=$('#pv-sc'),r=cur[0].getBoundingClientRect(),rs=sc.getBoundingClientRect();sc.scrollTop+=r.top-rs.top-rs.height/3}},450)}
+$('#pv-find').onclick=()=>{if(!PV||!PV.doc)return;const s=$('#pv-search');s.hidden=!s.hidden;if(!s.hidden)$('#pv-q').focus();else{$('#pv-q').value='';pvSearch('')}};
+$('#pv-q').oninput=e=>{clearTimeout(PV.qd);PV.qd=setTimeout(()=>pvSearch(e.target.value),350)};
+$('#pv-q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();pvHitGo(PV.hi+(e.shiftKey?-1:1))}};
+$('#pv-qd').onclick=()=>pvHitGo(PV.hi+1);$('#pv-qp').onclick=()=>pvHitGo(PV.hi-1);
+$('#pv-qx').onclick=()=>{$('#pv-search').hidden=true;$('#pv-q').value='';pvSearch('')};
+// --- navegación y zoom ---
+$('#pv-sc').addEventListener('scroll',()=>{if(!PV||!PV.doc||PV.sr)return;PV.sr=requestAnimationFrame(()=>{PV.sr=0;const sc=$('#pv-sc');const mid=sc.scrollTop+sc.clientHeight/2;
+  let n=1;for(const d of $$('#pv-pages .pv-pg')){if(d.offsetTop<=mid)n=+d.dataset.p;else break}if(n!==PV.cur){PV.cur=n;if(document.activeElement!==$('#pv-pi'))$('#pv-pi').value=n}})},{passive:true});
+$('#pv-pi').onchange=e=>{if(!PV||!PV.doc)return;const n=Math.max(1,Math.min(PV.doc.numPages,parseInt(e.target.value)||1));e.target.value=n;pvGo(n);e.target.blur()};
+function pvZoom(z){if(!PV||!PV.doc)return;PV.go=PV.cur;PV.z=Math.max(.5,Math.min(3,z));pvLayout()}
+$('#pv-x').onclick=pvClose;
+$('#pv-zp').onclick=()=>PV&&pvZoom(PV.z+.25);
+$('#pv-zm').onclick=()=>PV&&pvZoom(PV.z-.25);
+$('#pv-notes').onclick=()=>PV&&pvNotes();
+$('#pv-sc').addEventListener('wheel',e=>{if(PV&&(e.ctrlKey||e.metaKey)){e.preventDefault();clearTimeout(PV.wz);PV.zt=(PV.zt||PV.z)*(e.deltaY<0?1.08:.93);PV.wz=setTimeout(()=>{pvZoom(PV.zt);PV.zt=0},180)}},{passive:false});
+let pvRs;addEventListener('resize',()=>{if(!PV||!PV.doc)return;clearTimeout(pvRs);pvRs=setTimeout(()=>{PV.go=PV.cur;pvLayout()},300)});
+document.addEventListener('keydown',e=>{if(!PV)return;const ty=/INPUT|TEXTAREA/.test(e.target.tagName);
+  if(e.key==='Escape'&&!ty){if(!$('#pv-panel').hidden)$('#pv-panel').hidden=true;else pvClose();return}
+  if(ty)return;const k=e.key.toLowerCase();
+  if((e.ctrlKey||e.metaKey)&&k==='z'){e.preventDefault();e.shiftKey?pvRedo():pvUndo();return}
+  if((e.ctrlKey||e.metaKey)&&k==='y'){e.preventDefault();pvRedo();return}
+  if((e.ctrlKey||e.metaKey)&&k==='f'){e.preventDefault();$('#pv-search').hidden=false;$('#pv-q').focus();return}
+  const mm={v:'read',h:'hl',p:'pen',n:'note',e:'erase'}[k];if(mm&&!e.ctrlKey&&!e.metaKey){PVO.m=mm;pvoSave();pvTools()}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pdf]');if(!b)return;e.preventDefault();e.stopPropagation();const c=CBI[b.dataset.pdf];if(c)openPdf(PDFT[c.tema],typeof CPG!=='undefined'&&CPG[c.id]||null)},true);
+// --- Ajustes: guardar sin conexión y PDF privados ---
 async function renderPdfSet(){
-  const el=$('#set-pdf');if(!el)return;
-  if(!SB.u){el.innerHTML='<p class="note">Inicia sesión con Google para subir y ver tus PDF.</p>';return}
-  el.innerHTML='<p class="note">Comprobando…</p>';
-  let have=new Set();try{const r=await SB.c.storage.from(PDFB).list(SB.u.id,{limit:100});(r.data||[]).forEach(f=>have.add(f.name.replace(/\.pdf$/,'')))}catch(e){}
-  const keys=Object.keys(PDFS);const n=keys.filter(k=>have.has(k)).length;
-  el.innerHTML=`<p><b>${n} de ${keys.length}</b> PDF subidos.</p><button class="btn small" id="pdf-up">Subir PDF…</button>
-  <p class="note">Los archivos deben llamarse como el tema: <code>T09.pdf</code>, <code>T04-05.pdf</code>… (así vienen ya preparados).</p>
-  <details><summary>Ver lista</summary><div class="pdf-list">${keys.map(k=>`<div class="row between"><span>${k} · ${esc(PDFS[k].n)}</span><span>${have.has(k)?'✅':'—'}</span></div>`).join('')}</div></details><p class="note" id="pdf-msg"></p>`;
-  $('#pdf-up').onclick=()=>$('#pdf-in').click();
+  const el=$('#set-pdf');if(!el)return;const keys=Object.keys(PDFS),pub=keys.filter(k=>!PDFS[k].priv),priv=keys.filter(k=>PDFS[k].priv);
+  const have=new Set(await idbKeys());const off=pub.filter(k=>have.has(k)).length;
+  let cloud=new Set();if(SB.u&&priv.length){try{const r=await SB.c.storage.from(PDFB).list(SB.u.id,{limit:100});(r.data||[]).forEach(f=>cloud.add(f.name.replace(/\.pdf$/,'')))}catch(e){}}
+  el.innerHTML=`<p>Los PDF de los temas ya vienen con la app: se abren desde cada tema del Temario (botón <b>📄 PDF del tema</b>). Tus subrayados, dibujos y notas se guardan en tu cuenta y se sincronizan entre dispositivos.</p>
+  <p><b>${off} de ${pub.length}</b> guardados en este dispositivo para usarlos sin conexión.</p>
+  <div class="row"><button class="btn small" id="pdf-all">Guardar todos sin conexión</button><button class="btn small" id="pdf-clr">Liberar espacio</button></div>
+  ${priv.length?`<p class="note" style="margin-top:12px">${priv.map(k=>'Tema '+PDFS[k].t.join('-')).join(', ')}: este PDF no se publica en la web (es material propio de una academia). Se guarda solo en tu cuenta privada: súbelo una vez desde aquí${SB.u?'':' (inicia sesión primero)'}. ${priv.map(k=>`${k}: ${cloud.has(k)?'✅ subido':'— sin subir'}`).join(' · ')}</p>${SB.u?'<button class="btn small" id="pdf-up">Subir PDF privado…</button>':''}`:''}
+  <p class="note" id="pdf-msg"></p>`;
+  $('#pdf-all').onclick=async()=>{const b=$('#pdf-all');b.disabled=true;let i=0;
+    for(const k of pub){i++;$('#pdf-msg').textContent=`Descargando ${k} (${i}/${pub.length})…`;const c=await idbGet(k);if(c&&c.v===PDFV)continue;
+      try{const r=await fetch('pdf/'+k+'.pdf?v='+PDFV);if(r.ok)await idbPut(k,{buf:await r.arrayBuffer(),v:PDFV,at:Date.now()})}catch(e){}}
+    toast('PDF guardados sin conexión');renderPdfSet()};
+  $('#pdf-clr').onclick=async()=>{await idbClear();toast('Espacio liberado');renderPdfSet()};
+  if($('#pdf-up'))$('#pdf-up').onclick=()=>$('#pdf-in').click();
 }
 $('#pdf-in').onchange=async e=>{const fs=[...e.target.files];e.target.value='';if(!SB.u||!fs.length)return;let ok=0,bad=[];
-  for(const f of fs){const k=f.name.replace(/\.pdf$/i,'').toUpperCase();if(!PDFS[k]){bad.push(f.name);continue}
-    $('#pdf-msg').textContent=`Subiendo ${f.name} (${ok+1}/${fs.length})…`;
+  for(const f of fs){const k=f.name.replace(/\.pdf$/i,'').toUpperCase();if(!PDFS[k]||!PDFS[k].priv){bad.push(f.name);continue}
     const r=await SB.c.storage.from(PDFB).upload(SB.u.id+'/'+k+'.pdf',f,{upsert:true,contentType:'application/pdf'});
-    if(r.error)bad.push(f.name+' ('+r.error.message+')');else{ok++;idbPut(k,{buf:await f.arrayBuffer(),at:Date.now()})}}
-  toast(`${ok} PDF subidos`+(bad.length?`, ${bad.length} con problemas`:''));renderPdfSet().then(()=>{if(bad.length)$('#pdf-msg').textContent='No se subieron: '+bad.join(', ')})};
+    if(r.error)bad.push(f.name+' ('+r.error.message+')');else{ok++;await idbPut(k,{buf:await f.arrayBuffer(),at:Date.now()})}}
+  toast(`${ok} PDF subidos`);renderPdfSet().then(()=>{if(bad.length)$('#pdf-msg').textContent='No se subieron: '+bad.join(', ')})};
 
 // ---------- estadísticas de tiempo ----------
 let STM=null,SDAY=null;
@@ -8285,6 +8512,7 @@ function mergeS(a,b){const o=deep(DEF,a);b=deep(DEF,b);
     for(const dev in y){const a=x[dev]||{h:0,t:0,p:0},c=y[dev]||{};x[dev]={h:Math.max(a.h,c.h||0),t:Math.max(a.t,c.t||0),p:Math.max(a.p,c.p||0)}}
     o.time[d]=x}
   for(const k in (b.pdfh||{})){const m={};(o.pdfh[k]||[]).concat(b.pdfh[k]||[]).forEach(h=>{const x=m[h.id];if(!x||(h.at||0)>(x.at||0))m[h.id]=h});o.pdfh[k]=Object.values(m)}
+  for(const k in (b.pdfp||{})){const x=o.pdfp[k],y=b.pdfp[k];if(!x||(y.at||0)>(x.at||0))o.pdfp[k]=y}
   if((b.at||0)>(o.at||0))o.set=b.set;o.at=Math.max(o.at||0,b.at||0);return o}
 function sbUI(m){const u=SB.u;$('#sb-in').hidden=!!u;$('#sb-sync').hidden=!u;$('#sb-out').hidden=!u;
   $('#sb-msg').textContent=m||(u?'Sesión iniciada como '+(u.email||'usuario')+'. Tu progreso se sincroniza automáticamente.':'Inicia sesión con Google para guardar tu progreso en la nube y tenerlo igual en el móvil y el PC.')}
