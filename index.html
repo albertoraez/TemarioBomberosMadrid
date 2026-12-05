@@ -7843,8 +7843,8 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='v50 · 5 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent=APP_VER.split(' · ')[0]}
-$('#set-ver').textContent=`Versión ${APP_VER} · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
+const APP_VER='0.1.50',APP_DATE='5 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+$('#set-ver').textContent=`Versión ${APP_VER} (${APP_DATE}) · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
   const chip=t=>`<button class="chip${TT.sel.has(t.id)?' on':''}" data-t="${t.id}"><b>${t.id}</b>${esc(t.n)}</button>`;
