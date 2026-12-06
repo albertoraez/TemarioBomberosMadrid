@@ -286,6 +286,15 @@ body.studying #tabs{display:none}
 .vu-bar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .4s}
 @media (min-width:900px){#v-home h1{font-size:34px}}
 
+#gate{position:fixed;inset:0;z-index:99990;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:24px}
+#gate[hidden]{display:none}
+.gate-in{max-width:360px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.gate-in img{width:96px;height:96px;border-radius:27%}
+.gate-in h1{font-size:24px;margin:0}
+.gate-in p{margin:0;color:var(--muted)}
+.adm-l{display:flex;flex-direction:column;margin-top:6px}
+.adm-u{display:flex;flex-direction:column;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.adm-u span{color:var(--muted);word-break:break-all}.adm-u small{color:var(--muted);font-size:12px;margin-top:2px}
 /* visor PDF */
 .pdf-lk{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:2px 9px;font-size:12px;font-weight:600;white-space:nowrap}
 .pdf-row{margin-top:8px}
@@ -366,6 +375,7 @@ body.pv-open{overflow:hidden}
 </style>
 </head>
 <body>
+<div id="gate" hidden><div class="gate-in"><img src="icon-192.png" alt=""><h1>Temario Bomberos Madrid</h1><p>Para usar la app tienes que iniciar sesión con tu cuenta de Google.</p><button class="btn primary" id="gate-in">Iniciar sesión con Google</button><p class="note" id="gate-msg"></p></div></div>
 <div id="splash" aria-hidden="true"><div class="sp-in">
   <div class="sp-logo"><span class="sp-ring"></span><img src="icon-192.png" alt=""></div>
   <div class="sp-t">Temario<b>Bomberos Madrid</b></div>
@@ -564,6 +574,11 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
         <h2>Cómo funciona Hoy</h2>
         <p class="note">1. Cada sesión es un bloque de tiempo (20 min por defecto) con los repasos que te tocan y unas pocas tarjetas nuevas; si hay muchos repasos, entran menos nuevas. 2. Lees la tarjeta nueva y te pregunto al momento; cada tres tarjetas mezclo preguntas de las tres. 3. En los repasos alterno la tarjeta rápida (piensas la respuesta, la destapas y dices si la sabías) con preguntas tipo test. 4. Si fallas, vuelve a salir en la misma sesión con otra pregunta distinta, para que memorices el dato y no la frase. 5. Lo que aciertas vuelve cada vez más tarde: al día siguiente, a los 3 días, a la semana, a las 2 semanas, al mes… Al principio salen las 1-2 preguntas principales de cada tarjeta; las demás aparecen en repasos posteriores y en el modo test.</p>
         <p class="note">Los fallos del modo test también hacen que esa tarjeta vuelva hoy a tus repasos.</p>
+      </div>
+      <div class="card" id="adm-card" hidden>
+        <h2>Usuarios (desarrollador)</h2>
+        <p class="note">Personas que han iniciado sesión en la app. Solo lo ves tú.</p>
+        <div id="adm-list"></div>
       </div>
       <div class="card">
         <h2>PDF del temario</h2>
@@ -7849,7 +7864,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tem
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.51',APP_DATE='5 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.52',APP_DATE='5 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER} (${APP_DATE}) · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -8041,6 +8056,7 @@ $('#pr-exit').onclick=closePrac;
 $('#p-reto').onclick=()=>{PRBACK='home';startReto()};$('#p-pj').onclick=()=>{PRBACK='home';startPj()};$('#p-fail').onclick=showFails;$('#p-tab').onclick=()=>showTablas(null,'home');
 // ---------- ajustes ----------
 function renderSet(){
+  SB.admT=0;if(SB.u&&SB.u.email===ADMIN){SB.admT=1;admList()}
   renderPdfSet();
   $$('#set-mode button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.set.mode));
   $('#set-mode-n').textContent=S.set.mode==='tema'?'Sigues un tema, en el orden del temario, hasta terminarlo; luego pasa a otro del bloque que elijas en Hoy.':'Vas alternando bloques de 3 tarjetas de los temas del bloque que elijas en Hoy, cada uno en su orden.';
@@ -8548,7 +8564,15 @@ function mergeS(a,b){const o=deep(DEF,a);b=deep(DEF,b);
   for(const k in (b.pdfh||{})){const m={};(o.pdfh[k]||[]).concat(b.pdfh[k]||[]).forEach(h=>{const x=m[h.id];if(!x||(h.at||0)>(x.at||0))m[h.id]=h});o.pdfh[k]=Object.values(m)}
   for(const k in (b.pdfp||{})){const x=o.pdfp[k],y=b.pdfp[k];if(!x||(y.at||0)>(x.at||0))o.pdfp[k]=y}
   if((b.at||0)>(o.at||0))o.set=b.set;o.at=Math.max(o.at||0,b.at||0);return o}
-function sbUI(m){const u=SB.u;$('#sb-in').hidden=!!u;$('#sb-sync').hidden=!u;$('#sb-out').hidden=!u;
+const ADMIN='albertoraez1998@gmail.com';
+function gateUI(){const g=$('#gate');if(!g||!SB.gate)return;g.hidden=!!SB.u}
+async function admList(){const el=$('#adm-list');if(!el||!SB.u||SB.u.email!==ADMIN)return;el.innerHTML='<p class="note">Cargando…</p>';
+  const r=await SB.c.from('temario_accesos').select('*').order('ultimo_acceso',{ascending:false});
+  if(r.error){el.innerHTML='<p class="note">Error: '+esc(r.error.message)+'</p>';return}
+  const f=d=>new Date(d).toLocaleString('es-ES',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+  el.innerHTML=`<p><b>${r.data.length}</b> usuarios</p><div class="adm-l">${r.data.map(u=>`<div class="adm-u"><b>${esc(u.nombre||'(sin nombre)')}</b><span>${esc(u.email||'')}</span><small>Último acceso: ${f(u.ultimo_acceso)} · Primero: ${f(u.primer_acceso)} · ${u.accesos} ${u.accesos===1?'vez':'veces'}</small></div>`).join('')}</div>`}
+function sbUI(m){const u=SB.u;gateUI();const ad=$('#adm-card');if(ad){ad.hidden=!(u&&u.email===ADMIN);if(!ad.hidden&&$('#v-set').classList.contains('on')&&!SB.admT){SB.admT=1;admList()}}
+  if(u&&SB.c&&SB.logged!==u.id){SB.logged=u.id;SB.c.rpc('temario_log_acceso').then(()=>{},()=>{})}$('#sb-in').hidden=!!u;$('#sb-sync').hidden=!u;$('#sb-out').hidden=!u;
   $('#sb-msg').textContent=m||(u?'Sesión iniciada como '+(u.email||'usuario')+'. Tu progreso se sincroniza automáticamente.':'Inicia sesión con Google para guardar tu progreso en la nube y tenerlo igual en el móvil y el PC.')}
 async function sbSync(manual){if(!SB.c||!SB.u||SB.busy)return;if(SES||TR){SB.dirty=true;return}SB.busy=true;
   try{const r=await SB.c.from(SUPA.tb).select('data').eq('user_id',SB.u.id).maybeSingle();if(r.error)throw r.error;
@@ -8561,11 +8585,14 @@ async function sbSync(manual){if(!SB.c||!SB.u||SB.busy)return;if(SES||TR){SB.dir
   SB.busy=false}
 function sbLoad(){return new Promise((ok,ko)=>{if(window.supabase)return ok();const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s)})}
 (async()=>{if(!/^https?:/.test(location.protocol)||/claude/.test(location.host)){$('#sb-card').hidden=true;return}
-  try{await sbLoad()}catch(e){sbUI('Sin conexión: el inicio de sesión no está disponible ahora.');return}
+  const hadSes=Object.keys(localStorage).some(k=>/^sb-.*-auth-token$/.test(k));
+  try{await sbLoad()}catch(e){sbUI('Sin conexión: el inicio de sesión no está disponible ahora.');if(!hadSes){SB.gate=1;$('#gate').hidden=false;$('#gate-msg').textContent='Sin conexión. Conéctate a internet para iniciar sesión.'}return}
+  SB.gate=1;
   SB.c=supabase.createClient(SUPA.url,SUPA.key);
   SB.c.auth.onAuthStateChange((ev,ses)=>{const nu=ses&&ses.user||null;const ch=(nu&&nu.id)!==(SB.u&&SB.u.id);SB.u=nu;sbUI();if(nu&&ch)setTimeout(()=>sbSync(),0)});
   const {data}=await SB.c.auth.getSession();SB.u=data.session&&data.session.user||null;sbUI();if(SB.u)sbSync();
 })();
+$('#gate-in').onclick=()=>$('#sb-in').click();
 $('#sb-in').onclick=()=>SB.c&&SB.c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
 $('#sb-out').onclick=async()=>{if(SB.c){await SB.c.auth.signOut();SB.u=null;sbUI()}};
 $('#sb-sync').onclick=()=>sbSync(true);
