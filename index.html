@@ -295,6 +295,24 @@ body.studying #tabs{display:none}
 .adm-l{display:flex;flex-direction:column;margin-top:6px}
 .adm-u{display:flex;flex-direction:column;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
 .adm-u span{color:var(--muted);word-break:break-all}.adm-u small{color:var(--muted);font-size:12px;margin-top:2px}
+
+/* plan, tareas, mapa del tema, no lo entiendo */
+.plan{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;background:var(--surface)}
+.plan .note{margin:0}
+.tasks{display:flex;flex-direction:column;gap:8px}
+.tasks:empty{display:none}
+.task{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left}
+.task span{font-weight:400;font-size:13px;color:var(--muted)}
+.today-b .why{display:block;margin-bottom:4px;color:var(--warn,#b45309)}
+.tag.map{background:#2563eb;color:#fff}
+.ficha.map h3{font-size:22px;line-height:1.2}
+.ficha.map ol,.ficha.map ul{margin:4px 0 8px;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+.ficha.map .lbl{margin:10px 0 2px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.rep-box.map-box{max-height:85vh;overflow:auto}
+.rep-box .col{display:flex;flex-direction:column;gap:8px}
+.nu-b{border:0;background:none;color:var(--muted);text-decoration:underline;font-size:14px;padding:8px;margin:2px auto 0;display:block}
+.hy-n{margin-top:10px}
+.ex-row select{flex:1;min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);padding:0 10px;font:inherit}
 /* visor PDF */
 .pdf-lk{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:2px 9px;font-size:12px;font-weight:600;white-space:nowrap}
 .pdf-row{margin-top:8px}
@@ -426,7 +444,8 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
       </header>
       <div class="card">
         <h2>Hoy</h2>
-        <div class="seg" id="h-blk"><button data-v="esp">Específico</button><button data-v="com">Común</button><button data-v="rnd">Combinado</button></div>
+        <div class="seg" id="h-blk"><button data-v="rnd">Común y específico</button><button data-v="esp">Solo específico</button><button data-v="com">Solo común</button></div>
+        <div class="plan" id="plan"></div>
         <div class="vu"><div class="row between"><b id="vu-t">Vuelta 1</b><span id="vu-n"></span></div><div class="vu-bar"><i id="vu-bar"></i></div></div>
         <div class="stats stats4">
           <div class="stat"><b id="s-due">0</b><span>repasos</span></div>
@@ -436,6 +455,7 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
         </div>
         <p class="today-b" id="today-b"></p>
         <button class="btn primary block" id="b-study">Estudiar ahora</button>
+        <div class="tasks" id="tasks"></div>
         <div class="npd-row"><span>Tarjetas nuevas al día</span><div class="stepper"><button data-npd="-1" aria-label="Menos">−</button><b id="npd">8</b><button data-npd="1" aria-label="Más">+</button></div></div>
         <button class="btn block small" id="b-more" hidden>Añadir 5 nuevas más hoy</button>
         <button class="btn block small" id="b-free" hidden>Repaso extra de lo ya visto</button>
@@ -545,9 +565,12 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
         <p class="lbl">Cómo repasar</p>
         <div class="seg" id="set-rf"><button data-v="fc">Tarjeta rápida</button><button data-v="mix">Mezcla</button><button data-v="mc">Test</button></div>
         <p class="note" id="set-rf-n"></p>
-        <p class="lbl">Cómo avanzar</p>
-        <div class="seg" id="set-mode"><button data-v="tema">Tema a tema</button><button data-v="mix">Alternar temas</button></div>
-        <p class="note" id="set-mode-n"></p>
+        <p class="lbl">Fecha del examen (aproximada)</p>
+        <div class="row ex-row"><select id="set-exm" aria-label="Mes del examen"></select><select id="set-exy" aria-label="Año del examen"></select></div>
+        <p class="note" id="set-ex-n"></p>
+        <p class="lbl">En los repasos tipo test</p>
+        <div class="seg" id="set-hy"><button data-v="1">Pensar antes de ver opciones</button><button data-v="0">Ver opciones directamente</button></div>
+        <p class="note">Intentar recordar la respuesta antes de ver las opciones la fija más que reconocerla entre tres.</p>
         <p class="lbl">Tipo de preguntas en Hoy</p>
         <div class="seg" id="set-vf"><button data-v="1">Test y verdadero/falso</button><button data-v="0">Solo test</button></div>
         <p class="note">Pregunta antes de cada tarjeta nueva (adivinar antes de leer ayuda a recordar):</p>
@@ -572,8 +595,12 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
       </div>
       <div class="card">
         <h2>Cómo funciona Hoy</h2>
-        <p class="note">1. Cada sesión es un bloque de tiempo (20 min por defecto) con los repasos que te tocan y unas pocas tarjetas nuevas; si hay muchos repasos, entran menos nuevas. 2. Lees la tarjeta nueva y te pregunto al momento; cada tres tarjetas mezclo preguntas de las tres. 3. En los repasos alterno la tarjeta rápida (piensas la respuesta, la destapas y dices si la sabías) con preguntas tipo test. 4. Si fallas, vuelve a salir en la misma sesión con otra pregunta distinta, para que memorices el dato y no la frase. 5. Lo que aciertas vuelve cada vez más tarde: al día siguiente, a los 3 días, a la semana, a las 2 semanas, al mes… Al principio salen las 1-2 preguntas principales de cada tarjeta; las demás aparecen en repasos posteriores y en el modo test.</p>
-        <p class="note">Los fallos del modo test también hacen que esa tarjeta vuelva hoy a tus repasos.</p>
+        <p class="note">1. <b>Un tema cada vez.</b> Antes de su primera tarjeta ves el mapa del tema: de qué va, sus partes y las ideas clave. Los temas comunes y específicos se van alternando para que avancen a la par.</p>
+        <p class="note">2. <b>Tarjeta nueva:</b> primero intentas adivinar, luego la lees y te pregunto dos veces con otras cosas en medio. Si fallas, vuelve a salir en la misma sesión hasta que la aciertes. Al día siguiente (después de dormir) la repasas otra vez.</p>
+        <p class="note">3. <b>Repasos:</b> cada tarjeta lleva su propio ritmo según lo que te cuesta. Las fáciles vuelven más tarde y las difíciles antes. Si fallas una que creías saber, vuelve al día siguiente y otra vez a los pocos días.</p>
+        <p class="note">4. <b>Freno automático:</b> si tienes muchos repasos atrasados o aciertas menos del 85 %, entran menos tarjetas nuevas ese día. Los atrasados se reparten en varios días empezando por los que más riesgo tienen de olvidarse.</p>
+        <p class="note">5. <b>Tests:</b> al terminar un tema te propongo su test de cierre, y cada semana un test mixto de todo lo visto. Los fallos del modo test hacen que esa tarjeta vuelva hoy a tus repasos.</p>
+        <p class="note">6. <b>Examen:</b> con la fecha que pongas arriba, el plan se divide en tres fases (aprender todo, consolidar y recta final) y los repasos se van acercando a medida que se acerca el examen.</p>
       </div>
       <div class="card" id="adm-card" hidden>
         <h2>Usuarios (desarrollador)</h2>
@@ -7471,6 +7498,151 @@ var MN={
 // página del PDF de cada tarjeta (generado comparando el texto de la tarjeta con el PDF)
 const CPG={"1-0-0":[4,"Artículo 1."],"1-0-1":[4,"Artículo 2."],"1-0-2":[5,"Artículo 7."],"1-0-3":[5,"Artículo 9."],"1-1-0":[5,"Artículo 10."],"1-1-1":[6,"Artículo 14."],"1-1-2":[7,"Artículo 17."],"1-1-3":[7,"Artículo 18."],"1-1-4":[7,"Artículo 20."],"1-2-0":[8,"Artículo 24."],"1-2-1":[8,"Artículo 25."],"1-2-2":[9,"Artículo 28."],"1-2-3":[10,"Artículo 33."],"1-3-0":[11,"Artículo 137."],"1-3-1":[11,"Artículo 138."],"1-3-2":[11,"Artículo 139."],"1-3-3":[11,"Artículo 140."],"1-3-4":[11,"Artículo 141."],"1-3-5":[12,"Artículo 142."],"1-3-6":[12,"Artículo 143."],"1-4-0":[15,"Artículo 8."],"1-4-1":[15,"Artículo 9."],"1-4-2":[16,"Artículo 22."],"1-4-3":[17,"Artículo 34."],"1-4-4":[17,"Artículo 35."],"2-0-0":[4,"Artículo 11."],"2-0-1":[5,"Artículo 12."],"2-0-2":[6,"Artículo 15."],"2-0-3":[7,"Artículo 16."],"2-0-4":[9,"Artículo 18."],"2-1-0":[9,"Artículo 19."],"2-1-1":[10,"Artículo 20."],"2-1-2":[11,"voto de calidad"],"2-1-3":[11,"Artículo 22."],"2-1-4":[12,"Artículo 23."],"2-2-0":[13,"Artículo 25."],"2-2-1":[14,"Artículo 26."],"2-2-2":[14,"Artículo 26."],"2-2-3":[14,"Artículo 26."],"2-2-4":[16,"Artículo 54."],"2-2-5":[17,"Artículo 92."],"2-3-0":[20,"Artículo 7."],"2-3-1":[21,"Artículo 9."],"2-3-2":[21,"Artículo 11."],"2-3-3":[22,"Mayoría absoluta"],"2-5-0":[23,"Artículo 14."],"2-4-0":[23,"Artículo 14."],"2-4-1":[23,"Artículo 14."],"2-4-2":[24,"Artículo 15."],"2-4-3":[24,"Artículo 16."],"2-4-4":[25,"proyectos"],"2-4-5":[26,"Artículo 19."],"2-4-6":[26,"Artículo 21."],"2-4-7":[26,"Artículo 22."],"3-0-0":[5,"Artículo 2."],"3-0-1":[15,"Artículo 56."],"3-0-2":[15,"Artículo 57."],"3-0-3":[15,"Artículo 58."],"3-0-4":[16,"Artículo 59."],"3-1-0":[6,"Artículo 20."],"3-1-1":[8,"prevención y extinción de incendios"],"3-1-2":[9,"Artículo 21."],"3-1-3":[10,"Sustitutos del contribuyente"],"3-2-0":[11,"Artículo 28."],"3-2-1":[11,"Artículo 29."],"3-2-2":[12,"Artículo 30."],"3-3-0":[13,"Artículo 41."],"3-3-1":[9,"protección civil"],"3-3-2":[14,"Artículo 43."],"3-3-3":[14,"Artículo 44."],"4-0-0":[7,"Artículo 1."],"4-0-1":[7,"Artículo 2."],"4-0-2":[7,"Artículo 3."],"4-0-3":[8,"Artículo 4."],"4-1-0":[8,"Artículo 8."],"4-1-1":[9,"Artículo 9."],"4-1-2":[9,"Artículo 10."],"4-1-3":[10,"Artículo 11."],"4-1-4":[10,"Artículo 12."],"4-1-5":[10,"Artículo 13."],"4-2-0":[11,"Artículo 14."],"4-2-1":[11,"Artículo 15."],"4-2-2":[12,"Artículo 16."],"4-2-3":[12,"Artículo 17."],"4-2-4":[13,"Artículo 19."],"4-2-5":[13,"Artículo 20."],"4-3-0":[13,"Artículo 21."],"4-3-1":[14,"Artículo 22."],"4-3-2":[14,"Artículo 23."],"4-3-3":[14,"Artículo 24."],"4-3-4":[14,"Artículo 25."],"4-3-5":[15,"Artículo 28."],"4-3-6":[15,"Artículo 30."],"4-3-7":[14,"Artículo 26."],"4-4-0":[16,"Artículo 47."],"4-4-1":[17],"4-4-2":[17,"Traslado de domicilio"],"4-4-3":[17,"Lactancia"],"4-4-6":[17,"Guarda legal"],"4-4-4":[19,"Artículo 50."],"4-4-5":[19,"Artículo 51."],"4-5-0":[19,"Artículo 52."],"4-5-1":[19,"Artículo 53."],"4-5-2":[20,"eficacia, economía y eficiencia"],"4-5-3":[20,"Artículo 54."],"5-0-0":[21,"Artículo 55."],"5-0-1":[21,"Artículo 56."],"5-0-2":[22,"Artículo 62."],"5-1-0":[23,"Artículo 63."],"5-1-1":[23,"Artículo 64."],"5-1-2":[23,"Artículo 65."],"5-1-3":[23,"Artículo 66."],"5-1-4":[24,"voluntaria"],"5-1-5":[24,"Artículo 68."],"5-2-0":[25,"Artículo 72."],"5-2-1":[26,"Artículo 74."],"5-2-2":[26,"Artículo 75."],"5-2-3":[26,"Artículo 76."],"5-2-4":[26,"Artículo 77."],"5-3-0":[27,"Artículo 85."],"5-3-1":[27,"Artículo 86."],"5-3-2":[28,"Artículo 87."],"5-3-3":[29,"Artículo 88."],"5-3-4":[30,"voluntaria por interés particular"],"5-3-5":[30,"Agrupación familiar"],"5-3-6":[31],"5-3-7":[31,"Artículo 90."],"5-3-8":[31,"Artículo 91."],"5-4-0":[32],"5-4-1":[32,"Artículo 94."],"5-4-2":[32,"Artículo 95."],"5-4-3":[33,"huelga"],"5-4-4":[33,"Artículo 96."],"5-4-5":[33,"Artículo 97."],"5-4-6":[34,"Artículo 98."],"5-4-7":[34,"Artículo 98."],"6-0-0":[7,"Artículo 1."],"6-0-1":[8,"Artículo 2."],"6-0-2":[8,"Artículo 3."],"6-0-3":[9,"intereses legítimos"],"6-0-4":[9,"Artículo 5."],"6-1-0":[10,"Artículo 13."],"6-1-1":[11,"Artículo 14."],"6-1-2":[12,"Registro Electrónico General"],"6-1-3":[12,"registro electrónico"],"6-1-4":[14,"Artículo 21."],"6-1-5":[15,"Artículo 24."],"6-2-0":[16,"Artículo 53."],"6-2-1":[17,"instructor"],"6-2-2":[17,"Artículo 54."],"6-2-3":[18,"Artículo 57."],"6-3-0":[18,"Artículo 58."],"6-3-1":[19,"Petición razonada"],"6-3-2":[19,"Artículo 62."],"6-3-3":[21,"hechos, razones y petición"],"6-4-0":[22,"Artículo 69."],"6-4-1":[23,"Artículo 70."],"6-4-2":[23,"Artículo 71."],"6-4-3":[24,"Artículo 74."],"6-5-0":[24,"Artículo 75."],"6-5-1":[24,"Artículo 76."],"6-5-2":[25,"Artículo 77."],"6-5-3":[25,"Artículo 77."],"6-5-4":[25,"Artículo 79."],"6-6-0":[26,"Artículo 82."],"6-6-1":[27,"Artículo 83."],"6-6-2":[27,"Artículo 84."],"6-6-3":[27,"Artículo 85."],"6-6-4":[28,"Artículo 86."],"6-7-0":[28,"Artículo 87."],"6-7-1":[28,"Artículo 88."],"6-7-2":[29,"Artículo 89."],"6-8-0":[30,"Artículo 93."],"6-8-1":[30,"Artículo 95."],"6-9-0":[31,"Artículo 97."],"6-9-1":[31,"Artículo 98."],"6-9-2":[31,"Artículo 99."],"6-9-3":[32,"Artículo 101."],"6-9-4":[32,"Artículo 103."],"6-10-0":[32],"7-0-0":[2,"Ley Orgánica 3/2007, de 22 de marzo"],"7-0-1":[3,"Artículo 1."],"7-0-2":[3,"Artículo 2."],"7-1-0":[4,"Artículo 3."],"7-1-1":[4,"Artículo 5."],"7-1-2":[4,"Artículo 6."],"7-2-0":[4,"Artículo 7."],"7-2-1":[5,"embarazo o la maternidad"],"7-3-0":[5,"nulos y sin efecto"],"7-3-1":[5],"7-4-0":[7,"Objeto"],"7-4-1":[8],"7-4-2":[8,"Acoso discriminatorio"],"7-5-0":[15,"objetivo general"],"7-5-1":[16,"Línea 1. La institución"],"8-0-0":[7,"Objeto"],"8-0-1":[7,"Artículo 3."],"8-0-2":[8,"Artículo 4."],"8-0-3":[8,"Artículo 4."],"8-1-0":[9,"Artículo 9."],"8-1-1":[11,"Artículo 12."],"8-2-0":[12,"Artículo 14."],"8-2-1":[13,"Evitar"],"8-3-0":[13,"Artículo 16."],"8-3-1":[14,"Artículo 17."],"8-3-2":[15,"directamente a cada trabajador"],"8-4-0":[16,"derecho a interrumpir"],"8-4-1":[16,"Artículo 22."],"8-5-0":[17,"Artículo 29."],"8-6-0":[18,"Artículo 30."],"8-6-1":[19,"primeros auxilios y planes de emergencia"],"8-6-2":[20],"8-7-0":[20,"con la debida antelación"],"8-7-1":[21,"Artículo 35."],"8-7-2":[23,"aun fuera de su jornada"],"8-8-0":[24,"Artículo 38."],"8-8-1":[24,"Artículo 39."],"8-8-2":[25,"Artículo 41."],"9-0-0":[7,"UNE 23026"],"9-0-1":[19,"DRAE"],"9-0-2":[5,"gases inertes"],"9-0-3":[7,"Química"],"9-0-4":[8,"Exotérmica"],"9-1-0":[19,"combustible"],"9-1-1":[19],"9-1-2":[23,"radicales libres"],"9-1-3":[23,"hollín"],"9-1-4":[22,"energía mínima"],"9-2-0":[25],"9-2-1":[25,"clase A"],"9-2-2":[24,"pirólisis"],"9-2-3":[24],"9-3-0":[11,"humo es el principal factor de riesgo"],"9-3-1":[11,"Blanco"],"9-3-2":[12,"Interna"],"9-3-3":[13,"calor"],"9-3-4":[14,"K = ºC + 273,15"],"9-13-0":[41,"clase B"],"9-13-1":[42,"Ventajas"],"9-13-2":[43,"Ventajas"],"9-4-0":[16,"más ligero que el aire"],"9-4-1":[16,"Más pesado que el aire"],"9-4-2":[16,"almendras amargas"],"9-4-3":[17,"huevos podridos"],"9-4-4":[18,"Fosgeno"],"9-5-0":[20,"punto de ignición o de incendio"],"9-5-1":[21],"9-5-2":[21],"9-5-3":[22,"índice crítico de oxígeno"],"9-6-0":[10,"Combustiones de aportación"],"9-6-1":[10,"Latente"],"9-6-2":[26,"Lenta"],"9-6-3":[26,"Completa"],"9-7-0":[25,"Foco plano"],"9-7-1":[25,"pequeño"],"9-7-2":[28,"Conato"],"9-7-3":[28,"Inicio"],"9-7-4":[27,"Fuegos exteriores"],"9-8-0":[29,"contacto molecular directo"],"9-8-1":[30,"fluido"],"9-8-2":[30,"ondas electromagnéticas"],"9-9-0":[44,"Desalimentación"],"9-9-1":[33,"Directa"],"9-9-2":[33,"Separación completa"],"9-9-3":[33,"método más empleado"],"9-9-4":[34,"acción catalítica negativa"],"9-14-0":[25],"9-14-1":[25,"gas ciudad"],"9-14-2":[12,"Cinética"],"9-10-0":[34,"entre 1.500 y 1.700 veces"],"9-10-1":[34,"enfriamiento"],"9-10-2":[41,"Pulverizada o neblina"],"9-10-3":[41,"conductora"],"9-10-4":[35,"Humectantes"],"9-11-0":[36,"Espumógeno"],"9-11-1":[37,"Baja"],"9-11-2":[37,"Base proteínica"],"9-11-3":[41],"9-12-0":[38,"bicarbonato sódico o potásico"],"9-12-1":[38,"antibrasa"],"9-12-2":[39,"grafito pulverizado"],"9-12-3":[39,"Dieléctrico"],"9-12-4":[40,"Halones"],"10-0-0":[5,"Masa"],"10-0-1":[5],"10-0-2":[5,"cohesión molecular"],"10-0-3":[6,"misma velocidad que la frontera"],"10-0-4":[7],"10-0-5":[7,"gotas"],"10-0-6":[5,"densidad relativa"],"10-1-0":[8,"pascal"],"10-1-1":[8],"10-1-2":[9,"aumenta con la profundidad"],"10-1-3":[9,"prensa hidráulica"],"10-1-4":[9],"10-2-0":[10,"Laminar"],"10-2-1":[11,"Ecuación de continuidad"],"10-2-2":[11,"energía total"],"10-2-3":[20,"0,9 y 0,98"],"10-2-4":[12,"aspiración"],"10-2-5":[12,"pulso de Zhukowski"],"10-2-6":[21],"10-3-0":[15,"energía hidráulica"],"10-3-1":[15,"caudal"],"10-3-2":[16,"10,33 m"],"10-3-3":[16,"eyector de gases"],"10-3-4":[17,"por debajo de la presión de vapor"],"10-3-5":[17,"En paralelo"],"10-5-0":[9,"en reposo"],"10-4-0":[18,"PB = PL + HG + PC"],"10-4-1":[19,"Continuas"],"10-4-2":[18],"10-4-3":[20,"intersección"],"10-4-4":[20,"diámetro de la lanza"],"10-4-5":[21,"180º"],"11-0-0":[6,"crecimiento"],"11-0-1":[7,"combustible"],"11-0-2":[7,"ley de Stefan-Boltzmann"],"11-0-3":[8],"11-0-4":[8],"11-1-0":[9],"11-1-1":[9,"oxígeno disponible"],"11-1-2":[11],"11-2-0":[11,"rollover"],"11-2-1":[11],"11-2-2":[12,"el escenario más frecuente"],"11-2-3":[13],"11-2-4":[14,"Deflagración"],"11-2-5":[14,"infraventilado en recinto confinado"],"11-2-6":[14,"fuente de ignición"],"11-3-0":[15,"Carga de combustible"],"11-3-1":[15,"Tasa de pirólisis"],"11-3-2":[17,"infraventilados"],"11-3-3":[17,"Incendio de contenido"],"11-3-4":[18,"menor altura"],"11-3-5":[18,"Confinamiento"],"11-4-0":[19],"11-4-1":[27,"Ruta fría"],"11-4-2":[20,"sinérgico"],"11-4-3":[20,"parámetros respiratorios"],"11-5-0":[21,"enfriamiento"],"11-5-1":[22,"1.600 veces"],"11-5-2":[23,"fina"],"11-6-0":[29,"reducir la temperatura"],"11-6-1":[25,"volumen"],"11-6-2":[26,"flotabilidad"],"11-6-3":[27,"Bidireccional"],"11-6-4":[28,"Natural"],"11-6-5":[30],"11-6-6":[31,"5 Pa"],"12-0-0":[43,"Ataque indirecto"],"12-0-1":[33],"12-0-2":[35,"localizado visualmente"],"12-0-3":[37,"se contrae"],"12-0-4":[40],"12-0-5":[42],"12-1-0":[34,"15º a 30º"],"12-1-1":[36,"0º a 15º"],"12-1-2":[40],"12-1-3":[41,"Ataque exterior ofensivo"],"12-1-4":[37],"12-2-0":[44,"único"],"12-2-1":[45,"Disponible"],"12-2-2":[45],"12-3-0":[47,"cortinas de bloqueo de humo"],"12-3-1":[64,"entornada al ancho de la manguera"],"12-3-2":[47,"propio incendio"],"12-3-3":[49],"12-3-4":[50,"túneles y garajes"],"12-3-5":[51,"Térmicos"],"12-4-0":[52,"Defensiva"],"12-4-1":[53,"Abrir la salida de gases"],"12-4-2":[54,"cajas de escalera"],"12-4-3":[57,"dardo"],"12-4-4":[58,"Barómetro de entrada"],"12-5-0":[65,"Paramento de referencia"],"12-5-1":[66,"Método de barrido"],"12-5-2":[67,"por la misma ventana"],"12-5-3":[67],"13-0-0":[5,"sin control"],"13-0-1":[5,"Forestal"],"13-0-2":[5,"cuarta generación"],"13-0-3":[6,"Conato"],"13-0-4":[6,"Suelo o subsuelo"],"13-1-0":[7,"Origen"],"13-1-1":[7,"Dedo"],"13-1-2":[7,"Circular"],"13-1-3":[8,"Topográfico"],"13-1-4":[8,"comunidades autónomas"],"13-2-0":[9,"baja"],"13-2-1":[9,"continuidad"],"13-2-2":[9,"cuesta arriba"],"13-2-3":[9,"salto de fuego"],"13-3-0":[10,"topografía"],"13-3-1":[10,"factor topográfico más importante"],"13-3-2":[10,"Solana"],"13-4-0":[11,"06:00 h"],"13-4-1":[11],"13-4-2":[13,"Ascendentes"],"13-4-3":[14,"Foehn"],"13-4-4":[15,"nocturna o de radiación"],"13-4-5":[16,"Tormenta ígnea"],"13-7-0":[16,"Incendio"],"13-5-0":[17,"Fino"],"13-5-1":[17,"muerto"],"13-5-2":[17,"endotérmica"],"13-5-3":[18,"total"],"13-5-4":[18],"13-5-5":[18,"Modelo 1"],"13-5-6":[19,"Medianamente inflamables"],"13-6-0":[19,"Longitud de llama"],"13-6-1":[20,"Lineal"],"13-6-2":[20,"Legítimos"],"13-6-3":[20,"Blanco"],"13-6-4":[20],"14-0-0":[7,"Retención"],"14-0-1":[7,"por debajo"],"14-0-2":[7,"duplicar o triplicar"],"14-0-3":[8,"peso"],"14-1-0":[8,"Alma"],"14-1-1":[8,"Dinámica"],"14-1-2":[9,"Simple"],"14-1-3":[9,"prueba del bucle"],"14-2-0":[10,"altura"],"14-2-1":[11,"0 y 2"],"14-2-2":[11],"14-2-3":[12,"Estático"],"14-3-0":[13,"Cuerda de tracción"],"14-3-1":[13,"Sistema de Anclajes de Seguridad"],"14-3-2":[14,"En línea"],"14-3-3":[15,"mayor"],"14-4-0":[17,"Chicote"],"14-4-1":[17,"Ocho por chicote"],"14-4-2":[19,"Ocho por seno"],"14-4-3":[20,"Machard"],"14-7-0":[64,"1,5 m"],"14-7-1":[36,"de frente"],"14-7-2":[38,"UNE-EN 1147"],"14-7-3":[34,"tracción"],"14-5-0":[22,"Ventaja mecánica (VM)"],"14-5-1":[23,"Simples"],"14-5-2":[25,"descender"],"14-6-0":[31,"anticaídas"],"14-6-1":[50,"suspensión inerte"],"14-6-2":[33,"fija"],"15-0-0":[6,"en serie"],"15-0-1":[6,"Superconductores"],"15-0-2":[6],"15-0-3":[7,"Serie"],"15-0-4":[8,"Continua"],"15-0-5":[9],"15-1-0":[23],"15-1-1":[10,"hilo de guarda"],"15-1-2":[11,"Elevadoras"],"15-1-3":[12,"baja tensión"],"15-2-0":[15,"Acometida"],"15-2-1":[16,"Diferencial"],"15-2-2":[16,"sumando las potencias"],"15-3-0":[17,"Directo"],"15-3-1":[17,"Clase A"],"15-3-2":[18,"Abrir con corte visible"],"15-3-3":[18,"66.000 V"],"15-6-0":[9,"Alta tensión"],"15-6-1":[13],"15-6-2":[28,"corte del suministro"],"15-4-0":[23],"15-4-1":[22],"15-4-2":[22,"50 V"],"15-4-3":[23,"1.000 Hz"],"15-5-0":[28,"Solicitar el corte"],"15-5-1":[28,"vez y media la altura del poste"],"15-5-2":[29],"15-5-3":[30,"fusibles de la CGP"],"16-0-0":[53],"16-0-1":[21],"16-1-0":[53,"1,5 cm"],"16-1-1":[55],"16-1-2":[56,"1203"],"16-1-3":[57,"bultos"],"16-6-0":[8,"Átomo"],"16-6-1":[10,"regresivos"],"16-6-2":[13,"Densidad"],"16-6-4":[14,"Viscosidad"],"16-6-3":[16,"Ácidos"],"16-9-0":[20,"Ley 20/1986"],"16-2-0":[58,"NFPA 704"],"16-2-1":[61,"Rojo"],"16-3-0":[49],"16-3-1":[62,"Caja"],"16-3-2":[59,"adelantar qué productos"],"16-7-0":[18],"16-7-1":[18,"TLV/TWA"],"16-8-0":[21,"300 kPa (3 bar)"],"16-8-5":[53,"TDAA"],"16-8-1":[55],"16-8-2":[28,"Botellas"],"16-8-3":[49],"16-8-4":[50,"estallido"],"16-10-0":[85,"gas natural"],"16-4-0":[50,"Incendio externo"],"16-4-1":[50,"onda de presión"],"16-5-0":[63,"Color básico"],"16-5-1":[64,"ojiva"],"17-0-0":[6,"No son EPI"],"17-0-1":[10,"Artículo 4."],"17-0-2":[9,"elegir"],"17-0-3":[21,"utilizar y cuidar"],"17-0-4":[29,"Categoría I"],"17-1-0":[37],"17-1-1":[37,"21 %"],"17-1-2":[38],"17-2-0":[39],"17-2-1":[39,"físicos"],"17-2-2":[40],"17-2-3":[39,"Adsorción"],"17-3-0":[40,"queda sin protección"],"17-3-1":[41,"regenera"],"17-3-2":[41,"A demanda"],"17-4-0":[42,"estanqueidad"],"17-4-1":[42,"EN 136"],"17-4-2":[43,"hermeticidad"],"17-8-0":[24,"clasificación I"],"17-8-1":[26,"universal"],"17-5-0":[45,"Pulmoautomático"],"17-5-1":[46,"Bodyguard"],"17-5-2":[46,"200 o 300 bar"],"17-5-3":[45,"100 min"],"17-5-4":[47,"categoría III"],"17-6-0":[51],"17-6-1":[51,"escape"],"17-6-2":[52,"partículas no tóxicas"],"17-7-0":[6,"INSST"],"17-7-1":[10,"evaluación de riesgos"],"17-7-2":[13,"compatibles"],"17-7-3":[17,"fabricante"],"18-0-0":[4,"Gases tóxicos"],"18-0-1":[4,"manguera"],"18-0-2":[4,"Lino"],"18-0-3":[5,"UNE 23091"],"18-0-4":[6,"recogida simple"],"18-1-0":[7],"18-1-1":[7,"impulsión"],"18-1-2":[8,"dos mangueras de 70 mm"],"18-2-0":[8,"velocidad"],"18-2-1":[9,"NFPA 1964"],"18-2-2":[10],"18-2-3":[10,"Acortinador"],"18-3-0":[11,"tensión superficial"],"18-3-1":[11,"Químicos"],"18-3-2":[13],"18-3-3":[14,"Proporcionador"],"18-3-4":[13,"tubo de succión"],"18-4-0":[15,"Columna de hidrante"],"18-4-1":[16,"doble efecto"],"18-4-2":[16,"contrafuegos"],"18-4-3":[18],"19-0-0":[5,"APRAT"],"19-0-1":[11,"prioridad de paso"],"19-0-2":[13,"Sanitarios"],"19-1-0":[16,"Zona caliente"],"19-1-1":[19,"fuera de la plataforma"],"19-1-2":[20,"100 m"],"19-1-3":[31,"desde el inicio"],"19-2-0":[37,"inconscientes"],"19-2-1":[38,"el abordaje seguro del sanitario"],"19-3-0":[40,"Activa"],"19-3-1":[42,"Unidad de control (ECU)"],"19-3-2":[44],"19-3-3":[46,"SIPS"],"19-4-0":[46,"tensa el cinturón"],"19-4-1":[49,"ROPS"],"19-4-2":[50,"unidad de control"],"19-5-0":[51,"estabilización"],"19-5-1":[52,"Cuñas"],"19-5-2":[52,"Sobre un lateral"],"19-5-3":[53,"Estabilización de emergencia"],"20-0-0":[9,"tercera causa de muerte"],"20-0-1":[10,"informar al mando"],"20-1-0":[14],"20-1-1":[15],"20-1-2":[15,"masivas exanguinantes"],"20-1-3":[16],"20-2-0":[20,"Persona atrapada"],"20-2-1":[23,"ojos de mapache"],"20-3-0":[28,"Entorno seguro"],"20-3-1":[29],"20-3-2":[31],"20-5-0":[52,"Reconocimiento perimetral"],"20-4-0":[35],"20-4-1":[37],"20-4-2":[41],"21-0-0":[14],"21-0-1":[15,"100 y 600 V"],"21-0-2":[19,"fuera de las zonas de corte"],"21-0-3":[20,"arco eléctrico"],"21-1-0":[23],"21-1-1":[25,"conmutador"],"21-1-2":[30,"sobrepresión"],"21-2-0":[32,"zona segura"],"21-2-1":[35,"frontal"],"21-2-2":[37,"Fuga de gas"],"21-4-0":[51,"Subida"],"21-4-1":[52,"Vadeo"],"21-3-0":[45],"21-3-1":[47],"21-3-2":[48,"Tracción permanente"],"21-3-3":[49,"Arena"],"21-3-4":[48,"Ángulo de ataque"],"22-0-0":[12,"Automóvil"],"22-0-1":[17],"22-0-2":[20,"Resistencia aerodinámica"],"22-1-0":[27,"Encendido provocado"],"22-1-1":[28,"Fijos"],"22-1-2":[33,"Distribución"],"22-1-3":[35],"22-1-4":[178,"total"],"22-1-5":[44,"Motor eléctrico"],"22-2-0":[50,"carburante"],"22-2-1":[52,"secos"],"22-2-2":[55,"Turbocompresor"],"22-2-3":[60],"22-3-0":[13,"Estructura metálica"],"22-3-1":[14,"dos largueros y varios travesaños"],"22-3-2":[20,"presión"],"22-3-3":[22,"forma exterior de la carrocería"],"22-4-0":[31,"Pistón"],"22-4-1":[33,"válvulas"],"22-4-2":[34,"En línea"],"22-4-3":[35,"22/1 a 24/1"],"22-4-4":[47],"22-5-0":[61],"22-5-1":[62,"Gasolina"],"23-0-0":[66,"catalizador"],"23-0-1":[68],"23-0-2":[70],"23-0-3":[72],"23-1-0":[81],"23-1-1":[84,"valvulinas"],"23-1-2":[86],"23-2-0":[92,"culata"],"23-2-1":[91,"termostato"],"23-4-0":[68],"23-4-1":[84,"0 a 70"],"23-4-2":[92,"radiador"],"23-4-3":[104,"12 V"],"23-4-4":[106,"Alternador"],"23-3-0":[101,"12 V"],"23-3-1":[104,"motor de arranque"],"23-3-2":[106,"correa"],"23-3-3":[55],"23-3-4":[98,"equipo motor de limpiaparabrisas"],"24-0-0":[117,"propulsión doble"],"24-0-1":[118,"progresiva y elástica"],"24-0-2":[117],"24-1-0":[139,"Llanta"],"24-1-1":[141],"24-1-2":[143],"24-1-3":[143,"fríos"],"24-2-0":[148,"ruedas directrices"],"24-2-1":[13,"muelles"],"24-4-0":[125,"Embrague"],"24-4-1":[128,"Árbol de transmisión"],"24-4-2":[135,"sostener la masa del vehículo"],"24-4-7":[143,"Presión"],"24-4-3":[152,"directrices"],"24-4-4":[157,"amortiguadores"],"24-4-5":[161,"servicio"],"24-4-6":[170],"24-5-0":[178],"24-5-1":[178,"Par motor"],"24-5-2":[177,"Inyección directa"],"24-5-3":[176,"Bastidor"],"24-5-4":[176],"24-5-5":[177,"Sistema de frenado"],"24-5-6":[176,"Cámaras de agua"],"24-5-7":[176,"Batería"],"24-3-0":[161,"neumático"],"24-3-1":[164,"Compresor"],"24-3-2":[167],"24-3-3":[170],"25-0-0":[2],"25-0-1":[2,"Coche de Primera Salida"],"25-0-2":[3,"COBO (Coche Bomba)"],"25-1-0":[7],"25-1-1":[10,"55 m"],"25-1-2":[11,"BR70"],"25-1-3":[13,"Colchones de salvamento"],"25-2-0":[14,"4.500 l"],"25-2-1":[15,"Tanque pequeño"],"25-3-0":[19],"25-3-1":[21,"Gran Desagüe"],"25-3-2":[23,"enjambres"],"25-4-0":[28,"Grúa"],"25-4-1":[29,"35 t"],"25-4-2":[31,"UALI"],"26-0-0":[2,"ITC MIE-AEM-4"],"26-0-1":[3,"Superestructura"],"26-0-2":[3,"Sobreesfuerzos"],"26-1-0":[4,"tablas de carga"],"26-1-1":[5,"Sobre estabilizadores"],"26-1-2":[5],"26-2-0":[5,"por exceso"],"26-2-1":[6,"cantoneras"],"26-2-2":[7],"26-2-3":[9],"26-3-0":[8,"gran superficie"],"26-3-1":[9],"26-4-0":[14,"precisa, simple, amplia"],"26-4-1":[5,"Alto"],"26-4-2":[5,"Izar"],"26-4-3":[5],"27-0-0":[6],"27-0-1":[7,"Máquina"],"27-0-2":[8,"Eslinga"],"27-1-0":[11,"Según su construcción"],"27-1-1":[11,"alta"],"27-1-2":[12,"Verde 2.000"],"27-2-0":[13,"hélice"],"27-2-1":[14,"eslabón maestro"],"27-3-0":[16,"de lira (omega)"],"27-3-1":[16,"clase"],"27-6-0":[26],"27-6-1":[27,"Sobrecarga"],"27-6-2":[29,"Casco"],"27-7-0":[23],"27-4-0":[19,"50 km/h"],"27-4-1":[20],"27-4-2":[21,"bateas"],"27-4-3":[22,"cierre hacia el exterior"],"27-5-0":[23],"27-5-1":[24,"arandelas separadoras"],"27-5-2":[25,"sistema de retención"],"28-0-0":[13,"visibilidad"],"28-0-1":[14,"EN 471"],"28-0-2":[17,"150 m"],"28-3-0":[88],"28-3-1":[44,"Emergencia"],"28-3-2":[46],"28-3-3":[50,"reacción"],"28-3-4":[53,"bloqueo"],"28-1-0":[21,"vehículo"],"28-1-1":[23,"Convencionales"],"28-1-2":[28,"balizamiento"],"28-1-3":[31],"28-2-0":[32,"Seguridad pasiva de la vía"],"28-2-1":[35],"28-2-2":[36,"Amortiguadores de impacto"],"28-4-0":[56,"inercial (centrífuga)"],"28-4-1":[63,"Subvirador"],"28-4-2":[57,"no hacer nada"],"28-4-3":[64,"Ackermann"],"28-4-4":[76,"A la derecha"],"28-5-0":[80,"Rotura de la dirección"],"28-5-1":[82,"Fallo del freno de servicio"],"28-5-2":[86],"28-5-3":[87,"preseñalización"],"28-6-0":[92,"Camión"],"28-6-1":[98,"chasis"],"28-6-2":[109,"Motocicletas"],"29-0-0":[7,"Artículo 1."],"29-0-1":[8,"Artículo 10."],"29-0-2":[8,"Artículo 11."],"29-0-3":[9,"Artículo 12."],"29-0-4":[9,"Artículo 13."],"29-0-6":[10,"cinturón"],"29-0-5":[10,"Artículo 14."],"29-1-0":[11,"Artículo 15."],"29-1-7":[12,"Artículo 17."],"29-1-1":[12,"Artículo 20."],"29-1-2":[13,"titular de la vía"],"29-1-3":[13,"Artículo 22."],"29-1-4":[14,"señalización"],"29-1-5":[14,"Artículo 25."],"29-1-6":[15,"obstruyendo"],"29-1-8":[15,"Artículo 28."],"29-2-0":[15,"Artículo 30."],"29-2-6":[16,"Artículo 32."],"29-2-1":[16,"Artículo 33."],"29-2-5":[17,"Artículo 35."],"29-2-2":[17,"Artículo 37."],"29-2-3":[18,"Artículo 39."],"29-2-4":[18,"Artículo 40."],"29-3-0":[19,"Artículo 41."],"29-3-1":[19,"Artículo 43."],"29-3-2":[20,"Artículo 45."],"29-3-3":[21],"29-4-0":[22,"Artículo 59."],"29-4-1":[23,"Artículo 61."],"29-4-2":[24],"29-4-3":[24,"Artículo 64."],"29-4-4":[24,"Artículo 65."],"29-4-5":[25,"Artículo 66."],"29-4-6":[26,"Artículo 69."],"29-4-8":[26,"Artículo 71."],"29-4-7":[27,"Artículo 73."],"29-5-0":[27,"Artículo 74."],"29-5-1":[28,"límites de velocidad"],"29-5-2":[28,"No mantener la distancia de seguridad"],"29-5-3":[29,"Artículo 77."],"29-5-4":[30,"Artículo 78."],"29-5-5":[30,"Artículo 80."],"29-5-6":[31,"Artículo 81."],"29-5-7":[33,"Artículo 85."],"29-5-8":[6,"Artículo 88."],"29-6-0":[37,"Artículo 379."],"29-6-1":[37,"Artículo 379."],"29-6-2":[37,"Artículo 380."],"29-6-3":[37,"Artículo 381."],"29-7-0":[37,"Artículo 382."],"29-7-1":[37,"Artículo 382."],"29-7-2":[38,"Artículo 383."],"29-7-3":[38,"Artículo 384."],"29-7-4":[38,"Artículo 385."],"29-7-5":[38,"385 bis"],"30-0-0":[3,"Usuarios"],"30-0-1":[4,"Artículo 5."],"30-3-0":[12,"Artículo 20."],"30-3-1":[13,"síntomas"],"30-3-2":[13,"segunda prueba"],"30-3-3":[14,"medicamentos"],"30-5-0":[21,"Artículo 67."],"30-5-1":[22,"Artículo 68."],"30-5-2":[22,"Artículo 69."],"30-5-3":[23,"Artículo 70."],"30-1-0":[5,"muy grave"],"30-1-1":[8],"30-1-2":[8,"Artículo 15."],"30-2-0":[9,"Artículo 18."],"30-2-1":[12,"no homologados"],"30-4-0":[17,"auxilio prestando servicio"],"30-4-1":[19,"Artículo 50."],"30-4-2":[20,"Artículo 54."],"30-6-0":[24,"recorrido mínimo"],"30-6-1":[25,"Artículo 91."],"30-6-2":[26,"freno de estacionamiento"],"30-6-3":[29],"30-7-0":[33],"30-7-1":[33,"Artículo 12."],"30-7-2":[33,"Jefatura Provincial de Tráfico"],"30-8-0":[42],"30-8-1":[43],"30-8-2":[45,"Servicio"],"30-8-3":[48],"31-0-0":[3,"vía aérea, respiración y circulación"],"31-0-1":[3,"16.000"],"31-0-2":[4,"Reconocimiento precoz y pedir ayuda"],"31-0-3":[4],"31-1-0":[5,"segura"],"31-1-1":[5,"lengua"],"31-1-2":[6],"31-1-3":[6,"pierna flexionada"],"31-1-4":[7],"31-2-0":[8,"compresiones"],"31-2-1":[9,"500-600 ml (6-7 ml/kg)"],"31-2-2":[10,"signos evidentes de vida"],"31-2-3":[10,"DESA"],"31-2-4":[11,"ILCOR"],"31-3-0":[12,"comiendo o bebiendo"],"31-4-0":[14,"respiratorio"],"31-4-1":[15,"no respira"],"31-4-2":[16,"un tercio"],"31-4-3":[17,"Lactante"],"31-5-0":[17,"lengua"],"31-5-1":[18],"31-5-2":[20,"gafas nasales"],"31-5-3":[21],"31-6-0":[23,"Hipoxia"],"31-6-1":[24,"Taponamiento cardiaco"],"31-6-2":[25],"31-6-3":[25,"Embarazadas"],"31-7-0":[124,"extrahospitalaria"],"32-0-0":[27],"32-0-1":[28],"32-2-0":[31,"seguridad"],"32-2-1":[32,"menos de 30 segundos"],"32-2-2":[32,"control cervical"],"32-1-0":[29],"32-1-1":[30,"Frontal"],"32-3-0":[34,"posible lesionado medular"],"32-3-1":[34,"blandos"],"32-3-2":[35,"lateralización"],"32-3-3":[37,"Tablero espinal"],"32-3-4":[38,"Colchón de vacío"],"32-4-0":[38,"mentón"],"32-4-1":[39,"cabeza"],"32-4-2":[40,"dos rescatadores"],"32-5-0":[41,"Costillas"],"32-5-1":[42,"Contusión pulmonar"],"32-5-2":[43,"A tensión"],"32-5-3":[43,"Hemotórax"],"32-6-0":[44,"shock hipovolémico"],"32-6-1":[45,"Evisceración"],"32-7-0":[47],"32-7-1":[47,"priapismo"],"32-8-0":[51],"32-9-0":[53,"Fractura"],"32-9-1":[55,"shock hemorrágico"],"32-15-0":[72,"superficiales"],"32-10-0":[58],"32-10-1":[59,"decúbito lateral izquierdo"],"32-10-2":[62],"32-11-0":[65,"controlar la hemorragia"],"32-11-1":[66,"Secundarias"],"32-11-2":[69],"32-12-0":[71],"32-12-1":[73],"32-12-2":[74,"Arterial"],"32-13-0":[75,"Regla de los 9 (Wallace)"],"32-13-1":[77,"Oxígeno a alto flujo"],"32-13-2":[76,"asesino silencioso"],"32-13-3":[76,"trayecto"],"32-14-0":[78,"Hipotermia"],"32-14-1":[79,"golpe de calor"],"33-0-0":[83],"33-0-1":[87,"nunca el pulgar"],"33-8-0":[126],"33-8-1":[128,"español"],"33-8-2":[130],"33-1-0":[89,"opresivo"],"33-1-1":[90,"placa de ateroma"],"33-2-0":[92,"Extrasístole"],"33-2-1":[93,"edemas"],"33-2-2":[94,"breve"],"33-3-0":[96],"33-3-1":[97,"anticonceptivos"],"33-3-2":[98,"Hipovolémico"],"33-3-3":[99,"taquicardia"],"33-4-0":[100,"laringe"],"33-4-1":[103,"musculatura accesoria"],"33-4-2":[103,"hipoxemia"],"33-4-3":[105,"Asma"],"33-5-0":[108,"estupor"],"33-5-1":[108,"convulsión febril"],"33-5-2":[110,"tiempo-dependiente"],"33-5-3":[111,"Síndrome meníngeo"],"33-5-4":[112,"20 minutos"],"33-6-0":[115,"hipoxemia"],"33-6-1":[116,"Dilatación"],"33-6-2":[117,"parto prematuro"],"33-6-3":[119,"Meconio"],"33-6-4":[120,"APGAR"],"33-9-0":[126],"33-7-0":[123,"hora"],"34-0-0":[3,"Artículo 1."],"34-0-1":[4,"Artículo 2."],"34-0-2":[4,"salvamento"],"34-1-0":[5,"Servicios Especiales"],"34-1-1":[6,"Escala Técnica"],"34-1-2":[7],"34-2-0":[10,"Suboficial"],"34-2-1":[10,"Cabo conductor"],"34-2-2":[11],"34-6-0":[23],"34-6-1":[23,"Policía Municipal"],"34-6-2":[24,"colindantes"],"34-6-3":[25],"34-7-0":[27,"servicio público"],"34-7-1":[28],"34-7-2":[28,"Protección"],"34-7-3":[29],"34-3-0":[11,"sin dilación"],"34-3-1":[13],"34-3-2":[16,"Parte"],"34-3-3":[17,"Parte de siniestro"],"34-4-0":[18,"ataque a fuego"],"34-4-1":[19,"permanente"],"34-4-2":[21,"Jefe de Guardia"],"34-5-0":[22],"35-0-0":[3,"SI 4 instalaciones"],"35-0-1":[6,"alto"],"35-2-0":[7,"3,5 m"],"35-2-1":[7,"23 m"],"35-2-2":[8,"columna seca"],"35-2-3":[8,"1,20 m"],"35-1-0":[6,"15 m"],"35-1-1":[4,"Residencial Vivienda"],"35-1-2":[4,"Residencial Público"],"35-1-3":[5,"Comercial"],"35-1-4":[6,"25 mm"],"35-3-0":[9,"acciones indirectas"],"35-3-1":[10,"Vivienda unifamiliar"],"35-3-2":[11,"carpas"],"35-4-0":[17,"Altura de evacuación"],"35-4-1":[13,"630 kg"],"35-4-2":[15,"Escalera protegida"],"35-4-3":[20,"Sector de incendio"]};
 
+// Mapa de cada tema: se enseña una vez antes de empezar sus tarjetas (y se puede abrir desde Temario).
+// d = de qué va · k = ideas clave · c = cómo estudiarlo · r = con qué temas se relaciona
+const TMAP={
+1:{d:'La Constitución de 1978 es la norma suprema: dice qué es España como Estado, cuáles son los derechos fundamentales y cómo se reparte el poder en el territorio. El Estatuto de Autonomía es la norma básica de la Comunidad de Madrid: sus instituciones y sus competencias.',
+k:['Título Preliminar: España es un Estado social y democrático de Derecho, la soberanía reside en el pueblo español y la forma política es la Monarquía parlamentaria (art. 1).','Unidad de la Nación y derecho a la autonomía de nacionalidades y regiones (art. 2).','Los derechos fundamentales son los más protegidos: igualdad, libertad, intimidad, expresión, tutela judicial, sindicación y huelga…','Título VIII: el Estado se organiza en municipios, provincias y Comunidades Autónomas, todos con autonomía para gestionar sus intereses (art. 137).','Estatuto de Madrid: instituciones de la Comunidad (Asamblea, Gobierno y Presidente) y sus competencias.'],
+c:'Tema de ley: aprende qué dice cada artículo y su número. Fíjate en las palabras exactas (reconoce, garantiza, promoverá…), que es donde suelen estar las trampas.',
+r:'Es la base de los temas 2 (municipios), 3 (haciendas locales) y 4–5 (empleados públicos).'},
+2:{d:'Cómo funciona un Ayuntamiento según la Ley de Bases de Régimen Local (LBRL): el municipio, sus vecinos, sus órganos y sus competencias. Después, la Ley 22/2006 de Capitalidad y Régimen Especial de Madrid, que organiza el Ayuntamiento de Madrid a su manera.',
+k:['El municipio tiene tres elementos: territorio (término municipal), población (los vecinos inscritos en el Padrón) y organización (art. 11 LBRL).','Órganos que existen en todos los municipios: Alcalde, Tenientes de Alcalde y Pleno. La Junta de Gobierno Local existe en los de más de 5.000 habitantes (y en los demás si así se decide).','Competencias propias (art. 25) y servicios obligatorios por tramos de población (art. 26). Prevención y extinción de incendios es obligatoria a partir de 20.000 habitantes.','En Madrid (Ley de Capitalidad), el Pleno es el órgano de máxima representación política; el Alcalde y la Junta de Gobierno dirigen el gobierno y la administración.','El Ayuntamiento de Madrid se divide en Distritos para acercar la gestión a los vecinos.'],
+c:'Hay muchos órganos parecidos: hazte un cuadro mental de quién es quién (Pleno, Alcalde, Junta de Gobierno, Tenientes) y qué puede hacer cada uno. Las preguntas suelen mezclar las atribuciones de unos y otros.',
+r:'Continúa el Título VIII de la Constitución (tema 1). Enlaza con el tema 3 (cómo se financia) y con el 34 (el Cuerpo de Bomberos depende del Ayuntamiento).'},
+3:{d:'De dónde saca el dinero un Ayuntamiento, según la Ley Reguladora de las Haciendas Locales: impuestos, tasas, contribuciones especiales y precios públicos.',
+k:['Los recursos de las entidades locales están enumerados en el art. 2 (patrimonio, tributos, participaciones, subvenciones, precios públicos, crédito, multas…).','Tasa: se paga por usar el dominio público o por un servicio que te afecta y que no es voluntario o no presta el sector privado.','El servicio de bomberos puede cobrar tasa (art. 20.4.k), pero hay servicios por los que nunca se cobra tasa (art. 21).','Contribución especial: se paga cuando una obra o un servicio público te da un beneficio especial, por ejemplo porque aumenta el valor de tu inmueble.','Precio público: se paga por servicios o actividades voluntarios que también ofrece el sector privado.'],
+c:'La clave es distinguir los cuatro tipos de ingreso. Ante cada pregunta, piensa: ¿es obligatorio o voluntario?, ¿lo ofrece también el sector privado?, ¿hay un beneficio especial por una obra?',
+r:'Complementa al tema 2 (el Ayuntamiento).'},
+4:{d:'Primera parte del Estatuto Básico del Empleado Público (EBEP): a quién se aplica, qué tipos de empleados públicos hay, sus derechos (también los económicos), la jornada, los permisos y vacaciones y el código de conducta.',
+k:['Clases de empleados públicos: funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual (art. 8). El personal directivo es una figura aparte (art. 13).','Derechos individuales (art. 14) y derechos que se ejercen de forma colectiva (art. 15: sindicación, negociación, huelga…).','Carrera profesional (horizontal, vertical, promoción interna) y evaluación del desempeño (arts. 16–20).','Retribuciones básicas (sueldo, trienios y pagas extraordinarias, según el grupo) y complementarias (según el puesto y el desempeño).','Jornada, permisos (art. 48: fallecimiento, enfermedad, lactancia…) y vacaciones (art. 50).','Código de conducta: deberes, principios éticos y principios de conducta (arts. 52–54).'],
+c:'Mucha cifra y mucho matiz (días de permiso, quién es qué). Las tablas resumen te ayudan con los permisos. En las clases de personal, céntrate en lo que distingue a cada una.',
+r:'Sigue en el tema 5 (acceso, situaciones y régimen disciplinario).'},
+5:{d:'Segunda parte del EBEP: cómo se entra en la función pública y cómo se pierde la condición de funcionario, cómo se ordena el trabajo (cuerpos, escalas y grupos), las situaciones administrativas y el régimen disciplinario.',
+k:['Acceso: igualdad, mérito y capacidad, publicidad y transparencia, entre otros principios (art. 55); requisitos generales (art. 56).','La condición de funcionario se pierde por renuncia, pérdida de la nacionalidad, jubilación total, separación del servicio o inhabilitación (art. 63).','Grupos de clasificación según la titulación exigida: A (A1 y A2), B y C (C1 y C2) (art. 76).','Situaciones: servicio activo, servicios especiales, servicio en otras Administraciones, excedencia y suspensión de funciones (art. 85).','Régimen disciplinario: faltas muy graves, graves y leves; sanciones; prescripción y procedimiento (arts. 93–98).'],
+c:'Las situaciones administrativas y las faltas son lo más preguntado: aprende las listas y sus plazos. La tabla resumen de prescripción te ayuda.',
+r:'Continúa el tema 4.'},
+6:{d:'La Ley 39/2015 del Procedimiento Administrativo Común: cómo se relacionan las personas con la Administración y cómo se tramita un procedimiento, desde que empieza hasta que se resuelve y se ejecuta.',
+k:['Quién es interesado, la capacidad de obrar y la representación (arts. 3–5).','Derechos de las personas y obligación de relacionarse por medios electrónicos para algunos sujetos (arts. 13–14).','La Administración está obligada a resolver; si no lo hace a tiempo entra en juego el silencio administrativo (arts. 21 y 24).','Fases del procedimiento: iniciación (de oficio o a solicitud), ordenación, instrucción (alegaciones, prueba, informes, audiencia), finalización (resolución, desistimiento, renuncia, caducidad) y ejecución.','Especialidades del procedimiento sancionador (arts. 53.2, 85 y 89).','Ejecución forzosa: apremio, ejecución subsidiaria, multa coercitiva y compulsión sobre las personas (arts. 99–105).'],
+c:'Es el tema de ley más largo. Primero aprende el orden de las fases (es el esqueleto) y luego los artículos de cada fase. Fíjate en los plazos y en quién hace cada cosa.',
+r:'Se aplica en el régimen disciplinario (tema 5) y en las sanciones de tráfico (tema 29).'},
+7:{d:'Tres normas sobre igualdad: la Ley Orgánica 3/2007 de igualdad efectiva entre mujeres y hombres, la Ley 4/2023 (igualdad de las personas trans y derechos LGTBI) y el III Plan de Igualdad del Ayuntamiento de Madrid.',
+k:['Igualdad de trato: ausencia de toda discriminación por razón de sexo (art. 3 LO 3/2007).','Discriminación directa e indirecta (art. 6); acoso sexual y acoso por razón de sexo (art. 7).','El trato desfavorable por embarazo o maternidad es discriminación directa (art. 8); protección frente a represalias (art. 9).','Consecuencias: nulidad, reparación e indemnización; la carga de la prueba se invierte (arts. 10–13).','Ley 4/2023: tipos de discriminación y definiciones (art. 3).','III Plan de Igualdad del Ayuntamiento: antecedentes, estructura y sus 3 líneas de intervención.'],
+c:'Tema corto con muchas definiciones parecidas: aprende la diferencia exacta entre cada una (directa/indirecta, acoso sexual/por razón de sexo).',
+r:'Desarrolla el derecho a la igualdad del tema 1 (art. 14 CE).'},
+8:{d:'La Ley 31/1995 de Prevención de Riesgos Laborales: derechos y obligaciones en seguridad y salud, cómo se organiza la prevención en una empresa y cómo participan los trabajadores.',
+k:['Definiciones clave: riesgo laboral, daños derivados del trabajo, riesgo grave e inminente, prevención, EPI (art. 4).','Principios de la acción preventiva: evitar los riesgos, evaluar los que no se puedan evitar, combatirlos en su origen… (art. 15).','Plan de prevención y evaluación de riesgos (art. 16); equipos y EPI, información y formación (arts. 17–19).','Ante un riesgo grave e inminente, el trabajador puede interrumpir su actividad (art. 21).','Obligaciones de los trabajadores (art. 29).','Organización: servicios de prevención, Delegados de Prevención y Comité de Seguridad y Salud (arts. 30–39).'],
+c:'Muchas listas (principios, obligaciones, competencias): estúdialas buscando la lógica, no de memoria ciega. Distingue bien Delegados de Prevención y Comité.',
+r:'Enlaza con el tema 17 (EPI).'},
+9:{d:'Qué es el fuego químicamente, qué necesita para existir, qué produce, cómo se propaga y cómo se apaga. Es la base de todo el bloque de incendios.',
+k:['El fuego necesita combustible, comburente (oxígeno) y energía de activación (triángulo); con la reacción en cadena es el tetraedro.','Clases de fuego (norma EN 2): A sólidos, B líquidos, C gases, D metales y F aceites de cocina.','Productos de la combustión: humo, llamas, calor y gases (CO, CO₂, HCN, H₂S…), muchos de ellos tóxicos.','Inflamabilidad: punto de inflamación, autoinflamación y límites de inflamabilidad.','El calor se transmite por conducción, convección y radiación.','Se apaga quitando un lado del tetraedro: desalimentación, sofocación, enfriamiento e inhibición.','Agentes extintores: agua, espuma, polvo, CO₂ y otros gases, cada uno con sus ventajas y límites.'],
+c:'Tema técnico: entiende el porqué antes de memorizar. Si entiendes el tetraedro, los mecanismos de extinción y los agentes salen solos. Lee la parte del PDF de cada bloque antes de sus tarjetas.',
+r:'Es la base de los temas 11–13 (incendios de interior y de vegetación) y 18 (equipos).'},
+10:{d:'Física del agua aplicada al trabajo del bombero: propiedades de los fluidos, presión, cómo circula el agua por las mangueras y cómo funcionan las bombas.',
+k:['Presión = fuerza / superficie; equivalencias entre bar, kg/cm², metros de columna de agua y atmósferas.','Hidrostática: la presión crece con la profundidad; principios de Pascal y de Arquímedes.','Caudal = sección × velocidad: con el mismo caudal, si se estrecha la sección el agua va más rápido (continuidad).','Bernoulli: la energía del agua se reparte entre presión, velocidad y altura.','Golpe de ariete: sobrepresión al cerrar bruscamente una lanza o una válvula.','Bombas centrífugas: aspiración, cebado, cavitación y acoplamiento en serie o en paralelo.','En una instalación, las pérdidas de carga y el desnivel restan presión en punta de lanza.'],
+c:'Tema de fórmulas y conceptos físicos. Entiende cada principio con un ejemplo real (una manguera, una bomba) y practica las equivalencias de unidades hasta que te salgan solas.',
+r:'Se aplica en los temas 12 (técnicas de intervención) y 18 (mangueras y lanzas).'},
+11:{d:'Cómo evoluciona un incendio dentro de un recinto cerrado, los fenómenos peligrosos que pueden ocurrir (flashover, backdraft) y cómo influyen el combustible, el recinto y la ventilación.',
+k:['Fases: crecimiento, pleno desarrollo y decaimiento.','Incendio limitado por el combustible (ILC) frente a incendio limitado por la ventilación (ILV).','Flashover: paso súbito a incendio generalizado. Backdraft: deflagración al entrar aire en un recinto con poco oxígeno. Explosión de humo.','Los combustibles modernos (plásticos) liberan más calor y más rápido.','El agua enfría y diluye; el tamaño de la gota importa.','La ventilación mueve los gases por diferencias de presión y flotabilidad; mal usada, aviva el incendio.'],
+c:'Tema muy conceptual: entiende la secuencia de un incendio en una habitación como una historia. En cada tarjeta pregúntate qué pasaría si abres una puerta.',
+r:'Se apoya en el tema 9 y continúa en el 12 (cómo se ataca).'},
+12:{d:'Cómo se ataca un incendio de interior: técnicas de aplicación de agua, caudales, control de la ventilación (incluida la ventilación por presión positiva) y cómo moverse sin visibilidad.',
+k:['Cinco técnicas: ataque indirecto, ataque directo, enfriamiento de gases, ataque defensivo contra la propagación y ataque exterior ofensivo.','Cada técnica tiene sus parámetros de lanza (ángulo, caudal, duración).','El acceso por la puerta se controla para no meter aire al incendio.','Ventilación: antiventilación, natural y forzada (VPP y VPN); la relación entre entrada y salida decide su efecto.','VPP ofensiva: pasos, colocación del ventilador y efecto del viento.','Sin visibilidad: medios de orientación, métodos de rastreo y rescate por el exterior (VEIS).'],
+c:'Une cada técnica con su objetivo y con la situación en que se usa. Si algo no cuadra, repasa el tema 11: casi todo se explica por lo que pasa con los gases y el aire.',
+r:'Es la aplicación práctica de los temas 10 y 11.'},
+13:{d:'Incendios forestales, agrícolas y de interfaz urbano-forestal: cómo se clasifican, sus partes y los tres factores que deciden su comportamiento: topografía, meteorología y combustible.',
+k:['Partes: cabeza, flancos, cola, dedos, bolsas, islas y focos secundarios.','La gran tríada del comportamiento: topografía, meteorología y combustible.','La pendiente y el viento aceleran la propagación; la exposición y la altitud cambian la humedad del combustible.','Meteorología: temperatura, humedad relativa, vientos (de ladera, de valle, foehn) e inversión térmica.','Combustibles: tamaño, tiempo de retardo, humedad y continuidad; modelos de Rothermel.','Comportamiento: longitud de llama, intensidad, velocidad de propagación y lectura del humo.'],
+c:'Imagina un incendio subiendo por una ladera: casi todas las tarjetas se entienden pensando hacia dónde van el calor y el viento.',
+r:'Usa la teoría del fuego y la transmisión del calor del tema 9.'},
+14:{d:'Trabajo y rescate en altura con cuerdas: principios de seguridad, material (cuerdas, anclajes, nudos), física de la caída, polipastos, escaleras y líneas de vida.',
+k:['Sistemas de retención, de sujeción y anticaídas; la cadena de seguridad es tan fuerte como su eslabón más débil.','Cuerdas dinámicas (absorben caídas) y semiestáticas (trabajo y rescate).','Factor de caída = altura de la caída / longitud de cuerda que la detiene: cuanto mayor, más fuerza de choque.','Doble cuerda y anclajes: SAS, triángulo de fuerzas y desviadores.','Nudos de encordamiento, unión, amarre y autoblocantes.','Polipastos simples y compuestos para izar; el síndrome del arnés en suspensiones largas.'],
+c:'Mezcla física y material: entiende el factor de caída y los ángulos en los anclajes y el resto encaja. Para los nudos, mira las figuras del PDF.',
+r:'Relacionado con los temas 17 (EPI anticaídas) y 27 (útiles de elevación).'},
+15:{d:'Conceptos básicos de electricidad, cómo es la red eléctrica, qué efectos tiene la corriente en el cuerpo y cómo intervenir con seguridad cerca de instalaciones eléctricas.',
+k:['Ley de Ohm: tensión = intensidad × resistencia; corriente continua, alterna y trifásica.','Red eléctrica: generación, transporte en alta tensión, subestaciones, centros de transformación y baja tensión.','Lo que daña es la intensidad que atraviesa el cuerpo, que depende de la tensión y de la resistencia del cuerpo.','Contactos directos e indirectos y sus medidas de protección.','Las cinco reglas de oro para trabajar sin tensión.','Intervención: incendios en alta tensión, transformadores y rescate con presencia eléctrica.'],
+c:'Empieza por entender la ley de Ohm: explica por qué la intensidad es la que mata y por qué importa la resistencia del cuerpo.',
+r:'Enlaza con los temas 21 (vehículos eléctricos) y 26 (grúas cerca de líneas eléctricas).'},
+16:{d:'Mercancías peligrosas: cómo se clasifican (ADR), cómo se identifican en un vehículo, propiedades de la materia, toxicología, recipientes y fenómenos como la BLEVE.',
+k:['Las 9 clases ADR (explosivos, gases, líquidos inflamables…).','Panel naranja: arriba el número de peligro y abajo el número ONU de la materia.','Etiquetas de peligro y otros sistemas (NFPA 704, HAZCHEM).','Propiedades físicas y químicas: densidad, presión de vapor, solubilidad, pH, inflamabilidad.','Toxicología: dosis, TLV e IDLH.','Recipientes, códigos de cisterna y rotura de recipientes (BLEVE).'],
+c:'Mucha codificación: aprende el panel naranja y el significado de sus cifras con ejemplos reales, y repasa los números ONU más frecuentes.',
+r:'Enlaza con los temas 9 (inflamabilidad) y 17 (protección respiratoria).'},
+17:{d:'Equipos de protección individual según el RD 773/1997 y, sobre todo, protección respiratoria: filtros, equipos aislantes y el equipo de respiración autónomo (ERA).',
+k:['Un EPI protege al trabajador frente a uno o varios riesgos; se usa cuando los riesgos no se pueden evitar o limitar de otra forma (art. 4).','Obligaciones del empresario y del trabajador; categorías de EPI.','Riesgos respiratorios: falta de oxígeno y gases tóxicos.','Equipos filtrantes (dependen del aire del ambiente) frente a equipos aislantes (aportan su propio aire).','Colores de los filtros químicos.','El ERA: partes, alarma, botella y cálculo de autonomía.'],
+c:'La gran idea: filtrar solo sirve si hay oxígeno suficiente. Con eso claro, el resto es material y normativa.',
+r:'Relacionado con los temas 8 (PRL) y 16 (NRBQ).'},
+18:{d:'El material de extinción: mangueras, piezas de unión, lanzas y monitores, equipos de espuma, hidrantes, material forestal y ventiladores.',
+k:['Mangueras: tipos, diámetros, uso, plegado y mantenimiento.','Piezas de unión: bifurcaciones, reducciones y colectores.','Lanzas: tipos de chorro y monitores.','Espuma: espumógenos, proporcionadores y generadores.','Hidrantes y bocas de riego; extintor de mochila y antorcha de goteo en incendios forestales.'],
+c:'Tema muy visual: mira las fotos y figuras del PDF de cada pieza antes de sus tarjetas.',
+r:'Aplica el tema 9 (agentes extintores) y el 10 (hidráulica).'},
+19:{d:'Primera parte de la intervención en accidentes de tráfico: aproximación, colocación de los vehículos, zonificación, reconocimiento, control de riesgos (airbags, pretensores) y estabilización del vehículo.',
+k:['Procedimiento unificado y funciones de cada servicio en la escena.','Vehículos prioritarios en la vía (RGC arts. 67 y 68).','Zonificación y colocación de los vehículos de emergencia para proteger la escena.','Reconocimiento y prioridades iniciales.','Riesgos de los sistemas de seguridad pasiva: airbags, generadores de gas, pretensores, ROPS.','Estabilización del vehículo según cómo haya quedado (sobre ruedas, techo o lateral).'],
+c:'Piensa en el orden real de una intervención: llegar, colocarse, reconocer, controlar riesgos y estabilizar. Cada tarjeta encaja en uno de esos pasos.',
+r:'Continúa en el tema 20; usa el 21 (vehículos híbridos y a gas) y el 30 (vehículos prioritarios).'},
+20:{d:'Segunda parte del rescate en accidentes de tráfico: atención al herido atrapado, valoración ABCDE, niveles de atrapamiento, planes de excarcelación y extracción.',
+k:['Atención psicológica y comunicación con la víctima.','Valoración primaria ABCDE: vía aérea, ventilación, circulación, estado neurológico y exposición.','Niveles de atrapamiento y valoración secundaria.','Planes de excarcelación: plan A, plan B y plan de emergencia.','Extracción: salidas, ángulos y técnicas de manejo.'],
+c:'Como en el 19, sigue el orden de la intervención. Repasa el ABCDE del tema 32.',
+r:'Continúa el 19 y se apoya en los temas sanitarios 31–32.'},
+21:{d:'Riesgos y forma de intervenir en vehículos con baterías de alto voltaje o propulsados por gas, y técnicas de conducción de emergencia y todoterreno.',
+k:['Vehículos eléctricos e híbridos: batería y cables de alto voltaje, cómo identificarlos y sus riesgos.','Vehículos a gas: GLP, GNC y GNL, sus componentes y riesgos.','Medidas iniciales ante estos vehículos (IRPIA) y actuación en incendio, fuga o inmersión.','Conducción de emergencia y ergonomía del conductor.','Conducción 4x4: pendientes, vadeos, arena, barro, nieve y ángulos.'],
+c:'Son dos partes muy distintas: la de intervención (riesgos) y la de conducción (técnica). Estúdialas por separado.',
+r:'Enlaza con los temas 15 (electricidad), 19 (accidentes) y 22–24 (mecánica).'},
+22:{d:'Cómo está hecho un automóvil: estructura, motor y sistema de alimentación.',
+k:['Sistemas del automóvil y estructura (bastidor y carrocería).','Fuerzas y resistencias al avance.','Motor: elementos fijos y móviles, distribución y cilindros.','Ciclo diésel de 4 tiempos: admisión, compresión, combustión (explosión) y escape.','Alimentación: inyección, circuito de aire, sobrealimentación (turbo) y circuito de combustible.'],
+c:'Imagina el motor funcionando y sigue el recorrido del aire y del combustible. Las figuras del manual ayudan mucho.',
+r:'Continúa en los temas 23 y 24.'},
+23:{d:'Los sistemas que acompañan al motor: escape y contaminación, lubricación, refrigeración y sistema eléctrico.',
+k:['Escape: gases contaminantes, catalizador y EGR; conducción económica.','Lubricación: para qué sirve el aceite y cómo se clasifica (SAE, API, ACEA).','Refrigeración: componentes, termostato y anticongelante.','Sistema eléctrico: batería, alternador, motor de arranque, fusibles y alumbrado.'],
+c:'Cada sistema tiene una función clara: aprende primero para qué sirve y luego sus piezas.',
+r:'Continúa el tema 22.'},
+24:{d:'Cómo llega la fuerza del motor a las ruedas y cómo se controla el vehículo: transmisión, ruedas y neumáticos, dirección, suspensión y frenos, más un glosario de la DGT.',
+k:['Transmisión: embrague, caja de cambios, árbol de transmisión y diferencial.','Neumáticos: marcado, presión y mantenimiento.','Dirección y suspensión.','Frenos de tambor y de disco; accionamiento neumático en vehículos pesados.','Ayudas a la conducción: ABS, ESP, ASR, freno motor y retardador.'],
+c:'Sigue el camino de la fuerza: motor → embrague → caja de cambios → transmisión → diferencial → ruedas. El glosario sirve para repasar términos.',
+r:'Continúa el 23; los frenos enlazan con el tema 28 (seguridad vial).'},
+25:{d:'Los vehículos del Servicio de Extinción de Incendios y Salvamento (SEIS) de Madrid: cómo se clasifican y para qué sirve cada uno.',
+k:['Bombas urbanas (BUL, BUP…) y COBO.','Escalas automáticas y brazos articulados según su altura.','Vehículos rurales y forestales, y tanques nodriza.','Vehículos especiales: desagües, apeos, polibrazos, furgonetas y remolques.','Grúas y Vehículo de Emergencias.'],
+c:'Asocia cada sigla con su vehículo y su uso. Las fotos del PDF ayudan a fijarlo.',
+r:'Relacionado con los temas 34 (el Cuerpo) y 26 (grúas).'},
+26:{d:'Grúas móviles autopropulsadas (partes, estabilidad, maniobra y riesgos) y el código de señales gestuales del RD 485/1997.',
+k:['Partes de la grúa y sus riesgos.','Estabilidad: apoyos y resistencia del terreno.','Maniobra: peso de la carga, estrobado, líneas eléctricas y viento.','Elevación de personas: solo de forma excepcional y con condiciones.','Señales gestuales: reglas de uso, gestos generales, movimientos verticales y horizontales, y peligro.'],
+c:'Para los gestos, ponte de pie y hazlos con el cuerpo: se recuerdan mucho mejor.',
+r:'Va unido al tema 27 (accesorios de elevación) y al 25 (vehículos).'},
+27:{d:'Accesorios para elevar cargas: eslingas textiles, de cable y de cadena, grilletes y ganchos; su marcado, sus riesgos y sus normas de uso.',
+k:['Definiciones del RD 1644/2008: accesorio de elevación, eslinga, grillete y gancho.','Eslingas textiles: color de la etiqueta según el material y color según la carga máxima.','Eslingas de cable y de cadena.','Grilletes: tipos, marcado y certificado.','Ángulo entre ramales: cuanto más abierto, más tensión soporta cada ramal.','Normas básicas de uso y buenas prácticas en el izado.'],
+c:'Mucho dato de colores y cargas: usa las tablas resumen. El ángulo entre ramales se entiende con un dibujo.',
+r:'Va unido al tema 26 (grúas).'},
+28:{d:'Temas seleccionados del manual de seguridad vial de la DGT: seguridad preventiva, frenado, la vía, las curvas, situaciones de emergencia y conducción de otros vehículos.',
+k:['Seguridad preventiva: chalecos y prendas reflectantes.','Frenado: distancia de detención = distancia de reacción + distancia de frenado; ABS y ASR.','La vía: firme, señalización y elementos de seguridad activa y pasiva.','Curvas: fuerzas, subviraje y sobreviraje.','Cómo actuar ante emergencias al volante.','Conducción de vehículos pesados, carga y estiba.'],
+c:'Tema práctico: relaciona cada tarjeta con una situación que hayas vivido conduciendo.',
+r:'Se complementa con los temas 29–30 (normas) y 24 (frenos).'},
+29:{d:'La Ley de Tráfico, Circulación de Vehículos a Motor y Seguridad Vial (RDL 6/2015): normas de circulación, permiso por puntos, infracciones y sanciones; y los delitos contra la seguridad vial del Código Penal (arts. 379–385).',
+k:['Normas generales: obligaciones de conductores y titulares, alcohol y drogas.','Lugar en la vía, velocidad, distancias y preferencia de paso.','Maniobras: cambios de dirección, marcha atrás, adelantamiento, parada y estacionamiento.','Permiso por puntos: asignación, pérdida y recuperación.','Infracciones leves, graves y muy graves, y sus multas.','Código Penal: exceso de velocidad, alcohol y drogas, conducción temeraria, negativa a las pruebas y conducir sin permiso.'],
+c:'Tema largo y muy preguntado. Separa bien lo administrativo (infracciones y multas) de lo penal (delitos). Las tablas resumen de multas y puntos te ahorran mucho trabajo.',
+r:'Se completa con el tema 30 (reglamentos).'},
+30:{d:'Artículos seleccionados del Reglamento General de Circulación, del Reglamento General de Conductores y del Reglamento General de Vehículos.',
+k:['Circulación: tasas de alcohol, quién debe hacer la prueba y cómo se practica.','Vehículos prioritarios: sus facultades y cómo deben actuar los demás conductores.','Transporte de personas y de carga.','Velocidad y distancias en vías urbanas y travesías.','Conductores: vigencia y prórroga de los permisos.','Vehículos: ITV, luces, frenado y señal V-1.'],
+c:'La parte de vehículos prioritarios te afecta directamente como conductor de emergencias: estúdiala especialmente bien.',
+r:'Complementa el tema 29; los prioritarios enlazan con el 19.'},
+31:{d:'Soporte vital básico: reconocer una parada cardiorrespiratoria y hacer una RCP de calidad en adultos, niños y lactantes, usar el desfibrilador y resolver una obstrucción de la vía aérea.',
+k:['Cadena de supervivencia: cada minuto sin RCP reduce la supervivencia.','Secuencia en el adulto: seguridad (PAS), comprobar la consciencia, abrir la vía aérea, ver si respira, avisar y comprimir.','RCP: compresiones de calidad y relación 30:2 en el adulto.','Desfibrilador: conectarlo cuanto antes y seguir sus instrucciones.','Niños y lactantes: 5 ventilaciones de rescate y relación 15:2.','Obstrucción de la vía aérea por cuerpo extraño (OVACE).','Causas reversibles: las 4 H y las 4 T.'],
+c:'Practica la secuencia en voz alta como si tuvieras delante a una víctima. Las cifras (relaciones, frecuencias, profundidad) son fijas y muy preguntadas.',
+r:'Es la base de los temas 32 y 33.'},
+32:{d:'Atención al paciente con múltiples lesiones: valoración, inmovilización y movilización, tipos de traumatismo, heridas, hemorragias, quemaduras y lesiones por frío y calor.',
+k:['Mortalidad trimodal: inmediata, precoz y tardía.','Valoración primaria ABCDE con control cervical.','Biomecánica: el tipo de impacto orienta sobre las lesiones.','Inmovilización: collarín, camilla de cuchara, tablero espinal, KED y colchón de vacío.','Traumatismos torácico, abdominal, raquimedular, craneoencefálico, de extremidades y de pelvis.','Hemorragias, heridas, quemaduras, CO, electrocución, hipotermia y golpe de calor.'],
+c:'Organiza todo con el ABCDE: cada lesión amenaza una de esas letras. Los pacientes especiales (ancianos, embarazadas, niños) se estudian aparte.',
+r:'Continúa el 31 y se aplica en el 20 (excarcelación).'},
+33:{d:'Urgencias médicas más frecuentes: cardiovasculares, respiratorias, neurológicas y psiquiátricas, intoxicaciones, parto, y triaje en accidentes con múltiples víctimas.',
+k:['Constantes: pulso, tensión arterial y relleno capilar.','Triaje START, SHORT, Care Flight y SIEVE, y su código de colores.','Dolor torácico y síndrome coronario agudo.','Arritmias, insuficiencia cardiaca, síncope y shock.','Insuficiencia respiratoria, asma y EPOC.','Ictus, convulsiones e intoxicaciones.','Parto inminente y test de APGAR.'],
+c:'Para cada urgencia aprende tres cosas: cómo se reconoce, qué hacer y qué no hacer.',
+r:'Continúa los temas 31 y 32.'},
+34:{d:'El Reglamento del Cuerpo de Bomberos del Ayuntamiento de Madrid (organización, escalas, funciones, mando, guardias y parques) y la Ley 17/2015 del Sistema Nacional de Protección Civil.',
+k:['Funciones del servicio y de quién depende.','Escalas y categorías, y las funciones de cada una (Suboficial, Sargento, Cabo, Bombero, Conductor…).','En los siniestros, los bomberos actúan como agentes de la autoridad.','Mando y órdenes, partes y documentos.','Uniformidad, guardias y relevos, y los Parques.','Ley 17/2015: el Sistema Nacional de Protección Civil, y los derechos y deberes de los ciudadanos.'],
+c:'Es tu reglamento: imagina tu día a día en el parque. Las funciones de los conductores (arts. 23 y 24) son las que más te tocan.',
+r:'Relacionado con los temas 2 (Ayuntamiento) y 25 (vehículos).'},
+35:{d:'El Documento Básico de Seguridad en caso de Incendio (DB-SI) del Código Técnico de la Edificación: instalaciones de protección contra incendios, condiciones para la intervención de los bomberos y resistencia al fuego de la estructura.',
+k:['SI 4: qué instalaciones (extintores, BIE, columna seca, alarma…) exige cada uso de edificio.','SI 5: viales de aproximación y espacio de maniobra para los vehículos de bomberos.','Accesibilidad por fachada para poder entrar al edificio.','SI 6: resistencia al fuego de la estructura.','Terminología: altura de evacuación, sector de incendio, escaleras y pasillos protegidos.'],
+c:'Muchas cifras por uso de edificio: apóyate en las tablas. Lo del SI 5 te afecta directamente como conductor.',
+r:'Enlaza con los temas 25 (vehículos) y 9 (fuego).'}
+};
+
 </script>
 <script>
 "use strict";
@@ -7505,16 +7677,60 @@ const ROUTE=T.map(t=>t.id).sort((a,b)=>a-b);
 // ---------- estado ----------
 const KEY='tbm-v1';
 const CL={doc:null,busy:false,dirty:false,t:0};
-const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'esp',cb:{},min:20,rf:'mix'},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{}};
+const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'rnd',cb:{},min:20,rf:'mix',exam:'2028-02',hy:1},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{},maps:{},tc:{},rs:{},nu:{}};
 let S=load();
 function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.cards)return deep(DEF,j)}catch(e){}return JSON.parse(JSON.stringify(DEF))}
 function deep(d,j){const o=JSON.parse(JSON.stringify(d));for(const k in j){o[k]=(j[k]&&typeof j[k]==='object'&&!Array.isArray(j[k])&&d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))?Object.assign(o[k],j[k]):j[k]}return o}
 function save(){S.at=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}cloudPush()}
 function today(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000)}
-function rollDay(){const d=today();if(S.daily.d!==d){S.daily={d,nw:0,extra:0};save()}}
+function rollDay(){const d=today();if(S.daily.d!==d){S.daily={d,nw:0,extra:0,rv:0};for(const k in S.rs)if(+k<d-30)delete S.rs[k];save()}}
 function cs(id){return S.cards[id]}
 // migración: ningún repaso más allá de 45 días
 if(!S.set.cap45){const lim=today()+IVMAX;Object.values(S.cards).forEach(c=>{if(c.due>lim)c.due=lim;if(c.st>IV.length)c.st=IV.length});S.set.cap45=1}
+
+// ---------- memoria de cada tarjeta (FSRS-5) ----------
+// Cada tarjeta guarda su estabilidad (s: días hasta que el recuerdo baja al 90 %) y su dificultad para ti (d: de 1 a 10).
+// El próximo repaso se calcula para recordarla con el % objetivo (90 % ahora, 95 % al final) y con un tope de días
+// que baja al acercarse el examen. Parámetros por defecto de FSRS-5 (open-spaced-repetition).
+const FW=[.40255,1.18385,3.173,15.69105,7.1949,.5345,1.4604,.0046,1.54575,.1192,1.01925,1.9395,.11,.29605,2.2698,.2315,2.9898,.51655,.6621];
+const FDEC=-.5,FFAC=19/81;
+const fCl=(x,a,b)=>Math.min(b,Math.max(a,x));
+const fR=(t,s)=>Math.pow(1+FFAC*Math.max(0,t)/s,FDEC);
+const fD0=g=>fCl(FW[4]-Math.exp((g-1)*FW[5])+1,1,10);
+const fS0=g=>Math.max(FW[g-1],.1);
+const fIvl=(s,ret)=>s/FFAC*(Math.pow(ret,1/FDEC)-1);
+function fDn(d,g){const d2=d+(-FW[6]*(g-3))*(10-d)/9;return fCl(FW[7]*fD0(4)+(1-FW[7])*d2,1,10)}
+function fSok(d,s,r,g){return s*(1+Math.exp(FW[8])*(11-d)*Math.pow(s,-FW[9])*(Math.exp((1-r)*FW[10])-1)*(g===2?FW[15]:1)*(g===4?FW[16]:1))}
+function fSko(d,s,r){const f=FW[11]*Math.pow(d,-FW[12])*(Math.pow(s+1,FW[13])-1)*Math.exp((1-r)*FW[14]);return Math.max(.01,Math.min(s/Math.exp(FW[17]*FW[18]),f))}
+function fSst(s,g){return s*Math.exp(FW[17]*(g-3+FW[18]))}
+// examen (aproximado): S.set.exam = 'AAAA-MM'
+function examDay(){const [y,m]=String(S.set.exam||'2028-02').split('-').map(Number);return Math.floor(Date.UTC(y||2028,(m||2)-1,1)/86400000)}
+function daysLeft(){return examDay()-today()}
+function retTarget(){const L=daysLeft();return L>90?.9:L>45?.93:.95}
+function capDays(){const L=daysLeft();if(L<=0)return 45;return Math.round(fCl(L*.15,4,45))}
+function fmtDay(d){return new Date(d*86400000).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})}
+function stOf(x){return x<1.5?1:x<4?2:x<10?3:x<20?4:x<35?5:x<60?6:7}
+function cardR(s,d){d=d==null?today():d;if(!s)return 1;if(!s.s)fsrsMig(null,s);return fR(d-(s.lr??d),s.s)}
+// tarjetas del sistema anterior (escalones de 1, 3, 7, 14… días): se estima su memoria a partir del escalón y de tus fallos
+function fsrsMig(id,s){if(!s||s.s)return;const st=Math.max(0,Math.min(s.st||0,IV.length));const S0=st?IV[st-1]:.5;const d=today();
+  let ok=0,ko=0;const c=id&&CM[id];if(c)c.q.forEach(q=>{const x=S.qs[q.qid];if(x){ok+=x.ok||0;ko+=x.ko||0}});const p=(ko+1)/(ok+ko+2);
+  s.s=S0;s.d=+fCl(2+11*p,1,10).toFixed(2);s.lr=Math.min(d,(s.due??d)-Math.max(1,Math.round(S0)));s.n=s.n||st;s.st=st||1}
+function fsrsMigAll(){for(const id in S.cards){const s=S.cards[id];if(s&&!s.s)fsrsMig(id,s)}}
+fsrsMigAll();
+// g: 1 = fallada, 2 = acertada dudando, 3 = bien. ce = la falló creyendo que la sabía
+function fsrsGrade(s,g,d,ce){
+  if(!s.s&&s.lr==null&&s.st==null){s.d=fD0(g);s.s=fS0(g)}
+  else{if(!s.s)fsrsMig(null,s);const t=d-(s.lr??d);
+    if(t<=0)s.s=fSst(s.s,g);else{const r=fR(t,s.s);s.s=g===1?fSko(s.d,s.s,r):fSok(s.d,s.s,r,g)}
+    s.d=fDn(s.d,g)}
+  s.s=+fCl(s.s,.05,3650).toFixed(3);s.d=+s.d.toFixed(3);s.lr=d;s.n=(s.n||0)+1;if(g===1)s.l=(s.l||0)+1;
+  let iv;
+  if(g===1){iv=1;s.ce=ce?1:0}
+  else{iv=Math.round(fIvl(s.s,retTarget()));if(iv>=3){const f=Math.max(1,Math.round(iv*.05));iv+=Math.round((Math.random()*2-1)*f)}
+    if(s.ce){iv=Math.min(iv,3);s.ce=0} // fallo con seguridad: se vuelve a comprobar a los pocos días
+    iv=fCl(iv,1,capDays())}
+  const ex=examDay();let due=d+iv;if(ex-d>2&&due>=ex)due=ex-1;
+  s.due=due;s.st=stOf(s.s);s.at=Date.now();return s}
 // ---------- vueltas al temario ----------
 function vuN(){return (S.vu&&S.vu.n)||1}
 function vuDone(c){const s=cs(c.id);return !!s&&(s.v||1)>=vuN()}
@@ -7546,48 +7762,43 @@ function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clea
 function plain(h){return h.replace(/<br\s*\/?>/g,' ').replace(/<[^>]+>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&')}
 
 // ---------- planificación de Hoy ----------
-function dueCards(){const d=today();return CARDS.filter(c=>{const s=cs(c.id);return s&&s.due<=d}).sort((a,b)=>cs(a.id).due-cs(b.id).due)}
+function dueCards(){const d=today();return CARDS.filter(c=>{const s=cs(c.id);return s&&s.due<=d}).sort((a,b)=>cardR(cs(a.id),d)-cardR(cs(b.id),d))} // primero las que más riesgo tienen de olvidarse
 function unseenOf(tid){return CARDS.filter(c=>c.tema===tid&&!cs(c.id))}
-function nextFrom(b,n){
-  const out=[];if(n<=0)return out;
-  if(S.set.mode==='mix'){
-    const P=blkPool(b),lists=P.map(unseenOf).filter(l=>l.length);
-    let i=Math.max(0,P.filter(id=>unseenOf(id).length).indexOf(blkCur(b)));
-    // bloques de 3 tarjetas por tema para no fragmentar demasiado
-    while(out.length<n&&lists.some(l=>l.length)){const l=lists[i%lists.length];out.push(...l.splice(0,Math.min(3,n-out.length)));i++}
-    return out;
-  }
-  const pool=blkPool(b),cur=blkCur(b);const order=[cur,...pool.filter(id=>id!==cur)];
-  for(const id of order){for(const c of unseenOf(id)){if(out.length>=n)return out;out.push(c)}}
-  return out;
-}
-// "rnd" = Combinado: mitad del tema común en curso y mitad del específico (el primero alterna cada día)
-function nextNew(n){
-  const b=S.set.blk||'esp';
-  if(b!=='rnd')return nextFrom(b,n);
-  const first=today()%2?'com':'esp',second=first==='com'?'esp':'com';
-  const A=nextFrom(first,Math.ceil(n/2)),B=nextFrom(second,n-A.length);
-  let out=[...A,...B];
-  if(out.length<n){const have=new Set(out.map(c=>c.id));out=out.concat(nextFrom(first,n).filter(c=>!have.has(c.id)).slice(0,n-out.length))}
-  return out;
-}
+const TSZ={};CARDS.forEach(c=>TSZ[c.tema]=(TSZ[c.tema]||0)+1);
+function temaSeen(id){return CARDS.filter(c=>c.tema===id&&cs(c.id)).length}
+// Un tema nuevo cada vez: primero el que estás haciendo, luego los ya empezados (el más avanzado antes)
+// y después el resto, alternando común y específico según cuál vaya más atrasado.
+function temaOrder(b){
+  b=b||S.set.blk||'rnd';const pool=blkPool(b).filter(id=>unseenOf(id).length);const seq=[];
+  if(S.set.cur&&pool.includes(S.set.cur))seq.push(S.set.cur);
+  pool.filter(id=>!seq.includes(id)&&temaSeen(id)>0).sort((x,y)=>temaSeen(y)/TSZ[y]-temaSeen(x)/TSZ[x]).forEach(id=>seq.push(id));
+  const com=pool.filter(id=>TM[id].b===1&&!seq.includes(id)),esp=pool.filter(id=>TM[id].b===2&&!seq.includes(id));
+  const N1=Math.max(1,CARDS.filter(c=>TM[c.tema].b===1).length),N2=Math.max(1,CARDS.length-N1);
+  let s1=CARDS.filter(c=>TM[c.tema].b===1&&cs(c.id)).length,s2=CARDS.filter(c=>TM[c.tema].b===2&&cs(c.id)).length;
+  const add=id=>{const u=unseenOf(id).length;if(TM[id].b===1)s1+=u;else s2+=u};seq.forEach(add);
+  while(com.length||esp.length){const pc=!esp.length||(com.length&&s1/N1<=s2/N2);const id=(pc?com:esp).shift();seq.push(id);add(id)}
+  return seq}
+function nextNew(n){const out=[];if(n<=0)return out;for(const id of temaOrder()){for(const c of unseenOf(id)){if(out.length>=n)return out;out.push(c)}}return out}
 function blkPool(b){b=b||S.set.blk;return ROUTE.filter(id=>b==='rnd'||TM[id].b===(b==='com'?1:2))}
-function blkCur(b){b=b||S.set.blk||'esp';S.set.cb=S.set.cb||{};const pool=blkPool(b);let c=S.set.cb[b];
-  if(c&&pool.includes(c)&&unseenOf(c).length)return c;
-  const open=pool.filter(id=>unseenOf(id).length);if(!open.length)return c||pool[0];
-  const started=open.filter(id=>CARDS.some(k=>k.tema===id&&cs(k.id)));
-  c=started[0]||open[0];
-  S.set.cb[b]=c;S.set.cur=c;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}return c}
-function newLeft(){return Math.max(0,S.set.npd+S.daily.extra-S.daily.nw)}
+// Acierto en repasos (primer intento) de los últimos 7 días
+function revAcc(){const d=today();let n=0,k=0;for(let i=0;i<7;i++){const x=S.rs[d-i];if(x){n+=x[0];k+=x[1]}}return n>=15?k/n:null}
+// Freno de nuevas: si hay muchos atrasados o el acierto baja, entran menos tarjetas nuevas ese día
+const REVCAP=60;
+function brake(){const d=today(),npd=S.set.npd;const over=CARDS.filter(c=>{const s=cs(c.id);return s&&s.due<d}).length;const a=revAcc();
+  if(over>40)return {n:0,why:`Primero ponte al día: tienes ${over} repasos atrasados, así que hoy no entran tarjetas nuevas.`};
+  if(a!==null&&a<.75)return {n:Math.min(npd,3),why:`Estás acertando el ${Math.round(a*100)} % de los repasos: hoy solo ${Math.min(npd,3)} nuevas para afianzar lo que ya has visto.`};
+  if(a!==null&&a<.85)return {n:Math.ceil(npd/2),why:`Estás acertando el ${Math.round(a*100)} % de los repasos (lo ideal es un 85–90 %): hoy entra la mitad de nuevas.`};
+  return {n:npd,why:''}}
+function newLeft(){return Math.max(0,brake().n+S.daily.extra-S.daily.nw)}
 // Bloque de sesión: un tiempo orientativo (S.set.min) repartido entre repasos y nuevas
 const T_REV=.35,T_NEW=1.5;
 function vuPending(){const d=today(),n=vuN();return CARDS.filter(c=>{const s=cs(c.id);return s&&(s.v||1)<n&&s.due>d}).sort((a,b)=>cs(a.id).due-cs(b.id).due)}
-function blockPlan(){rollDay();const B=S.set.min||20;let due=dueCards();
+function blockPlan(all){rollDay();const B=S.set.min||20;const allDue=dueCards();let due=all?allDue:allDue.slice(0,Math.max(0,REVCAP-(S.daily.rv||0)));
   // a partir de la 2.ª vuelta, si quedan huecos en el bloque, se adelantan tarjetas que aún no han pasado en esta vuelta
   if(vuN()>1){const cap=Math.max(5,Math.floor(B*.65/T_REV));if(due.length<cap)due=due.concat(vuPending().slice(0,cap-due.length))}
   const maxRev=Math.max(5,Math.floor(B*.65/T_REV)),nr=Math.min(due.length,maxRev);
   const nl=Math.min(newLeft(),CARDS.filter(c=>!cs(c.id)).length,Math.max(0,Math.floor((B-nr*T_REV)/T_NEW)));
-  return {due,nr,nl,B}}
+  return {due,nr,nl,B,rest:allDue.length-Math.min(allDue.length,due.length),why:brake().why}}
 
 // ---------- preguntas ----------
 function mkQ(card,qi,form){const q=card.q[qi%card.q.length];
@@ -7631,13 +7842,15 @@ function buildSession(opts={}){
   if(opts.items){const Q=opts.items.map(q=>({k:'q',card:q.card,qi:q.qi,form:'mc',rev:1})),st={};
     Q.forEach(it=>{(st[it.card.id]=st[it.card.id]||{nw:0,fail:0,left:0}).left++});
     SES={Q,i:0,st,ok:0,ko:0,nw:0,total:Q.length,free:true,ans:null};return SES}
-  const P=blockPlan();
+  const P=blockPlan(opts.all);
   let news=opts.free?[]:nextNew(P.nl);
   let revs=opts.free?shuf(CARDS.filter(c=>cs(c.id))).slice(0,Math.round(P.B/T_REV*.6)):P.due.slice(0,P.nr);
   const Q=[];const rv=shuf(revs);
   const RV=n=>rv.splice(0,n).forEach(c=>Q.push({k:'q',card:c,qi:revQi(c),form:revForm(),rev:1}));
   for(let g=0;g<news.length;g+=3){
     const grp=news.slice(g,g+3);
+    // antes de la primera tarjeta de un tema: su mapa (una sola vez)
+    grp.forEach(c=>{if(!S.maps[c.tema]&&!Q.some(x=>x.k==='map'&&x.tema===c.tema))Q.push({k:'map',tema:c.tema,card:c})});
     // 1) antes de leer: intenta adivinar (no cuenta como fallo); 2) la tarjeta
     grp.forEach(c=>{if(S.set.pre!==0)Q.push({k:'q',card:c,qi:0,form:'mc',pre:1});Q.push({k:'learn',card:c})});
     // 3) repasos intercalados para que pase un rato
@@ -7670,13 +7883,18 @@ function startStudy(opts){
 function finishCard(id){
   const r=SES.st[id];if(!r||r.done)return;r.done=1;if(SES.free&&!r.fail)return;
   const d=today();let s=cs(id);
-  if(r.nw){S.cards[id]={st:r.fail?0:1,due:d+(r.fail?1:IV[0]),seen:d,ok:0,ko:0,qi:1,v:vuN()};S.daily.nw++}
-  else if(s){if(r.fail){s.st=Math.max(0,s.st-2);s.due=d+1}
-    else if(r.doubt){s.due=d+Math.max(1,Math.round(IV[Math.max(0,s.st-1)]/2))} // acertada pero dudando: no sube de nivel
-    else{s.st=Math.min(s.st+1,IV.length);s.due=d+IV[s.st-1]}
-    s.qi=(s.qi||0)+1;s.v=vuN()}
+  let g=r.fail?1:(r.doubt?2:3);if(g===3&&S.nu[id]&&S.nu[id].at>Date.now()-864e5)g=2; // "No lo entiendo" hoy: vuelve antes
+  if(r.nw){s=S.cards[id]={seen:d,ok:0,ko:0,qi:1,v:vuN()};fsrsGrade(s,g,d,false);s.due=d+1;S.daily.nw++} // nueva: siempre se repasa al día siguiente (después de dormir)
+  else if(s){fsrsGrade(s,g,d,!!(r.ce&&!r.idk));s.qi=(s.qi||0)+1;s.v=vuN();S.daily.rv=(S.daily.rv||0)+1}
+  rq({c:id,d,g,f:r.f1||'',n:r.nw?1:0,ms:r.ms||0});
   save();
 }
+// Registro de cada respuesta (se sube a tu cuenta para ajustar el algoritmo a tu memoria más adelante)
+const RQK='tbm-rq';
+function rq(o){try{const a=JSON.parse(localStorage.getItem(RQK)||'[]');a.push(o);localStorage.setItem(RQK,JSON.stringify(a.slice(-5000)))}catch(e){}}
+async function rqFlush(){if(!SB.c||!SB.u)return;let a;try{a=JSON.parse(localStorage.getItem(RQK)||'[]')}catch(e){a=[]}if(!a.length)return;
+  const r=await SB.c.from('temario_revlog').insert(a.map(o=>({user_id:SB.u.id,card_id:o.c,day:o.d,grade:o.g,form:o.f||null,nueva:!!o.n,ms:o.ms||null,app_ver:APP_VER})));
+  if(!r.error){try{const b=JSON.parse(localStorage.getItem(RQK)||'[]');localStorage.setItem(RQK,JSON.stringify(b.slice(a.length)))}catch(e){}}}
 let REPCUR=null;
 const plainTxt=h=>String(h||'').replace(/<[^>]+>/g,' ').replace(/&gt;/g,'>').replace(/&lt;/g,'<').replace(/\s+/g,' ').trim();
 function pdfLink(c){const k=PDFT[c.tema];if(!k)return '';const g=(typeof CPG!=='undefined'&&CPG[c.id])||null;return `<button class="pdf-lk" data-pdf="${c.id}" type="button">📄 PDF${g?' · pág. '+g[0]:''}</button>`}
@@ -7711,13 +7929,20 @@ function renderItem(){
   SES.ans=null;
   if(!it){endStudy();return}
   const c=it.card,t=TM[c.tema];
+  if(it.k==='map'){REPCUR=null;
+    stage.innerHTML=`<div class="ctx"><span class="tag map">Antes de empezar</span><span>Tema ${t.id} · ${esc(t.n)}</span></div>`+mapHTML(t.id);
+    panel.innerHTML=`<button class="btn primary block" id="go">Empezar con las tarjetas</button>${PDFT[t.id]?'<button class="btn block small" id="map-pdf" type="button">📄 Hojear el PDF del tema</button>':''}<p class="hint keys">Pulsa Intro para seguir</p>`;
+    $('#go').onclick=()=>{S.maps[t.id]={at:Date.now()};save();next()};
+    {const p=$('#map-pdf');if(p)p.onclick=()=>openPdf(PDFT[t.id],[pdfFirst(t.id)])}
+    return}
+  it.t0=Date.now();
   REPCUR={id:c.id,t:c.t,q:null,mode:'',detail:''};
   const ctx=`<div class="ctx"><span class="tag ${it.pre?'pre':it.rev?'rev':(it.k==='learn'?'new':'')}">${it.pre?'Antes de leer':it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema} · ${esc(c.lt)}</span><span class="tag n${c.nv}">N${c.nv}</span>${it.k==='learn'?pdfLink(c):''}${repLink()}</div>`;
   if(it.k==='learn'){
     REPCUR.mode='Ficha (tarjeta)';REPCUR.detail=`Tema ${c.tema} · ${c.lt}\nTexto que se veía: ${plainTxt(c.x).slice(0,600)}`;
     stage.innerHTML=ctx+`<div class="ficha pop"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
-    panel.innerHTML=`<button class="btn primary block" id="go">Entendido, pregúntame</button><p class="hint keys">Pulsa Intro para seguir</p>`;
-    $('#go').onclick=next;return;
+    panel.innerHTML=`<button class="btn primary block" id="go">Entendido, pregúntame</button><button class="nu-b" id="nu-b" type="button">No lo entiendo</button><p class="hint keys">Pulsa Intro para seguir</p>`;
+    $('#go').onclick=next;$('#nu-b').onclick=()=>openNU(c);return;
   }
   const Qi=mkQ(c,it.qi,it.form);it.Qi=Qi;it.form=Qi.form;
   REPCUR.q=Qi.q.p;
@@ -7736,6 +7961,11 @@ function renderItem(){
     panel.innerHTML=`<div class="vf"><button class="opt" data-v="1"><span class="k">V</span>Verdadero</button><button class="opt" data-v="0"><span class="k">F</span>Falso</button></div><button class="idk" type="button">No lo sé</button><p class="hint keys">Teclas V / F · 0 = No lo sé</p>`;
     $$('#st-panel .opt').forEach(b=>b.onclick=()=>answer(b.dataset.v==='1'===Qi.truth,b));
     $('#st-panel .idk').onclick=()=>answer(false,$('#st-panel .idk'),true);
+  }else if(it.rev&&!it.retry&&S.set.hy!==0&&!it.hyOk){
+    // primero intenta recordar la respuesta sin opciones; luego eliges
+    stage.innerHTML=ctx+`<div class="qq">${esc(Qi.q.p)}</div><p class="note hy-n">Piensa la respuesta antes de ver las opciones.</p>`;
+    panel.innerHTML=`<button class="btn primary block" id="hy-show">Ver opciones</button><p class="hint keys">Espacio para ver las opciones</p>`;
+    $('#hy-show').onclick=()=>{it.hyOk=1;renderItem()};
   }else{
     stage.innerHTML=ctx+(it.pre?`<p class="note pre-note">Todavía no has visto esta tarjeta. Intenta adivinar: equivocarte aquí no cuenta y te ayuda a recordarla después.</p>`:'')+`<div class="qq">${esc(Qi.q.p)}</div>`;
     panel.innerHTML=Qi.opts.map((o,i)=>`<button class="opt" data-i="${i}"><span class="k">${'ABC'[i]}</span><span>${esc(o)}</span></button>`).join('')+(it.pre?'':`<button class="idk" type="button">No lo sé</button>`)+`<p class="hint keys">Teclas 1, 2, 3 o A, B, C${it.pre?'':' · 0 = No lo sé'}</p>`;
@@ -7757,10 +7987,12 @@ function answer(ok,btn,idk){
     fbBox.innerHTML=`<div class="fb ${ok?'ok':'pre'}">${ok?'¡Bien visto!':'Respuesta correcta: '+esc(right)}</div><p class="note">Ahora lee la tarjeta. Te lo volverá a preguntar dentro de un rato.</p>`;
   }else{
     r.left--;
+    if(r.first==null){r.first=ok?1:0;r.f1=it.form;r.ms=Date.now()-(it.t0||Date.now());if(idk)r.idk=1;else if(!ok)r.ce=1;
+      if(it.rev&&!it.retry){const dd=today();const x=S.rs[dd]||(S.rs[dd]=[0,0]);x[0]++;if(ok)x[1]++}}
     const qs=S.qs[Qi.q.qid]||(S.qs[Qi.q.qid]={ok:0,ko:0});
     if(ok){SES.ok++;qs.ok++;btn.classList.add('pop')}
     else{SES.ko++;qs.ko++;r.fail++;if(!idk)btn.classList.add('shake');
-      if(r.fail<=3){const at=Math.min(SES.Q.length,SES.i+5);SES.Q.splice(at,0,{k:'q',card:c,qi:it.qi+1,form:'mc',rev:it.rev,retry:1});r.left++}}
+      if(r.fail<=3){const at=Math.min(SES.Q.length,SES.i+6);SES.Q.splice(at,0,{k:'q',card:c,qi:it.qi+1,form:'mc',rev:it.rev,retry:1});r.left++}}
     save();
     if(r.left<=0)SES.pf=c.id; // se cierra al pasar a la siguiente, por si marcas "Lo he dudado"
     const fb=ok?`<div class="fb ok">${pick(['¡Bien!','¡Correcto!','¡Eso es!','¡Perfecto!','¡Muy bien!'])}${vfFalse?' Lo correcto es: '+esc(right):''}</div>`
@@ -7778,6 +8010,21 @@ function answer(ok,btn,idk){
   const b=document.createElement('button');b.className='btn primary block';b.id='go';b.textContent=it.pre?'Ver la tarjeta':'Continuar';b.onclick=next;panel.appendChild(b);
   setTimeout(()=>fbBox.scrollIntoView({behavior:'smooth',block:'nearest'}),50);
 }
+function pdfFirst(id){const ps=typeof CPG==='undefined'?[]:CARDS.filter(c=>c.tema===id&&CPG[c.id]).map(c=>CPG[c.id][0]);return ps.length?Math.min(...ps):1}
+function mapHTML(id){const m=(typeof TMAP!=='undefined'&&TMAP[id])||null,t=TM[id];const parts=t.L.map(l=>l.t).filter(x=>!/^Ampliaci/i.test(x));const n=TSZ[id]||0;
+  return `<div class="ficha map pop"><h3>Mapa del tema ${id}: ${esc(t.n)}</h3>${m?`<p>${esc(m.d)}</p>`:''}<p class="lbl">Partes del tema · ${n} tarjetas</p><ol class="map-parts">${parts.map(p=>`<li>${esc(p)}</li>`).join('')}</ol>${m?`<p class="lbl">Ideas clave</p><ul class="map-k">${m.k.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="lbl">Cómo estudiarlo</p><p>${esc(m.c)}</p><p class="note">${esc(m.r)}</p>`:''}</div>`}
+function dlg(html){const old=$('#rep-dlg');if(old)old.remove();const d=document.createElement('div');d.id='rep-dlg';d.innerHTML=html;document.body.appendChild(d);d.addEventListener('click',e=>{if(e.target===d)d.remove()});return d}
+function openMap(id){const d=dlg(`<div class="rep-box map-box" role="dialog" aria-label="Mapa del tema">${mapHTML(id)}<div class="row">${PDFT[id]?'<button class="btn small" id="mp-pdf">📄 Hojear el PDF</button>':''}<button class="btn small primary" id="mp-ok">Cerrar</button></div></div>`);
+  $('#mp-ok').onclick=()=>d.remove();{const p=$('#mp-pdf');if(p)p.onclick=()=>{d.remove();openPdf(PDFT[id],[pdfFirst(id)])}}}
+function openNU(c){S.nu[c.id]={at:Date.now()};save();
+  const d=dlg(`<div class="rep-box" role="dialog" aria-label="No lo entiendo"><b>No entiendo esta tarjeta</b><p class="note">${esc(c.t)}</p>
+    <div class="col">${PDFT[c.tema]?'<button class="btn small" id="nu-pdf">📄 Verla explicada en el PDF</button>':''}${SB.u?'<button class="btn small" id="nu-rep">Avisar para que se explique mejor</button>':''}<button class="btn small" id="nu-no">Cerrar</button></div>
+    <p class="note" id="nu-msg">La dejo marcada: te la volveré a preguntar antes de lo normal.</p></div>`);
+  $('#nu-no').onclick=()=>d.remove();
+  {const p=$('#nu-pdf');if(p)p.onclick=()=>{d.remove();openPdf(PDFT[c.tema],typeof CPG!=='undefined'&&CPG[c.id]||null)}}
+  {const b=$('#nu-rep');if(b)b.onclick=async()=>{b.disabled=true;$('#nu-msg').textContent='Enviando…';
+    try{const r=await SB.c.from('temario_reportes').insert({user_id:SB.u.id,email:SB.u.email||null,card_id:c.id,card_title:c.t,question:null,mode:'No lo entiendo',detail:`Tema ${c.tema} · ${c.lt}\nTexto: ${plainTxt(c.x).slice(0,600)}`,message:'No entiendo esta tarjeta: habría que explicarla mejor.',app_ver:APP_VER});if(r.error)throw r.error;$('#nu-msg').textContent='Aviso enviado. La revisaré para explicarla mejor.'}
+    catch(e){b.disabled=false;$('#nu-msg').textContent='No se pudo enviar. Inténtalo más tarde.'}}}}
 function cardHTML(c){return `<div class="ficha mini"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}<div class="pdf-row">${pdfLink(c)}</div></div>`}
 // frase de la tarjeta que contiene la respuesta, resaltada
 function keySentence(c,right){
@@ -7811,7 +8058,7 @@ function endStudy(){
 function exitStudy(){
   if(SES){Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&r.left<=0)finishCard(id)});
     // las nuevas vistas pero sin terminar quedan como recién vistas para hoy
-    Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(r.nw&&!r.done&&SES.Q.slice(0,SES.i+1).some(x=>x.card.id===id)){S.cards[id]={st:0,due:today(),seen:today(),ok:0,ko:0,qi:0};S.daily.nw++;r.done=1}});
+    Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(r.nw&&!r.done&&SES.Q.slice(0,SES.i+1).some(x=>x.card.id===id)){S.cards[id]={st:0,due:today(),seen:today(),ok:0,ko:0,qi:0,at:Date.now()};S.daily.nw++;r.done=1}});
     if(SES.ok+SES.ko>0&&S.streak.last!==today()){S.streak.n=(S.streak.last===today()-1)?S.streak.n+1:1;S.streak.last=today()}
     save()}
   SES=null;saveSES();document.body.classList.remove('studying');showView('home');renderHome();
@@ -7836,8 +8083,9 @@ function renderHome(){
   const nx=nextNew(Math.max(1,nl))[0];
   let msg;
   if(!due&&!nl)msg=S.daily.nw||S.streak.last===today()?'<b>Hoy ya está.</b> Mañana tendrás repasos nuevos. Si quieres más, añade tarjetas o haz un test.':'<b>No hay nada pendiente.</b>';
-  else msg=`Bloque de ${P.B} min: <b>${P.nr} repaso${P.nr===1?'':'s'}</b> y <b>${P.nl} tarjeta${P.nl===1?'':'s'} nueva${P.nl===1?'':'s'}</b>${nx&&P.nl?(S.set.blk==='rnd'?` mitad del tema ${[...new Set(nextNew(nl).map(c=>c.tema))].join(' y del ')}`:` del tema ${nx.tema} (${esc(TM[nx.tema].n)}), ${esc(nx.lt.toLowerCase())}`):''}.${due>P.nr?` Quedan ${due-P.nr} repasos más para otro bloque.`:''}${nl>P.nl?` Puedes ver hasta ${nl} nuevas hoy.`:''}`;
+  else msg=(P.why?`<span class="why">${P.why}</span> `:'')+`Bloque de ${P.B} min: <b>${P.nr} repaso${P.nr===1?'':'s'}</b> y <b>${P.nl} tarjeta${P.nl===1?'':'s'} nueva${P.nl===1?'':'s'}</b>${nx&&P.nl?` del tema ${nx.tema} (${esc(TM[nx.tema].n)}), ${esc(nx.lt.toLowerCase())}`:''}.${due>P.nr?` Quedan ${due-P.nr} repasos más para otro bloque.`:''}${P.rest?` Otros ${P.rest} repasos atrasados quedan para los próximos días.`:''}${nl>P.nl?` Puedes ver hasta ${nl} nuevas hoy.`:''}`;
   $('#today-b').innerHTML=msg;
+  renderPlan();renderTasks(P);
   $('#b-study').disabled=!SES&&!due&&!nl;
   $('#b-study').textContent=SES?'Continuar sesión':(due||nl?'Estudiar ahora':'Todo hecho por hoy');
   $('#b-more').hidden=!!(due||nl)||!CARDS.some(c=>!cs(c.id));$('#b-more').textContent=`Otro bloque de ${P.B} min con tarjetas nuevas`;
@@ -7855,16 +8103,37 @@ function renderHome(){
   $('#p-sub').textContent=`${cnt[4]} dominadas · ${cnt[3]} bien · ${cnt[2]} empezadas · ${cnt[1]} recién vistas. Hay contenido de ${T.length} de 35 temas.`;
   // ruta
   $('#route').innerHTML=ROUTE.map(id=>routeRow(id)).join('');
-  $$('#route .zone').forEach(b=>b.onclick=()=>{{const id=+b.dataset.t;S.set.cur=id;S.set.blk=TM[id].b===1?'com':'esp';S.set.cb=S.set.cb||{};S.set.cb[S.set.blk]=id}save();renderHome();toast('Tema '+b.dataset.t+' será lo siguiente que estudies')});
+  $$('#route .zone').forEach(b=>b.onclick=()=>{{const id=+b.dataset.t;S.set.cur=id;if(S.set.blk!=='rnd')S.set.blk=TM[id].b===1?'com':'esp'}save();renderHome();toast('Tema '+b.dataset.t+' será lo siguiente que estudies')});
 }
+function planInfo(){const L=daysLeft(),unseen=CARDS.filter(c=>!cs(c.id)).length,learnBy=examDay()-290,dl=learnBy-today();
+  if(unseen>0){const need=Math.ceil(unseen/Math.max(1,dl));
+    return {ph:'Fase 1 · Aprender todo',L,need,late:dl>0&&S.set.npd<need,txt:dl>0?`Te quedan ${unseen} tarjetas por ver. Para verlas todas antes del ${fmtDay(learnBy)} hacen falta unas ${need} nuevas al día ${S.set.npd>=need?`y tienes puestas ${S.set.npd}: vas bien.`:`y tienes puestas ${S.set.npd}.`}`:`Te quedan ${unseen} tarjetas por ver y ya deberías estar consolidando: sube las nuevas al día si puedes.`}}
+  if(L>90)return {ph:'Fase 2 · Consolidar',L,txt:'Ya lo has visto todo. Ahora toca repasar para recordar el 90 %: haz el test semanal y un simulacro al mes.'};
+  return {ph:'Fase 3 · Recta final',L,txt:`El objetivo sube al ${Math.round(retTarget()*100)} % y los repasos se acercan (como mucho ${capDays()} días entre uno y otro). Haz un simulacro cada semana.`}}
+function renderPlan(){const el=$('#plan');if(!el)return;const p=planInfo();
+  el.innerHTML=`<div class="row between"><b>${p.ph}</b><span class="note">${p.L>0?p.L+' días para el examen':'Examen'}</span></div><p class="note">${p.txt}</p>${p.late?`<button class="btn small" id="plan-fix">Poner ${p.need} nuevas al día</button>`:''}`;
+  const f=$('#plan-fix');if(f)f.onclick=()=>{S.set.npd=Math.min(30,p.need);save();renderHome();toast(`Ahora verás ${S.set.npd} tarjetas nuevas al día`)}}
+function lastTest(pred){const t=S.tests.filter(pred).map(x=>x.at);return t.length?Math.max(...t):0}
+function renderTasks(P){const el=$('#tasks');if(!el)return;const out=[];const now=Date.now(),seen=CARDS.filter(c=>cs(c.id)).length,unseen=CARDS.length-seen;
+  const done=ROUTE.find(id=>TSZ[id]&&!unseenOf(id).length&&!S.tc[id]);
+  if(done)out.push(`<button class="btn small task" data-t="cierre" data-tm="${done}"><b>🏁 Test de cierre del tema ${done}</b><span>${esc(TM[done].n)} · has visto todas sus tarjetas</span></button>`);
+  if(seen>=40&&now-lastTest(x=>x.k==='sem'||x.sim)>7*864e5)out.push(`<button class="btn small task" data-t="sem"><b>📝 Test semanal</b><span>30 preguntas de todo lo visto, como en el examen</span></button>`);
+  if(!unseen&&now-lastTest(x=>x.sim)>(daysLeft()<=90?7:30)*864e5)out.push(`<button class="btn small task" data-t="sim"><b>🎯 Simulacro de examen</b><span>Examen completo con tiempo</span></button>`);
+  if(P.rest&&(S.daily.rv||0)>=REVCAP)out.push(`<button class="btn small task" data-t="more"><b>➕ Seguir con los atrasados</b><span>${P.rest} repasos que había dejado para otros días</span></button>`);
+  el.innerHTML=out.join('');
+  $$('#tasks .task').forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t==='more'){startStudy({all:1});return}quickTest(t,+b.dataset.tm||0)})}
+function quickTest(kind,tema){showView('test');TT.dif='all';TT.time=false;
+  if(kind==='cierre'){TT.sel=new Set([tema]);TT.src='all';TT.n=Math.min(25,QS.filter(q=>q.card.tema===tema).length);TT.mode='now'}
+  else{TT.sel=new Set(ROUTE.filter(id=>CARDS.some(c=>c.tema===id&&cs(c.id))));TT.src='seen';TT.n=30;TT.mode='end'}
+  renderTestSetup();startTest(kind==='sim');if(TR){TR.kind=kind;TR.tema=tema}}
 function temaStats(id){const cs_=CARDS.filter(c=>c.tema===id);const cnt=[0,0,0,0,0];cs_.forEach(c=>cnt[mastery(c.id)]++);return{n:cs_.length,cnt,q:cs_.reduce((a,c)=>a+c.q.length,0)}}
-function routeRow(id){const t=TM[id],s=temaStats(id);const cur=S.set.mode==='tema'&&id===curTema();
+function routeRow(id){const t=TM[id],s=temaStats(id);const cur=id===curTema();
   const pct=Math.round(100*(s.cnt[1]+2*s.cnt[2]+3*s.cnt[3]+4*s.cnt[4])/(4*s.n));
   return `<button class="zone${cur?' cur':''}" data-t="${id}"><span class="num">${id}</span><span class="nm">${esc(t.n)}</span><span class="ct">${s.n-s.cnt[0]}/${s.n} · ${pct} %</span><div class="bar mk">${[4,3,2,1].map(m=>`<i style="width:${100*s.cnt[m]/s.n}%;background:var(--m${m})"></i>`).join('')}</div></button>`}
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.52',APP_DATE='5 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.53',APP_DATE='18 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER} (${APP_DATE}) · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -7929,9 +8198,10 @@ function endTest(){
   TR.done=true;clearInterval(TR.tk);const N=TR.items.length;let a=0,f=0,b=0;const d=today();
   TR.items.forEach(it=>{const qs=S.qs[it.q.qid]||(S.qs[it.q.qid]={ok:0,ko:0});
     if(it.a===null){b++;return}
-    if(it.a===it.corr){a++;qs.ok++}else{f++;qs.ko++;const s=cs(it.card.id);if(s){s.due=d;s.st=Math.max(0,s.st-1)}}});
+    if(it.a===it.corr){a++;qs.ok++}else{f++;qs.ko++;const s=cs(it.card.id);if(s){s.due=d;s.at=Date.now()}}});
   const net=a-f/3,nota=Math.max(0,10*net/N);
-  S.tests.push({at:Date.now(),n:N,a,f,b,nota,sim:TR.sim,temas:[...new Set(TR.items.map(x=>x.card.tema))].sort((x,y)=>x-y)});if(S.tests.length>50)S.tests.shift();save();
+  if(TR.kind==='cierre'&&TR.tema)S.tc[TR.tema]={at:Date.now(),nota};
+  S.tests.push({at:Date.now(),n:N,a,f,b,nota,sim:TR.sim,k:TR.kind||'',temas:[...new Set(TR.items.map(x=>x.card.tema))].sort((x,y)=>x-y)});if(S.tests.length>50)S.tests.shift();save();
   $('#tr-bar i').style.width='100%';$('#tr-left').textContent='';$('#tr-timer').textContent='';
   const cls=nota>=7?'ok':nota>=5?'warn':'bad';const mins=Math.round((Date.now()-TR.t0)/60000);
   const wrong=TR.items.filter(it=>it.a!==it.corr);
@@ -7951,13 +8221,14 @@ function renderTemario(){
   const el=$('#tm-list');
   if(TMV){const t=TM[TMV],s=temaStats(TMV);
     el.innerHTML=`<header class="full"><button class="back" id="tm-back">‹ Temario</button><h1>Tema ${t.id}. ${esc(t.n)}</h1><p class="sub">${esc(t.s)}</p></header>
-    <div class="card full"><div class="row between"><b>${s.n-s.cnt[0]} de ${s.n} tarjetas vistas · ${s.q} preguntas</b><button class="btn small primary" id="tm-go">Estudiar este tema</button></div><div class="row"><button class="btn small" id="tm-pdf">📄 PDF del tema</button></div>${TBX.some(x=>x.tm===t.id)?`<button class="btn small" id="tm-tab">📋 Tablas resumen de este tema (${TBX.filter(x=>x.tm===t.id).length})</button>`:''}<div class="bar mk">${[4,3,2,1].map(m=>`<i style="width:${100*s.cnt[m]/s.n}%;background:var(--m${m})"></i>`).join('')}</div></div>
+    <div class="card full"><div class="row between"><b>${s.n-s.cnt[0]} de ${s.n} tarjetas vistas · ${s.q} preguntas</b><button class="btn small primary" id="tm-go">Estudiar este tema</button></div><div class="row"><button class="btn small" id="tm-map">🗺️ Mapa del tema</button><button class="btn small" id="tm-pdf">📄 PDF del tema</button></div>${TBX.some(x=>x.tm===t.id)?`<button class="btn small" id="tm-tab">📋 Tablas resumen de este tema (${TBX.filter(x=>x.tm===t.id).length})</button>`:''}<div class="bar mk">${[4,3,2,1].map(m=>`<i style="width:${100*s.cnt[m]/s.n}%;background:var(--m${m})"></i>`).join('')}</div></div>
     <div class="card full" style="gap:0">${GO[t.id].map((li,k)=>{const l=t.L[li];const cc=CARDS.filter(c=>c.tema===t.id&&c.li===li);const sv=cc.filter(c=>cs(c.id)).length;
       return `<details class="lesson"${k===0?' open':''}><summary><span class="tag n${l.nv}">N${l.nv}</span>${esc(l.t)}<span class="ct">${sv}/${cc.length}</span></summary><div class="cards">${cc.map(c=>{const m=mastery(c.id);return `<div class="ficha mini tap" data-c="${c.id}" style="border-left-color:var(--m${m||0})"><h3>${esc(c.t)}</h3><div class="tx">${c.x}</div><span class="note">${['Sin ver todavía','Recién vista','Empezada','Bien','Dominada'][m]}</span></div>`}).join('')}</div></details>`}).join('')}</div>`;
     $('#tm-back').onclick=()=>{TMV=null;renderTemario()};
     {const b=$('#tm-tab');if(b)b.onclick=()=>showTablas(t.id,'temario')}
     {const ids=CARDS.filter(c=>c.tema===t.id).map(c=>c.id);$$('#tm-list .ficha.tap').forEach(f=>f.onclick=()=>openViewer(ids,ids.indexOf(f.dataset.c)))}
     $('#tm-pdf').onclick=()=>openPdf(PDFT[t.id]);
+    $('#tm-map').onclick=()=>openMap(t.id);
     $('#tm-go').onclick=()=>{S.set.cur=t.id;S.set.blk=t.b===1?'com':'esp';S.set.cb=S.set.cb||{};S.set.cb[S.set.blk]=t.id;save();TMV=null;showView('home');renderHome();toast('Tema '+t.id+' será lo siguiente que estudies')};
     el.scrollTop=0;return}
   const row=t=>{const has=TM[t.id];if(!has)return `<div class="zone off"><span class="num">${t.id}</span><span class="nm">${esc(t.n)}</span><span class="ct">pendiente</span></div>`;const s=temaStats(t.id);
@@ -8058,8 +8329,11 @@ $('#p-reto').onclick=()=>{PRBACK='home';startReto()};$('#p-pj').onclick=()=>{PRB
 function renderSet(){
   SB.admT=0;if(SB.u&&SB.u.email===ADMIN){SB.admT=1;admList()}
   renderPdfSet();
-  $$('#set-mode button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.set.mode));
-  $('#set-mode-n').textContent=S.set.mode==='tema'?'Sigues un tema, en el orden del temario, hasta terminarlo; luego pasa a otro del bloque que elijas en Hoy.':'Vas alternando bloques de 3 tarjetas de los temas del bloque que elijas en Hoy, cada uno en su orden.';
+  {const [y,m]=String(S.set.exam||'2028-02').split('-');
+   $('#set-exm').innerHTML=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'].map((n,i)=>`<option value="${String(i+1).padStart(2,'0')}"${+m===i+1?' selected':''}>${n}</option>`).join('');
+   $('#set-exy').innerHTML=[2027,2028,2029,2030].map(v=>`<option${+y===v?' selected':''}>${v}</option>`).join('');
+   const L=daysLeft();$('#set-ex-n').textContent=L>0?`Quedan unos ${L} días. Objetivo de memoria: recordar el ${Math.round(retTarget()*100)} %. Como mucho ${capDays()} días entre un repaso y el siguiente de cada tarjeta.`:'La fecha ya ha pasado: cámbiala para que el plan se ajuste.'}
+  $$('#set-hy button').forEach(b=>b.classList.toggle('on',+b.dataset.v===(S.set.hy===0?0:1)));
   $$('#set-theme button').forEach(b=>b.classList.toggle('on',b.dataset.v===S.set.theme));
   $$('#set-vf button').forEach(b=>b.classList.toggle('on',+b.dataset.v===+S.set.vf));
   $$('#set-pre button').forEach(b=>b.classList.toggle('on',+b.dataset.v===(S.set.pre===0?0:1)));
@@ -8487,7 +8761,8 @@ $$('[data-tn]').forEach(b=>b.onclick=()=>{const av=testPool().length;TT.n=Math.m
 $('#tt-go').onclick=()=>startTest(false);
 $('#tt-sim').onclick=()=>startTest(true);
 $('#tr-exit').onclick=()=>{if(TR&&!TR.done){const x=$('#tr-exit');if(!x.dataset.sure){x.dataset.sure=1;x.textContent='¿Salir sin corregir?';setTimeout(()=>{x.dataset.sure='';x.textContent='Salir'},2500);return}x.dataset.sure='';x.textContent='Salir'}closeTest()};
-$$('#set-mode button').forEach(b=>b.onclick=()=>{S.set.mode=b.dataset.v;save();renderSet()});
+$('#set-exm').onchange=$('#set-exy').onchange=()=>{S.set.exam=$('#set-exy').value+'-'+$('#set-exm').value;save();renderSet();renderHome()};
+$$('#set-hy button').forEach(b=>b.onclick=()=>{S.set.hy=+b.dataset.v;save();renderSet()});
 $$('#set-theme button').forEach(b=>b.onclick=()=>{S.set.theme=b.dataset.v;save();applyTheme();renderSet()});
 $$('#set-vf button').forEach(b=>b.onclick=()=>{S.set.vf=+b.dataset.v;save();renderSet()});
 $$('#set-pre button').forEach(b=>b.onclick=()=>{S.set.pre=+b.dataset.v;save();renderSet()});
@@ -8514,6 +8789,7 @@ document.addEventListener('keydown',e=>{
   const k=e.key.toLowerCase();
   if(SES&&$('#v-study').classList.contains('on')){
     if((k==='enter'||k===' ')&&$('#go')){$('#go').click();e.preventDefault();return}
+    if((k==='enter'||k===' ')&&$('#hy-show')){$('#hy-show').click();e.preventDefault();return}
     if(k==='d'&&$('#st-panel .doubt')){$('#st-panel .doubt').click();return}
     const it=SES.Q[SES.i];if(!it||it.k!=='q'||SES.ans!==null)return;
     if(it.form==='fc'){if((k===' '||k==='enter')&&$('#fc-show')){$('#fc-show').click();e.preventDefault()}else if(k==='n'||k==='s'){const o=$(`#st-panel .opt[data-v="${k==='s'?1:0}"]`);o&&o.click()}return}
@@ -8552,10 +8828,12 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&CL.dirty){
 const SUPA={url:"https://idroicmqyqhisqxzyyga.supabase.co",key:"sb_publishable_Msw7aTL-DOkERMdMX0Uqkg_t4GbxGHC",tb:"temario_progreso"};
 const SB={c:null,u:null,dirty:false,busy:false};
 function mergeS(a,b){const o=deep(DEF,a);b=deep(DEF,b);
-  for(const k in b.cards){const x=o.cards[k],y=b.cards[k];if(!x||((y.ok||0)+(y.ko||0))>((x.ok||0)+(x.ko||0))||(((y.ok||0)+(y.ko||0))===((x.ok||0)+(x.ko||0))&&(y.st||0)>(x.st||0)))o.cards[k]=y}
+  for(const k in b.cards){const x=o.cards[k],y=b.cards[k];if(!x||(y.at||0)>(x.at||0)||(!y.at&&!x.at&&((y.n||0)>(x.n||0)||(y.st||0)>(x.st||0))))o.cards[k]=y}
   for(const k in b.qs){const x=o.qs[k]||{},y=b.qs[k]||{};o.qs[k]=Object.assign({},x,y,{ok:Math.max(x.ok||0,y.ok||0),ko:Math.max(x.ko||0,y.ko||0)})}
   const seen=new Set(o.tests.map(t=>t.at));b.tests.forEach(t=>{if(!seen.has(t.at))o.tests.push(t)});o.tests.sort((p,q)=>(p.at||0)-(q.at||0));
-  if(b.daily.d>o.daily.d)o.daily=b.daily;else if(b.daily.d===o.daily.d){o.daily.nw=Math.max(o.daily.nw,b.daily.nw);o.daily.extra=Math.max(o.daily.extra,b.daily.extra)}
+  if(b.daily.d>o.daily.d)o.daily=b.daily;else if(b.daily.d===o.daily.d){o.daily.nw=Math.max(o.daily.nw,b.daily.nw);o.daily.extra=Math.max(o.daily.extra,b.daily.extra);o.daily.rv=Math.max(o.daily.rv||0,b.daily.rv||0)}
+  for(const k of ['maps','tc','nu'])for(const t in (b[k]||{})){const x=o[k][t],y=b[k][t];if(!x||((y&&y.at)||0)>((x&&x.at)||0))o[k][t]=y}
+  for(const d in (b.rs||{})){const x=o.rs[d]||[0,0],y=b.rs[d]||[0,0];if(y[0]>x[0])o.rs[d]=y}
   if((b.streak.last||0)>(o.streak.last||0)||(b.streak.last===o.streak.last&&b.streak.n>o.streak.n))o.streak=b.streak;
   for(const k in b.notes){const x=o.notes[k],y=b.notes[k];if(!x||(y.at||0)>(x.at||0))o.notes[k]=y}
   for(const d in (b.time||{})){const x=dayNorm(o.time[d]),y=dayNorm(b.time[d]);
@@ -8577,9 +8855,9 @@ function sbUI(m){const u=SB.u;gateUI();const ad=$('#adm-card');if(ad){ad.hidden=
 async function sbSync(manual){if(!SB.c||!SB.u||SB.busy)return;if(SES||TR){SB.dirty=true;return}SB.busy=true;
   try{const r=await SB.c.from(SUPA.tb).select('data').eq('user_id',SB.u.id).maybeSingle();if(r.error)throw r.error;
     const rm=r.data&&r.data.data;const before=JSON.stringify(S);
-    if(rm&&rm.cards){S=mergeS(S,rm);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+    if(rm&&rm.cards){S=mergeS(S,rm);fsrsMigAll();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
     const w=await SB.c.from(SUPA.tb).upsert({user_id:SB.u.id,data:S,updated_at:new Date().toISOString()});if(w.error)throw w.error;
-    SB.dirty=false;if(JSON.stringify(S)!==before){applyTheme();renderHome();if($('#v-set').classList.contains('on'))renderSet()}
+    SB.dirty=false;rqFlush();if(JSON.stringify(S)!==before){applyTheme();renderHome();if($('#v-set').classList.contains('on'))renderSet()}
     sbUI();if(manual)toast('Progreso sincronizado')}
   catch(e){sbUI('No se pudo sincronizar: '+(e.message||e))}
   SB.busy=false}
