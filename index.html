@@ -313,6 +313,9 @@ body.studying #tabs{display:none}
 .nu-b{border:0;background:none;color:var(--muted);text-decoration:underline;font-size:14px;padding:8px;margin:2px auto 0;display:block}
 .hy-n{margin-top:10px}
 .ex-row select{flex:1;min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);padding:0 10px;font:inherit}
+.vf.v3{grid-template-columns:1fr 1fr 1fr}
+.vf.v3 .opt{font-size:14px;padding-left:8px;padding-right:8px}
+.seg.seg4 button{font-size:13px}
 /* visor PDF */
 .pdf-lk{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:2px 9px;font-size:12px;font-weight:600;white-space:nowrap}
 .pdf-row{margin-top:8px}
@@ -563,7 +566,7 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
         <p class="note">Es orientativo: reparto ese tiempo entre repasos y tarjetas nuevas. Al acabar un bloque puedes encadenar otro.</p>
         <div class="npd-row"><span>Máximo de tarjetas nuevas al día</span><div class="stepper"><button data-npd="-1" aria-label="Menos">−</button><b id="npd2">8</b><button data-npd="1" aria-label="Más">+</button></div></div>
         <p class="lbl">Cómo repasar</p>
-        <div class="seg" id="set-rf"><button data-v="fc">Tarjeta rápida</button><button data-v="mix">Mezcla</button><button data-v="mc">Test</button></div>
+        <div class="seg seg4" id="set-rf"><button data-v="auto">Automático</button><button data-v="mc">Test</button><button data-v="mix">Mezcla</button><button data-v="fc">Tarjeta rápida</button></div>
         <p class="note" id="set-rf-n"></p>
         <p class="lbl">Fecha del examen (aproximada)</p>
         <div class="row ex-row"><select id="set-exm" aria-label="Mes del examen"></select><select id="set-exy" aria-label="Año del examen"></select></div>
@@ -597,7 +600,7 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
         <h2>Cómo funciona Hoy</h2>
         <p class="note">1. <b>Un tema cada vez.</b> Antes de su primera tarjeta ves el mapa del tema: de qué va, sus partes y las ideas clave. Los temas comunes y específicos se van alternando para que avancen a la par.</p>
         <p class="note">2. <b>Tarjeta nueva:</b> primero intentas adivinar, luego la lees y te pregunto dos veces con otras cosas en medio. Si fallas, vuelve a salir en la misma sesión hasta que la aciertes. Al día siguiente (después de dormir) la repasas otra vez.</p>
-        <p class="note">3. <b>Repasos:</b> cada tarjeta lleva su propio ritmo según lo que te cuesta. Las fáciles vuelven más tarde y las difíciles antes. Si fallas una que creías saber, vuelve al día siguiente y otra vez a los pocos días.</p>
+        <p class="note">3. <b>Repasos:</b> cada tarjeta lleva su propio ritmo según lo que te cuesta. Las fáciles vuelven más tarde y las difíciles antes. En automático, lo que tienes flojo sale tipo test y lo que dominas, para recordar sin opciones. Si fallas una que creías saber, vuelve al día siguiente y otra vez a los pocos días.</p>
         <p class="note">4. <b>Freno automático:</b> si tienes muchos repasos atrasados o aciertas menos del 85 %, entran menos tarjetas nuevas ese día. Los atrasados se reparten en varios días empezando por los que más riesgo tienen de olvidarse.</p>
         <p class="note">5. <b>Tests:</b> al terminar un tema te propongo su test de cierre, y cada semana un test mixto de todo lo visto. Los fallos del modo test hacen que esa tarjeta vuelva hoy a tus repasos.</p>
         <p class="note">6. <b>Examen:</b> con la fecha que pongas arriba, el plan se divide en tres fases (aprender todo, consolidar y recta final) y los repasos se van acercando a medida que se acerca el examen.</p>
@@ -7677,7 +7680,7 @@ const ROUTE=T.map(t=>t.id).sort((a,b)=>a-b);
 // ---------- estado ----------
 const KEY='tbm-v1';
 const CL={doc:null,busy:false,dirty:false,t:0};
-const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'rnd',cb:{},min:20,rf:'mix',exam:'2028-02',hy:1},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{},maps:{},tc:{},rs:{},nu:{}};
+const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'rnd',cb:{},min:20,rf:'auto',exam:'2028-02',hy:1},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{},maps:{},tc:{},rs:{},nu:{},fs:{}};
 let S=load();
 function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.cards)return deep(DEF,j)}catch(e){}return JSON.parse(JSON.stringify(DEF))}
 function deep(d,j){const o=JSON.parse(JSON.stringify(d));for(const k in j){o[k]=(j[k]&&typeof j[k]==='object'&&!Array.isArray(j[k])&&d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))?Object.assign(o[k],j[k]):j[k]}return o}
@@ -7717,6 +7720,7 @@ function fsrsMig(id,s){if(!s||s.s)return;const st=Math.max(0,Math.min(s.st||0,IV
   s.s=S0;s.d=+fCl(2+11*p,1,10).toFixed(2);s.lr=Math.min(d,(s.due??d)-Math.max(1,Math.round(S0)));s.n=s.n||st;s.st=st||1}
 function fsrsMigAll(){for(const id in S.cards){const s=S.cards[id];if(s&&!s.s)fsrsMig(id,s)}}
 fsrsMigAll();
+if(!S.set.au1){if(!S.set.rf||S.set.rf==='mix')S.set.rf='auto';S.set.au1=1}
 // g: 1 = fallada, 2 = acertada dudando, 3 = bien. ce = la falló creyendo que la sabía
 function fsrsGrade(s,g,d,ce){
   if(!s.s&&s.lr==null&&s.st==null){s.d=fD0(g);s.s=fS0(g)}
@@ -7815,7 +7819,22 @@ function mkQ(card,qi,form){const q=card.q[qi%card.q.length];
   return it}
 const OPTDEP=/\b(estos|estas|siguientes|cuál de|cual de|cuáles de|cuales de)\b/i;
 function pickForm(){return S.set.vf&&Math.random()<.3?'vf':'mc'}
-function revForm(){const rf=S.set.rf||'mix';if(rf==='fc')return 'fc';if(rf==='mc')return pickForm();return Math.random()<.5?'fc':pickForm()}
+function revForm(c,qi){const rf=S.set.rf||'auto';if(rf==='fc')return 'fc';if(rf==='mc')return pickForm();if(rf==='mix')return Math.random()<.5?'fc':pickForm();return c?autoForm(c,qi||0):'mc'}
+// Acierto reciente en cada formato (media que olvida poco a poco lo antiguo), con un punto de partida prudente
+function fmtRate(f){const x=(S.fs||{})[f]||[0,0],P={fc:[6,10],mc:[8,10],vf:[7,10]}[f]||[7,10];return (x[1]+P[0])/(x[0]+P[1])}
+// Modo automático: el formato más exigente que probablemente vas a acertar.
+// - Lo que aún está flojo (poca estabilidad, recién fallado): tipo test, pensando antes de ver las opciones.
+// - Lo que ya tienes muy sabido: recordar sin opciones, pero solo si ese formato te está saliendo bien;
+//   cuanto mejor te sale, antes se usa.
+// - Verdadero/falso de vez en cuando para variar, si te sale bien.
+function autoForm(c,qi){const s=cs(c.id)||{};const q=c.q[qi%c.q.length];
+  if(q.o.some(o=>/anteriores|ambas|ninguna|todas las|las dos|los dos/i.test(o)))return 'mc';
+  const st=s.s||1,R=cardR(s),rf=fmtRate('fc');
+  const fcOk=!OPTDEP.test(q.p)&&q.o[q.c].length<=70;
+  const thr=rf>=.8?7:rf>=.7?14:rf>=.6?30:60;
+  if(fcOk&&st>=thr&&R>=.85&&!s.ce&&Math.random()<.6)return 'fc';
+  if(S.set.vf!==0&&st>=5&&fmtRate('vf')>=.7&&Math.random()<.12)return 'vf';
+  return 'mc'}
 
 // ---------- sesión de estudio ----------
 let SES=null;
@@ -7846,7 +7865,7 @@ function buildSession(opts={}){
   let news=opts.free?[]:nextNew(P.nl);
   let revs=opts.free?shuf(CARDS.filter(c=>cs(c.id))).slice(0,Math.round(P.B/T_REV*.6)):P.due.slice(0,P.nr);
   const Q=[];const rv=shuf(revs);
-  const RV=n=>rv.splice(0,n).forEach(c=>Q.push({k:'q',card:c,qi:revQi(c),form:revForm(),rev:1}));
+  const RV=n=>rv.splice(0,n).forEach(c=>{const qi=revQi(c);Q.push({k:'q',card:c,qi,form:revForm(c,qi),rev:1})});
   for(let g=0;g<news.length;g+=3){
     const grp=news.slice(g,g+3);
     // antes de la primera tarjeta de un tema: su mapa (una sola vez)
@@ -7862,7 +7881,7 @@ function buildSession(opts={}){
     shuf(grp).forEach(c=>Q.push({k:'q',card:c,qi:c.q.length>1?1:0,form:c.q.length>1?(S.set.vf&&Math.random()<.25?'vf':'mc'):(S.set.vf?'vf':'mc')}));
     RV(1);
   }
-  rv.forEach(c=>Q.push({k:'q',card:c,qi:revQi(c),form:revForm(),rev:1}));
+  rv.forEach(c=>{const qi=revQi(c);Q.push({k:'q',card:c,qi,form:revForm(c,qi),rev:1})});
   const st={};news.forEach(c=>st[c.id]={nw:1,fail:0,left:0});revs.forEach(c=>st[c.id]={nw:0,fail:0,left:0});
   Q.forEach(it=>{if(it.k==='q'&&!it.pre)st[it.card.id].left++});
   SES={Q,i:0,st,ok:0,ko:0,nw:news.length,total:Q.length,free:!!opts.free,ans:null};
@@ -7954,8 +7973,8 @@ function renderItem(){
   if(it.form==='fc'){
     stage.innerHTML=ctx+`<p class="note">Piensa la respuesta y luego destápala.</p><div class="qq">${esc(Qi.q.p)}</div><div class="fc-a" hidden><span class="lbl">Respuesta</span><b>${esc(Qi.q.o[Qi.q.c])}</b></div>`;
     panel.innerHTML=`<button class="btn primary block" id="fc-show">Mostrar respuesta</button><p class="hint keys">Espacio para destapar</p>`;
-    $('#fc-show').onclick=()=>{$('#st-stage .fc-a').hidden=false;panel.innerHTML=`<div class="vf"><button class="opt" data-v="0"><span class="k">N</span>No lo sabía</button><button class="opt" data-v="1"><span class="k">S</span>Lo sabía</button></div><p class="hint keys">Teclas N / S</p>`;
-      $$('#st-panel .opt').forEach(b=>b.onclick=()=>answer(b.dataset.v==='1',b))};
+    $('#fc-show').onclick=()=>{$('#st-stage .fc-a').hidden=false;panel.innerHTML=`<div class="vf v3"><button class="opt" data-v="0"><span class="k">N</span>No lo sabía</button><button class="opt" data-v="h"><span class="k">M</span>Más o menos</button><button class="opt" data-v="1"><span class="k">S</span>Lo sabía</button></div><p class="hint keys">«Más o menos»: sabías la idea pero no exacta · Teclas N / M / S</p>`;
+      $$('#st-panel .opt').forEach(b=>b.onclick=()=>{const v=b.dataset.v;if(v==='h'){const r=SES.st[SES.Q[SES.i].card.id];if(r)r.doubt=1}answer(v!=='0',b,false,v==='h'?.5:undefined)})};
   }else if(it.form==='vf'){
     stage.innerHTML=ctx+`<p class="note">¿Es correcta esta respuesta?</p><div class="qq">${esc(Qi.q.p)}</div><div class="prop">${esc(Qi.prop)}</div>`;
     panel.innerHTML=`<div class="vf"><button class="opt" data-v="1"><span class="k">V</span>Verdadero</button><button class="opt" data-v="0"><span class="k">F</span>Falso</button></div><button class="idk" type="button">No lo sé</button><p class="hint keys">Teclas V / F · 0 = No lo sé</p>`;
@@ -7973,7 +7992,7 @@ function renderItem(){
     {const k=$('#st-panel .idk');if(k)k.onclick=()=>answer(false,k,true)}
   }
 }
-function answer(ok,btn,idk){
+function answer(ok,btn,idk,val){
   if(SES.ans!==null)return;const it=SES.Q[SES.i],Qi=it.Qi,c=it.card,r=SES.st[c.id];SES.ans=ok;
   const panel=$('#st-panel');
   const k=panel.querySelector('.idk');if(k){k.disabled=true;if(idk)k.classList.add('on');else k.remove()}
@@ -7988,7 +8007,8 @@ function answer(ok,btn,idk){
   }else{
     r.left--;
     if(r.first==null){r.first=ok?1:0;r.f1=it.form;r.ms=Date.now()-(it.t0||Date.now());if(idk)r.idk=1;else if(!ok)r.ce=1;
-      if(it.rev&&!it.retry){const dd=today();const x=S.rs[dd]||(S.rs[dd]=[0,0]);x[0]++;if(ok)x[1]++}}
+      if(it.rev&&!it.retry){const dd=today();const x=S.rs[dd]||(S.rs[dd]=[0,0]);x[0]++;if(ok)x[1]++;
+        const v=val!=null?val:(ok?1:0),f=S.fs[it.form]||(S.fs[it.form]=[0,0]);f[0]=+(f[0]*.97+1).toFixed(3);f[1]=+(f[1]*.97+v).toFixed(3)}}
     const qs=S.qs[Qi.q.qid]||(S.qs[Qi.q.qid]={ok:0,ko:0});
     if(ok){SES.ok++;qs.ok++;btn.classList.add('pop')}
     else{SES.ko++;qs.ko++;r.fail++;if(!idk)btn.classList.add('shake');
@@ -8133,7 +8153,7 @@ function routeRow(id){const t=TM[id],s=temaStats(id);const cur=id===curTema();
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.53',APP_DATE='18 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.54',APP_DATE='18 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER} (${APP_DATE}) · ${CARDS.length} tarjetas · ${QS.length} preguntas`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -8338,8 +8358,10 @@ function renderSet(){
   $$('#set-vf button').forEach(b=>b.classList.toggle('on',+b.dataset.v===+S.set.vf));
   $$('#set-pre button').forEach(b=>b.classList.toggle('on',+b.dataset.v===(S.set.pre===0?0:1)));
   $$('#set-min button').forEach(b=>b.classList.toggle('on',+b.dataset.v===+(S.set.min||20)));
-  $$('#set-rf button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.rf||'mix')));
-  $('#set-rf-n').textContent={fc:'Ves la pregunta, piensas la respuesta, la destapas y marcas si la sabías. Es lo más rápido y lo que mejor fija la memoria.',mix:'Mitad tarjeta rápida y mitad preguntas tipo test.',mc:'Todos los repasos con opciones, como en el examen.'}[S.set.rf||'mix'];
+  $$('#set-rf button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.rf||'auto')));
+  {const pc=f=>Math.round(100*fmtRate(f))+' %',seen=f=>((S.fs||{})[f]||[0])[0]>=3;
+   const st=['mc','fc','vf'].filter(seen).map(f=>({mc:'test',fc:'recordar sin opciones',vf:'verdadero/falso'}[f]+' '+pc(f))).join(' · ');
+   $('#set-rf-n').textContent=(S.set.rf||'auto')==='auto'?'La app elige el formato de cada repaso. Lo que aún tienes flojo sale tipo test (pensando antes de ver las opciones); lo que ya sabes muy bien sale para recordar sin opciones, y solo cuando ve que ese formato te sale bien. Así siempre cuesta un poco pero aciertas la mayoría.'+(st?' Tu acierto reciente: '+st+'.':''):{fc:'Ves la pregunta, piensas la respuesta, la destapas y marcas si la sabías. Es lo más rápido y lo que mejor fija la memoria.',mix:'Mitad tarjeta rápida y mitad preguntas tipo test.',mc:'Todos los repasos con opciones, como en el examen.'}[S.set.rf]}
   $('#npd').textContent=$('#npd2').textContent=S.set.npd;
 }
 function applyTheme(){const r=document.documentElement;if(S.set.theme==='auto')r.removeAttribute('data-theme');else r.setAttribute('data-theme',S.set.theme)}
@@ -8792,7 +8814,7 @@ document.addEventListener('keydown',e=>{
     if((k==='enter'||k===' ')&&$('#hy-show')){$('#hy-show').click();e.preventDefault();return}
     if(k==='d'&&$('#st-panel .doubt')){$('#st-panel .doubt').click();return}
     const it=SES.Q[SES.i];if(!it||it.k!=='q'||SES.ans!==null)return;
-    if(it.form==='fc'){if((k===' '||k==='enter')&&$('#fc-show')){$('#fc-show').click();e.preventDefault()}else if(k==='n'||k==='s'){const o=$(`#st-panel .opt[data-v="${k==='s'?1:0}"]`);o&&o.click()}return}
+    if(it.form==='fc'){if((k===' '||k==='enter')&&$('#fc-show')){$('#fc-show').click();e.preventDefault()}else if(k==='n'||k==='s'||k==='m'){const o=$(`#st-panel .opt[data-v="${k==='s'?1:k==='m'?'h':0}"]`);o&&o.click()}return}
     if(k==='0'&&$('#st-panel .idk')){$('#st-panel .idk').click();return}
     if(it.form==='vf'){if(k==='v')$('#st-panel .opt[data-v="1"]').click();if(k==='f')$('#st-panel .opt[data-v="0"]').click()}
     else{const i={'1':0,'2':1,'3':2,a:0,b:1,c:2}[k];if(i!==undefined)$$('#st-panel .opt')[i].click()}
@@ -8833,6 +8855,7 @@ function mergeS(a,b){const o=deep(DEF,a);b=deep(DEF,b);
   const seen=new Set(o.tests.map(t=>t.at));b.tests.forEach(t=>{if(!seen.has(t.at))o.tests.push(t)});o.tests.sort((p,q)=>(p.at||0)-(q.at||0));
   if(b.daily.d>o.daily.d)o.daily=b.daily;else if(b.daily.d===o.daily.d){o.daily.nw=Math.max(o.daily.nw,b.daily.nw);o.daily.extra=Math.max(o.daily.extra,b.daily.extra);o.daily.rv=Math.max(o.daily.rv||0,b.daily.rv||0)}
   for(const k of ['maps','tc','nu'])for(const t in (b[k]||{})){const x=o[k][t],y=b[k][t];if(!x||((y&&y.at)||0)>((x&&x.at)||0))o[k][t]=y}
+  for(const f in (b.fs||{})){const x=o.fs[f],y=b.fs[f];if(!x||(y&&y[0]>x[0]))o.fs[f]=y}
   for(const d in (b.rs||{})){const x=o.rs[d]||[0,0],y=b.rs[d]||[0,0];if(y[0]>x[0])o.rs[d]=y}
   if((b.streak.last||0)>(o.streak.last||0)||(b.streak.last===o.streak.last&&b.streak.n>o.streak.n))o.streak=b.streak;
   for(const k in b.notes){const x=o.notes[k],y=b.notes[k];if(!x||(y.at||0)>(x.at||0))o.notes[k]=y}
