@@ -1007,7 +1007,7 @@ function rep(title,cards){for(var i=0;i<L.length;i++){var c=L[i].c;for(var j=0;j
 rep('Arts. 54 y 92',[
 {t:'Art. 54: responsabilidad de las entidades locales',x:'Las entidades locales <b>responden directamente</b> de los daños y perjuicios causados a los particulares en sus bienes y derechos por el <b>funcionamiento de los servicios públicos</b> o por la actuación de sus <b>autoridades, funcionarios o agentes</b>, según la legislación general sobre responsabilidad administrativa.',q:[
 ['¿Cómo responden las entidades locales de los daños causados por sus servicios públicos?',['Directamente','Subsidiariamente','Solo si hay culpa grave'],0],
-['¿De la actuación de quién responden además de los servicios públicos?',['De sus autoridades, funcionarios o agentes','Solo de sus autoridades','De los contratistas únicamente'],0]]},
+['Según el art. 54 de la Ley de Bases, las entidades locales responden de los daños causados a los particulares por el funcionamiento de los servicios públicos y también por la actuación de…',['Sus autoridades, funcionarios o agentes','Solo sus autoridades (alcalde y concejales)','Solo los contratistas que prestan el servicio'],0]]},
 {t:'Art. 92: funcionarios al servicio de la Administración local',x:'Se rigen, en lo no dispuesto en la LBRL, por el <b>Estatuto Básico del Empleado Público</b>, la legislación estatal de función pública y la de las CCAA.<br>Con carácter general, los puestos en la Administración local y sus organismos autónomos son desempeñados por <b>personal funcionario</b>. Corresponde <b>exclusivamente a funcionarios de carrera</b> el ejercicio de funciones que impliquen <b>participación directa o indirecta en potestades públicas</b> o salvaguardia de los intereses generales, y las que impliquen <b>ejercicio de autoridad</b>.',q:[
 ['¿Quién desempeña con carácter general los puestos de la Administración local?',['Personal funcionario','Personal laboral','Personal eventual'],0],
 ['¿A quién se reservan las funciones que impliquen ejercicio de autoridad?',['A funcionarios de carrera','A cualquier empleado público','Al personal directivo'],0]]}]);
@@ -5044,8 +5044,8 @@ QA(9,5,3,'n',[
 QA(9,6,0,'n',[
 ["¿Cómo están el combustible y el comburente en las combustiones de premezcla?","Combustible y comburente ya están mezclados","El combustible se aporta poco a poco","No hay reacción","Solo hay llama latente"]]);
 QA(9,6,1,'n',[
-["¿Qué tipo de oxidación es la combustión latente?","Sin luz","Con llama","Con chispa","Explosiva"],
-["¿Qué diferencia a la combustión incandescente de la latente?","Con luz","Sin luz","Con humo negro","Con explosión"]]);
+["¿Cómo es la combustión latente?","Una oxidación lenta, sin llama ni luz, que se nota por el calor o el humo","Una oxidación rápida con llama visible","Una oxidación sin llama pero con luz, como las brasas","Una oxidación instantánea que provoca una explosión"],
+["Ninguna de las dos tiene llama. ¿Qué diferencia a la combustión incandescente de la latente?","La incandescente emite luz (brasas) y la latente no","La latente emite luz (brasas) y la incandescente no","La incandescente desprende humo negro y la latente no","La incandescente acaba en explosión y la latente no"]]);
 QA(9,6,1,'d',[
 ["Se propaga en combustibles porosos como carbón, algodón o poliuretano la combustión…","Latente","Con llama","De premezcla","Detonación"]]);
 QA(9,6,2,'n',[
@@ -8520,7 +8520,7 @@ function routeRow(id){return tmRow({id,n:TM[id].n,b:TM[id].b})}
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.60',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.61',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER}, del ${APP_DATE}. ${CARDS.length} tarjetas y ${QS.length} preguntas.`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
