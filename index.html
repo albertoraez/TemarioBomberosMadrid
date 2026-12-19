@@ -5047,7 +5047,7 @@ QA(9,6,0,'n',[
 ["¿Cómo están el combustible y el comburente en las combustiones de premezcla?","Combustible y comburente ya están mezclados","El combustible se aporta poco a poco","No hay reacción","Solo hay llama latente"]]);
 QA(9,6,1,'n',[
 ["¿Cómo es la combustión latente?","Una oxidación lenta, sin llama ni luz, que se nota por el calor o el humo","Una oxidación rápida con llama visible","Una oxidación sin llama pero con luz, como las brasas","Una oxidación instantánea que provoca una explosión"],
-["Ninguna de las dos tiene llama. ¿Qué diferencia a la combustión incandescente de la latente?","La incandescente emite luz (brasas) y la latente no","La latente emite luz (brasas) y la incandescente no","La incandescente desprende humo negro y la latente no","La incandescente acaba en explosión y la latente no"]]);
+["Si bien ninguna de las dos genera llama, ¿cuál es la principal diferencia entre la combustión incandescente y la combustión latente?","La incandescente emite luz (brasas) y la latente no","La latente emite luz (brasas) y la incandescente no","La incandescente desprende humo negro y la latente no","La incandescente acaba en explosión y la latente no"]]);
 QA(9,6,1,'d',[
 ["Se propaga en combustibles porosos como carbón, algodón o poliuretano la combustión…","Latente","Con llama","De premezcla","Detonación"]]);
 QA(9,6,2,'n',[
@@ -9540,7 +9540,7 @@ function routeRow(id){return tmRow({id,n:TM[id].n,b:TM[id].b})}
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.65',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.66',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER}, del ${APP_DATE}. ${CARDS.length} tarjetas y ${QS.length} preguntas.`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
