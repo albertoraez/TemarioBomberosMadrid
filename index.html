@@ -563,6 +563,7 @@ b.trap{font-weight:700;text-decoration:underline;text-decoration-color:var(--acc
 .rk{display:grid;grid-template-columns:1fr auto auto;gap:6px 12px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);font-size:14.5px}
 .rk b{font-variant-numeric:tabular-nums}.rk b.ok{color:var(--ok)}.rk b.ko{color:var(--warn)}
 .rk.rk2{grid-template-columns:1fr auto}
+.itm{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
 /* barra de pestañas */
 #tabs{background:var(--surface);border-top:1px solid var(--line)}
 #tabs button{font-weight:500;padding:9px 4px 10px;gap:3px}
@@ -7891,11 +7892,15 @@ const TM={};T.forEach(t=>TM[t.id]=t);
 // Menos negrita: con muchas palabras resaltadas no se distingue lo importante y se "chiva" la respuesta.
 // Se dejan como mucho 3 resaltes por tarjeta (los primeros, que suelen ser el concepto clave). Las tablas no se tocan.
 function capBold(x){if(!x||/<table/i.test(x))return x;let n=0;return x.replace(/<b>([\s\S]*?)<\/b>/g,(m,t)=>(++n<=3?m:t))}
+// Enumeraciones «a) … b) …» y «1) … 2) …»: cada punto en su línea (solo si hay al menos dos seguidos)
+function listify(x){if(!x)return x;
+  const re=/(^|[.;:·]\s+|<br>\s*)((?:<b>)?)([a-zñA-ZÑ]|\d{1,2})\)\s/g;let n=0;x.replace(re,()=>{n++;return ''});if(n<2)return x;
+  return x.replace(re,(m,pre,b,k,off)=>{const br=off===0||/<br>\s*$/.test(pre)?'':'<br>';return (pre.replace(/\s*·?\s*$/,'').replace(/^\s+$/,''))+br+b+'<span class="itm">'+k+')</span> '})}
 const CARDS=[],CM={};
 T.forEach(t=>t.L.forEach((l,li)=>l.c.forEach((c,ci)=>{
   const id=t.id+'-'+li+'-'+ci;
   const o={id,tema:t.id,li,ci,ord:(c.o!=null?c.o:ci),t0:c.t0,nv:l.nv,lt:l.t,t:c.t,x:c.x,i:c.i,ic:c.ic,q:c.q.map((q,qi)=>({p:q[0],o:q[1],c:q[2],d:q[3]||'n',qid:id+'-'+qi}))};
-  o.x=capBold(o.x);
+  o.x=listify(capBold(o.x));
   CARDS.push(o);CM[id]=o;
 })));
 // Orden de bloques dentro de cada tema: N1, luego N2, luego N3 (estable). No cambia los ids (tema-grupo-tarjeta).
@@ -8500,7 +8505,7 @@ function routeRow(id){return tmRow({id,n:TM[id].n,b:TM[id].b})}
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.58',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.59',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER}, del ${APP_DATE}. ${CARDS.length} tarjetas y ${QS.length} preguntas.`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
