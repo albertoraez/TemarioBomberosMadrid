@@ -564,6 +564,7 @@ b.trap{font-weight:700;text-decoration:underline;text-decoration-color:var(--acc
 .rk b{font-variant-numeric:tabular-nums}.rk b.ok{color:var(--ok)}.rk b.ko{color:var(--warn)}
 .rk.rk2{grid-template-columns:1fr auto}
 .itm{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.tm-hd{border-left:3px solid var(--accent);padding:2px 0 2px 10px;margin:0 0 12px;font-size:15px;color:var(--ink)}.tm-hd span{display:block;font-size:13px;color:var(--muted)}
 /* barra de pestañas */
 #tabs{background:var(--surface);border-top:1px solid var(--line)}
 #tabs button{font-weight:500;padding:9px 4px 10px;gap:3px}
@@ -791,8 +792,12 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
         <div class="fld"><p class="lbl">Palabras trampa en negrita</p>
           <div class="seg" id="set-trap"><button data-v="auto">Automático</button><button data-v="on">Siempre</button><button data-v="off">Nunca</button></div>
           <p class="note">Resalta «no», «excepto», «salvo», «siempre», «nunca»… En automático se quitan el último mes, para que te acostumbres a verlas solo, como en el examen.</p></div>
+        <div class="fld"><p class="lbl">Orden de los repasos</p>
+          <div class="seg" id="set-mix"><button data-v="auto">Automático</button><button data-v="tema">Por temas</button><button data-v="mix">Mezclados</button></div>
+          <p class="note">Por temas: haces seguidos todos los repasos de un tema antes de pasar al siguiente. Mezclados: como en el examen. En automático van por temas y se mezclan en los últimos 3 meses.</p></div>
         <details class="how"><summary>Cómo funciona Hoy</summary>
           <p class="note"><b>Un tema cada vez.</b> Antes de su primera tarjeta ves el mapa del tema: de qué va, sus partes y las ideas clave. Los temas comunes y específicos se van alternando para que avancen a la par.</p>
+          <p class="note"><b>Repasos por temas:</b> haces seguidos los repasos de un tema antes de pasar al siguiente, y los que salen entre tus tarjetas nuevas son del mismo tema. En los últimos 3 meses se mezclan, como en el examen (puedes cambiarlo en Ajustes).</p>
           <p class="note"><b>Tarjeta nueva:</b> primero intentas adivinar, luego la lees y te pregunto dos veces con otras cosas en medio. Si fallas, vuelve a salir en la misma sesión hasta que la aciertes. Al día siguiente, después de dormir, la repasas otra vez.</p>
           <p class="note"><b>Repasos:</b> cada tarjeta lleva su propio ritmo según lo que te cuesta. Las fáciles vuelven más tarde y las difíciles antes. En automático, lo que tienes flojo sale tipo test y lo que dominas, para recordar sin opciones. Si fallas una que creías saber, vuelve al día siguiente y otra vez a los pocos días.</p>
           <p class="note"><b>Para saber la teoría y no solo la respuesta:</b> cada repaso usa otra pregunta de la tarjeta, empezando por las que aún no has acertado, y a veces te pide explicar la tarjeta entera sin mirar. Acertar entre opciones cuenta menos que recordarlo sin ellas. Una tarjeta solo pasa a <b>dominada</b> cuando la recuerdas a más de 45 días vista, la has acertado en al menos 3 preguntas distintas y la has recordado sin opciones.</p>
@@ -7912,7 +7917,7 @@ const ROUTE=T.map(t=>t.id).sort((a,b)=>a-b);
 // ---------- estado ----------
 const KEY='tbm-v1';
 const CL={doc:null,busy:false,dirty:false,t:0};
-const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'rnd',cb:{},min:20,rf:'auto',exam:'2028-02',hy:1,goal:5,snd:1,trap:'auto'},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{},maps:{},tc:{},rs:{},nu:{},fs:{},mq:{},fz:{log:[],chg:0}};
+const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'rnd',cb:{},min:20,rf:'auto',exam:'2028-02',hy:1,goal:5,snd:1,trap:'auto',mix:'auto'},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{},maps:{},tc:{},rs:{},nu:{},fs:{},mq:{},fz:{log:[],chg:0}};
 let S=load();
 function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.cards)return deep(DEF,j)}catch(e){}return JSON.parse(JSON.stringify(DEF))}
 function deep(d,j){const o=JSON.parse(JSON.stringify(d));for(const k in j){o[k]=(j[k]&&typeof j[k]==='object'&&!Array.isArray(j[k])&&d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))?Object.assign(o[k],j[k]):j[k]}return o}
@@ -8101,8 +8106,13 @@ function buildSession(opts={}){
   const P=blockPlan(opts.all);
   let news=opts.free?[]:nextNew(P.nl);
   let revs=opts.free?shuf(CARDS.filter(c=>cs(c.id))).slice(0,Math.round(P.B/T_REV*.6)):P.due.slice(0,P.nr);
-  const Q=[];const rv=shuf(revs);
-  const RV=n=>rv.splice(0,n).forEach(c=>{const qi=revQi(c);Q.push({k:'q',card:c,qi,form:revForm(c,qi),rev:1})});
+  const Q=[],mix=mixOn();
+  // Por temas: los temas en orden al azar y, dentro de cada uno, sus tarjetas barajadas. Mezclados: todo al azar (como en el examen).
+  let rv=shuf(revs);if(!mix){const ot=shuf([...new Set(rv.map(c=>c.tema))]);rv.sort((a,b)=>ot.indexOf(a.tema)-ot.indexOf(b.tema))}
+  const pushR=c=>{const qi=revQi(c);Q.push({k:'q',card:c,qi,form:revForm(c,qi),rev:1})};
+  // Entre las nuevas: repasos del mismo tema (si no hay, no se mete ninguno de otro tema)
+  const RV=(n,tm)=>{if(mix){rv.splice(0,n).forEach(pushR);return}
+    for(let k=0;k<n;k++){const j=rv.findIndex(c=>c.tema===tm);if(j<0)break;pushR(rv.splice(j,1)[0])}};
   for(let g=0;g<news.length;g+=3){
     const grp=news.slice(g,g+3);
     // antes de la primera tarjeta de un tema: su mapa (una sola vez)
@@ -8112,15 +8122,19 @@ function buildSession(opts={}){
     // 1) antes de leer: intenta adivinar (no cuenta como fallo); 2) la tarjeta
     grp.forEach(c=>{if(S.set.pre!==0)Q.push({k:'q',card:c,qi:0,form:'mc',pre:1});Q.push({k:'learn',card:c})});
     // 3) repasos intercalados para que pase un rato
-    RV(2);
+    RV(2,grp[0].tema);
     // 4) la pregunta de verdad, ya con otras cosas en medio
     grp.forEach(c=>Q.push({k:'q',card:c,qi:0,form:'mc'}));
-    RV(2);
+    RV(2,grp[0].tema);
     // 5) una segunda pregunta distinta sobre cada tarjeta, en otro orden
     shuf(grp).forEach(c=>Q.push({k:'q',card:c,qi:c.q.length>1?1:0,form:c.q.length>1?(S.set.vf&&Math.random()<.25?'vf':'mc'):(S.set.vf?'vf':'mc')}));
-    RV(1);
+    RV(1,grp[0].tema);
   }
-  rv.forEach(c=>{const qi=revQi(c);Q.push({k:'q',card:c,qi,form:revForm(c,qi),rev:1})});
+  rv.forEach(pushR);
+  // Aviso al empezar cada tema en los repasos agrupados
+  if(!mix){let pt=null;for(let i=0;i<Q.length;i++){const it=Q[i];if(!it.card)continue;
+    if(it.rev&&it.card.tema!==pt){let n=0;for(let j=i;j<Q.length&&Q[j].rev&&Q[j].card.tema===it.card.tema;j++)n++;if(n>=3)it.hdr=n}
+    pt=it.card.tema}}
   const st={};news.forEach(c=>st[c.id]={nw:1,fail:0,left:0});revs.forEach(c=>st[c.id]={nw:0,fail:0,left:0});
   Q.forEach(it=>{if(it.k==='q'&&!it.pre)st[it.card.id].left++});
   SES={Q,i:0,st,ok:0,ko:0,nw:news.length,total:Q.length,free:!!opts.free,ans:null};
@@ -8218,7 +8232,7 @@ function renderItem(){
     return}
   it.t0=Date.now();
   REPCUR={id:c.id,t:c.t,q:null,mode:'',detail:''};
-  const ctx=`<div class="ctx"><span class="tag ${it.pre?'pre':it.rev?'rev':(it.k==='learn'?'new':'')}">${it.pre?'Antes de leer':it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema}: ${esc(c.lt)}</span><span class="tag n${c.nv}">Nivel ${c.nv}</span>${it.k==='learn'?pdfLink(c):''}${repLink()}</div>`;
+  const ctx=(it.hdr?`<div class="tm-hd"><b>Tema ${c.tema}</b> · ${it.hdr} repasos seguidos<span>${esc(TM[c.tema].n)}</span></div>`:'')+`<div class="ctx"><span class="tag ${it.pre?'pre':it.rev?'rev':(it.k==='learn'?'new':'')}">${it.pre?'Antes de leer':it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema}: ${esc(c.lt)}</span><span class="tag n${c.nv}">Nivel ${c.nv}</span>${it.k==='learn'?pdfLink(c):''}${repLink()}</div>`;
   if(it.k==='learn'){
     REPCUR.mode='Ficha (tarjeta)';REPCUR.detail=`Tema ${c.tema} · ${c.lt}\nTexto que se veía: ${plainTxt(c.x).slice(0,600)}`;
     stage.innerHTML=ctx+`<div class="ficha pop"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
@@ -8361,6 +8375,7 @@ function confetti(){const cv=$('#cele-c'),x=cv.getContext('2d');const W=cv.width
 // ---------- pantalla Hoy ----------
 // ---------- palabras trampa en las preguntas ----------
 const TRAPW=/(^|[^\p{L}])(no|ni|excepto|salvo|incorrect[ao]s?|fals[ao]s?|siempre|nunca|jamás|únicamente|solamente|sólo|solo|exclusivamente|ningún|ninguno|ninguna|en todo caso|en ningún caso)(?=[^\p{L}]|$)/giu;
+function mixOn(){const v=S.set.mix||'auto';return v==='mix'||(v==='auto'&&daysLeft()<=90)}
 function trapOn(){const v=S.set.trap||'auto';return v==='on'||(v==='auto'&&daysLeft()>30)}
 function trapQ(s){const h=esc(s);return trapOn()?h.replace(TRAPW,(m,a,w)=>a+'<b class="trap">'+w+'</b>'):h}
 // ---------- iconos de las filas ----------
@@ -8505,7 +8520,7 @@ function routeRow(id){return tmRow({id,n:TM[id].n,b:TM[id].b})}
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.59',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.60',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER}, del ${APP_DATE}. ${CARDS.length} tarjetas y ${QS.length} preguntas.`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -8710,7 +8725,7 @@ function renderSet(){
    const st=['mc','fc','vf'].filter(seen).map(f=>({mc:'test',fc:'recordar sin opciones',vf:'verdadero/falso'}[f]+' '+pc(f))).join(', ');
    $('#set-rf-n').textContent=(S.set.rf||'auto')==='auto'?'La app elige el formato de cada repaso. Lo que aún tienes flojo sale tipo test (pensando antes de ver las opciones); lo que ya sabes muy bien sale para recordar sin opciones, y solo cuando ve que ese formato te sale bien. Así siempre cuesta un poco pero aciertas la mayoría.'+(st?' Tu acierto reciente: '+st+'.':''):{fc:'Ves la pregunta, piensas la respuesta, la destapas y marcas si la sabías. Es lo más rápido y lo que mejor fija la memoria.',mix:'Mitad tarjeta rápida y mitad preguntas tipo test.',mc:'Todos los repasos con opciones, como en el examen.'}[S.set.rf]}
   $('#npd').textContent=$('#npd2').textContent=S.set.npd;$('#goal').textContent=S.set.goal||5;
-  $$('#set-snd button').forEach(b=>b.classList.toggle('on',+b.dataset.v===(S.set.snd===0?0:1)));$$('#set-trap button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.trap||'auto')));renderAdj();
+  $$('#set-snd button').forEach(b=>b.classList.toggle('on',+b.dataset.v===(S.set.snd===0?0:1)));$$('#set-trap button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.trap||'auto')));$$('#set-mix button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.mix||'auto')));renderAdj();
 }
 function applyTheme(){const r=document.documentElement;if(S.set.theme==='auto')r.removeAttribute('data-theme');else r.setAttribute('data-theme',S.set.theme)}
 
@@ -8823,6 +8838,7 @@ $('#tt-back').onclick=()=>go('pl');
 $('#st-fon').onclick=$('#tr-fon').onclick=()=>{$('#fon').hidden=!$('#fon').hidden};
 $$('[data-goal]').forEach(b=>b.onclick=()=>{S.set.goal=Math.max(2,Math.min(10,(S.set.goal||5)+ +b.dataset.goal));save();renderSet()});
 $$('#set-trap button').forEach(b=>b.onclick=()=>{S.set.trap=b.dataset.v;save();renderSet()});
+$$('#set-mix button').forEach(b=>b.onclick=()=>{S.set.mix=b.dataset.v;save();renderSet()});
 $$('#set-snd button').forEach(b=>b.onclick=()=>{S.set.snd=+b.dataset.v;save();renderSet();if(S.set.snd)SND('ok')});
 $('#sr-q').oninput=()=>{const q=$('#sr-q');clearTimeout(q.h);q.h=setTimeout(doSearch,150)};
 // ---------- sonidos (sintetizados, sin archivos) ----------
