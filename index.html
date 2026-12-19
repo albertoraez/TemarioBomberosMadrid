@@ -553,6 +553,16 @@ button.part{border:0;border-bottom:1px solid var(--line);background:none;width:1
 .hrow small{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
 .hrow b{font-family:var(--f-display);font-size:20px;font-variant-numeric:tabular-nums}.hrow b.ok{color:var(--ok)}.hrow b.ko{color:var(--warn)}
 .tbw{display:flex;flex-direction:column;gap:8px;padding:12px 0;border-bottom:1px solid var(--line)}
+
+/* 0.1.57: maquetar, palabras trampa, causas de fallo y riesgo */
+.mqv h2{font-size:22px;margin:4px 0 10px}.mqv ol,.mqv ul{margin:0 0 10px;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+.mk{padding:0 4px;border-radius:3px;color:#22272B;font-weight:600}.mk.g{background:#bff0c8}.mk.p{background:#ffd0e8}.mk.r{background:#ffc9c5}
+b.trap{font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.cf-r{display:flex;flex-wrap:wrap;gap:8px}.cf-r .chip{min-height:40px}
+.cf-l{margin-top:10px}.why-r{margin:10px 0;display:flex;flex-direction:column;gap:6px}
+.rk{display:grid;grid-template-columns:1fr auto auto;gap:6px 12px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);font-size:14.5px}
+.rk b{font-variant-numeric:tabular-nums}.rk b.ok{color:var(--ok)}.rk b.ko{color:var(--warn)}
+.rk.rk2{grid-template-columns:1fr auto}
 /* barra de pestañas */
 #tabs{background:var(--surface);border-top:1px solid var(--line)}
 #tabs button{font-weight:500;padding:9px 4px 10px;gap:3px}
@@ -682,6 +692,7 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
       <section class="grp"><h2>Plan hasta el examen</h2><div class="plan" id="plan"></div></section>
       <section class="grp"><h2>Días de estudio</h2><div id="pg-cal"></div></section>
       <section class="grp"><h2>Acierto en los repasos, por formato</h2><div id="pg-fmt"></div></section>
+      <section class="grp"><h2>Por qué fallas en los test</h2><div id="pg-why"></div></section>
       <section class="grp"><h2>Repasos de los próximos 14 días</h2><div id="pg-fc"></div></section>
       <section class="grp"><h2>Cómo llevas las tarjetas</h2><div id="pg-mk"></div></section>
       <section class="grp"><h2>Temas que llevas más avanzados</h2><div id="pg-tm"></div></section>
@@ -776,12 +787,17 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
         <div class="fld"><p class="lbl">Pregunta antes de cada tarjeta nueva</p>
           <div class="seg" id="set-pre"><button data-v="1">Sí</button><button data-v="0">No</button></div>
           <p class="note">Intentar adivinar antes de leer ayuda a recordar.</p></div>
+        <div class="fld"><p class="lbl">Palabras trampa en negrita</p>
+          <div class="seg" id="set-trap"><button data-v="auto">Automático</button><button data-v="on">Siempre</button><button data-v="off">Nunca</button></div>
+          <p class="note">Resalta «no», «excepto», «salvo», «siempre», «nunca»… En automático se quitan el último mes, para que te acostumbres a verlas solo, como en el examen.</p></div>
         <details class="how"><summary>Cómo funciona Hoy</summary>
           <p class="note"><b>Un tema cada vez.</b> Antes de su primera tarjeta ves el mapa del tema: de qué va, sus partes y las ideas clave. Los temas comunes y específicos se van alternando para que avancen a la par.</p>
           <p class="note"><b>Tarjeta nueva:</b> primero intentas adivinar, luego la lees y te pregunto dos veces con otras cosas en medio. Si fallas, vuelve a salir en la misma sesión hasta que la aciertes. Al día siguiente, después de dormir, la repasas otra vez.</p>
           <p class="note"><b>Repasos:</b> cada tarjeta lleva su propio ritmo según lo que te cuesta. Las fáciles vuelven más tarde y las difíciles antes. En automático, lo que tienes flojo sale tipo test y lo que dominas, para recordar sin opciones. Si fallas una que creías saber, vuelve al día siguiente y otra vez a los pocos días.</p>
           <p class="note"><b>Freno automático:</b> si tienes muchos repasos atrasados o aciertas menos del 85 %, entran menos tarjetas nuevas ese día. Los atrasados se reparten en varios días empezando por los que más riesgo tienen de olvidarse.</p>
           <p class="note"><b>Vueltas:</b> la primera vuelta acaba cuando has visto todas las tarjetas; cada vuelta siguiente, cuando has vuelto a pasar por todas. La carretera de Hoy calcula cuántas te da tiempo a dar con tu ritmo de las tres últimas semanas.</p>
+          <p class="note"><b>Maquetar:</b> antes de las tarjetas nuevas de un tema te propongo maquetar su PDF una vez (lectura para entender y tres colores: verde lo preguntable, rosa las cifras, rojo las leyes) y luego tapar y rehacer: recordar sin mirar sus partes. Puedes dejarlo para otro día.</p>
+          <p class="note"><b>Fallos en los test:</b> al fallar eliges por qué (no lo sabías, lo leíste mal, la cambiaste o lo confundiste). Si no lo sabías o lo confundiste, esa tarjeta vuelve hoy. En Progreso ves qué te quita más puntos. En los simulacros marcas lo seguro que estás y al final ves cuándo te compensa arriesgar.</p>
           <p class="note"><b>Tests:</b> al terminar un tema te propongo su test de cierre, y cada semana un test mixto de todo lo visto. Los fallos del modo test hacen que esa tarjeta vuelva hoy a tus repasos.</p>
           <p class="note"><b>Examen:</b> con la fecha que pongas arriba, el plan se divide en tres fases (aprender todo, consolidar y recta final) y los repasos se van acercando a medida que se acerca el examen.</p>
         </details>
@@ -7829,6 +7845,33 @@ c:'Muchas cifras por uso de edificio: apóyate en las tablas. Lo del SI 5 te afe
 r:'Enlaza con los temas 25 (vehículos) y 9 (fuego).'}
 };
 
+// 0.1.57: tarjetas nuevas del barrido de cobertura (se añaden al final de su lección para no mover las demás)
+(function(){
+const add=(tm,lessonTitle,card)=>{const t=T.find(x=>x.id===tm);const l=t&&t.L.find(x=>x.t===lessonTitle);
+  if(!l)throw new Error('lección no encontrada: '+tm+' '+lessonTitle);l.c.push(card)};
+
+add(33,'Urgencias neurológicas y psiquiátricas',{t:'Emergencias psiquiátricas',
+ x:'Alteración del pensamiento, la conducta o el ánimo que necesita <b>ayuda inmediata</b>. Lo primero: saber si el paciente es una <b>amenaza para sí mismo o para los demás</b>.<br><b>Para sí mismo</b>: conducta suicida o incapacidad de cuidarse (abandono de la higiene y la ropa, o <b>verbaliza intención de suicidio</b>).<br><b>Para los demás</b>: sube el tono de voz (amenazas, insultos), <b>tensión muscular</b> (se agarra a una silla), nerviosismo, hiperactividad (camina de un lado a otro, se retuerce las manos) y <b>evita el contacto visual</b>.<br>Trastornos de conducta: comportamientos persistentes y repetitivos que no respetan los derechos de otros ni las normas sociales.',
+ q:[
+ ['¿Qué es lo primero que hay que determinar ante una emergencia psiquiátrica?',['Si el paciente es una amenaza para sí mismo o para los demás','Si el paciente toma medicación psiquiátrica','Si el paciente tiene antecedentes de ingreso'],0],
+ ['¿Cuál de estos signos indica que el paciente puede ser una amenaza para los demás?',['Tensión muscular y evitar el contacto visual','Abandono de la higiene personal','Somnolencia y respiración lenta'],0],
+ ['¿Cuál de estos signos indica que el paciente puede ser una amenaza para sí mismo?',['Verbaliza su intención de suicidarse','Habla en un tono de voz muy alto','Camina de un lado a otro retorciéndose las manos'],0]]});
+
+add(22,'Ampliación: estructura, resistencias y colisión',{t:'Cinturón de seguridad y airbag',
+ x:'La cabina debe resistir la deformación <b>lateral y superior</b> (vuelco) y llevar los sistemas de retención más eficaces: <b>cinturón y airbag</b>.<br><b>Cinturón</b>: <b>tres puntos</b> de fijación al asiento y a la estructura; se desenrolla con facilidad y un <b>muelle recuperador</b> lo tensa sobre el cuerpo. En un frenazo brusco se <b>bloquea</b> por un mecanismo <b>mecánico o pirotécnico</b> según la deceleración.<br><b>Airbag</b>: bolsa que se infla con gas cuando la deceleración es tan grande que el conductor chocaría con el volante. Se infla en <b>milisegundos</b> por una <b>carga pirotécnica</b> en el centro del volante.<br>En choques entre vehículos sufren más los <b>más pequeños</b>: la rigidez y la altura del bastidor de los industriales es un riesgo para los turismos.',
+ q:[
+ ['¿Cuántos puntos de fijación debe tener el cinturón de seguridad de la cabina?',['Tres','Dos','Cuatro'],0],
+ ['¿Cómo se infla el airbag?',['Con el gas que genera una carga pirotécnica','Con aire comprimido del circuito de frenos','Con un pequeño compresor eléctrico'],0],
+ ['¿Qué produce el bloqueo del cinturón en un frenazo brusco?',['Un mecanismo mecánico o pirotécnico según la deceleración','Únicamente un sensor del pedal de freno','El muelle recuperador al llegar a su tope'],0]]});
+
+add(20,'Atención psicológica',{t:'Pautas durante la intervención',
+ x:'<b>Contacto visual</b> y, si se puede, a su misma altura; respetar los <b>silencios</b>. Mensajes cortos; lenguaje no verbal (mirada, contacto físico si lo permite).<br>Informar <b>sin mentir</b>: mejor un «no sé» que una mentira; sin detalles ni tecnicismos y sin quitar importancia («no ha pasado nada», «hay quien está peor»).<br>Atenderla <b>donde está</b>; si salió despedida, no moverla hasta que sea seguro. Explicarle qué se hace y por qué (cortes, cristales). <b>Darle la mano</b> si lo permite; el guante de látex no es barrera. <b>No dejarla sola</b> nunca, sobre todo a los niños.<br>No hablar delante de ella como si no estuviera; sin culpas ni juicios. A una persona muy alterada, <b>distraerla</b> con una tarea. Sus pertenencias en el vehículo las custodia la <b>Guardia Civil</b>. A los <b>curiosos</b>, darles una tarea sencilla (mantas, sujetar un suero).',
+ q:[
+ ['Si la víctima pregunta por el estado de un acompañante y no lo sabes, ¿qué debes hacer?',['Decirle que no lo sabes, sin mentir','Decirle que está bien para tranquilizarla','Cambiar de tema sin contestar'],0],
+ ['¿Qué se recomienda hacer con los curiosos en un accidente de tráfico?',['Darles alguna tarea sencilla, como buscar mantas','Pedirles siempre que se marchen del lugar','Dejar que miren mientras no molesten'],0],
+ ['Ante una persona francamente alterada en el lugar del accidente, el manual recomienda:',['Distraerla dándole alguna tarea o preguntándole algo irrelevante','Dejarla sola hasta que se calme','Explicarle con detalle el estado de los heridos'],0]]});
+})();
+
 </script>
 <script>
 "use strict";
@@ -7863,7 +7906,7 @@ const ROUTE=T.map(t=>t.id).sort((a,b)=>a-b);
 // ---------- estado ----------
 const KEY='tbm-v1';
 const CL={doc:null,busy:false,dirty:false,t:0};
-const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'rnd',cb:{},min:20,rf:'auto',exam:'2028-02',hy:1,goal:5,snd:1},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{},maps:{},tc:{},rs:{},nu:{},fs:{}};
+const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0},notes:{},set:{npd:8,cur:ROUTE[0],mode:'tema',theme:'auto',vf:1,blk:'rnd',cb:{},min:20,rf:'auto',exam:'2028-02',hy:1,goal:5,snd:1,trap:'auto'},tests:[],prac:{reto:0,pj:{}},time:{},pdfh:{},pdfp:{},maps:{},tc:{},rs:{},nu:{},fs:{},mq:{},fz:{log:[],chg:0}};
 let S=load();
 function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.cards)return deep(DEF,j)}catch(e){}return JSON.parse(JSON.stringify(DEF))}
 function deep(d,j){const o=JSON.parse(JSON.stringify(d));for(const k in j){o[k]=(j[k]&&typeof j[k]==='object'&&!Array.isArray(j[k])&&d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))?Object.assign(o[k],j[k]):j[k]}return o}
@@ -8053,6 +8096,8 @@ function buildSession(opts={}){
     const grp=news.slice(g,g+3);
     // antes de la primera tarjeta de un tema: su mapa (una sola vez)
     grp.forEach(c=>{if(!S.maps[c.tema]&&!Q.some(x=>x.k==='map'&&x.tema===c.tema))Q.push({k:'map',tema:c.tema,card:c})});
+    // después del mapa: maquetar el PDF del tema (una vez; se puede dejar para otro día)
+    grp.forEach(c=>{const m=S.mq[c.tema];if(PDFT[c.tema]&&!(m&&m.done)&&!(m&&m.skip===today())&&!Q.some(x=>x.k==='mq'&&x.tema===c.tema))Q.push({k:'mq',tema:c.tema,card:c})});
     // 1) antes de leer: intenta adivinar (no cuenta como fallo); 2) la tarjeta
     grp.forEach(c=>{if(S.set.pre!==0)Q.push({k:'q',card:c,qi:0,form:'mc',pre:1});Q.push({k:'learn',card:c})});
     // 3) repasos intercalados para que pase un rato
@@ -8135,6 +8180,23 @@ function renderItem(){
   SES.ans=null;
   if(!it){endStudy();return}
   const c=it.card,t=TM[c.tema];
+  if(it.k==='mq'){REPCUR=null;
+    stage.innerHTML=`<div class="ctx"><span class="tag map">Maquetar</span><span>Tema ${t.id}: ${esc(t.n)}</span></div><div class="mqv"><h2>Maqueta el tema antes de sus tarjetas</h2>
+      <ol><li><b>Una lectura sin subrayar</b>, solo para entenderlo.</li><li><b>Segunda lectura con tres colores:</b> <span class="mk g">verde</span> lo que pueden preguntar, <span class="mk p">rosa</span> cifras y plazos, <span class="mk r">rojo</span> leyes y artículos. Marca las excepciones («salvo», «excepto»).</li><li><b>Notas en el margen:</b> por qué es así, con qué otro tema se relaciona y la palabra fonética de cada cifra.</li></ol>
+      <p class="note">Unos 45 a 60 minutos. Si te pasas, ya estás decorando: lo que fija los datos son las tarjetas y los test.</p></div>`;
+    panel.innerHTML=`<button class="btn primary block" id="mq-pdf">Abrir el PDF con los rotuladores</button><button class="btn block" id="mq-done">Ya lo he maquetado</button><button class="lnk" id="mq-skip">Hoy no: seguir con las tarjetas</button>`;
+    $('#mq-pdf').onclick=()=>{PVO.m='hl';PVO.c='g';pvoSave();openPdf(PDFT[t.id],[pdfFirst(t.id)])};
+    $('#mq-done').onclick=()=>{S.mq[t.id]={done:1,at:Date.now()};save();SES.Q.splice(SES.i+1,0,{k:'rr',tema:t.id,card:c});toast('Tema '+t.id+' maquetado');next()};
+    $('#mq-skip').onclick=()=>{S.mq[t.id]={skip:today(),at:Date.now()};save();next()};
+    return}
+  if(it.k==='rr'){REPCUR=null;const m=(typeof TMAP!=='undefined'&&TMAP[t.id])||null;
+    stage.innerHTML=`<div class="ctx"><span class="tag map">Tapar y rehacer</span><span>Tema ${t.id}: ${esc(t.n)}</span></div><div class="mqv"><h2>Sin mirar: ¿qué recuerdas de cada parte?</h2><p class="note">Dilo en voz alta o escríbelo. Luego destapa las ideas clave y compara: lo que no te salga es lo que aún no sabes.</p>
+      <ol>${GO[t.id].map(li=>`<li>${esc(t.L[li].t)}</li>`).join('')}</ol><div id="rr-k" hidden>${m?`<h2>Ideas clave</h2><ul>${m.k.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'<p class="note">Compáralo con tu esquema o con el PDF.</p>'}</div></div>`;
+    panel.innerHTML=`<button class="btn primary block" id="rr-show">Ver las ideas clave</button>`;
+    $('#rr-show').onclick=()=>{$('#rr-k').hidden=false;panel.innerHTML=`<p class="lbl">¿Cuánto te salía sin mirar?</p><div class="vf v3"><button class="opt" data-v="0">Poco</button><button class="opt" data-v="1">La mitad</button><button class="opt" data-v="2">Casi todo</button></div>`;
+      $$('#st-panel .opt').forEach(b=>b.onclick=()=>{const v=+b.dataset.v;S.mq[t.id]=Object.assign(S.mq[t.id]||{done:1},{rr:v,at:Date.now()});save();
+        toast(v===2?'Muy bien: ahora las tarjetas lo fijan':v===1?'Normal la primera vez: las tarjetas harán el resto':'Normal al principio: las tarjetas y los repasos lo irán fijando');next()})};
+    return}
   if(it.k==='map'){REPCUR=null;
     stage.innerHTML=`<div class="ctx"><span class="tag map">Antes de empezar</span><span>Tema ${t.id}: ${esc(t.n)}</span></div>`+mapHTML(t.id);
     panel.innerHTML=`<button class="btn primary block" id="go">Empezar con las tarjetas</button>${PDFT[t.id]?'<button class="btn block small" id="map-pdf" type="button">Hojear el PDF del tema</button>':''}<p class="hint keys">Pulsa Intro para seguir</p>`;
@@ -8158,22 +8220,22 @@ function renderItem(){
    else{REPCUR.mode='Test';REPCUR.detail=base+`\nOpciones: ${Qi.opts.join(' | ')}\nCorrecta: ${Qi.opts[Qi.corr]}`}}
   if(it.form==='fc'&&OPTDEP.test(Qi.q.p)){it.form='mc';Qi.form='mc'}
   if(it.form==='fc'){
-    stage.innerHTML=ctx+`<p class="note">Piensa la respuesta y luego destápala.</p><div class="qq">${esc(Qi.q.p)}</div><div class="fc-a" hidden><span class="lbl">Respuesta</span><b>${esc(Qi.q.o[Qi.q.c])}</b></div>`;
+    stage.innerHTML=ctx+`<p class="note">Piensa la respuesta y luego destápala.</p><div class="qq">${trapQ(Qi.q.p)}</div><div class="fc-a" hidden><span class="lbl">Respuesta</span><b>${esc(Qi.q.o[Qi.q.c])}</b></div>`;
     panel.innerHTML=`<button class="btn primary block" id="fc-show">Mostrar respuesta</button><p class="hint keys">Espacio para destapar</p>`;
     $('#fc-show').onclick=()=>{$('#st-stage .fc-a').hidden=false;panel.innerHTML=`<div class="vf v3"><button class="opt" data-v="0"><span class="k">N</span>No lo sabía</button><button class="opt" data-v="h"><span class="k">M</span>Más o menos</button><button class="opt" data-v="1"><span class="k">S</span>Lo sabía</button></div><p class="hint keys">«Más o menos»: sabías la idea pero no exacta. Teclas N, M y S.</p>`;
       $$('#st-panel .opt').forEach(b=>b.onclick=()=>{const v=b.dataset.v;if(v==='h'){const r=SES.st[SES.Q[SES.i].card.id];if(r)r.doubt=1}answer(v!=='0',b,false,v==='h'?.5:undefined)})};
   }else if(it.form==='vf'){
-    stage.innerHTML=ctx+`<p class="note">¿Es correcta esta respuesta?</p><div class="qq">${esc(Qi.q.p)}</div><div class="prop">${esc(Qi.prop)}</div>`;
+    stage.innerHTML=ctx+`<p class="note">¿Es correcta esta respuesta?</p><div class="qq">${trapQ(Qi.q.p)}</div><div class="prop">${trapQ(Qi.prop)}</div>`;
     panel.innerHTML=`<div class="vf"><button class="opt" data-v="1"><span class="k">V</span>Verdadero</button><button class="opt" data-v="0"><span class="k">F</span>Falso</button></div><button class="idk" type="button">No lo sé</button><p class="hint keys">Teclas V y F; 0 para «No lo sé».</p>`;
     $$('#st-panel .opt').forEach(b=>b.onclick=()=>answer(b.dataset.v==='1'===Qi.truth,b));
     $('#st-panel .idk').onclick=()=>answer(false,$('#st-panel .idk'),true);
   }else if(it.rev&&!it.retry&&S.set.hy!==0&&!it.hyOk){
     // primero intenta recordar la respuesta sin opciones; luego eliges
-    stage.innerHTML=ctx+`<div class="qq">${esc(Qi.q.p)}</div><p class="note hy-n">Piensa la respuesta antes de ver las opciones.</p>`;
+    stage.innerHTML=ctx+`<div class="qq">${trapQ(Qi.q.p)}</div><p class="note hy-n">Piensa la respuesta antes de ver las opciones.</p>`;
     panel.innerHTML=`<button class="btn primary block" id="hy-show">Ver opciones</button><p class="hint keys">Espacio para ver las opciones</p>`;
     $('#hy-show').onclick=()=>{it.hyOk=1;renderItem()};
   }else{
-    stage.innerHTML=ctx+(it.pre?`<p class="note pre-note">Todavía no has visto esta tarjeta. Intenta adivinar: equivocarte aquí no cuenta y te ayuda a recordarla después.</p>`:'')+`<div class="qq">${esc(Qi.q.p)}</div>`;
+    stage.innerHTML=ctx+(it.pre?`<p class="note pre-note">Todavía no has visto esta tarjeta. Intenta adivinar: equivocarte aquí no cuenta y te ayuda a recordarla después.</p>`:'')+`<div class="qq">${trapQ(Qi.q.p)}</div>`;
     panel.innerHTML=Qi.opts.map((o,i)=>`<button class="opt" data-i="${i}"><span class="k">${'ABC'[i]}</span><span>${esc(o)}</span></button>`).join('')+(it.pre?'':`<button class="idk" type="button">No lo sé</button>`)+`<p class="hint keys">Teclas 1, 2, 3 o A, B, C${it.pre?'':'; 0 para «No lo sé»'}</p>`;
     $$('#st-panel .opt').forEach(b=>b.onclick=()=>answer(+b.dataset.i===Qi.corr,b));
     {const k=$('#st-panel .idk');if(k)k.onclick=()=>answer(false,k,true)}
@@ -8279,6 +8341,10 @@ function confetti(){const cv=$('#cele-c'),x=cv.getContext('2d');const W=cv.width
   let t=0;(function f(){x.clearRect(0,0,W,H);P.forEach(p=>{p.vy+=H*.0006;p.x+=p.vx;p.y+=p.vy;p.a+=p.va;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});if(++t<150&&!$('#cele').hidden)requestAnimationFrame(f);else x.clearRect(0,0,W,H)})()}
 
 // ---------- pantalla Hoy ----------
+// ---------- palabras trampa en las preguntas ----------
+const TRAPW=/(^|[^\p{L}])(no|ni|excepto|salvo|incorrect[ao]s?|fals[ao]s?|siempre|nunca|jamás|únicamente|solamente|sólo|solo|exclusivamente|ningún|ninguno|ninguna|en todo caso|en ningún caso)(?=[^\p{L}]|$)/giu;
+function trapOn(){const v=S.set.trap||'auto';return v==='on'||(v==='auto'&&daysLeft()>30)}
+function trapQ(s){const h=esc(s);return trapOn()?h.replace(TRAPW,(m,a,w)=>a+'<b class="trap">'+w+'</b>'):h}
 // ---------- iconos de las filas ----------
 const IC={
   flag:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>',
@@ -8421,7 +8487,7 @@ function routeRow(id){return tmRow({id,n:TM[id].n,b:TM[id].b})}
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.56',APP_DATE='18 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.57',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER}, del ${APP_DATE}. ${CARDS.length} tarjetas y ${QS.length} preguntas.`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
@@ -8469,15 +8535,19 @@ function renderTQ(){
   const it=TR.items[TR.i],N=TR.items.length;
   $('#tr-bar i').style.width=(100*TR.i/N)+'%';$('#tr-left').textContent=(TR.i+1)+'/'+N;
   const c=it.card;
-  const locked=TR.mode==='now'&&it.a!==null;
+  const locked=TR.mode==='now'&&it.a!==null;const why=locked&&it.a!==it.corr?causeH(it):'';
   REPCUR={id:c.id,t:c.t,q:it.q.p,mode:'Test ('+(TR.mode==='now'?'con corrección inmediata':'corrección al final')+')',detail:`Tema ${c.tema} · ${c.lt}\nOpciones: ${it.opts.join(' | ')}\nCorrecta: ${it.opts[it.corr]}\nTexto de la tarjeta: ${plainTxt(c.x).slice(0,600)}`};
-  $('#tr-stage').innerHTML=`<div class="ctx"><span class="tag">Pregunta ${TR.i+1}</span><span>Tema ${c.tema}: ${esc(TM[c.tema].n)}</span>${repLink()}</div><div class="qq">${esc(it.q.p)}</div>`+
-    (locked?`<div class="fb ${it.a===it.corr?'ok':'bad'}">${it.a===it.corr?'¡Correcto!':'No es así. Correcta: '+esc(it.opts[it.corr])}</div><div class="ficha mini"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`:'');
+  $('#tr-stage').innerHTML=`<div class="ctx"><span class="tag">Pregunta ${TR.i+1}</span><span>Tema ${c.tema}: ${esc(TM[c.tema].n)}</span>${repLink()}</div><div class="qq">${trapQ(it.q.p)}</div>`+
+    (locked?`<div class="fb ${it.a===it.corr?'ok':'bad'}">${it.a===it.corr?'¡Correcto!':'No es así. Correcta: '+esc(it.opts[it.corr])}</div>${why}<div class="ficha mini"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`:'');
   const cl=i=>locked?(i===it.corr?' good':(i===it.a?' wrong':' dim')):(i===it.a?' sel':'');
-  $('#tr-panel').innerHTML=it.opts.map((o,i)=>`<button class="opt${cl(i)}" data-i="${i}"><span class="k">${'ABC'[i]}</span><span>${esc(o)}</span></button>`).join('')+
+  const conf=TR.sim&&it.a!==null?`<p class="lbl cf-l">¿Cómo de seguro estás?</p><div class="cf-r">${[['s','Segura'],['d','Dudo entre dos'],['c','A ciegas']].map(([k,l])=>`<button class="chip${(it.cf||'')===k?' on':''}" data-cf="${k}">${l}</button>`).join('')}</div>`:'';
+  $('#tr-panel').innerHTML=it.opts.map((o,i)=>`<button class="opt${cl(i)}" data-i="${i}"><span class="k">${'ABC'[i]}</span><span>${esc(o)}</span></button>`).join('')+conf+
     `<div class="row">${TR.i>0?'<button class="btn small" id="tq-prev">‹ Anterior</button>':''}<button class="btn small" id="tq-blank" style="flex:1">${it.a===null?'Dejar en blanco':'Borrar respuesta'}</button>${TR.i<N-1?'<button class="btn small primary" id="tq-next" style="flex:1">Siguiente ›</button>':'<button class="btn small primary" id="tq-end" style="flex:1">Terminar y corregir</button>'}</div>`;
-  $$('#tr-panel .opt').forEach(b=>b.onclick=()=>{if(locked)return;it.a=+b.dataset.i;if(TR.mode==='now'){SND(it.a===it.corr?'ok':'ko');renderTQ()}else{renderTQ();setTimeout(()=>{if(TR&&TR.i<N-1&&TR.items[TR.i]===it){TR.i++;renderTQ()}},220)}});
-  const bl=$('#tq-blank');if(bl){bl.disabled=locked;bl.onclick=()=>{it.a=null;if(TR.i<N-1){TR.i++}renderTQ()}}
+  $$('#tr-panel .opt').forEach(b=>b.onclick=()=>{if(locked)return;const v=+b.dataset.i;if(it.a0==null)it.a0=v;if(it.a===it.corr&&v!==it.corr)it.chg=1;it.a=v;
+    if(TR.mode==='now'){SND(it.a===it.corr?'ok':'ko');renderTQ()}else if(TR.sim){if(!it.cf)it.cf='s';renderTQ()}else{renderTQ();setTimeout(()=>{if(TR&&TR.i<N-1&&TR.items[TR.i]===it){TR.i++;renderTQ()}},220)}});
+  $$('#tr-panel [data-cf]').forEach(b=>b.onclick=()=>{it.cf=b.dataset.cf;if(TR.i<N-1){TR.i++}renderTQ()});
+  causeBind($('#tr-stage'));
+  const bl=$('#tq-blank');if(bl){bl.disabled=locked;bl.onclick=()=>{it.a=null;it.cf=null;if(TR.i<N-1){TR.i++}renderTQ()}}
   const nx=$('#tq-next');if(nx)nx.onclick=()=>{TR.i++;renderTQ()};
   const pv=$('#tq-prev');if(pv)pv.onclick=()=>{TR.i--;renderTQ()};
   const en=$('#tq-end');if(en)en.onclick=()=>{const blanks=TR.items.filter(x=>x.a===null).length;if(blanks&&!en.dataset.sure){en.dataset.sure=1;en.textContent=`Hay ${blanks} en blanco. ¿Corregir?`;return}endTest()};
@@ -8494,14 +8564,29 @@ function endTest(){
   $('#tr-bar i').style.width='100%';$('#tr-left').textContent='';$('#tr-timer').textContent='';
   const cls=nota>=7?'ok':nota>=5?'warn':'bad';const mins=Math.round((Date.now()-TR.t0)/60000);
   const wrong=TR.items.filter(it=>it.a!==it.corr);
+  const chg=TR.items.filter(it=>it.chg&&it.a!==it.corr).length;if(chg){S.fz.chg=(S.fz.chg||0)+chg;save()}
+  const simH=TR.sim?riskH(TR.items,N):'';
   $('#tr-stage').innerHTML=`<div class="card"><h2>Resultado</h2><div class="row between"><div class="res-big ${cls}">${nota.toFixed(2).replace('.',',')}</div><span class="note" style="text-align:right">sobre 10<br>${mins} min</span></div>
    <div class="stats"><div class="stat"><b style="color:var(--ok)">${a}</b><span>aciertos</span></div><div class="stat"><b style="color:var(--bad)">${f}</b><span>fallos (−${(f/3).toFixed(2).replace('.',',')})</span></div><div class="stat"><b>${b}</b><span>en blanco</span></div></div>
-   <p class="note">Puntuación neta: ${net.toFixed(2).replace('.',',')} de ${N}. Cada fallo resta un tercio de acierto; las preguntas en blanco no cuentan.${f?' Las tarjetas falladas que ya habías estudiado vuelven hoy a tus repasos.':''}</p></div>
-   ${wrong.length?`<div class="card"><h2>Repasa ${wrong.length===1?'esta':'estas '+wrong.length}</h2>${wrong.map(it=>`<div class="rv"><span class="note">Tema ${it.card.tema}</span><span class="q">${esc(it.q.p)}</span><span class="a">✓ ${esc(it.q.o[it.q.c])}</span><span class="y${it.a===null?' blank':''}">${it.a===null?'En blanco':'✗ '+esc(it.opts[it.a])}</span><details><summary>Ver la tarjeta</summary><div class="ficha mini" style="margin-top:8px"><h3>${esc(it.card.t)}</h3><div class="tx">${it.card.x}</div>${memH(it.card)}</div></details></div>`).join('')}</div>`:'<div class="fb ok">¡Pleno! Ninguna incorrecta.</div>'}`;
+   <p class="note">Puntuación neta: ${net.toFixed(2).replace('.',',')} de ${N}. Cada fallo resta un tercio de acierto; las preguntas en blanco no cuentan.${f?' Las tarjetas falladas que ya habías estudiado vuelven hoy a tus repasos.':''}${chg?` <b>Cambiaste ${chg===1?'una respuesta que tenías bien':chg+' respuestas que tenías bien'}.</b>`:''}</p></div>${simH}
+   ${wrong.length?`<div class="card"><h2>Repasa ${wrong.length===1?'esta':'estas '+wrong.length}</h2>${wrong.map(it=>`<div class="rv"><span class="note">Tema ${it.card.tema}</span><span class="q">${esc(it.q.p)}</span><span class="a">✓ ${esc(it.q.o[it.q.c])}</span><span class="y${it.a===null?' blank':''}">${it.a===null?'En blanco':'✗ '+esc(it.opts[it.a])}</span>${it.a!==null?causeH(it):''}<details><summary>Ver la tarjeta</summary><div class="ficha mini" style="margin-top:8px"><h3>${esc(it.card.t)}</h3><div class="tx">${it.card.x}</div>${memH(it.card)}</div></details></div>`).join('')}</div>`:'<div class="fb ok">¡Pleno! Ninguna incorrecta.</div>'}`;
+  causeBind($('#tr-stage'));
   $('#tr-panel').innerHTML=`<div class="row"><button class="btn block" id="tq-again">Otro test igual</button><button class="btn primary block" id="tq-out">Volver</button></div>`;
-  $('#tq-out').onclick=closeTest;$('#tq-again').onclick=()=>{const s=TR.sim;closeTest();startTest(s)};
+  $('#tq-out').onclick=()=>closeTest();$('#tq-again').onclick=()=>{const s=TR.sim,b=TRBACK;closeTest(1);TRBACK=b;showView('test');startTest(s)};
   $('.view#test-run .stage').scrollTop=0;
 }
+const CAUSES=[['ns', 'No lo sabía'], ['lm', 'Lo leí mal'], ['cb', 'Dudé y la cambié'], ['cf', 'Lo confundí con otro dato']];
+function causeH(it){const k=it.why;return `<div class="why-r" data-q="${it.q.qid}"><span class="lbl">¿Por qué la has fallado?</span><div class="cf-r">${CAUSES.map(([c,l])=>`<button class="chip${k===c?' on':''}" data-why="${c}">${l}</button>`).join('')}</div></div>`}
+function causeBind(root){if(!root)return;[...root.querySelectorAll('.why-r')].forEach(w=>{const qid=w.dataset.q,it=TR&&TR.items.find(x=>String(x.q.qid)===qid);
+  [...w.querySelectorAll('[data-why]')].forEach(b=>b.onclick=()=>{if(!it)return;const c=b.dataset.why;it.why=c;S.fz.log=(S.fz.log||[]).filter(e=>!(e.q===it.q.qid&&e.t===TR.t0));S.fz.log.push({at:Date.now(),t:TR.t0,q:it.q.qid,c,tm:it.card.tema});if(S.fz.log.length>300)S.fz.log.shift();
+    if(c==='ns'||c==='cf'){const s=cs(it.card.id);if(s){s.due=today();s.at=Date.now()}}save();[...w.querySelectorAll('[data-why]')].forEach(x=>x.classList.toggle('on',x===b))})})}
+function riskH(items,N){const L={s:'Seguras',d:'Dudo entre dos',c:'A ciegas'},st={s:[0,0],d:[0,0],c:[0,0]};
+  items.forEach(it=>{if(it.a===null)return;const k=it.cf||'s';st[k][0]++;if(it.a===it.corr)st[k][1]++});
+  const nota=ks=>{let a=0,f=0;items.forEach(it=>{if(it.a===null||!ks.includes(it.cf||'s'))return;it.a===it.corr?a++:f++});return Math.max(0,10*(a-f/3)/N)};
+  const fm=x=>x.toFixed(2).replace('.',',');const rows=Object.keys(L).filter(k=>st[k][0]).map(k=>{const p=st[k][1]/st[k][0];
+    return `<div class="rk"><span>${L[k]}</span><span>${st[k][1]} de ${st[k][0]} (${Math.round(100*p)} %)</span><b class="${p>.25?'ok':'ko'}">${p>.25?'Contéstalas':'Mejor en blanco'}</b></div>`}).join('');
+  return `<div class="card"><h2>Cuándo te compensa arriesgar</h2><p class="note">Con un tercio de penalización, contestar compensa si aciertas más del 25 % de las veces.</p>${rows}
+    <div class="rk rk2"><span>Nota si solo contestas las seguras</span><b>${fm(nota(['s']))}</b></div><div class="rk rk2"><span>Nota con las seguras y las de dudo entre dos</span><b>${fm(nota(['s','d']))}</b></div><div class="rk rk2"><span>Nota contestándolo todo (la real)</span><b>${fm(nota(['s','d','c']))}</b></div></div>`}
 function closeTest(stay){if(TR)clearInterval(TR.tk);TR=null;$('#test-run').style.display='none';$('#test-setup').style.display='';document.body.classList.remove('studying');renderTestSetup();
   const b=TRBACK;TRBACK='test';if(!stay&&b!=='test')go(b)}
 
@@ -8545,7 +8630,7 @@ function retoPool(){let p=QS.filter(q=>cs(q.card.id));if(p.length<20){const t=cu
 function startReto(){const prev=PR;openPrac(prev&&prev.back);PR={k:'reto',back:PRBACK,pool:shuf(retoPool()),i:0,ok:0,ko:0,t0:Date.now(),lim:120};PR.tk=setInterval(retoTick,250);retoTick();retoQ()}
 function retoTick(){if(!PR||PR.k!=='reto'||PR.done)return;const left=PR.lim-(Date.now()-PR.t0)/1000;prTop(1-left/PR.lim,PR.ok+' ✓',fmt(left));$('#pr-timer').classList.toggle('low',left<20);if(left<=0)retoEnd()}
 function retoQ(){if(PR.i>=PR.pool.length)PR.pool=PR.pool.concat(shuf(PR.pool));const q=PR.pool[PR.i],it=mkQ(q.card,q.qi,'mc');PR.lock=false;
-  $('#pr-stage').innerHTML=`<div class="ctx"><span class="tag">Reto</span><span>Tema ${q.card.tema}: ${esc(TM[q.card.tema].n)}</span></div><div class="qq">${esc(it.q.p)}</div>`;
+  $('#pr-stage').innerHTML=`<div class="ctx"><span class="tag">Reto</span><span>Tema ${q.card.tema}: ${esc(TM[q.card.tema].n)}</span></div><div class="qq">${trapQ(it.q.p)}</div>`;
   $('#pr-panel').innerHTML=it.opts.map((o,i)=>`<button class="opt" data-i="${i}"><span class="k">${'ABC'[i]}</span><span>${esc(o)}</span></button>`).join('');
   $$('#pr-panel .opt').forEach(b=>b.onclick=()=>{if(PR.lock||PR.done)return;PR.lock=true;const ok=+b.dataset.i===it.corr;qsRec(it.q,ok);SND(ok?'ok':'ko');ok?PR.ok++:PR.ko++;
     $$('#pr-panel .opt').forEach(x=>x.classList.add(+x.dataset.i===it.corr?'good':(x===b?'wrong':'dim')));PR.i++;
@@ -8607,7 +8692,7 @@ function renderSet(){
    const st=['mc','fc','vf'].filter(seen).map(f=>({mc:'test',fc:'recordar sin opciones',vf:'verdadero/falso'}[f]+' '+pc(f))).join(', ');
    $('#set-rf-n').textContent=(S.set.rf||'auto')==='auto'?'La app elige el formato de cada repaso. Lo que aún tienes flojo sale tipo test (pensando antes de ver las opciones); lo que ya sabes muy bien sale para recordar sin opciones, y solo cuando ve que ese formato te sale bien. Así siempre cuesta un poco pero aciertas la mayoría.'+(st?' Tu acierto reciente: '+st+'.':''):{fc:'Ves la pregunta, piensas la respuesta, la destapas y marcas si la sabías. Es lo más rápido y lo que mejor fija la memoria.',mix:'Mitad tarjeta rápida y mitad preguntas tipo test.',mc:'Todos los repasos con opciones, como en el examen.'}[S.set.rf]}
   $('#npd').textContent=$('#npd2').textContent=S.set.npd;$('#goal').textContent=S.set.goal||5;
-  $$('#set-snd button').forEach(b=>b.classList.toggle('on',+b.dataset.v===(S.set.snd===0?0:1)));renderAdj();
+  $$('#set-snd button').forEach(b=>b.classList.toggle('on',+b.dataset.v===(S.set.snd===0?0:1)));$$('#set-trap button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.trap||'auto')));renderAdj();
 }
 function applyTheme(){const r=document.documentElement;if(S.set.theme==='auto')r.removeAttribute('data-theme');else r.setAttribute('data-theme',S.set.theme)}
 
@@ -8626,6 +8711,11 @@ function renderProg(){renderPlan();const td=today(),N=CARDS.length;
   $('#pg-cal').innerHTML=h;
   const F=[['mc','Tipo test'],['vf','Verdadero o falso'],['fc','Sin opciones']].filter(([f])=>((S.fs||{})[f]||[0])[0]>=3);
   $('#pg-fmt').innerHTML=F.length?`<div class="fm">${F.map(([f,l])=>{const p=Math.round(100*fmtRate(f));return `<span>${l}</span><div class="bar"><i style="width:${p}%;background:${p>=80?'var(--ok)':p>=65?'var(--warn)':'var(--accent)'}"></i></div><b>${p} %</b>`}).join('')}</div><p class="note">Aciertos a la primera en tus últimos repasos. En automático, la app usa más el formato que mejor te sale.</p>`:'<p class="note">Cuando hagas unos cuantos repasos, aquí verás qué formato te sale mejor.</p>';
+  {const W=[['ns','No lo sabía','Son huecos de memoria: esas tarjetas ya vuelven hoy a tus repasos.'],['lm','Lo leí mal','Lee el enunciado entero antes de mirar las opciones y busca las palabras trampa.'],['cb','Dudé y la cambié','Si no tienes un motivo claro para cambiarla, quédate con tu primera respuesta.'],['cf','Lo confundí con otro dato','Practica juntos los datos que se parecen: las tablas resumen y las parejas sirven para eso.']];
+    const lg=(S.fz&&S.fz.log)||[],cnt={};lg.forEach(e=>cnt[e.c]=(cnt[e.c]||0)+1);const tot=lg.length,chg=(S.fz&&S.fz.chg)||0;
+    if(!tot&&!chg)$('#pg-why').innerHTML='<p class="note">Cuando falles en un test y marques por qué, aquí verás qué te quita más puntos.</p>';
+    else{const mx=Math.max(1,...W.map(w=>cnt[w[0]]||0)),top=W.slice().sort((a,b)=>(cnt[b[0]]||0)-(cnt[a[0]]||0))[0];
+      $('#pg-why').innerHTML=`<div class="fm">${W.map(([k,l])=>`<span>${l}</span><div class="bar"><i style="width:${Math.round(100*(cnt[k]||0)/mx)}%;background:var(--accent)"></i></div><b>${cnt[k]||0}</b>`).join('')}</div>${tot?`<p class="note">Lo que más te quita: <b>${top[1].toLowerCase()}</b>. ${top[2]}</p>`:''}${chg?`<p class="note">En tus test has cambiado ${chg===1?'una respuesta que tenías bien':chg+' respuestas que tenías bien'}.</p>`:''}`}}
   const fc=Array(14).fill(0);Object.values(S.cards).forEach(c=>{if(c.due==null)return;const k=c.due-td;if(k<14)fc[Math.max(0,k)]++});const mx=Math.max(1,...fc);
   $('#pg-fc').innerHTML=`<div class="f14" role="img" aria-label="Repasos por día en las próximas dos semanas">${fc.map(n=>`<i style="height:${Math.round(100*n/mx)}%" title="${n}"></i>`).join('')}</div><div class="f14x"><span>Hoy</span><span>Dentro de dos semanas</span></div><p class="note">Hoy ${fc[0]} contando los atrasados; mañana ${fc[1]}.</p>`;
   const cnt=[0,0,0,0,0];CARDS.forEach(c=>cnt[mastery(c.id)]++);
@@ -8668,8 +8758,11 @@ function renderTemario(){const el=$('#tm-list'),list=TMV==null;$('#tm-top').hidd
         return `<details class="lesson"${op?' open':''}><summary><span class="tag n${l.nv}">Nivel ${l.nv}</span>${esc(l.t)}<span class="ct">${sv}/${cc.length}</span></summary><div class="cards">${cc.map(c=>{const mm=mastery(c.id);return `<div class="ficha mini tap" data-c="${c.id}" style="border-left-color:var(--m${mm||0})"><h3>${esc(c.t)}</h3><div class="tx">${c.x}</div><span class="note">${['Sin ver todavía','Recién vista','Empezada','Bien','Dominada'][mm]}</span></div>`}).join('')}</div></details>`}).join('')}</div>`;
       const ids=CARDS.filter(c=>c.tema===id).map(c=>c.id);$$('#tm-body .ficha.tap').forEach(f=>f.onclick=()=>openViewer(ids,ids.indexOf(f.dataset.c)));
       if(TMOPEN!=null){const d=$('#tm-body details[open]');if(d)setTimeout(()=>d.scrollIntoView({block:'start'}),0)}}
-    else if(TMTAB==='pdf'){body.innerHTML=PDFT[id]?`<p>El PDF del tema, con buscador. Puedes subrayar, dibujar y dejar notas; se guarda en tu cuenta.</p><button class="btn primary block" id="tm-pdf">Abrir el PDF del tema ${id}</button>`:'<p class="note">Este tema no tiene PDF.</p>';
-      const b=$('#tm-pdf');if(b)b.onclick=()=>openPdf(PDFT[id])}
+    else if(TMTAB==='pdf'){const mq=S.mq[id];body.innerHTML=PDFT[id]?`<p>El PDF del tema, con buscador. Puedes subrayar, dibujar y dejar notas; se guarda en tu cuenta.</p><button class="btn primary block" id="tm-pdf">Abrir el PDF del tema ${id}</button>
+        <div class="fld"><p class="lbl">Maquetado</p><p class="note">${mq&&mq.done?`Lo maquetaste el ${new Date(mq.at).toLocaleDateString('es-ES',{day:'numeric',month:'long'})}.`:'Todavía no lo has marcado como maquetado. Rotuladores: verde lo preguntable, rosa cifras y plazos, rojo leyes y artículos.'}</p>
+        <button class="btn small" id="tm-mq">${mq&&mq.done?'Quitar la marca de maquetado':'Marcar como maquetado'}</button></div>`:'<p class="note">Este tema no tiene PDF.</p>';
+      const b=$('#tm-pdf');if(b)b.onclick=()=>{if(!(mq&&mq.done)){PVO.m='hl';PVO.c='g';pvoSave()}openPdf(PDFT[id])};
+      const q=$('#tm-mq');if(q)q.onclick=()=>{S.mq[id]=mq&&mq.done?{at:Date.now()}:{done:1,at:Date.now()};save();renderTemario()}}
     else{const L=TBX.map((x,i)=>({x,i})).filter(o=>o.x.tm===id);
       body.innerHTML=L.length?L.map(({x,i})=>`<div class="tbw"><b>${esc(x.t)}</b>${tbHtml(x)}<button class="btn small" data-pj="${i}">Jugar a parejas con esta tabla</button></div>`).join(''):'<p class="note">Este tema no tiene tablas resumen.</p>';
       $$('#tm-body [data-pj]').forEach(b=>b.onclick=()=>{PRBACK='temario';startPj(+b.dataset.pj)})}}
@@ -8711,6 +8804,7 @@ $('#pl-sem').onclick=()=>{if(!CARDS.some(c=>cs(c.id))){toast('Primero estudia al
 $('#tt-back').onclick=()=>go('pl');
 $('#st-fon').onclick=$('#tr-fon').onclick=()=>{$('#fon').hidden=!$('#fon').hidden};
 $$('[data-goal]').forEach(b=>b.onclick=()=>{S.set.goal=Math.max(2,Math.min(10,(S.set.goal||5)+ +b.dataset.goal));save();renderSet()});
+$$('#set-trap button').forEach(b=>b.onclick=()=>{S.set.trap=b.dataset.v;save();renderSet()});
 $$('#set-snd button').forEach(b=>b.onclick=()=>{S.set.snd=+b.dataset.v;save();renderSet();if(S.set.snd)SND('ok')});
 $('#sr-q').oninput=()=>{const q=$('#sr-q');clearTimeout(q.h);q.h=setTimeout(doSearch,150)};
 // ---------- sonidos (sintetizados, sin archivos) ----------
@@ -8779,7 +8873,7 @@ function renderTime(){
 const PDFS={"T01": {"t": [1], "n": "Constitución y Estatuto de Autonomía"}, "T02": {"t": [2], "n": "Régimen local y Ley de Capitalidad"}, "T03": {"t": [3], "n": "Haciendas Locales"}, "T04-05": {"t": [4, 5], "n": "Estatuto Básico del Empleado Público"}, "T06": {"t": [6], "n": "Ley 39/2015 de Procedimiento Administrativo"}, "T07": {"t": [7], "n": "Igualdad: LO 3/2007, Ley 4/2023 y III Plan"}, "T08": {"t": [8], "n": "Prevención de Riesgos Laborales"}, "T09": {"t": [9], "n": "Teoría del fuego"}, "T10": {"t": [10], "n": "Hidráulica"}, "T11-12": {"t": [11, 12], "n": "Incendios de interior y ventilación"}, "T13": {"t": [13], "n": "Incendios de vegetación"}, "T14": {"t": [14], "n": "Rescate en altura"}, "T15": {"t": [15], "n": "Riesgo eléctrico"}, "T16": {"t": [16], "n": "NRBQ"}, "T17": {"t": [17], "n": "EPI y protección respiratoria"}, "T18": {"t": [18], "n": "Equipos y herramientas de extinción"}, "T19": {"t": [19], "n": "Rescate en accidentes de tráfico (I)"}, "T20": {"t": [20], "n": "Rescate en accidentes de tráfico (II)"}, "T21": {"t": [21], "n": "Nuevas tecnologías y técnicas de conducción"}, "T22-24": {"t": [22, 23, 24], "n": "Mecánica y entretenimiento del automóvil"}, "T25": {"t": [25], "n": "Vehículos del Ayuntamiento de Madrid"}, "T26": {"t": [26], "n": "Grúas móviles y señales gestuales"}, "T27": {"t": [27], "n": "Útiles de elevación de cargas", "priv": 1}, "T28": {"t": [28], "n": "Cuestiones de seguridad vial (DGT)"}, "T29": {"t": [29], "n": "Ley de Tráfico y Código Penal"}, "T30": {"t": [30], "n": "Reglamentos de Circulación, Conductores y Vehículos"}, "T31-33": {"t": [31, 32, 33], "n": "Soporte vital básico y atención sanitaria"}, "T34": {"t": [34], "n": "Reglamento del Cuerpo y Protección Civil"}, "T35": {"t": [35], "n": "Código Técnico de la Edificación (DB-SI)"}};
 const PDFT={};Object.entries(PDFS).forEach(([k,v])=>v.t.forEach(t=>PDFT[t]=k));
 const PDFB='temario-pdf',PDFV=1,PJS='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
-const PCOL={y:'#ffd60a',g:'#4cd964',b:'#4aa3ff',p:'#ff5fb0',o:'#ff9f0a',r:'#ff3b30',k:'#1d1d1f'};
+const PCOL={g:'#4cd964',p:'#ff5fb0',r:'#ff3b30',y:'#ffd60a',b:'#4aa3ff',o:'#ff9f0a',k:'#1d1d1f'};
 const PCN={y:'amarillo',g:'verde',b:'azul',p:'rosa',o:'naranja',r:'rojo',k:'negro'};
 const PWD=[['Fino',.0022,1],['Medio',.0045,1],['Grueso',.008,1],['Marcador',.016,.38]];
 let PV=null;
@@ -8906,7 +9000,7 @@ function pvTools(){const m=PVO.m;$('#pdfv').dataset.m=m;
   const sw=`<div class="pv-sws">${Object.keys(PCOL).map(c=>`<button class="sw${c===PVO.c?' on':''}" data-c="${c}" style="--c:${PCOL[c]}" aria-label="${PCN[c]}"></button>`).join('')}</div>`;
   let o='';
   if(m==='read')o='<span class="pv-hint">Selecciona texto para subrayarlo · toca un subrayado o un dibujo para editarlo</span>';
-  else if(m==='hl')o=sw+`<div class="pv-seg">${[['bg','Fondo'],['ul','Subrayar'],['st','Tachar']].map(([k,t])=>`<button data-st="${k}" class="${PVO.st===k?'on':''}">${t}</button>`).join('')}</div>`;
+  else if(m==='hl')o=sw+'<span class="pv-hint">Verde: lo preguntable. Rosa: cifras y plazos. Rojo: leyes y artículos.</span>'+`<div class="pv-seg">${[['bg','Fondo'],['ul','Subrayar'],['st','Tachar']].map(([k,t])=>`<button data-st="${k}" class="${PVO.st===k?'on':''}">${t}</button>`).join('')}</div>`;
   else if(m==='pen')o=sw+`<div class="pv-seg">${PWD.map((w,i)=>`<button data-w="${i}" class="${PVO.w===i?'on':''}">${w[0]}</button>`).join('')}</div>`;
   else if(m==='note')o=sw+'<span class="pv-hint">Toca donde quieras pegar la nota</span>';
   else o='<span class="pv-hint">Toca o arrastra sobre lo que quieras borrar</span>';
@@ -9204,9 +9298,10 @@ function mergeS(a,b){const o=deep(DEF,a);b=deep(DEF,b);
   for(const k in b.qs){const x=o.qs[k]||{},y=b.qs[k]||{};o.qs[k]=Object.assign({},x,y,{ok:Math.max(x.ok||0,y.ok||0),ko:Math.max(x.ko||0,y.ko||0)})}
   const seen=new Set(o.tests.map(t=>t.at));b.tests.forEach(t=>{if(!seen.has(t.at))o.tests.push(t)});o.tests.sort((p,q)=>(p.at||0)-(q.at||0));
   if(b.daily.d>o.daily.d)o.daily=b.daily;else if(b.daily.d===o.daily.d){o.daily.nw=Math.max(o.daily.nw,b.daily.nw);o.daily.extra=Math.max(o.daily.extra,b.daily.extra);o.daily.rv=Math.max(o.daily.rv||0,b.daily.rv||0)}
-  for(const k of ['maps','tc','nu'])for(const t in (b[k]||{})){const x=o[k][t],y=b[k][t];if(!x||((y&&y.at)||0)>((x&&x.at)||0))o[k][t]=y}
+  for(const k of ['maps','tc','nu','mq'])for(const t in (b[k]||{})){const x=o[k][t],y=b[k][t];if(!x||((y&&y.at)||0)>((x&&x.at)||0))o[k][t]=y}
   for(const f in (b.fs||{})){const x=o.fs[f],y=b.fs[f];if(!x||(y&&y[0]>x[0]))o.fs[f]=y}
   for(const d in (b.rs||{})){const x=o.rs[d]||[0,0],y=b.rs[d]||[0,0];if(y[0]>x[0])o.rs[d]=y}
+  {const m={};(o.fz.log||[]).concat(b.fz.log||[]).forEach(e=>m[e.at+'|'+e.q]=e);o.fz.log=Object.values(m).sort((p,q)=>p.at-q.at).slice(-300);o.fz.chg=Math.max(o.fz.chg||0,b.fz.chg||0)}
   if((b.streak.last||0)>(o.streak.last||0)||(b.streak.last===o.streak.last&&b.streak.n>o.streak.n))o.streak=b.streak;
   for(const k in b.notes){const x=o.notes[k],y=b.notes[k];if(!x||(y.at||0)>(x.at||0))o.notes[k]=y}
   for(const d in (b.time||{})){const x=dayNorm(o.time[d]),y=dayNorm(b.time[d]);
