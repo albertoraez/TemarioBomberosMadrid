@@ -565,6 +565,7 @@ b.trap{font-weight:700;text-decoration:underline;text-decoration-color:var(--acc
 .rk.rk2{grid-template-columns:1fr auto}
 .itm{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
 .tm-hd{border-left:3px solid var(--accent);padding:2px 0 2px 10px;margin:0 0 12px;font-size:15px;color:var(--ink)}.tm-hd span{display:block;font-size:13px;color:var(--muted)}
+[hidden]{display:none!important}
 /* barra de pestañas */
 #tabs{background:var(--surface);border-top:1px solid var(--line)}
 #tabs button{font-weight:500;padding:9px 4px 10px;gap:3px}
@@ -8520,7 +8521,7 @@ function routeRow(id){return tmRow({id,n:TM[id].n,b:TM[id].b})}
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
 
 // ---------- modo test ----------
-const APP_VER='0.1.62',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
+const APP_VER='0.1.63',APP_DATE='19 dic 2026';{const e=document.getElementById('sp-v');if(e)e.textContent='v'+APP_VER}
 $('#set-ver').textContent=`Versión ${APP_VER}, del ${APP_DATE}. ${CARDS.length} tarjetas y ${QS.length} preguntas.`;
 const TT={sel:new Set(T.map(t=>t.id)),src:'all',dif:'all',n:20,mode:'end',time:false};
 function renderTestSetup(){
