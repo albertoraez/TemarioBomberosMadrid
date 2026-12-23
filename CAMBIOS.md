@@ -6,7 +6,7 @@ Trabajo de la noche del 23 de diciembre de 2026. Nada de esto está publicado: `
 
 | Cambio | Motivo |
 |---|---|
-| Repuestas unas 1.100 líneas que faltaban en 27 PDF | Había huecos en blanco en mitad de los párrafos. El texto se ha escrito en su sitio exacto; ninguna página cambia de número y tus subrayados siguen valiendo. Los dispositivos volverán a descargar los PDF |
+| Repuestas unas 1.100 líneas que faltaban en 27 PDF | Había frases cortadas a la mitad. Los artículos y apartados que tu PDF original tapa porque no entran en las bases siguen tapados. El texto se ha escrito en su sitio exacto; ninguna página cambia de número y tus subrayados siguen valiendo. Los dispositivos volverán a descargar los PDF |
 | 216 preguntas nuevas | Tarjetas con muy pocas preguntas o con datos que no se preguntaban |
 | 1.182 preguntas retocadas | Unas 500 tenían una respuesta que no encajaba con el enunciado («¿Qué es una isla?» → «Dentro del perímetro»). En otras 625 la correcta se adivinaba por ser la más larga: se han escrito opciones falsas creíbles |
 | Respuesta corregida: «¿Qué es mejor, pasarse o quedarse corto al frenar?» (tema 28) | Daba por buena «Quedarse corto»; el manual dice lo contrario |
