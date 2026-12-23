@@ -8,8 +8,8 @@
   ["¿Cómo se conecta un voltímetro para medir la tensión?",["En paralelo con el circuito","En serie con el circuito","En serie con la resistencia"],0],
   ["Según la Ley de Ohm, ¿cuánto vale la intensidad?",["I = V / R","I = V × R","I = R / V"],0],
   ["¿En qué unidad se mide la intensidad de corriente?",["Amperios","Voltios","Ohmios","Vatios"],0,"n"],
-  ["¿Cómo se conecta un amperímetro en un circuito?",["Serie","Paralelo","Derivación","Estrella"],0,"n"],
-  ["¿Cómo se conecta un voltímetro en un circuito?",["Paralelo","Serie","Triángulo","Cascada"],0,"n"],
+  ["¿Cómo se conecta un amperímetro en un circuito?",["En serie","En paralelo","En derivación","En estrella"],0,"n"],
+  ["¿Cómo se conecta un voltímetro en un circuito?",["En paralelo","En serie","En triángulo","En cascada"],0,"n"],
   ["¿Cómo se denomina la cantidad de carga eléctrica que pasa por una determinada sección del conductor por unidad de tiempo?",["Tensión","Intensidad","Resistencia"],1,"n","E26-28"]]},
 
 {"t":"Resistividad y materiales",
@@ -33,7 +33,7 @@
  "q":[
   ["En un circuito en serie, ¿qué magnitud es igual en todos los receptores?",["La intensidad","La tensión","La potencia"],0],
   ["En un circuito en serie, ¿cómo es la intensidad?",["Es la misma","Se reparte","Se duplica","Es nula"],0,"n"],
-  ["En un circuito serie, si un receptor se rompe…",["Todo el circuito se abre","Los demás siguen","Se duplica la tensión","Nada"],0,"n"],
+  ["Si en un circuito en serie se rompe un receptor, ¿qué ocurre?",["Que se abre todo el circuito","Que los demás siguen funcionando","Que se duplica la tensión","Que aumenta la intensidad"],0,"n"],
   ["¿Qué tensión dan dos baterías de 12 V conectadas en serie?",["24 V","12 V","6 V","144 V"],0,"n"],
   ["¿Si nuestro vehículo dispone de voltímetro y de amperímetro, cómo están estos conectados al circuito eléctrico?",["El voltímetro en paralelo y el amperímetro en serie","El voltímetro en serie y el amperímetro en paralelo.","Tanto el voltímetro como el amperímetro se instalan en serie."],0,"n","E21-70"]]},
 
@@ -45,7 +45,7 @@
   ["¿Con qué desfase están las tres ondas de la corriente trifásica?",["120º","90º","180º"],0],
   ["¿Cuál es la frecuencia de la red eléctrica española?",["50 Hz","60 Hz","100 Hz"],0],
   ["En la conexión trifásica:",["Puede conectarse en estrella, con neutro, o en triángulo","Las tres ondas están desfasadas 90º","Las dos son correctas"],0,"n"],
-  ["En España la tensión es 230 V fase-neutro y… entre fases",["400 V","380 V","220 V","500 V"],0,"n"],
+  ["En España, la tensión es de 230 V entre fase y neutro. ¿Cuánta es entre fases?",["400 V","380 V","220 V","500 V"],0,"n"],
   ["En España la red eléctrica de baja tensión funciona a:",["230 V fase-neutro y 400 V entre fases, a 50 Hz","220 V fase-neutro y 380 V entre fases, a 60 Hz","230 V fase-neutro y 400 V entre fases, a 60 Hz"],0,"n"]]},
 
 {"t":"Potencia eléctrica",
@@ -75,7 +75,7 @@
  "q":[
   ["¿Cómo se llama el conductor superior de menor sección de las líneas de más de 66 kV que hace de pararrayos?",["Hilo de guarda","Embarrado","Neutro"],0],
   ["¿Qué es un reenganche automático?",["El cierre automático de la línea un tiempo después de su apertura","La conexión a tierra de la línea tras una avería","El corte definitivo del suministro tras una avería"],0],
-  ["Líneas de más de 66 kV llevan más de… aisladores",["6","4","10","2"],0,"n"],
+  ["¿Cuántos aisladores llevan las líneas de más de 66 kV?",["Más de 6","Más de 4","Más de 10","Más de 2"],0,"n"],
   ["¿En cuánto tiempo máximo se realizan los reenganches automáticos en líneas de transporte?",["3 minutos","1 minuto","10 minutos","30 segundos"],0,"n"],
   ["Una línea eléctrica aérea con torres de celosía, hilo de guarda y más de 6 aisladores por cadena corresponde a una tensión:",["Superior a 66 kV","Entre 30 y 66 kV","Entre 1 y 30 kV"],0,"d"]]},
 
@@ -85,7 +85,7 @@
  "ic":"Subestación",
  "q":[
   ["¿Qué gas usan los interruptores blindados para impedir la formación de arcos?",["Hexafluoruro de azufre (SF₆)","Nitrógeno","Dióxido de carbono"],0],
-  ["¿Dónde están situadas las subestaciones elevadoras?",["Las centrales","Las ciudades","Los CT","Las viviendas"],0,"n"],
+  ["¿Dónde están situadas las subestaciones elevadoras?",["Junto a las centrales","Dentro de las ciudades","En los centros de transformación","En las viviendas"],0,"n"],
   ["¿Qué tensiones reciben las grandes subestaciones?",["66-380 kV","10-20 kV","1 kV","230 V"],0,"n"]]},
 
 {"t":"Centros de transformación",
@@ -95,9 +95,9 @@
  "q":[
   ["¿Qué hacen los centros de transformación situados en el casco urbano?",["Reducen la media tensión, de 11 o 20 kV, a baja tensión de 400/230 V","Reducen la alta tensión de transporte, de 66 kV, a media tensión","Elevan la tensión de generación para el transporte"],0],
   ["¿Qué tipo de centro de transformación, alimentado por los dos extremos, es el más usado en ciudades?",["De anillo","De punta","De paso"],0],
-  ["Los centros de transformación reducen media tensión de… a baja tensión",["11 o 20 kV","66 kV","132 kV","380 kV"],0,"n"],
+  ["¿Qué media tensión reducen a baja tensión los centros de transformación?",["11 o 20 kV","66 kV","132 kV","380 kV"],0,"n"],
   ["¿Cuál es la tensión actual en baja tensión?",["400/230 V","380/220 V","230/120 V","500/300 V"],0,"n"],
-  ["¿En qué instalación eléctrica intervienen más los bomberos?",["El centro de transformación","La subestación","La línea de 220 kV","La central"],0,"n"],
+  ["¿En qué instalación eléctrica intervienen más los bomberos?",["En los centros de transformación","En las subestaciones","En las líneas de 220 kV","En las centrales"],0,"n"],
   ["Los centros de transformación ubicados en el interior del casco urbano:",["Reducen la tensión de distribución hasta la tensión de consumo a 400/230 voltios.","Reducen desde 45.000 hasta 15.000 voltios para asegurar el abastecimiento.","Están prohibidos y sólo se pueden ubicar en la periferia."],0,"n","E21-43"]]}]},
 
 {"nv":2,"t":"Instalaciones de enlace y vivienda","c":[
@@ -109,7 +109,7 @@
   ["¿Qué elemento señala el inicio de la propiedad del usuario en la instalación de enlace?",["La Caja General de Protección","La acometida","La centralización de contadores"],0],
   ["¿Lleva fusible el conductor neutro en la caja general de protección?",["No","Sí","Solo en trifásica"],0],
   ["La Caja General de Protección es el inicio de…",["La propiedad del usuario","La red de transporte","La acometida","El CT"],0,"n"],
-  ["En la CGP, ¿qué ocurre con el conductor neutro?",["No lleva fusible","Lleva fusible","Se corta primero","No existe"],0,"n"]]},
+  ["En la CGP, ¿qué ocurre con el conductor neutro?",["Que no lleva fusible","Que lleva fusible","Que se corta el primero","Que no existe"],0,"n"]]},
 
 {"t":"Cuadro de mando y protección",
  "x":"Obligatorio en viviendas y locales, junto a la entrada.<br><b>ICP</b>: limita a la potencia contratada (lo pone la compañía).<br><b>IGA</b>: protege la derivación de sobrecargas y cortocircuitos.<br><b>Diferencial</b>: corta ante <b>fugas a tierra</b>; alta sensibilidad de <b>30 mA</b>.<br><b>PIA</b>: magnetotérmicos de cada circuito.",
@@ -120,7 +120,7 @@
   ["¿Qué sensibilidad tienen los diferenciales de alta sensibilidad de las viviendas?",["30 mA","300 mA","10 mA"],0],
   ["¿Qué limita el ICP?",["La potencia contratada","La fuga a tierra","El cortocircuito","La sobretensión"],0,"n"],
   ["En el cuadro de mando y protección de una vivienda, el ICP:",["Limita la potencia a la contratada y lo pone la compañía","Corta la corriente ante fugas a tierra","Protege cada circuito de sobrecargas y cortocircuitos"],0,"n"],
-  ["¿Ante qué situación corta el interruptor diferencial?",["Fugas a tierra","Sobrecargas","Cortocircuitos","Subidas de tensión"],0,"n"]]},
+  ["¿Ante qué situación corta el interruptor diferencial?",["Ante una fuga a tierra","Ante una sobrecarga","Ante un cortocircuito","Ante una subida de tensión"],0,"n"]]},
 
 {"t":"Grado de electrificación",
  "x":"Se calcula <b>sumando las potencias</b> de todos los receptores y aplicando una <b>reducción del 40 %</b> (no se usan todos a la vez).<br><b>Básico</b>: no inferior a <b>5.750 W</b> a 230 V; circuitos C1 a C5 (iluminación, tomas generales, cocina y horno, lavadora, baño).<br><b>Elevado</b>: no inferior a <b>9.200 W</b>; añade C6 a C12 (calefacción, aire acondicionado, secadora, domótica…).",
@@ -136,15 +136,15 @@
  "x":"<b>Directo</b>: se toca una parte activa (un cable, una base de enchufe rota).<br><b>Indirecto</b>: se toca una <b>masa</b> puesta en tensión por un defecto (carcasa de un electrodoméstico con un cable suelto).<br>Contra el directo: alejar partes activas (elevar a <b>2,5 m</b> o enterrar a <b>1 m</b>), obstáculos, balizar y aislar.",
  "q":[
   ["Tocar la carcasa de un electrodoméstico con un fallo de aislamiento es un contacto…",["Indirecto","Directo","Por arco"],0],
-  ["¿Qué es un contacto eléctrico directo?",["Se toca una parte activa","Se toca una masa en tensión","Se toca tierra","Se toca el neutro"],0,"n"],
+  ["¿Qué es un contacto eléctrico directo?",["Tocar una parte activa","Tocar una masa puesta en tensión","Tocar la toma de tierra","Tocar un cable aislado"],0,"n"],
   ["¿Qué es un contacto eléctrico indirecto?",["Tocar una masa puesta en tensión por un defecto, como la carcasa de un electrodoméstico","Tocar una parte activa de la instalación, como un cable pelado","Tocar una base de enchufe rota"],0,"n"]]},
 
 {"t":"Medidas de clase A y B",
  "x":"<b>Clase A</b> (impiden el paso de corriente): separación de circuitos, <b>pequeñas tensiones de seguridad</b>, aislamiento, alfombras aislantes, <b>conexiones equipotenciales</b> (obligatorias en baños).<br><b>Clase B</b> (corte automático): <b>puesta a tierra</b> de las masas e <b>interruptores diferenciales</b>.",
  "q":[
   ["¿En qué se basan las medidas de protección de clase B contra contactos indirectos?",["En el corte automático de la corriente ante un defecto","En impedir el paso de corriente con aislamientos","En separar los circuitos"],0],
-  ["¿En qué estancias son obligatorias las conexiones equipotenciales?",["Baños","Cocinas","Garajes","Salones"],0,"n"],
-  ["En las medidas de protección de clase B (corte automático), ¿qué acompaña a la puesta a tierra?",["Interruptores diferenciales","Aislamiento","Pequeñas tensiones","Alfombras aislantes"],0,"n"]]},
+  ["¿En qué estancias son obligatorias las conexiones equipotenciales?",["En los baños","En las cocinas","En los garajes","En los salones"],0,"n"],
+  ["En las medidas de protección de clase B (corte automático), ¿qué acompaña a la puesta a tierra?",["Los interruptores diferenciales","El doble aislamiento","Las pequeñas tensiones","Las alfombras aislantes"],0,"n"]]},
 
 {"t":"Las cinco reglas de oro",
  "x":"1. <b>Abrir con corte visible</b> todas las fuentes de tensión.<br>2. <b>Enclavar</b> los aparatos de corte.<br>3. <b>Comprobar la ausencia de tensión</b>.<br>4. <b>Poner a tierra y en cortocircuito</b>.<br>5. <b>Señalizar</b> la zona de trabajo.<br>En alta tensión todas son obligatorias.",
@@ -177,7 +177,7 @@
   ["¿Qué valor tiene el \"umbral de no soltar\"?",["10 mA","30 mA","1 mA"],0],
   ["Según el temario, para que se produzca fibrilación ventricular:",["Hace falta al menos 1 segundo de contacto","Solo se produce con tensiones superiores a 10.000 V","Las dos son correctas"],0,"n"],
   ["Según el temario, el umbral de no soltar se debe a:",["La contracción muscular que impide soltar el conductor, a partir de unos 10 mA","La fibrilación ventricular, a partir de unos 30 mA","Las quemaduras producidas por tensiones altas"],0,"n"],
-  ["Para fibrilación ventricular hace falta al menos… de contacto",["1 segundo","0,1 segundos","5 segundos","10 segundos"],0,"n"],
+  ["¿Cuánto tiempo de contacto hace falta, como mínimo, para que se produzca la fibrilación ventricular?",["1 segundo","0,1 segundos","5 segundos","10 segundos"],0,"n"],
   ["En un accidente eléctrico con corriente alterna (50 Hz), ¿en qué rango aproximado de intensidad se produce el efecto de tetanización?",["Entre 10 A y 30 A, aunque depende del tiempo de exposición.","Entre 10 mA y 30 mA, aunque depende del tiempo de exposición.","A partir de 100 mA."],1,"n","B26-51"]]},
 
 {"t":"Resistencia del cuerpo",
@@ -201,7 +201,7 @@
  "x":"Por encima de <b>100 Hz</b>: menos fibrilación, más quemaduras. Por encima de <b>1.000 Hz</b>: solo efecto térmico.<br>La <b>continua</b> es unas <b>4 veces menos peligrosa</b> que la alterna de 50 Hz: es más fácil soltarse y el umbral de fibrilación es mayor.<br>Trayectos más peligrosos: mano–mano, cabeza–manos, cabeza–pies.",
  "q":[
   ["¿Cuántas veces menos peligrosa es aproximadamente la corriente continua que la alterna de 50 Hz?",["Unas 4 veces","Unas 2 veces","Unas 10 veces"],0],
-  ["La corriente continua es… menos peligrosa que la alterna de 50 Hz",["4 veces","10 veces","2 veces","Igual"],0,"n"],
+  ["¿Cuánto menos peligrosa es la corriente continua que la alterna de 50 Hz?",["4 veces","10 veces","2 veces","Es igual de peligrosa"],0,"n"],
   ["¿Qué efecto produce la corriente por encima de 1.000 Hz?",["Térmico","De fibrilación","De parálisis","Químico"],0,"n"],
   ["Por encima de 100 Hz, la corriente alterna produce, en comparación con la de 50 Hz:",["Menos fibrilación y más quemaduras","Más fibrilación y menos quemaduras","Los mismos efectos"],0,"n"]]}]},
 
@@ -234,7 +234,7 @@
   ["Al cortar un cable trenzado de baja tensión, ¿qué conductor se corta el último?",["El neutro","La fase L1","Cualquiera"],0],
   ["En una centralización de contadores con tensión, ¿qué extintor se usa preferentemente?",["CO₂","Agua a chorro","Espuma"],0],
   ["En baja tensión se corta retirando los fusibles de…",["La CGP","El cuadro","La acometida","El contador"],0,"n"],
-  ["En un cable trenzado de baja tensión, ¿cuándo se corta el neutro?",["El último","El primero","Con el resto","Nunca"],0,"n"]]}]},
+  ["En un cable trenzado de baja tensión, ¿cuándo se corta el neutro?",["El último","El primero","A la vez que las fases","Nunca"],0,"n"]]}]},
 
 {"nv":2,"t":"Ampliación: generación, inducción e intervención","c":[
 {"t":"Generación y alta/baja tensión",

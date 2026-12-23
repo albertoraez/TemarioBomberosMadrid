@@ -11,7 +11,7 @@
   ["¿Cuál es un ejemplo de seguridad preventiva?",["La visibilidad: cristales, retrovisores y limpiaparabrisas","El sistema antibloqueo de frenos (ABS)","El airbag y el pretensor del cinturón"],0,"d"]]},
 
 {"t":"Chalecos reflectantes",
- "x":"Objetivo: evitar atropellos al bajar del vehículo. El <b>60 %</b> de los atropellos mortales ocurre con luminosidad insuficiente.<br>Certificado según el <b>RD 1407/1992</b>; norma <b>EN 471</b>. Bandas reflectantes de al menos <b>5 cm</b> que rodeen el cuerpo. Fluorescente <b>amarillo, naranja o rojo</b>. Etiqueta con talla (EN 340), norma, clase, lavados y marcado CE; folleto en castellano.<br>Llevarlo en el <b>habitáculo</b> (guantera), no en el maletero; recomendable uno para cada ocupante. Nunca sobre el respaldo.",
+ "x":"Objetivo: evitar atropellos al bajar del vehículo. El <b>60 %</b> de los atropellos mortales ocurre con luminosidad insuficiente.<br>Certificado según el <b>RD 1407/1992</b>; norma <b>EN 471</b>. Bandas reflectantes de al menos <b>5 cm</b> que rodeen el cuerpo. Fluorescente <b>amarillo, naranja o rojo</b>. Etiqueta con talla (EN 340), norma, clase, lavados y marcado CE; folleto en castellano.<br>Llevarlo en el <b>habitáculo</b> (guantera), no en el maletero; recomendable uno para cada ocupante. Nunca sobre el respaldo.<br><b>Ojo:</b> el manual es anterior a los cambios: hoy rige el Reglamento (UE) 2016/425 y la norma <b>EN ISO 20471</b>, que sustituyó a la EN 471.",
  "i":"img/t28_chalecos.webp",
  "ic":"Diseños de bandas en los chalecos",
  "q":[
@@ -20,7 +20,7 @@
   ["¿Según qué real decreto se certifica el chaleco?",["RD 1407/1992","RD 1428/2003","RD 773/1997"],0],
   ["¿Qué porcentaje de atropellos mortales se produce con luminosidad insuficiente?",["60 %","20 %","90 %"],0],
   ["Según el temario, las bandas reflectantes del chaleco deben:",["Tener al menos 5 cm y rodear el cuerpo","Tener al menos 2 cm y cubrir solo la espalda","Tener al menos 10 cm y cubrir solo el pecho"],0,"d"],
-  ["¿Según qué real decreto se certifica el chaleco reflectante?",["1407/1992","1215/1997","773/1997","1644/2008"],0,"d"],
+  ["¿Según qué real decreto se certifica el chaleco reflectante?",["Según el RD 1407/1992","Según el RD 1215/1997","Según el RD 773/1997","Según el RD 1644/2008"],0,"d"],
   ["¿Qué norma regula los chalecos reflectantes?",["EN 471","EN 136","EN 361","EN 1146"],0,"d"],
   ["El chaleco reflectante se certifica según:",["El RD 1407/1992 y la norma EN 471","El RD 773/1997 y la norma EN 340","El RD 1215/1997 y la norma EN 471"],0,"d"],
   ["¿Dónde debe llevarse el chaleco reflectante en el vehículo?",["En el habitáculo, por ejemplo en la guantera","En el maletero, junto a los triángulos","Sobre el respaldo del asiento del conductor"],0,"d"]]},
@@ -32,7 +32,7 @@
   ["¿Cuándo debe llevar elemento reflectante un peatón?",["Fuera de poblado, de noche o con poca visibilidad","Siempre que circule por zona urbana","Solo cuando circule por autopista"],0],
   ["Según el Reglamento General de Circulación, los agentes que regulan el tráfico deben llevar prendas llamativas y retrorreflectantes según el art.:",["143","118","123"],0,"d"],
   ["Según el Reglamento General de Circulación, los ciclistas deben llevar prenda reflectante en vía interurbana cuando sea obligatorio el alumbrado, según el art.…",["98","118","67","88"],0,"d"],
-  ["¿Qué artículo del RGC obliga a los conductores a llevar prenda reflectante?",["118","98","67","68"],0,"d"]]}]},
+  ["¿Qué artículo del RGC obliga a los conductores a llevar prenda reflectante?",["El 118","El 98","El 67","El 68"],0,"d"]]}]},
 
 {"nv":2,"t":"Tema 10. La vía: seguridad activa","c":[
 {"t":"La vía y el firme",
@@ -41,7 +41,7 @@
   ["¿Qué porcentaje aproximado de accidentes se debe al factor humano?",["90 %","50 %","30 %"],0],
   ["¿Cómo se llama la capa más superficial del firme?",["Pavimento o capa de rodadura","Base","Sub-base o cimiento"],0],
   ["¿En qué dos fenómenos se basa la resistencia al deslizamiento?",["Adherencia e histéresis","Inercia y gravedad","Peralte y radio"],0],
-  ["El… % de los accidentes se debe al factor humano",["90","50","70","30"],0,"d"],
+  ["¿Qué porcentaje de los accidentes se debe al factor humano?",["El 90 %","El 50 %","El 70 %","El 30 %"],0,"d"],
   ["¿Qué porcentaje de los accidentes suman los factores vía y vehículo?",["10 %","50 %","30 %","1 %"],0,"d"],
   ["En el ámbito de la Seguridad Vial, el buen estado del firme de una vía se considera un elemento de:",["Seguridad activa","Seguridad pasiva","Seguridad preventiva y pasiva por igual"],0,"n","E26-59"]]},
 
@@ -51,7 +51,7 @@
   ["¿Qué pavimento elimina el aquaplaning?",["El drenante","El convencional","El adoquinado"],0],
   ["¿Cuál es un inconveniente del pavimento drenante?",["Es más difícil eliminar el hielo y se colmata","Produce más ruido de rodadura","Genera más salpicaduras en mojado"],0],
   ["¿Qué eliminan los pavimentos drenantes?",["El aquaplaning","La adherencia","Las marcas","El ruido solo"],0,"d"],
-  ["¿Qué reducen además los pavimentos drenantes?",["Ruido","Calor","Luz","Aire"],0,"d"]]},
+  ["¿Qué reducen además los pavimentos drenantes?",["El ruido","El calor","La luz","El viento"],0,"d"]]},
 
 {"t":"Señalización y balizamiento",
  "x":"La señalización advierte, ordena, recuerda y guía. Eficaz si es <b>uniforme, homogénea, simple y continua</b>; las señales deben ser visibles, legibles y creíbles. Demasiadas señales es contraproducente.<br>El <b>balizamiento</b> no da un mensaje concreto, ayuda a leer la carretera; su exceso <b>no perjudica</b>. Funciones: delinear, canalizar y advertir.<br><b>Dispositivos de barrera</b>: barrera fija o móvil, panel direccional provisional, conos, <b>luz roja fija</b> (calzada cerrada), luces amarillas.<br><b>De guía</b>: hito de vértice, hito de arista, paneles direccionales, captafaros («ojos de gato»), balizas planas y cilíndricas.",
@@ -70,9 +70,9 @@
   ["¿Qué señal advierte de desprendimientos?",["P-26","S-16","P-15"],0],
   ["¿Cuánto redujo los accidentes iluminar tramos que no lo estaban?",["En torno a un 25 %","Un 5 %","Un 60 %"],0],
   ["¿Qué es un «road hump»?",["Un resalto de varios metros de largo y unos 10-12 cm de alto","Un resalto corto, de 30-50 cm de largo","Una banda sonora lateral en el arcén"],0],
-  ["¿Por qué arcén circulan los peatones?",["Izquierdo","Derecho","Cualquiera","Ninguno"],0,"d"],
+  ["¿Por qué arcén circulan los peatones?",["Por el izquierdo","Por el derecho","Por cualquiera","Por ninguno"],0,"d"],
   ["La iluminación redujo los accidentes en torno a un…",["25 %","50 %","5 %","75 %"],0,"d"],
-  ["¿De qué advierte la señal P-26?",["Desprendimientos","Obras","Niebla","Animales"],0,"d"],
+  ["¿De qué advierte la señal P-26?",["De desprendimientos","De obras","De niebla","De animales"],0,"d"],
   ["En las travesías, los reductores de velocidad conocidos como «road humps» son:",["Jorobas de 10 a 12 cm de altura","Resaltos de 30 a 50 cm","Bandas sonoras transversales"],0,"d"]]}]},
 
 {"nv":2,"t":"Tema 10. La vía: seguridad pasiva","c":[
@@ -90,9 +90,9 @@
   ["¿Por qué se cambiaron los postes en T por postes en C?",["Porque los de perfil en T tenían aristas vivas que cortaban a los motoristas","Porque los de perfil en T eran demasiado rígidos para los turismos","Porque los de perfil en T se oxidaban con facilidad"],0],
   ["¿Hasta qué ángulo de impacto es eficaz la barrera de hormigón?",["Unos 15º","Unos 45º","Hasta 90º"],0],
   ["¿Dónde se colocan los pretiles?",["En puentes, viaductos y obras de paso","En las medianas de autovía","En las curvas de montaña"],0],
-  ["¿Qué forma tiene la barrera metálica «bionda»?",["Doble onda","Triple onda","Onda simple","Sin onda"],0,"d"],
-  ["¿A quiénes afectaban especialmente los antiguos postes en T de las barreras?",["Los motoristas","Los ciclistas","Los peatones","Los camiones"],0,"d"],
-  ["¿Con qué forma de perfil son hoy los postes de las barreras?",["C","T","I","L"],0,"d"],
+  ["¿Qué forma tiene la barrera metálica «bionda»?",["De doble onda","De triple onda","De onda simple","Sin onda"],0,"d"],
+  ["¿A quiénes afectaban especialmente los antiguos postes en T de las barreras?",["A los motoristas","A los ciclistas","A los peatones","A los camioneros"],0,"d"],
+  ["¿Con qué forma de perfil son hoy los postes de las barreras?",["En forma de C","En forma de T","En forma de I","En forma de L"],0,"d"],
   ["¿Cómo es una barrera de hormigón?",["Rígida","Flexible","Deformable","Elástica"],0,"d"]]},
 
 {"t":"Amortiguadores y lechos de frenado",
@@ -102,8 +102,8 @@
   ["¿De qué es un lecho de frenado?",["Una explanada de grava o arena","Un carril de asfalto rugoso","Una barrera de bidones"],0],
   ["Un amortiguador que absorbe un impacto frontal y detiene el vehículo es…",["No redirectivo","Redirectivo","Un pretil"],0],
   ["¿Delante de qué elementos se colocan los amortiguadores de impacto?",["Farolas, postes SOS, pórticos y bifurcaciones","Arcenes, cunetas y taludes","Curvas peraltadas y cambios de rasante"],0,"d"],
-  ["¿Para qué tipo de impacto son los amortiguadores redirectivos?",["Lateral","Frontal","Trasero","Cualquiera"],0,"d"],
-  ["¿De qué material son los lechos de frenado?",["Grava o arena","Asfalto","Hormigón","Césped"],0,"d"]]}]},
+  ["¿Para qué tipo de impacto son los amortiguadores redirectivos?",["Para el lateral","Para el frontal","Para el trasero","Para el vuelco"],0,"d"],
+  ["¿De qué material son los lechos de frenado?",["De grava o arena","De asfalto","De hormigón","De césped"],0,"d"]]}]},
 
 {"nv":1,"t":"Tema 14. El frenado","c":[
 {"t":"Frenar bien",
@@ -112,15 +112,15 @@
   ["Al frenar, ¿hacia dónde se desplaza el peso del vehículo?",["Hacia delante","Hacia atrás","Hacia el exterior"],0],
   ["¿Con qué marcha frena más el motor?",["Con una marcha más corta","Con una marcha más larga","En punto muerto"],0],
   ["¿Qué elemento detiene realmente el vehículo?",["Los neumáticos","Las pastillas","El pedal"],0],
-  ["¿Hacia dónde se transfiere el peso del vehículo al frenar?",["Adelante","Atrás","A los lados","No cambia"],0,"d"],
-  ["¿Qué es mejor, pasarse o quedarse corto al frenar?",["Quedarse corto","Frenar tarde","Frenar bruscamente","Soltar el freno"],0,"d"]]},
+  ["¿Hacia dónde se transfiere el peso del vehículo al frenar?",["Hacia delante","Hacia atrás","Hacia los lados","Hacia ningún sitio"],0,"d"],
+  ["¿Qué es mejor, pasarse o quedarse corto al frenar?",["Pasarse: siempre se puede aflojar y avanzar un poco más","Quedarse corto: siempre se puede volver a frenar","Da igual si el pavimento está seco","Quedarse corto y terminar con el freno de mano"],0,"d"]]},
 
 {"t":"Situaciones especiales de frenado",
  "x":"<b>Emergencia</b>: frenar fuerte <b>sin bloquear</b>; no pisar el embrague hasta casi parar (se perdería el freno motor).<br><b>Descensos</b>: no abusar del freno; reducir marchas.<br><b>Curvas</b>: reducir antes de entrar y acelerar suavemente al salir. «El que entra bien en una curva, difícilmente saldrá mal».",
  "q":[
   ["En una frenada de emergencia, ¿cuándo se pisa el embrague?",["Cuando el vehículo está a punto de detenerse","Al empezar a frenar, para no calar el motor","Nunca, se frena con el embrague suelto hasta parar"],0],
   ["¿Cuándo hay que reducir la velocidad para una curva?",["Antes de entrar en ella","Dentro de la curva","A la salida"],0],
-  ["En frenada de emergencia no se pisa el embrague hasta…",["Casi parar","Inicio","Mitad","Nunca"],0,"d"],
+  ["¿Qué se perdería al pisar el embrague al principio de una frenada de emergencia?",["El freno motor","El freno de servicio","La dirección asistida","El ABS"],0,"d"],
   ["¿Qué se debe hacer en los descensos largos?",["Reducir marchas y no abusar del freno de servicio","Usar solo el freno de servicio de forma continua","Circular en punto muerto para no forzar el motor"],0,"d"]]},
 
 {"t":"Fallos de los frenos",
@@ -132,7 +132,7 @@
   ["Ante un fallo total de frenos, el freno de mano se usa…",["De forma progresiva","De golpe","Nunca"],0],
   ["Si hay pérdida de líquido de frenos, ¿qué parte del circuito doble deja de funcionar?",["La mitad","Nada","Todo","Un cuarto"],0,"d"],
   ["¿Cómo se nota el pedal si hay aire en el circuito de frenos?",["Blando, esponjoso","Duro","Bloqueado","Normal"],0,"d"],
-  ["¿Qué provoca el fading en los frenos?",["Abusar del freno","Falta de líquido","Aire","Ruido"],0,"d"]]},
+  ["¿Qué provoca el fading en los frenos?",["Abusar del freno","La falta de líquido","El aire en el circuito","El hielo en la calzada"],0,"d"]]},
 
 {"t":"Distancia de detención",
  "x":"<b>Distancia de detención</b> = distancia de <b>reacción</b> + distancia de <b>frenado</b>.<br><b>Absoluta</b>: la necesaria para detenerse del todo. <b>Relativa</b>: la de reacción más la diferencia de eficacia de frenos con el de delante.<br>Tiempo de reacción medio: <b>1 segundo</b>. Metros en 1 s: 50 km/h → 14 · 90 → 25 · 100 → 28 · 120 → 33. Lo alargan fatiga, sueño, alcohol, comidas, calor, medicamentos.<br>Regla práctica: decir «<b>1.101, 1.102</b>» desde que el de delante pasa un punto fijo.",
@@ -140,7 +140,7 @@
   ["¿De qué se compone la distancia de detención?",["Distancia de reacción más distancia de frenado","Solo distancia de frenado","Distancia de seguridad más la de adelantamiento"],0],
   ["¿Cuánto dura el tiempo de reacción medio?",["Un segundo","Tres segundos","Medio segundo"],0],
   ["A 100 km/h, ¿cuántos metros se recorren aproximadamente en un segundo?",["28 m","10 m","50 m"],0],
-  ["¿Cómo se calcula la distancia de detención?",["Reacción + frenado","Frenado − reacción","Reacción × frenado","Frenado"],0,"d"],
+  ["¿Cómo se calcula la distancia de detención?",["Sumando la de reacción y la de frenado","Restando la de reacción a la de frenado","Multiplicando la de reacción por la de frenado","Con la de frenado solamente"],0,"d"],
   ["¿Qué es la distancia relativa de detención?",["La de reacción más la diferencia de eficacia de frenos con el vehículo de delante","La necesaria para detenerse por completo desde que se percibe el peligro","La de frenado más la distancia de seguridad con el de delante"],0,"d"],
   ["Un conductor circula a 90 km/h. Con un tiempo de reacción medio de 1 segundo, ¿qué distancia recorre aproximadamente antes de empezar a frenar?",["25 m","14 m","33 m"],0,"d"]]},
 
@@ -150,8 +150,8 @@
   ["¿Cuál es la principal ventaja del ABS?",["Que las ruedas no se bloquean y se conserva la dirección","Que frena en menos metros siempre","Que evita el fading"],0],
   ["¿Qué hace el ASR?",["Limita la fuerza motriz para que las ruedas no patinen al acelerar","Evita el bloqueo de las ruedas en las frenadas fuertes","Reparte la frenada entre los ejes según la masa"],0],
   ["¿Hasta qué velocidad actúa el ABS?",["6-7 km/h","30 km/h","50 km/h","1 km/h"],0,"d"],
-  ["¿Qué poder conservan las ruedas al frenar con ABS?",["Direccional","Motriz","Frenante","Aerodinámico"],0,"d"],
-  ["¿Qué controla el sistema ASR?",["Motricidad","Frenada","Estabilidad","Dirección"],0,"d"]]}]},
+  ["¿Qué poder conservan las ruedas al frenar con ABS?",["El direccional","El motriz","El de aceleración","El aerodinámico"],0,"d"],
+  ["¿Qué controla el sistema ASR?",["La motricidad al acelerar","La fuerza al frenar","La estabilidad en curva","La dureza de la dirección"],0,"d"]]}]},
 
 {"nv":2,"t":"Tema 16. Las curvas","c":[
 {"t":"Fuerzas en la curva",
@@ -159,8 +159,8 @@
  "q":[
   ["¿Qué puede hacer el conductor para no salirse en una curva?",["Disminuir la velocidad","Aumentar el radio","Aumentar la adherencia del firme"],0],
   ["¿Qué ocurre cuando la fuerza centrífuga supera la adherencia?",["El vehículo derrapa","El vehículo frena","Aumenta el peralte"],0],
-  ["En una curva, ¿qué fuerza se opone a la centrípeta?",["Inercial (centrífuga)","De rozamiento","Gravitatoria","Elástica"],0,"d"],
-  ["¿Hacia dónde inclina la calzada el peralte?",["El interior","El exterior","Arriba","Atrás"],0,"d"]]},
+  ["En una curva, ¿qué fuerza se opone a la centrípeta?",["La inercial (centrífuga)","La de rozamiento","La gravitatoria","La elástica"],0,"d"],
+  ["¿Hacia dónde inclina la calzada el peralte?",["Hacia el interior de la curva","Hacia el exterior de la curva","Hacia el arcén derecho","Hacia la mediana"],0,"d"]]},
 
 {"t":"Subviraje y sobreviraje",
  "x":"<b>Subvirador</b>: trayectoria <b>más abierta</b> que la teórica (se va de morro); hay que girar más. Centro de gravedad adelantado (motor delantero).<br><b>Sobrevirador</b>: trayectoria <b>más cerrada</b> (se va de cola); hay que girar menos. Centro de gravedad atrasado; los vehículos largos «culean» más.<br><b>Tracción</b> (delantera): más subviradora cuanto más se acelera. <b>Propulsión</b> (trasera): más sobreviradora cuanto más se acelera. 4×4: más neutro.",
@@ -170,10 +170,10 @@
   ["Un vehículo que sigue una trayectoria más abierta que la teórica es…",["Subvirador","Sobrevirador","Neutro"],0],
   ["Un vehículo de propulsión, al acelerar en curva, tiende a ser…",["Más sobrevirador","Más subvirador","Neutro"],0],
   ["Un vehículo de propulsión trasera, al acelerar en curva, tiende a ser:",["Más sobrevirador","Más subvirador","Más neutro"],0],
-  ["¿Por dónde se va un vehículo subvirador?",["Morro","Cola","Lado","Techo"],0,"d"],
-  ["En subviraje, ¿cuánto hay que girar el volante?",["Más","Menos","Igual","Nada"],0,"d"],
-  ["¿Por dónde se va un vehículo sobrevirador?",["Cola","Morro","Lado","Techo"],0,"d"],
-  ["En sobreviraje, ¿cuánto hay que girar el volante?",["Menos","Más","Igual","Frenar"],0,"d"]]},
+  ["¿Por dónde se va un vehículo subvirador?",["Por el morro","Por la cola","Por el centro","Por las cuatro ruedas a la vez"],0,"d"],
+  ["En subviraje, ¿qué necesita el conductor hacer con el volante para seguir la curva?",["Girarlo más","Girarlo menos","Mantenerlo igual","Soltarlo"],0,"d"],
+  ["¿Por dónde se va un vehículo sobrevirador?",["Por la cola","Por el morro","Por el centro","Por las cuatro ruedas a la vez"],0,"d"],
+  ["En sobreviraje, ¿qué necesita el conductor hacer con el volante para seguir la curva?",["Girarlo menos","Girarlo más","Mantenerlo igual","Soltarlo"],0,"d"]]},
 
 {"t":"Derrape trasero en curva",
  "x":"<b>Tracción delantera</b>: casi siempre mejor <b>no hacer nada</b>; no decelerar de golpe, no frenar, no hacer contravolante (salvo necesidad).<br><b>Propulsión trasera</b>: <b>levantar el pie</b> del acelerador y hacer <b>contravolante</b> con el mismo ángulo que el derrape y en el momento justo.",
@@ -192,7 +192,7 @@
   ["¿Qué ángulo de dirección hace que el volante vuelva solo tras el giro?",["El caster","El camber","La convergencia"],0],
   ["¿Cuánto aumenta el tiempo de reacción tras 5 horas con amortiguadores en mal estado?",["Un 25 %","Un 5 %","Un 50 %"],0],
   ["En la dirección de Ackermann la rueda que gira más grados es…",["La interior","La exterior","La delantera","La trasera"],0,"d"],
-  ["¿Qué es el camber en la geometría de la dirección?",["Caída de la rueda","Convergencia","Divergencia","Presión"],0,"d"],
+  ["¿Qué es el camber en la geometría de la dirección?",["La caída de la rueda","La convergencia de las ruedas","El ancho de vía","La presión del neumático"],0,"d"],
   ["¿Qué es el caster en la geometría de la dirección?",["El ángulo de avance, que hace que el volante vuelva solo tras el giro","El ángulo de caída de la rueda respecto a la vertical","La divergencia de las ruedas delanteras"],0,"d"],
   ["Un vehículo con más deriva en el eje delantero que en el trasero tiene un comportamiento:",["Subvirador","Sobrevirador","Neutro"],0,"d"]]},
 
@@ -209,7 +209,7 @@
  "q":[
   ["Ante el reventón de un neumático, ¿qué no se debe hacer?",["Frenar bruscamente","Sujetar firme el volante","Decelerar suavemente"],0],
   ["¿Qué reventón es el más conflictivo?",["El de una rueda delantera en un vehículo de tracción","El de una rueda trasera en un vehículo de tracción","El de cualquier rueda en un 4×4"],0],
-  ["¿Qué ocurre si se rompe la asistencia de la dirección?",["Se controla con esfuerzo","No se controla","Se suelta el volante","Se acelera"],0,"d"],
+  ["¿Qué ocurre si se rompe la asistencia de la dirección?",["Que se puede controlar, pero con esfuerzo","Que no se puede controlar","Que el volante gira solo","Que se bloquean las ruedas"],0,"d"],
   ["¿Cómo reacciona el coche ante un pinchazo y qué debe hacerse?",["El vehículo tira hacia un lado; hay que reducir la velocidad y parar","El vehículo sigue recto; se puede continuar hasta el taller","El vehículo frena solo; hay que acelerar suavemente"],0,"d"]]},
 
 {"t":"Freno, incendio, parabrisas y luces",
@@ -228,10 +228,10 @@
   ["¿Qué parte del coche suele ser la última en hundirse?",["La luneta trasera","El parabrisas","El capó"],0],
   ["Si el coche queda parado en un paso a nivel y bajan las barreras…",["Abandonar el vehículo inmediatamente y alejarse","Intentar empujar el coche fuera de la vía","Esperar dentro con el cinturón puesto"],0],
   ["¿Qué es mejor hacer ante un animal grande en la calzada?",["Evitar el choque","Frenar a fondo","Acelerar","Ignorar"],0,"d"],
-  ["¿Qué es mejor hacer ante un animal pequeño en la calzada?",["Atropellarlo que chocar con un pretil","Girar bruscamente","Frenar de golpe","Invadir el carril contrario"],0,"d"]]},
+  ["¿Qué es mejor hacer ante un animal pequeño en la calzada?",["Atropellarlo antes que chocar con un pretil","Girar bruscamente para esquivarlo","Frenar de golpe aunque vengan detrás","Invadir el carril contrario"],0,"d"]]},
 
 {"t":"Persona caída, avería nocturna, avispa y derrape",
- "x":"<b>Persona delante de las ruedas</b> sin ABS: soltar el freno justo al pasar por encima (rodando hace menos daño que bloqueadas).<br><b>Avería de noche</b>: chaleco, linterna, <b>preseñalización</b> con el triángulo llevado delante del cuerpo, reparar por el lado exterior.<br><b>Avispa</b>: no soltar el volante; parar fuera y echarla.<br><b>Derrape</b>: lo causa el <b>conductor</b> (freno, volante o acelerador bruscos), no el neumático ni la calzada. Derrape trasero: girar la dirección hacia el mismo lado al que se va la cola. Al decelerar se carga el eje delantero.",
+ "x":"<b>Persona delante de las ruedas</b> sin ABS: soltar el freno justo al pasar por encima (rodando hace menos daño que bloqueadas).<br><b>Avería de noche</b>: chaleco, linterna, <b>preseñalización</b> con el triángulo llevado delante del cuerpo, reparar por el lado exterior. (Desde 2026 se usa la baliza V-16 en vez de triángulos.)<br><b>Avispa</b>: no soltar el volante; parar fuera y echarla.<br><b>Derrape</b>: lo causa el <b>conductor</b> (freno, volante o acelerador bruscos), no el neumático ni la calzada. Derrape trasero: girar la dirección hacia el mismo lado al que se va la cola. Al decelerar se carga el eje delantero.",
  "q":[
   ["¿Quién provoca normalmente el derrape?",["El conductor, al exigir más de lo que permite la adherencia","El estado de la calzada, en todo caso","Los neumáticos desgastados, en todo caso"],0],
   ["Si una persona cae delante de las ruedas de un vehículo sin ABS:",["Se suelta el freno justo al pasar por encima, porque rodando hace menos daño","Se mantiene el freno pisado a fondo con las ruedas bloqueadas","Se acelera para pasar lo más rápido posible"],0],
@@ -248,7 +248,7 @@
   ["¿Para qué sirven los ralentizadores?",["Limitar la velocidad en los descensos sin usar el freno de servicio, evitando el fading","Aumentar la potencia del motor en las subidas largas sin gastar más combustible","Evitar el bloqueo de las ruedas al frenar con fuerza sobre calzada mojada"],0],
   ["¿Dónde tiene un ángulo muerto característico el conductor de un vehículo pesado?",["Bajo las puertas","Sobre el techo de la cabina","En el centro del parabrisas","En el cuadro de mandos"],0,"d"],
   ["¿Qué es el fading, un riesgo de los vehículos pesados en los descensos?",["La pérdida de eficacia de los frenos por calentamiento","El bloqueo de las ruedas delanteras","El balanceo de la carga en las curvas","La falta de visibilidad trasera"],0,"d"],
-  ["¿Qué es un tren de carretera?",["Automóvil + remolque","Tractora + semirremolque","Camión solo","Autobús"],0,"d"]]},
+  ["¿Qué es un tren de carretera?",["Un automóvil con un remolque","Una tractora con un semirremolque","Un camión rígido sin remolque","Un autobús articulado"],0,"d"]]},
 
 {"t":"Carga y estiba",
  "x":"El <b>conductor</b> es el responsable de la distribución y el amarre aunque no cargue. No superar la MMA ni la masa por eje.<br>Carga repartida, lo <b>más pesado abajo</b>, contra la pared delantera de la caja; aristas vivas hacia atrás; redistribuir tras cada descarga parcial.<br>Amarre al <b>chasis</b>: cuerdas tensas, lonas con pliegues hacia atrás, cadenas, calzos.<br>Contenedores y cargas largas: panel delantero que resista <b>800 kg por tonelada</b>; cadenas a no más de <b>60º</b> con la horizontal; al menos <b>2 cadenas por lado</b>; no cuerdas.<br>Sacos: capas alternas, no más de 2 en la misma dirección. Líquidos: cisternas compartimentadas, conducción suave.",
@@ -267,4 +267,4 @@
  "q":[
   ["En una motocicleta, ¿qué rueda es motriz?",["La trasera","La delantera","Las dos"],0],
   ["¿Cómo se debe frenar en una moto?",["Con ambos frenos, cargando más el delantero","Solo con el freno trasero","Solo con el freno delantero"],0],
-  ["¿Cómo se controla la trayectoria en una motocicleta?",["Inclinándose","Con el manillar","Frenando","Acelerando"],0,"d"]]}]}]}
+  ["¿Cómo se controla la trayectoria en una motocicleta?",["Inclinándose","Solo con el manillar","Frenando","Acelerando"],0,"d"]]}]}]}

@@ -8,12 +8,12 @@
   ["¿Qué significa FPN 10/2000?",["A 10 bar proporciona 2.000 l/min","2.000 l a 10 m de altura","10 mangueras de 2.000 l"],0],
   ["En la ficha de vehículos, ¿qué color corresponde a los vehículos de salvamento?",["Verde","Rojo","Azul"],0],
   ["¿Qué indica PROP en un vehículo?",["Que es propiedad del Ayuntamiento","Que es de renting","Que es un vehículo de propulsión doble"],0],
-  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color rojo?",["Vehículos de fuego","Salvamento","Agua","Especiales"],0,"n"],
-  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color verde?",["Vehículos de salvamento","Fuego","Agua","Grúa"],0,"n"],
-  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color azul?",["Vehículos de agua","Fuego","Salvamento","Ligeros"],0,"n"],
-  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color morado?",["Vehículos especiales","Grúa","Ligeros","Agua"],0,"d"],
-  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color amarillo?",["Vehículos grúa","Especiales","Fuego","Agua"],0,"d"],
-  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color gris?",["Ligeros y autobuses","Fuego","Salvamento","Grúa"],0,"d"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color rojo?",["Los vehículos de fuego","Los de salvamento","Los de agua","Los especiales"],0,"n"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color verde?",["Los vehículos de salvamento","Los de fuego","Los de agua","Los de grúa"],0,"n"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color azul?",["Los vehículos de agua","Los de fuego","Los de salvamento","Los ligeros"],0,"n"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color morado?",["Los vehículos especiales","Los de grúa","Los ligeros","Los de agua"],0,"d"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color amarillo?",["Los vehículos grúa","Los especiales","Los de fuego","Los de agua"],0,"d"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color gris?",["Los ligeros y los autobuses","Los de fuego","Los de salvamento","Los de grúa"],0,"d"],
   ["¿Qué significa RENT en la clasificación de vehículos?",["Renting","Reparación","Rescate","Retén"],0,"d"],
   ["En la nomenclatura de bombas, FPH 40/500 significa:",["Que a 40 bar da 500 l/min (alta presión)","Que a 500 bar da 40 l/min (alta presión)","Que a 40 bar da 500 l/min (presión normal)"],0,"d"]]},
 
@@ -26,7 +26,7 @@
   ["¿Qué bomba lleva la BUL?",["FPN 10/2000","FPN 10/3500 y FPH 40/500","FPN 10/6500"],0],
   ["¿Cuántos litros de agua lleva la BUL COCH 1111–1120?",["1.500","3.000","4.500"],0],
   ["La BUL COCH 1121-1127:",["Las dos son correctas","Tiene una MMA de 12.000 kg y cisterna de 1.700 l","Lleva 50 l de espumógeno multiexpansión con premezclador electrónico"],0,"n"],
-  ["La BUL es 4x2 con… plazas",["5","8","3","9"],0,"n"],
+  ["¿Cuántas plazas tiene la Bomba Urbana Ligera (BUL)?",["5","8","3","9"],0,"n"],
   ["¿Cuál es la MMA de la Bomba Urbana Ligera (COCH 1111-1120)?",["9.800 kg","13.200 kg","15.000 kg","26.000 kg"],0,"n"],
   ["¿Qué capacidad tiene la cisterna de la Bomba Urbana Ligera?",["1.500 l","4.500 l","5.000 l","12.000 l"],0,"n"]]},
 
@@ -50,7 +50,7 @@
   ["¿Qué carga máxima admite la cesta de la escala Magirus de 32 m?",["290 kg","450 kg","500 kg"],0],
   ["¿Hasta qué viento puede usarse sin restricciones la Magirus de 32 m?",["12 m/s","7 m/s","22 m/s"],0],
   ["¿Para qué sirve la función «pozo» de las escalas?",["Mantener la misma proyección horizontal al variar el ángulo de la escala","Bajar la cesta por debajo del nivel del suelo","Achicar agua desde la cesta"],0],
-  ["Escala Metz 27 m tiene… tramos",["4","5","6","3"],0,"n"],
+  ["¿Cuántos tramos tiene la escala Metz de 27 m?",["4","5","6","3"],0,"n"],
   ["¿Qué carga soporta la cesta de la escala Metz de 27 m?",["450 kg","400 kg","290 kg","500 kg"],0,"n"],
   ["La Riffaud 32 m no se usa con viento de más de…",["12,5 m/s","20 m/s","5 m/s","30 m/s"],0,"n"],
   ["¿Qué diferencia existe entre la altura de rescate y la altura de trabajo de la escala EA32 1346 a 1349?",["2,0 m","1,0 m","1,5 m"],0,"n","E26-51"],
@@ -87,7 +87,7 @@
   ["¿Cómo se llena el colchón SP60?",["Con ventilador eléctrico","Con botella de 300 bar","Con compresor del camión"],0],
   ["¿Cuál es la caída máxima del vehículo de colchones SP16?",["16 m","25 m","60 m","8 m"],0,"n"],
   ["¿Cómo se llena el colchón de salvamento SP60?",["Con un ventilador eléctrico","Con una botella de 9 l","Con una botella de 6,8 l a 300 bar"],0,"n"],
-  ["¿Qué lleva el vehículo de colchones SP60?",["Ventilador eléctrico","Botella de 6,8 l","Camilla","Grúa"],0,"n"],
+  ["¿Qué lleva el vehículo de colchones SP60?",["Un ventilador eléctrico","Una botella de 6,8 l","Una camilla","Una grúa"],0,"n"],
   ["El vehículo de colchones dispone de varios colchones de salvamento. Señale la respuesta incorrecta sobre dichos colchones:",["Modelo SP 16, para una altura máxima de caída de 16 m.","Modelo SP 50, para una altura máxima de caída de 50 m.","Modelo SP 25, para una altura máxima de caída de 25 m."],1,"n","B26-82"]]}]},
 
 {"nv":2,"t":"Vehículos rurales y de agua","c":[
@@ -137,7 +137,7 @@
  "q":[
   ["¿Qué furgoneta se usa para retirar enjambres de himenópteros?",["Furgoneta de Enjambres","ALMA","Furgón BREC"],0],
   ["¿Qué capacidad tiene el remolque de espumógeno?",["1.000 l de AFFF-AR","500 l","5.000 l"],0],
-  ["¿Qué función tiene la furgoneta ALMA?",["Centro de mando","Avituallamiento","Salvamento acuático","Búsqueda con perros"],0,"n"]]}]},
+  ["¿Qué función tiene la furgoneta ALMA?",["La de centro de mando","La de avituallamiento","La de salvamento acuático","La de búsqueda con perros"],0,"n"]]}]},
 
 {"nv":3,"t":"Grúas y vehículo de emergencias","c":[
 {"t":"Vehículo de Emergencias",
@@ -160,7 +160,7 @@
   ["¿Qué tracción tiene la grúa de 50 t?",["6x6","4x4","8x4"],0],
   ["¿Qué capacidad tiene la grúa GR35 Luna?",["35 t con 8 reenvíos","50 t","45 t","20 t"],0,"n"],
   ["La grúa GR50 Grove:",["Eleva 45 t con 10 reenvíos, o 50 t con un implemento adicional","Eleva 50 t con 8 reenvíos, sin implementos","Eleva 35 t con 8 reenvíos"],0,"n"],
-  ["¿Cómo se usan las zancas de la grúa GR35?",["Siempre al máximo","A medias","Recogidas","Sin importancia"],0,"n"],
+  ["¿Cómo se usan las zancas de la grúa GR35?",["Extendidas siempre al máximo","Extendidas a la mitad","Recogidas","Extendidas solo del lado de la carga"],0,"n"],
   ["En la Grúa de 50 toneladas marca Grove, ¿cuál es el peso de la pasteca?",["550 kg","450 kg","500 kg"],2,"n","E26-52"]]},
 
 {"t":"Vehículos ligeros",

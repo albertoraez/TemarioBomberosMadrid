@@ -31,6 +31,7 @@ for t in temas:
             for n, q in enumerate(c['q']):
                 nq += 1
                 if len(q[1]) < 3 or not 0 <= q[2] < len(q[1]): fallos.append(f'{i}/{n}: opciones o respuesta mal')
+                if re.search(r'[\x00-\x08\x0b-\x1f\x7f-\x9f]', q[0] + ''.join(q[1])) or max(map(len, q[1])) > 520: fallos.append(f'{i}/{n}: opción demasiado larga o con caracteres raros (¿basura del PDF?)')
                 if len({x.strip() for x in q[1]}) < len(q[1]): fallos.append(f'{i}/{n}: opciones repetidas')
                 if q[0].strip() in vistos: fallos.append(f'{i}/{n}: pregunta repetida en la tarjeta')
                 vistos.add(q[0].strip())

@@ -10,10 +10,10 @@
   ["¿Qué real decreto aprueba el Reglamento de Instalaciones de Protección contra Incendios vigente?",["RD 513/2017","RD 2267/2004","RD 842/2013"],0],
   ["En un local de riesgo especial alto, la distancia máxima a un extintor es de…",["10 m","15 m","20 m"],0],
   ["¿Cuántas secciones tiene el DB-SI?",["6","4","8","5"],0,"f"],
-  ["¿Qué regula la sección SI 3?",["Evacuación","Propagación interior","Instalaciones","Estructura"],0,"n"],
-  ["¿Qué regula la sección SI 5?",["Intervención de los bomberos","Evacuación","Instalaciones","Propagación exterior"],0,"n"],
-  ["¿Qué regula la sección SI 6?",["Resistencia de la estructura","Instalaciones","Intervención","Propagación interior"],0,"n"],
-  ["¿Qué regula la sección SI 4?",["Instalaciones de protección","Evacuación","Propagación interior","Estructura"],0,"n"]]},
+  ["¿Qué regula la sección SI 3?",["La evacuación de los ocupantes","La propagación interior","Las instalaciones de protección","La resistencia de la estructura"],0,"n"],
+  ["¿Qué regula la sección SI 5?",["La intervención de los bomberos","La evacuación de los ocupantes","Las instalaciones de protección","La propagación exterior"],0,"n"],
+  ["¿Qué regula la sección SI 6?",["La resistencia de la estructura","Las instalaciones de protección","La intervención de los bomberos","La propagación interior"],0,"n"],
+  ["¿Qué regula la sección SI 4?",["Las instalaciones de protección","La evacuación de los ocupantes","La propagación interior","La resistencia de la estructura"],0,"n"]]},
 
 {"t":"Instalaciones generales por altura",
  "x":"<b>BIE</b> en zonas de riesgo especial <b>alto</b> por combustibles sólidos (de <b>45 mm</b>; en vivienda, de 25).<br><b>Ascensor de emergencia</b>: plantas con altura de evacuación de más de <b>28 m</b>.<br><b>Hidrantes</b>: si la altura de evacuación descendente supera <b>28 m</b> o la ascendente <b>6 m</b>, o con densidad de más de 1 persona/5 m² y entre 2.000 y 10.000 m². Uno hasta 10.000 m² y uno más por cada 10.000. Cuentan los de la vía pública a menos de <b>100 m</b> de la fachada accesible.<br><b>Extinción automática</b>: edificios de más de <b>80 m</b> de altura de evacuación; cocinas de más de <b>20 kW</b> (hospitalario o residencial público) o <b>50 kW</b> (otros usos); centros de transformación grandes.",
@@ -32,7 +32,7 @@
   ["¿A partir de qué altura de evacuación se exige columna seca en un edificio de viviendas?",["Más de 24 m","Más de 15 m","Más de 28 m"],0],
   ["Según el DB-SI, ¿a partir de qué altura de evacuación necesita columna seca un hospital?",["Más de 15 m","Más de 24 m","Más de 9 m"],0],
   ["¿Cuándo necesita columna seca un aparcamiento?",["Con más de 3 plantas bajo rasante o más de 4 sobre rasante","Siempre, con independencia de las plantas","Con más de 500 m² de superficie construida"],0],
-  ["Columna seca en uso general si la altura supera…",["24 m","28 m","15 m","50 m"],0,"n"],
+  ["En uso general, ¿a partir de qué altura de evacuación se exige columna seca?",["24 m","28 m","15 m","50 m"],0,"n"],
   ["En uso hospitalario, ¿a partir de qué altura de evacuación se exige columna seca?",["15 m","24 m","28 m","10 m"],0,"n"]]},
 
 {"t":"Vivienda, administrativo y docente",
@@ -41,7 +41,7 @@
   ["¿Cuándo necesita sistema de detección y alarma un edificio de viviendas?",["Si su altura de evacuación supera 50 m","Si su altura de evacuación supera 24 m","En todo caso"],0],
   ["¿A partir de qué superficie necesita BIE un edificio administrativo?",["2.000 m²","500 m²","1.000 m²"],0],
   ["¿Desde qué superficie necesita sistema de alarma un centro docente?",["1.000 m²","2.000 m²","500 m²"],0],
-  ["En vivienda detección y alarma si la altura supera…",["50 m","24 m","28 m","100 m"],0,"n"],
+  ["En viviendas, ¿a partir de qué altura de evacuación se exige detección y alarma?",["50 m","24 m","28 m","100 m"],0,"n"],
   ["Según el DB-SI, en uso administrativo y docente se exige sistema de alarma si la superficie construida supera:",["1.000 m²","2.000 m²","5.000 m²"],0,"n"],
   ["Un edificio exento de uso administrativo cuenta con una superficie total construida de 3.500 m² y una altura de evacuación de 12 m. Según la tabla 1.1 del DB-SI 4, ¿qué sistemas de detección y alarma se le deben exigir?",["Únicamente pulsadores manuales de alarma, al superar los 1.000 m² de superficie construida.","Un sistema de alarma (pulsadores) al superar los 1.000 m² y, además, un sistema de detección de incendio con detectores automáticos instalados en todo el edificio, por superar los 2.000 m².","Un sistema de alarma, al superar los 1.000 m², y un sistema de detección de incendio con detectores en las zonas de riesgo alto, al superar los 2.000 m² de superficie construida."],2,"n","B26-80"],
   ["¿Cuándo es necesario instalar bocas de incendio equipadas (BIE) en un colegio?",["Si la superficie construida excede de 2.000 m².","Si la superficie construida excede de 1.000 m².","Si la superficie construida excede de 500 m²."],0,"n","B26-94"]]},
@@ -53,7 +53,7 @@
   ["¿Qué hospitales deben tener comunicación telefónica directa con los bomberos?",["Los de más de 100 camas","Todos","Los de más de 500 camas"],0],
   ["Un hotel necesita BIE si supera 1.000 m² o aloja a más de…",["50 personas","100 personas","20 personas"],0],
   ["¿Desde qué superficie necesita detección y alarma un hotel?",["500 m²","1.000 m²","2.000 m²"],0],
-  ["Residencial público: BIE si > 1.000 m² o más de… personas alojadas",["50","20","100","10"],0,"n"],
+  ["En uso residencial público, se exigen BIE con más de 1.000 m² o a partir de… personas alojadas",["Más de 50","Más de 20","Más de 100","Más de 10"],0,"n"],
   ["Según el DB-SI, en uso hospitalario:",["Con más de 100 camas debe haber comunicación telefónica directa con los bomberos","Se exigen BIE solo cuando hay más de 100 camas","Las dos son correctas"],0,"n"]]},
 
 {"t":"Comercial, pública concurrencia y aparcamiento",
@@ -84,7 +84,7 @@
   ["Según el DB-SI, los viales de aproximación a los espacios de maniobra deben tener:",["Una anchura libre mínima de 3,5 m y un gálibo de 4,5 m","Una capacidad portante de 10 kN/m²","Las dos son correctas"],0,"f"],
   ["Según el DB-SI, en los tramos curvos de los viales de aproximación, el carril queda delimitado por una corona circular de radios:",["5,30 y 12,50 m, con una anchura libre de 7,20 m","3,50 y 10 m, con una anchura libre de 5 m","5,30 y 12,50 m, con una anchura libre de 4,50 m"],0,"n"],
   ["Según el DB-SI, el gálibo o altura libre mínima de los viales de aproximación es:",["4,5 m","3,5 m","5 m"],0,"n"],
-  ["Según el DB-SI, en un vial de aproximación en curva, ¿qué radios tiene la corona circular?",["12,50 m","15 m","10 m","8 m"],0,"n"]]},
+  ["Según el DB-SI, en un vial de aproximación en curva, ¿qué radio exterior tiene la corona circular?",["12,50 m","15 m","10 m","8 m"],0,"n"]]},
 
 {"t":"Espacio de maniobra",
  "x":"Edificios con altura de evacuación descendente de más de <b>9 m</b>, a lo largo de las fachadas con accesos:<br>· Anchura libre <b>5 m</b>; altura libre, la del edificio.<br>· Separación máxima del vehículo a la fachada: <b>23 m</b> (hasta 15 m de altura), <b>18 m</b> (de 15 a 20 m) y <b>10 m</b> (más de 20 m).<br>· Distancia máxima a los accesos: <b>30 m</b>. Pendiente máxima <b>10 %</b>. Punzonamiento: <b>100 kN sobre 20 cm Ø</b> (también tapas de registro de más de 0,15 × 0,15 m, UNE-EN 124).<br>Libre de mobiliario, árboles y cables aéreos.",
@@ -132,8 +132,8 @@
   ["Según el DB-SI, ¿qué resistencia al fuego R se exige a la estructura principal de un hospital con más de 28 m de altura de evacuación?",["R 180","R 120","R 90"],0],
   ["Según el DB-SI, ¿qué resistencia al fuego se exige a las zonas de riesgo especial medio?",["R 120","R 90","R 180"],0],
   ["¿Qué resistencia tiene un aparcamiento situado bajo otro uso?",["R 120","R 90","R 60"],0],
-  ["¿Qué resistencia al fuego R se exige en vivienda unifamiliar?",["30","60","90","120"],0,"n"],
-  ["Según el DB-SI, ¿qué resistencia R se exige en sótano para usos residencial, docente y administrativo?",["120","60","90","30"],0,"n"],
+  ["¿Qué resistencia al fuego R se exige en vivienda unifamiliar?",["R 30","R 60","R 90","R 120"],0,"n"],
+  ["Según el DB-SI, ¿qué resistencia R se exige en sótano para usos residencial, docente y administrativo?",["R 120","R 60","R 90","R 30"],0,"n"],
   ["¿Qué caracteriza a un forjado reticular?",["Es bidireccional, con nervios en dos direcciones y casetones aligerantes entre ellos","Es unidireccional, con viguetas paralelas y bovedillas cerámicas entre ellas","Es una losa maciza de hormigón de canto constante, sin ningún tipo de aligeramiento","Es un forjado de madera formado por un entramado de vigas y tableros"],0,"n"],
   ["En un muro de contención, ¿cómo se denomina la parte de la zapata situada bajo el terreno contenido y opuesta a la puntera?",["Talón","Coronación","Fuste","Intradós"],0,"n"],
   ["¿Cuál de los siguientes materiales NO es un conglomerante hidráulico?",["Yeso","Cemento Portland","Cal hidráulica","Cemento de aluminato de calcio"],0,"n"]]},
@@ -143,7 +143,7 @@
  "q":[
   ["¿Qué resistencia se exige a la estructura que sustenta una carpa?",["R 30","R 60","Ninguna"],0],
   ["Una entreplanta pequeña cuyo colapso no daña a los ocupantes ni compromete la estructura ni la evacuación:",["No tiene exigencia de resistencia al fuego","Debe tener al menos R 60","Debe tener la misma R que la estructura principal"],0,"n"],
-  ["Un suelo que deba garantizar la resistencia R de la tabla ha de ser accesible al menos por:",["Una escalera con esa misma resistencia o protegida","Un ascensor de emergencia","Dos escaleras exteriores"],0,"n"]]}]},
+  ["Un suelo que deba garantizar la resistencia R de la tabla ha de ser accesible al menos por:",["Una escalera con esa misma resistencia o protegida","Un ascensor de emergencia con cabina protegida","Dos escaleras exteriores abiertas al aire libre"],0,"n"]]}]},
 
 {"nv":3,"t":"Anejo A. Terminología","c":[
 {"t":"Altura de evacuación y origen de evacuación",
@@ -174,7 +174,7 @@
   ["¿Qué superficie de ventilación natural por planta necesita una escalera protegida?",["1 m²","0,5 m²","2 m²"],0],
   ["¿Qué resistencia al fuego tiene la compartimentación de la escalera protegida?",["EI 120","EI 60","E 30","EI 30"],0,"n"],
   ["Según el DB-SI, la escalera protegida:",["Tiene como máximo 2 accesos por planta, con puertas EI2 60-C5","Tiene como máximo 3 accesos por planta, con puertas EI 30","Tiene un solo acceso por planta, con vestíbulo de independencia"],0,"n"],
-  ["En la planta de salida el recorrido hasta la salida es de… como máximo",["15 m","5 m","30 m","50 m"],0,"n"],
+  ["En la planta de salida, ¿cuánto puede medir como máximo el recorrido desde la escalera protegida hasta la salida?",["15 m","5 m","30 m","50 m"],0,"n"],
   ["Según el Código Técnico de la Edificación, una escalera especialmente protegida dispone de un vestíbulo de independencia diferente en cada uno de sus accesos desde cada planta. ¿Es siempre necesario?",["Sí, en todos los casos.","Sí, excepto si la escalera es abierta al exterior o es de evacuación ascendente (en cuyo caso no es necesario en la planta de salida del edificio).","No, solo es obligatorio si la escalera comunica con un aparcamiento."],1,"n","B26-78"]]},
 
 {"t":"Sectores, vestíbulos y otros términos",
@@ -184,5 +184,5 @@
   ["¿Qué carga de fuego máxima tiene un sector de riesgo mínimo en su conjunto?",["40 MJ/m²","100 MJ/m²","500 MJ/m²"],0],
   ["¿Qué dimensiones tiene la plaza de una zona de refugio para silla de ruedas?",["1,20 × 0,80 m","1 × 1 m","1,50 × 1,50 m"],0],
   ["¿Cuándo se considera un sector «bajo rasante»?",["Cuando la evacuación debe salvar una altura ascendente de 1,5 m o más","Cuando está en cualquier planta de sótano","Cuando no tiene ventilación natural"],0],
-  ["¿Qué son los locales de riesgo especial respecto a los sectores de incendio?",["No son sectores de incendio","Son sectores","Son vestíbulos","Son recintos de riesgo mínimo"],0,"n"],
+  ["Según el DB-SI, ¿los locales de riesgo especial son sectores de incendio?",["No","Sí, siempre","Sí, si superan 100 m²","Sí, son sectores de riesgo mínimo"],0,"n"],
   ["Según el DB-SI, ¿qué carga de fuego tiene un sector de riesgo mínimo?",["≤ 40 MJ/m²","≤ 400 MJ/m²","≤ 100 MJ/m²","≤ 4 MJ/m²"],0,"n"]]}]}]}

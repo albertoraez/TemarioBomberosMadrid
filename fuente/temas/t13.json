@@ -8,14 +8,14 @@
   ["¿Qué es esencial para que un fuego de vegetación se considere incendio?",["La falta de control","Que supere 1 hectárea","Que afecte a árboles"],0],
   ["¿Qué porcentaje de incendios en España provoca el ser humano según el manual?",["Más del 96 %","Alrededor del 50 %","Menos del 30 %"],0],
   ["En España más del 96 % de los incendios los provoca…",["El ser humano","Los rayos","La sequía","Fallos eléctricos"],0,"n"],
-  ["¿Qué ocurre con una quema controlada y permitida?",["No es incendio","Es conato","Es gran incendio","Es siempre ilegal"],0,"n"]]},
+  ["¿Qué ocurre con una quema controlada y permitida?",["Que no se considera incendio","Que se considera conato","Que se considera gran incendio","Que siempre es ilegal"],0,"n"]]},
 
 {"t":"Forestal, agrícola y urbano",
  "x":"<b>Forestal</b>: terreno con especies forestales (arbóreas, arbustivas, matorral, herbáceas). También yermos, roquedos, arenales, construcciones del monte y terrenos agrícolas abandonados con signos forestales.<br><b>Agrícola</b>: terreno dedicado al cultivo.<br><b>De vegetación en suelo urbano</b>: parques, jardines, cunetas, sin influencia forestal.",
  "q":[
   ["Un incendio en un parque urbano sin influencia forestal es un incendio…",["De vegetación en suelo urbano","Forestal","De interfaz urbano-forestal"],0],
   ["Arde un terreno agrícola abandonado que ya muestra signos de su estado forestal. El incendio se considera:",["Forestal","Agrícola","De vegetación en suelo urbano"],0,"n"],
-  ["Un incendio en una cuneta sin influencia forestal es un incendio:",["De vegetación en suelo urbano","Forestal","Agrícola"],0,"n"],
+  ["Un incendio en una cuneta sin influencia forestal es un incendio:",["De vegetación en suelo urbano","De interfaz urbano-forestal","De vegetación agrícola"],0,"n"],
   ["Según la clasificación del temario, un incendio en un roquedo o en un arenal del monte se considera:",["Forestal","Agrícola","De vegetación en suelo urbano"],0,"n"]]},
 
 {"t":"Interfaz urbano-forestal",
@@ -24,7 +24,7 @@
  "ic":"Interfaz urbano-forestal",
  "q":[
   ["¿Cómo se conocen los incendios de interfaz urbano-forestal?",["Incendios de cuarta generación","Incendios de copas activo","Grandes incendios forestales"],0],
-  ["¿A qué generación pertenecen los incendios de interfaz urbano-forestal?",["Cuarta generación","Primera generación","Tercera generación","Segunda generación"],0,"n"],
+  ["¿A qué generación pertenecen los incendios de interfaz urbano-forestal?",["A la cuarta","A la primera","A la tercera","A la segunda"],0,"n"],
   ["Una urbanización de chalés situada dentro de una masa forestal corresponde al modo de interfaz de:",["Estructuras agrupadas dentro de la masa forestal","Estructuras aisladas en áreas agrícolas","Zonas de vegetación aisladas en área urbana"],0,"n"],
   ["Una casa aislada en mitad de un área agrícola es, dentro de la interfaz, un caso de:",["Estructura aislada en área forestal o agrícola","Zona de vegetación aislada en área urbana","Estructuras agrupadas en masa forestal"],0,"n"]]},
 
@@ -64,15 +64,15 @@
  "q":[
   ["¿Cómo se llama una zona de combustible sin quemar dentro del perímetro del incendio?",["Isla","Bolsa","Dedo"],0],
   ["¿Cómo se llama el área no quemada entre el incendio principal y un dedo?",["Bolsa","Isla","Foco secundario"],0],
-  ["¿Qué es una isla en un incendio forestal?",["Dentro del perímetro","Fuera","Entre dedos","En la cabeza"],0,"n"],
-  ["¿Qué es una bolsa en un incendio forestal?",["El incendio y un dedo","Dos incendios","El flanco y la cola","El foco secundario y el origen"],0,"n"]]},
+  ["¿Qué es una isla en un incendio forestal?",["Una zona sin quemar dentro del perímetro","Una zona ardiendo fuera del perímetro","Una zona sin quemar entre el incendio y un dedo","Una franja estrecha que sale del incendio"],0,"n"],
+  ["¿Qué es una bolsa en un incendio forestal?",["Una zona sin quemar entre el incendio y un dedo","Una zona sin quemar dentro del perímetro","Una zona ardiendo fuera del perímetro","Una franja estrecha que sale del incendio"],0,"n"]]},
 
 {"t":"Morfología",
  "x":"<b>Circular</b>: terreno plano, combustible homogéneo y <b>sin viento</b>.<br><b>Elíptica</b>: viento de dirección predominante, combustible homogéneo, terreno plano o pendiente regular.<br><b>Irregular</b>: viento variable, combustible heterogéneo y/o pendientes irregulares (la más común).",
  "q":[
   ["¿En qué condiciones se produce un incendio de progresión circular?",["Terreno plano, combustible homogéneo y sin viento","Viento de dirección predominante","Pendientes irregulares"],0],
-  ["¿Qué condiciones producen una morfología circular del incendio forestal?",["Sin viento","Con viento","Con pendiente","Con humedad"],0,"n"],
-  ["¿Qué viento produce una morfología elíptica del incendio?",["De dirección predominante","Variable","Nulo","Descendente"],0,"n"],
+  ["¿Qué condiciones producen una morfología circular del incendio forestal?",["La falta de viento","El viento fuerte y constante","La pendiente pronunciada","El viento variable"],0,"n"],
+  ["¿Qué viento produce una morfología elíptica del incendio?",["El de dirección predominante","El de dirección variable","El viento nulo","El descendente"],0,"n"],
   ["¿Cuál es la morfología más común de un incendio forestal?",["Irregular","Circular","Elíptica"],0,"n"]]},
 
 {"t":"Patrones de propagación",
@@ -95,7 +95,7 @@
  "x":"La conductividad de la materia vegetal es <b>baja</b> y el contacto imperfecto: es un mecanismo <b>poco eficiente</b> en incendios forestales.<br>A mayor <b>compacidad</b>, más conducción (pinocha de pino silvestre, hojarasca de haya), pero menos aire interpuesto.",
  "q":[
   ["¿Qué mecanismo de transmisión del calor es poco eficiente entre combustibles forestales?",["La conducción","La convección","La radiación"],0],
-  ["¿Qué eficiencia tiene la conducción como mecanismo de propagación en incendios forestales?",["Poco eficiente","Muy eficiente","El principal","Inexistente"],0,"n"],
+  ["¿Cómo es la conducción como mecanismo de propagación de los incendios forestales?",["Poco eficiente","Muy eficiente","El principal","Inexistente"],0,"n"],
   ["¿En cuál de estos combustibles forestales hay más conducción, por ser más compacto?",["La pinocha de pino silvestre","La hojarasca de roble melojo","El pasto seco en pie"],0,"n"]]},
 
 {"t":"Radiación",
@@ -117,7 +117,7 @@
  "q":[
   ["¿Con qué tipo de viento suelen darse las proyecciones de partículas en ignición en pinares con fuego de copas?",["Entre moderado y vivo","Viento fuerte o muy fuerte","Viento suave"],0],
   ["¿Cuáles son las proyecciones más peligrosas según el manual?",["Las piñas de pino carrasco y la corteza del eucalipto","Las hojas de encina","Las pinochas de pino silvestre"],0],
-  ["¿Qué produce el «salto de fuego»?",["Proyección de pavesas","Conducción","Radiación","Inversión"],0,"n"],
+  ["¿Qué produce el «salto de fuego»?",["La proyección de pavesas","La conducción por el suelo","La radiación de las llamas","La inversión térmica"],0,"n"],
   ["¿Qué distancia pueden alcanzar las partículas en ignición proyectadas?",["Medio kilómetro","10 metros","5 km","50 metros"],0,"n"],
   ["En el caso de un incendio de vegetación, la emisión de partículas en ignición se da con mas frecuencia en masas de pinos con fuegos en las copas, ¿con qué tipo de viento se suele dar este tipo de proyecciones?",["Entre moderado y vivo","Viento fuerte o vivo","Viento suave"],0,"n","E26-24"]]}]},
 
@@ -135,8 +135,8 @@
   ["¿Cuál es el factor topográfico más importante en el comportamiento del fuego?",["La pendiente","La altitud","La exposición"],0],
   ["¿Qué pendiente en porcentaje equivale a un ángulo de 45º?",["100 %","45 %","50 %"],0],
   ["Según el temario, un viento fuerte puede multiplicar la velocidad de propagación por:",["100","20","10"],0,"n"],
-  ["¿Por cuánto puede multiplicar un viento fuerte la velocidad de propagación?",["100","20","10","50"],0,"n"],
-  ["¿Por cuánto puede multiplicar la pendiente la velocidad de propagación?",["20","100","5","2"],0,"n"],
+  ["¿Por cuánto puede multiplicar un viento fuerte la velocidad de propagación?",["Por 100","Por 20","Por 10","Por 50"],0,"n"],
+  ["¿Por cuánto puede multiplicar la pendiente la velocidad de propagación?",["Por 20","Por 100","Por 5","Por 2"],0,"n"],
   ["¿A cuántos grados equivale una pendiente del 100 %?",["45º","90º","30º","60º"],0,"d"]]},
 
 {"t":"Exposición y altitud",
@@ -162,7 +162,7 @@
   ["Según la regla aproximada, si la temperatura sube 10 ºC, la humedad relativa…",["Se reduce a la mitad","Se duplica","No cambia"],0],
   ["¿Por debajo de qué humedad relativa las condiciones son muy favorables para el fuego?",["30 %","60 %","10 %"],0],
   ["Según la regla aproximada, si la temperatura baja 10 ºC, la humedad relativa:",["Se duplica","Se reduce a la mitad","No varía"],0,"n"],
-  ["¿Qué le ocurre a la humedad relativa si la temperatura baja 10 grados?",["Se duplica","Se reduce a la mitad","No cambia","Baja 10 %"],0,"n"]]},
+  ["¿Qué le ocurre a la humedad relativa si la temperatura baja 10 grados?",["Que se duplica","Que se reduce a la mitad","Que no cambia","Que baja un 10 %"],0,"n"]]},
 
 {"t":"Vientos de ladera y valle",
  "x":"<b>Ascendentes</b> de día (8:00 h a puesta de sol), 6–13 km/h, con turbulencias.<br><b>Descendentes</b> de noche (18:00 a 5:00 h), 1–10 km/h, laminares.<br>El cambio de descendente a ascendente puede reactivar en minutos un fuego controlado.<br>1 nudo = 1,852 km/h.",
@@ -188,15 +188,15 @@
  "q":[
   ["¿Qué tipo de inversión térmica se asocia a anticiclones y puede durar días con aire caliente, seco y estable?",["Por subsidencia","Nocturna","Marina"],0],
   ["La inversión térmica es cuando el aire frío queda…",["Debajo del caliente","Encima","Al lado","Mezclado"],0,"n"],
-  ["¿Qué ocurre con el fuego en el valle cuando hay inversión térmica?",["Está contenido","Se acelera","Asciende","Explota"],0,"n"],
+  ["¿Qué ocurre con el fuego en el valle cuando hay inversión térmica?",["Que queda contenido","Que se acelera","Que asciende por la ladera","Que explota"],0,"n"],
   ["La inversión térmica es un factor meteorológico que determina el comportamiento del incendio. ¿Cuál de las siguientes respuestas no se corresponde con un mecanismo de formación de las inversiones térmicas?",["Inversión nocturna.","Inversión marina.","Inversión borrascosa."],2,"n","B26-27"]]},
 
 {"t":"Tormentas y nivel de riesgo",
  "x":"<b>Tormenta ígnea</b>: el incendio crea su propio sistema de viento (efecto chimenea). <b>Pirocúmulo</b>: nube de fuego. <b>Reventón</b>: corriente descendente de la columna que se abre en abanico.<br>Condiciones de riesgo: <b>+30 ºC</b>, humedad <b>&lt;35 %</b>, viento <b>≥30 km/h</b>. Dos = <b>grave</b>; tres = <b>extremo</b>; tres + pendiente = extremo a nivel máximo.",
  "q":[
   ["Con temperatura de más de 30 ºC, humedad inferior al 35 % y viento de más de 30 km/h, el riesgo es…",["Extremo","Grave","Moderado"],0],
-  ["¿Qué es un pirocúmulo?",["Una nube de fuego","Un viento","Un tipo de combustible","Una chispa"],0,"n"],
-  ["¿Qué es el reventón en un incendio forestal?",["Descendente de la columna","Ascendente","Horizontal","Lateral"],0,"n"]]}]},
+  ["¿Qué es un pirocúmulo?",["Una nube de fuego que crea el propio incendio","Un viento descendente de ladera","Un remolino de aire caliente","Una pavesa de gran tamaño"],0,"n"],
+  ["¿Qué es el reventón en un incendio forestal?",["Una corriente descendente de la columna","Una corriente ascendente de la columna","Un remolino horizontal","Un viento lateral constante"],0,"n"]]}]},
 
 {"nv":3,"t":"Combustibles forestales","c":[
 {"t":"Tamaño del combustible",
@@ -225,7 +225,7 @@
  "q":[
   ["¿Cuándo tienen los combustibles vivos su máxima humedad en clima templado?",["En primavera","En verano","En otoño"],0],
   ["¿Qué tipo de reacción es la combustión mientras el combustible conserva agua?",["Endotérmica","Exotérmica","Nula","Explosiva"],0,"n"],
-  ["¿En qué estación es mínima la humedad de los combustibles vivos?",["Verano","Primavera","Invierno","Otoño"],0,"n"]]},
+  ["¿En qué estación es mínima la humedad de los combustibles vivos?",["En verano","En primavera","En invierno","En otoño"],0,"n"]]},
 
 {"t":"Cantidad y continuidad",
  "x":"Pastos y arbustos: <b>1–10 t/ha</b>; matorrales: <b>10–40 t/ha</b>.<br>Cantidad <b>total</b>, <b>disponible</b> (la que arde de verdad) y <b>restante</b>.<br><b>Continuidad horizontal</b>: dirección y velocidad. <b>Vertical</b>: posibilidad de pasar de superficie a copas.",
@@ -265,15 +265,15 @@
  "x":"<b>Longitud de llama</b>: distancia máxima entre la base y la punta de la llama, medida sobre la inclinación. Sirve de referencia de la intensidad.<br><b>Intensidad lineal</b>: energía liberada por unidad de longitud del frente; determina si se puede controlar.",
  "q":[
   ["¿Cómo se define la longitud de llama?",["La distancia máxima entre la base y la punta de la llama, medida sobre su inclinación","La altura vertical que alcanza la llama, medida desde el suelo hasta su punta","La profundidad del frente de llamas, medida desde el borde hasta la zona quemada"],0],
-  ["¿De qué es referencia la longitud de llama?",["La intensidad","La velocidad","La humedad","La altura"],0,"n"],
+  ["¿De qué es referencia la longitud de llama?",["De la intensidad","De la velocidad","De la humedad","De la altura del arbolado"],0,"n"],
   ["La energía liberada por unidad de longitud del frente de llamas se denomina:",["Intensidad lineal","Longitud de llama","Velocidad de propagación"],0,"n"]]},
 
 {"t":"Velocidad de propagación",
  "x":"<b>Lineal</b>: para fijar líneas de control (cuánto tarda en llegar).<br><b>Areal</b>: superficie afectada y daño.<br><b>Perimetral</b>: cuánto crece el perímetro; para calcular los medios necesarios.",
  "q":[
   ["¿Qué velocidad de propagación permite determinar los recursos necesarios para las labores sobre el perímetro?",["Perimetral","Lineal","Areal"],0],
-  ["¿Para qué sirve la velocidad perimetral de un incendio forestal?",["Los medios necesarios","La superficie","La línea de control","El daño"],0,"n"],
-  ["¿Para qué sirve la velocidad lineal de un incendio forestal?",["Líneas de control","Medios","Daños","Superficie"],0,"n"]]},
+  ["¿Para qué sirve la velocidad perimetral de un incendio forestal?",["Para calcular los medios necesarios","Para calcular la superficie afectada","Para fijar las líneas de control","Para valorar el daño"],0,"n"],
+  ["¿Para qué sirve la velocidad lineal de un incendio forestal?",["Para fijar las líneas de control","Para calcular los medios necesarios","Para valorar el daño","Para calcular la superficie afectada"],0,"n"]]},
 
 {"t":"Humo: origen y volumen",
  "x":"<b>Legítimos</b>: quemas autorizadas, fábricas, hornos.<br><b>Ilegítimos</b>: incendios, quemas ilegales.<br><b>Falsos</b>: nubes de polvo o polen.<br>El volumen de la columna es proporcional a cantidad, tipo y área de combustible.",
@@ -289,7 +289,7 @@
  "q":[
   ["¿Qué indica un humo gris-negro en un incendio forestal?",["Matorral denso, eucalipto o pinar y fuego de alta intensidad","Pastizal húmedo y poca intensidad","Bosque de coníferas como el pino insigne"],0],
   ["¿Qué indica una columna de humo blanco en un incendio forestal?",["Pastizales, poca intensidad o combustible húmedo","Matorral denso o arbolado, alta intensidad","Coníferas como el pino insigne"],0,"n"],
-  ["¿Qué indica una columna de humo gris-negro en un incendio forestal?",["Matorral denso, eucalipto, pinar o encinar, con alta intensidad","Pastizales con poca intensidad","Pastos secos"],0,"n"],
+  ["¿Qué indica una columna de humo gris-negro en un incendio forestal?",["Matorral denso, eucalipto, pinar o encinar, con alta intensidad","Pastos secos o rastrojo, con una intensidad baja del fuego","Restos húmedos en combustión latente, casi sin llama"],0,"n"],
   ["Una columna de humo amarilla en un incendio forestal suele indicar que arden:",["Coníferas como el pino insigne","Pastos secos","Matorrales ralos"],0,"n"]]},
 
 {"t":"Humo: ángulo",
@@ -309,4 +309,4 @@
  "q":[
   ["¿Desde qué superficie se considera gran incendio forestal?",["500 ha","100 ha","1.000 ha"],0],
   ["Un incendio forestal de 10.000 m² (1 ha) se denomina…",["Incendio","Conato","Gran incendio"],0],
-  ["Un incendio forestal que afecta a 600 hectáreas se denomina:",["Gran incendio forestal (GIF)","Incendio","Conato"],0,"d"]]}]}]}
+  ["Un incendio forestal que afecta a 600 hectáreas se denomina:",["Gran incendio forestal (GIF)","Incendio forestal de nivel medio","Conato de incendio forestal"],0,"d"]]}]}]}

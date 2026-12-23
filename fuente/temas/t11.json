@@ -9,7 +9,7 @@
  "q":[
   ["¿Cuáles son las tres fases clásicas del desarrollo de un incendio de interior?",["Crecimiento, pleno desarrollo y decaimiento","Inicio, propagación y extinción","Ignición, flashover y backdraft"],0],
   ["Según el temario, un incendio confinado es:",["Un incendio de interior sin aperturas al exterior","Un incendio de interior limitado por el combustible","Un incendio de exterior rodeado de edificaciones"],0,"n"],
-  ["¿Qué es un incendio confinado?",["Sin aperturas al exterior","Con ventilación","Exterior","Forestal"],0,"n"],
+  ["¿Qué es un incendio confinado?",["Un incendio de interior sin aperturas al exterior","Un incendio de interior con ventilación","Un incendio en un patio abierto","Un incendio forestal rodeado"],0,"n"],
   ["¿Qué fase sigue al crecimiento en el desarrollo clásico de un incendio de interior?",["El pleno desarrollo","El decaimiento","La ignición"],0,"n"]]},
 
 {"t":"Fase de crecimiento",
@@ -66,8 +66,8 @@
  "ic":"Incendio limitado por combustible y por ventilación",
  "q":[
   ["¿Qué caracteriza a un ILV frente a un ILC?",["Alta concentración de gases tóxicos y falta de visibilidad","Buena visibilidad y colchón de aire fresco","Combustión completa"],0],
-  ["¿Qué características presenta un incendio limitado por la ventilación (ILV)?",["CO y HCN altos, sin visibilidad","Buena visibilidad","Aire fresco abajo","Gases tóxicos bajos"],0,"n"],
-  ["¿Qué características presenta un incendio limitado por el combustible (ILC)?",["Buena visibilidad y combustión completa","Atmósfera no respirable","Foco difícil de localizar","CO alto"],0,"n"]]}]},
+  ["¿Qué características presenta un incendio limitado por la ventilación (ILV)?",["CO y HCN altos, sin visibilidad","CO y HCN bajos, con buena visibilidad","Aire fresco abajo y buena visibilidad","Combustión completa y poco humo"],0,"n"],
+  ["¿Qué características presenta un incendio limitado por el combustible (ILC)?",["Buena visibilidad y combustión completa","Atmósfera no respirable y sin visibilidad","CO alto y foco difícil de localizar","Combustión incompleta y mucho humo"],0,"n"]]}]},
 
 {"nv":2,"t":"Fenómenos de rápido desarrollo","c":[
 {"t":"Flashover",
@@ -92,7 +92,7 @@
   ["En un incendio infraventilado, sin flujo de aire continuo, el plano neutro…",["Desciende hasta el nivel del suelo","Sube y estabiliza la estratificación","Se sitúa a media altura"],0],
   ["Un incendio infraventilado es el que alcanza el estado ILV…",["Sin pasar por una fase de flashover","Después de un flashover","Siempre tras un backdraft"],0],
   ["Un incendio infraventilado es el que alcanza el ILV…",["Sin pasar por flashover","Tras el flashover","Con la ventilación","En exterior"],0,"n"],
-  ["En un incendio infraventilado, ¿hasta dónde desciende el plano neutro?",["El suelo","El techo","La mitad","La puerta"],0,"n"],
+  ["En un incendio infraventilado, ¿hasta dónde desciende el plano neutro?",["Hasta el suelo","Hasta el techo","Hasta media altura","Hasta el dintel de la puerta"],0,"n"],
   ["Señala la frase incorrecta en el contexto de los incendios infraventilados:",["En la actualidad son incendios comunes y constituyen un escenario frecuente a la llegada de los bomberos, debido al aislamiento térmico y a los combustibles sintéticos","Un incendio infraventilado es un incendio de interior que alcanza el estado de ILV (incendio limitado por la ventilación) sin que se produzca una fase de flashover","En ausencia de un flujo de aire continuo, el plano neutro subirá estabilizando una estratificación del humo. Esto tiene mucha importancia en la supervivencia de las víctimas"],2,"n","E26-19"]]},
 
 {"t":"Flashover inducido por la ventilación",
@@ -110,7 +110,7 @@
  "q":[
   ["¿Cómo se llama la lámina de aire fresco que entra por la parte baja al abrir un recinto en un backdraft?",["Corriente de gravedad","Flujo bidireccional","Plano neutro"],0],
   ["¿Qué fracción de combustible es necesaria, según algunos autores, para un backdraft?",["Mayor del 15 %","Mayor del 5 %","Mayor del 50 %"],0],
-  ["¿Qué tipo de fenómeno es el backdraft?",["Deflagración","Detonación","Explosión nuclear","Combustión lenta"],0,"n"],
+  ["¿Qué tipo de fenómeno es el backdraft?",["Una deflagración","Una detonación","Una combustión latente","Una combustión espontánea"],0,"n"],
   ["El backdraft parte de un incendio infraventilado con una fracción de combustible superior al…",["15 %","5 %","10 %","30 %"],0,"n"],
   ["La clave del backdraft es el aporte repentino de…",["Aire","Agua","Combustible","Calor"],0,"d"]]},
 
@@ -127,23 +127,23 @@
  "q":[
   ["¿Qué desencadena una explosión de humo, a diferencia del backdraft?",["Una fuente de ignición en una mezcla de gases y aire ya dentro de su rango de inflamabilidad","La apertura repentina de una puerta que aporta aire a un recinto infraventilado","La radiación del colchón de gases sobre las superficies del recinto"],0],
   ["¿Cuál es un indicador de una posible explosión de humo?",["Humo caliente no muy denso fuera de la zona de incendio, con mezcla homogénea","Pulsaciones del incendio, que parece respirar y exhalar","Colchón denso y muy oscuro con superficies pirolizando"],0,"n"],
-  ["¿En qué tipo de espacios suele darse una explosión de humo?",["Espacios ocultos","Exteriores","Campo abierto","Garajes abiertos"],0,"n"]]}]},
+  ["¿En qué tipo de espacios suele darse una explosión de humo?",["En espacios ocultos","En exteriores","En campo abierto","En garajes abiertos"],0,"n"]]}]},
 
 {"nv":2,"t":"Combustible y recinto","c":[
 {"t":"Poder calorífico y carga",
- "x":"La potencia es <b>directamente proporcional al poder calorífico</b>, tanto en ILC como en ILV.<br><b>Carga de combustible</b>: energía por superficie (kJ/m²). Determina la duración. Con <b>200 MJ/m²</b> ya se alcanzan estados ILV.",
+ "x":"La potencia es <b>directamente proporcional al poder calorífico</b>, tanto en ILC como en ILV.<br><b>Carga de combustible</b>: energía por superficie (kJ/m²). Determina la duración. Con <b>200 MJ/m²</b> ya se alcanzan estados ILV.<br>Poder calorífico (MJ/kg): <b>gasolina 45</b>, neumáticos 32, carbón 29, poliuretano 23 y <b>madera 16</b>.",
  "q":[
   ["¿En qué unidad se expresa la carga de combustible?",["kJ/m²","kJ/kg","kg/s"],0],
-  ["¿De qué propiedad del combustible es proporcional la potencia de un incendio?",["Poder calorífico","Volumen","Peso","Tiempo"],0,"n"],
+  ["¿A qué propiedad del combustible es proporcional la potencia de un incendio?",["Al poder calorífico","Al volumen","Al color","A la dureza"],0,"n"],
   ["Según el temario, la carga de combustible determina:",["La duración del incendio","La velocidad de propagación del incendio","El color del humo del incendio"],0,"n"],
-  ["¿Qué estado del incendio se alcanza ya con una carga de 200 MJ/m²?",["ILV","ILC","Backdraft","Flashover"],0,"n"],
+  ["¿Qué estado del incendio se alcanza ya con una carga de 200 MJ/m²?",["El limitado por la ventilación (ILV)","El limitado por el combustible (ILC)","El backdraft","El decaimiento"],0,"n"],
   ["Seleccione la opción que ordena de mayor a menor la carga calorífica:",["Madera, poliuretano, carbón, neumáticos, gasolina.","Gasolina, neumáticos, carbón, poliuretano, madera.","Gasolina, carbón, neumáticos, poliuretano, madera."],1,"n","B26-19"]]},
 
 {"t":"Pirólisis y combustión",
  "x":"<b>Tasa de pirólisis</b>: masa que piroliza por tiempo y superficie (volatilidad).<br><b>Tasa de combustión</b>: velocidad a la que se consume (kg/s).<br>Alta pirólisis + alta combustión = desarrollo <b>muy rápido</b>. El <b>factor de crecimiento</b> mide el tiempo hasta alcanzar <b>1 MW</b>.",
  "q":[
   ["El factor de crecimiento indica el tiempo necesario para que el incendio alcance…",["1 MW","100 kW","10 MW"],0],
-  ["¿Qué desarrollo del incendio producen una alta pirólisis y una alta combustión?",["Muy rápido","Lento","Nulo","Estable"],0,"n"],
+  ["¿Qué desarrollo del incendio producen una alta pirólisis y una alta combustión?",["Uno muy rápido","Uno lento","Uno nulo","Uno estable"],0,"n"],
   ["La masa que piroliza un material por unidad de tiempo y de superficie se denomina:",["Tasa de pirólisis","Tasa de combustión","Factor de crecimiento"],0,"n"]]},
 
 {"t":"Combustibles modernos",
@@ -153,13 +153,13 @@
  "q":[
   ["¿Cuál es el escenario más probable a la llegada a un incendio de vivienda actual?",["Incendio infraventilado, sin visibilidad y que reacciona bruscamente a la ventilación","Incendio limitado por el combustible con buena visibilidad","Incendio de estructura en madera"],0],
   ["¿Qué características tienen los combustibles sintéticos modernos?",["Más poder calorífico y pirolizan con más facilidad","Menos poder calorífico y pirolizan con más dificultad","El mismo poder calorífico que la madera, pero arden más despacio"],0,"n"],
-  ["¿Cómo acaban los incendios confinados en edificios con aislamiento moderno?",["Infraventilados","Con más oxígeno","Extinguidos","Sin humo"],0,"n"]]},
+  ["¿Cómo acaban los incendios confinados en edificios con aislamiento moderno?",["Infraventilados","Con más oxígeno que al principio","Totalmente ventilados","Sin humo"],0,"n"]]},
 
 {"t":"Contenido vs. estructura",
  "x":"<b>Incendio de contenido</b>: solo arden los contenidos; típico de obra de fábrica y forjados de hormigón; la propagación se da por los espacios que comunican.<br><b>Incendio de estructura</b>: el continente también arde (cubiertas y forjados de madera); la propia estructura propaga.",
  "q":[
   ["Un incendio en una vivienda con forjados de hormigón donde solo arde el mobiliario es un incendio de…",["Contenido","Estructura","Continente"],0],
-  ["¿Qué ocurre en un incendio de estructura?",["El continente también arde","Solo arden contenidos","No hay propagación","Arden solo gases"],0,"n"],
+  ["¿Qué ocurre en un incendio de estructura?",["Que también arde el continente","Que solo arde el contenido","Que no se propaga","Que solo arden los gases"],0,"n"],
   ["Un incendio en un edificio con cubierta y forjados de madera que también arden es un incendio:",["De estructura","De contenido","Limitado por el combustible"],0,"n"]]},
 
 {"t":"Superficie, altura y aislamiento",
@@ -167,7 +167,7 @@
  "q":[
   ["¿Qué efecto tiene un techo más bajo en el desarrollo del incendio?",["Desarrollo más rápido y ILV antes","Desarrollo más lento","Más pérdidas de calor"],0],
   ["¿Qué efecto tiene la inercia térmica del recinto?",["Alarga las fases del incendio","Acelera el flashover","Aumenta la concentración de oxígeno"],0],
-  ["¿Qué ocurre con la potencia por m² en los recintos pequeños?",["Más potencia por m²","Menos potencia","Igual","Menos temperatura"],0,"n"],
+  ["¿Qué ocurre con la potencia por m² en los recintos pequeños?",["Que es mayor","Que es menor","Que es la misma","Que es nula"],0,"n"],
   ["¿Cómo es el desarrollo del incendio cuando el techo es más bajo?",["Más rápido","Más lento","Igual","Nulo"],0,"n"],
   ["¿Qué potencia por m² se alcanza en un recinto de 10 m²?",["440 kW/m²","224 kW/m²","100 kW/m²","1.000 kW/m²"],0,"d"],
   ["Señale la opción correcta sobre la influencia del recinto en el desarrollo de un incendio de interior:",["A menor altura de techo, el incendio se desarrolla más rápido y queda antes limitado por la ventilación","Los recintos grandes concentran más potencia por metro cuadrado que los pequeños","Un mayor aislamiento del recinto reduce la temperatura alcanzada"],0,"d"]]},
@@ -192,7 +192,7 @@
  "x":"<b>Ruta fría</b> (de la entrada al foco): buena visibilidad, baja temperatura, mucho oxígeno, buenas condiciones de supervivencia.<br><b>Ruta caliente</b> (gases hacia la salida): baja visibilidad, alta temperatura, tóxicos, gases inflamables, condiciones críticas.",
  "q":[
   ["¿Qué caracteriza a la ruta fría del flujo de gases?",["Buena visibilidad, baja temperatura y mucho oxígeno","Baja visibilidad, alta temperatura y gases tóxicos","Buena visibilidad, alta temperatura y poco oxígeno"],0],
-  ["¿Qué recorrido es la ruta fría en un incendio de interior?",["La entrada al foco","El foco a la salida","La escalera a la azotea","La calle al garaje"],0,"n"],
+  ["¿Qué recorrido es la ruta fría en un incendio de interior?",["El de la entrada al foco","El del foco a la salida de gases","El de la escalera a la azotea","El de la calle al garaje"],0,"n"],
   ["¿Qué características tiene la ruta caliente?",["Baja visibilidad, alta temperatura, tóxicos y gases inflamables","Buena visibilidad, baja temperatura y mucho oxígeno","Baja visibilidad, baja temperatura y mucho oxígeno"],0,"n"]]},
 
 {"t":"Toxicidad y visibilidad",
@@ -200,7 +200,7 @@
  "q":[
   ["¿Qué significa que los gases tóxicos del incendio tienen efecto sinérgico?",["Que combinados son más tóxicos que la suma de sus efectos por separado","Que combinados se neutralizan parcialmente entre sí","Que solo resultan tóxicos cuando se combinan entre sí"],0],
   ["¿Qué tipo de efecto tienen los gases tóxicos combinados?",["Sinérgico","Neutro","Antagónico","Inocuo"],0,"n"],
-  ["¿Qué dos factores determinan la dosis tóxica: la concentración y…?",["Tiempo","Temperatura","Altura","Peso"],0,"n"]]},
+  ["¿Qué dos factores determinan la dosis tóxica: la concentración y…?",["El tiempo de exposición","La temperatura","La altura","El peso"],0,"n"]]},
 
 {"t":"Supervivencia de víctimas",
  "x":"Underwriters Laboratories: rango de supervivencia de <b>6 a 12 minutos</b> desde el inicio para víctimas en una estancia con puerta abierta.<br>Los <b>parámetros respiratorios</b> resultaron más críticos que los térmicos. El ILV se alcanzaba a los <b>5 minutos</b>.",
@@ -232,7 +232,7 @@
   ["¿Cuál es el tamaño de gota óptimo según diversos autores?",["Entre 0,3 y 0,7 mm","Entre 1 y 2 mm","Menos de 0,1 mm"],0],
   ["¿Qué inconveniente tiene una gota excesivamente pequeña?",["Se evapora junto al bombero y lo expone al vapor","Produce mucha escorrentía y daños por agua","Tiene demasiado alcance y no se evapora"],0],
   ["¿Cuál es el tamaño óptimo de gota para el enfriamiento de gases?",["0,3 a 0,7 mm","3 a 7 mm","0,03 mm","1 a 2 mm"],0,"n"],
-  ["¿Qué le ocurre a una gota de agua demasiado fina?",["Se evapora junto al bombero","Tiene mayor alcance","Escurre","Se congela"],0,"n"]]}]},
+  ["¿Qué le ocurre a una gota de agua demasiado fina?",["Que se evapora junto al bombero","Que llega más lejos","Que cae al suelo sin evaporarse","Que se congela"],0,"n"]]}]},
 
 {"nv":3,"t":"Ventilación y presión","c":[
 {"t":"Para qué ventilar",
@@ -240,7 +240,7 @@
  "q":[
   ["¿Por qué la ventilación debe coordinarse siempre con la aplicación de agua?",["Porque el aporte de aire aumenta la potencia en incendios ILV","Porque el agua enfría el ventilador","Porque la ventilación apaga el incendio por sí sola"],0],
   ["¿Qué efecto tiene el aire fresco en un incendio limitado por la ventilación?",["Aumenta la potencia","La disminuye","No influye","Apaga"],0,"n"],
-  ["¿Con qué debe coordinarse la ventilación táctica?",["El ataque con agua","La evacuación solo","El sellado","El corte de luz"],0,"n"]]},
+  ["¿Con qué debe coordinarse la ventilación táctica?",["Con el ataque con agua","Con el corte de luz","Con el sellado de puertas","Con la revisión final"],0,"n"]]},
 
 {"t":"Conservación de la masa",
  "x":"La masa de gases que sale es igual a la que entra más el combustible gasificado (que no suele superar el <b>10 %</b>).<br>Pero el <b>volumen</b> no es igual: los gases calientes se dilatan y necesitan más superficie para salir.",
@@ -255,14 +255,14 @@
  "ic":"Flujo de gases por flotabilidad",
  "q":[
   ["¿Cuáles son las dos causas de la movilidad de los gases de incendio?",["Flotabilidad y diferencias de presión","Viscosidad y tensión superficial","Radiación y conducción"],0],
-  ["Además de por flotabilidad, ¿por qué se mueven los gases del incendio?",["Diferencias de presión","Gravedad exclusivamente","Radiación","Conducción"],0,"n"],
+  ["Además de por flotabilidad, ¿por qué se mueven los gases del incendio?",["Por diferencias de presión","Por gravedad, exclusivamente","Por radiación","Por conducción"],0,"n"],
   ["Los gases de un incendio se desplazan:",["De mayor a menor presión, por el camino más corto","De menor a mayor presión, por el camino más corto","Siempre hacia la apertura más grande"],0,"n"]]},
 
 {"t":"Flujos uni y bidireccionales",
  "x":"<b>Bidireccional</b>: en una apertura que abarca zonas por encima y por debajo del plano neutro (sale arriba, entra abajo).<br><b>Unidireccional</b>: apertura claramente por encima (salida) o por debajo (entrada) del plano neutro. Necesita <b>al menos dos aperturas</b>. La <b>VPP</b> es de las formas más efectivas de crearlo.",
  "q":[
   ["¿Qué hace falta para que se produzca un flujo unidireccional?",["Al menos dos aperturas, una de entrada y otra de salida","Una sola apertura que abarque el plano neutro","Que el incendio esté confinado y sin aperturas"],0],
-  ["En un flujo bidireccional, si el humo sale por la parte superior del hueco, ¿por dónde entra el aire?",["Entra abajo","Sale abajo","Entra arriba","No entra"],0,"n"],
+  ["En un flujo bidireccional, si el humo sale por la parte superior del hueco, ¿por dónde entra el aire?",["Por la parte inferior del hueco","Por la parte superior del hueco","Por el centro del hueco","Por ningún sitio"],0,"n"],
   ["¿Cuántas aperturas necesita como mínimo un flujo unidireccional?",["Dos aperturas","Una apertura","Tres aperturas","Ninguna"],0,"n"]]},
 
 {"t":"Patrones de ventilación",
@@ -270,7 +270,7 @@
  "q":[
   ["¿A qué velocidad del viento se generan ya diferencias de 25–30 Pa entre fachadas?",["6 m/s (21 km/h)","20 m/s (72 km/h)","1 m/s (3,6 km/h)"],0],
   ["Según algunos autores, ¿cuánto puede aumentar la potencia de un incendio al aplicar VPP?",["Hasta un 60 %","Hasta un 10 %","Hasta un 200 %"],0],
-  ["En antiventilación, ¿a qué tiende la potencia de un incendio limitado por la ventilación?",["Cero","Máxima","Duplicarse","Estabilizarse"],0,"n"],
+  ["En antiventilación, ¿a qué tiende la potencia de un incendio limitado por la ventilación?",["A cero","Al máximo","A duplicarse","A oscilar"],0,"n"],
   ["Con un viento de 6 m/s se generan entre fachadas…",["25-30 Pa","5 Pa","100 Pa","1 Pa"],0,"n"],
   ["En un incendio dominado por el viento, con un viento de solo 6 m/s (21 km/h) puede generarse entre fachadas una diferencia de presión de:",["25 a 30 Pa","2 a 3 Pa","250 a 300 Pa"],0,"d"]]},
 
@@ -287,4 +287,4 @@
   ["¿Qué diferencial de presión aproximado basta para evitar la propagación a un recinto adyacente presurizado?",["5 Pa","50 Pa","500 Pa"],0],
   ["Para evitar que el incendio se propague a un recinto adyacente basta con presurizarlo con un diferencial de unos:",["5 Pa","30 Pa","50 Pa"],0,"n"],
   ["¿En qué técnica se basa la presurización de un recinto adyacente al incendio?",["El ataque en presión positiva contra la propagación","La ventilación por presión negativa","La antiventilación"],0,"n"],
-  ["La presurización de un recinto contra la propagación, aunque haya pequeñas aperturas:",["Sigue siendo eficaz con diferenciales muy bajos","Deja de ser eficaz","Exige al menos 500 Pa"],0,"n"]]}]}]}
+  ["La presurización de un recinto contra la propagación, aunque haya pequeñas aperturas:",["Sigue siendo eficaz con diferenciales muy bajos","Deja de ser eficaz en cuanto se abre una puerta","Solo es eficaz a partir de 500 Pa de diferencia"],0,"n"]]}]}]}

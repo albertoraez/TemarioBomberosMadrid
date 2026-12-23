@@ -21,7 +21,7 @@
 :root{
   --bg:#E9ECEE; --surface:#ffffff; --ink:#22272B; --muted:#5D666D; --line:#D3D8DB; --seg:#DADEE1; --segon:#ffffff; --track:#D9DDE0;
   --accent:#B3121F; --accent-ink:#ffffff; --accent-soft:#F4DEE0; --accent-2:#D42A33; --link:#B3121F; --btn:#B3121F;
-  --ok:#1E7A4C; --ok-soft:#DCEFE4; --bad:#B42318; --bad-soft:#F7E0DD; --warn:#94590A; --warn-soft:#F3E7D0;
+  --ok:#19683F; --ok-soft:#DCEFE4; --bad:#B42318; --bad-soft:#F7E0DD; --warn:#94590A; --warn-soft:#F3E7D0;
   --sign:#1F5AA6; --road:#3A4046; --dash:#E9ECEE; --lab:#4F575E; --postb:#B9C0C5;
   --m0:#C9CFD3; --m1:#E3A9AE; --m2:#C9707A; --m3:#6FA88A; --m4:#1E7A4C;
   --f-display:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
@@ -614,6 +614,21 @@ b.trap{font-weight:700;text-decoration:underline;text-decoration-color:var(--acc
   .ficha h3{font-size:30px}.ficha .tx{font-size:18px}.qq{font-size:21px}.opt{font-size:17px;min-height:56px}
   #h-t{font-size:46px}
 }
+
+/* respuestas largas: el panel nunca echa los botones fuera de la pantalla */
+.panel{max-height:66vh;max-height:66dvh;overflow-y:auto;overscroll-behavior:contain}
+#st-panel>#go,#tr-panel>.row:last-child,#pr-panel>.row:last-child{position:sticky;bottom:-2px;z-index:1;background-color:var(--surface);box-shadow:0 0 0 8px var(--surface)}
+#st-panel>#go{background-color:var(--accent)}
+/* en los test, lo elegido va en azul: el rojo queda para los fallos */
+.opt.sel,.opt.pj-b.sel{border-color:var(--sign);background:color-mix(in srgb,var(--sign) 11%,var(--surface))}.opt.sel .k{border-color:var(--sign);background:var(--sign);color:#fff}
+.cf-r .chip.on{border-color:var(--sign);color:var(--ink);background:color-mix(in srgb,var(--sign) 14%,var(--surface))}
+/* contraste y tamaño de lo que se toca */
+.opt.dim{opacity:1;color:var(--muted);background:none}
+.tag{color:var(--link)}
+.seg button{color:var(--lab)}
+.pdf-lk,.fon-b{position:relative;min-height:30px}.pdf-lk::after,.fon-b::after{content:"";position:absolute;inset:-7px}
+#tt-b1 .chip,#tt-b2 .chip{min-height:40px}.toggle{min-height:44px}
+.sheet-h{position:sticky;top:-10px;z-index:2;background:var(--surface);margin:-10px -20px 0;padding:10px 20px 8px}
 </style>
 </head>
 <body>
@@ -739,7 +754,7 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
   </section>
 
   <section class="view" id="v-study">
-    <div class="topbar"><button class="x" id="st-exit">Salir</button><div class="bar" id="st-bar"><i style="width:0%"></i></div><button class="fon-b" id="st-fon" aria-label="Código fonético">0–9</button><span class="left" id="st-left"></span></div>
+    <div class="topbar"><button class="x" id="st-exit">Salir</button><div class="bar" id="st-bar"><i style="width:0%"></i></div><button class="fon-b" id="st-fon" aria-label="Código fonético">Código</button><span class="left" id="st-left"></span></div>
     <div class="stage"><div class="stage-in" id="st-stage"></div></div>
     <div class="panel"><div class="panel-in" id="st-panel"></div></div>
   </section>
@@ -774,7 +789,7 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
       </div>
     </div>
     <div class="view" id="test-run" style="display:none">
-      <div class="topbar"><button class="x" id="tr-exit">Salir</button><div class="bar" id="tr-bar"><i style="width:0%"></i></div><span class="timer" id="tr-timer"></span><button class="fon-b" id="tr-fon" aria-label="Código fonético">0–9</button><span class="left" id="tr-left"></span></div>
+      <div class="topbar"><button class="x" id="tr-exit">Salir</button><div class="bar" id="tr-bar"><i style="width:0%"></i></div><span class="timer" id="tr-timer"></span><button class="fon-b" id="tr-fon" aria-label="Código fonético">Código</button><span class="left" id="tr-left"></span></div>
       <div class="stage"><div class="stage-in" id="tr-stage"></div></div>
       <div class="panel"><div class="panel-in" id="tr-panel"></div></div>
     </div>
@@ -837,8 +852,8 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
           <p class="note"><b>Tarjeta nueva:</b> primero intentas adivinar, luego la lees y te pregunto dos veces con otras cosas en medio. La segunda pregunta es de otro dato de la tarjeta. Si fallas, vuelvo a preguntarte ese mismo dato en la misma sesión, con otras palabras si puedo, hasta que lo aciertes. Al día siguiente, después de dormir, la repasas otra vez.</p>
           <p class="note"><b>Repasos:</b> cada tarjeta lleva su propio ritmo según lo que te cuesta. Las fáciles vuelven más tarde y las difíciles antes. En automático, lo que tienes flojo sale tipo test y lo que dominas, para recordar sin opciones. Si fallas una que creías saber, vuelve al día siguiente y otra vez a los pocos días.</p>
           <p class="note"><b>Para saber la teoría y no solo la respuesta:</b> cada repaso pregunta otro dato de la tarjeta, empezando por los que aún no has acertado, y a veces te pide explicar la tarjeta entera sin mirar. Acertar entre opciones cuenta menos que recordarlo sin ellas. Una tarjeta solo pasa a <b>dominada</b> cuando la recuerdas a más de 45 días vista, has acertado al menos 3 datos distintos (dos preguntas sobre lo mismo cuentan como uno) y la has recordado sin opciones.</p>
-          <p class="note"><b>Freno automático:</b> si tienes muchos repasos atrasados o aciertas menos del 85 %, entran menos tarjetas nuevas ese día. Los atrasados se reparten en varios días empezando por los que más riesgo tienen de olvidarse.</p>
-          <p class="note"><b>Vueltas:</b> la primera vuelta acaba cuando has visto todas las tarjetas; cada vuelta siguiente, cuando has vuelto a pasar por todas. La carretera de Hoy calcula cuántas te da tiempo a dar con tu ritmo de las tres últimas semanas.</p>
+          <p class="note"><b>Freno automático:</b> si tienes muchas tarjetas que se te están olvidando o aciertas menos del 85 %, entran menos nuevas ese día, pero nunca se para del todo. Los repasos van primero y se reparten en varios días empezando por los que más riesgo tienen.</p>
+          <p class="note"><b>Vueltas:</b> la primera vuelta acaba cuando has visto todas las tarjetas; cada vuelta siguiente, cuando has vuelto a pasar por todas. Si un día te toca poco repaso, se adelantan tarjetas de esa vuelta. La carretera de Hoy calcula cuántas te da tiempo a dar simulando, día a día, lo que has estudiado en las tres últimas semanas.</p>
           <p class="note"><b>Maquetar:</b> antes de las tarjetas nuevas de un tema te propongo maquetar su PDF una vez (lectura para entender y tres colores: verde lo preguntable, rosa las cifras, rojo las leyes) y luego tapar y rehacer: recordar sin mirar sus partes. Puedes dejarlo para otro día.</p>
           <p class="note"><b>Fallos en los test:</b> al fallar eliges por qué (no lo sabías, lo leíste mal, la cambiaste o lo confundiste). Si no lo sabías o lo confundiste, esa tarjeta vuelve hoy. En Progreso ves qué te quita más puntos. En los simulacros marcas lo seguro que estás y al final ves cuándo te compensa arriesgar.</p>
           <p class="note"><b>Tests:</b> al terminar un tema te propongo su test de cierre, y cada semana un test mixto de todo lo visto. Si sales a mitad, el test se guarda con el reloj parado y puedes seguirlo luego. Los fallos del modo test hacen que esa tarjeta vuelva hoy a tus repasos.</p>

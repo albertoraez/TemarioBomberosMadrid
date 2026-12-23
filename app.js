@@ -40,8 +40,8 @@ const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0}
 let S=load();
 function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.cards)return deep(DEF,j)}catch(e){}return JSON.parse(JSON.stringify(DEF))}
 function deep(d,j){const o=JSON.parse(JSON.stringify(d));for(const k in j){o[k]=(j[k]&&typeof j[k]==='object'&&!Array.isArray(j[k])&&d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))?Object.assign(o[k],j[k]):j[k]}return o}
-let SETJ=null; // los ajustes llevan su propia hora, para que gane el último cambio y no el último dispositivo abierto
-function save(){S.at=Date.now();const sj=JSON.stringify(S.set);if(SETJ!==null&&sj!==SETJ)S.sat=S.at;SETJ=sj;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}cloudPush()}
+let FULL=0,SETJ=null; // los ajustes llevan su propia hora, para que gane el último cambio y no el último dispositivo abierto
+function save(){S.at=Date.now();const sj=JSON.stringify(S.set);if(SETJ!==null&&sj!==SETJ)S.sat=S.at;SETJ=sj;try{localStorage.setItem(KEY,JSON.stringify(S));FULL=0}catch(e){if(!FULL){FULL=1;toast('No queda sitio en este dispositivo: tu progreso no se está guardando. Libera espacio o conéctate para sincronizar.',9e3)}}cloudPush()}
 function today(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000)}
 function rollDay(){const d=today();if(S.daily.d!==d){S.daily={d,nw:0,extra:0,rv:0};for(const k in S.rs)if(+k<d-30)delete S.rs[k];save()}}
 function cs(id){return S.cards[id]}
@@ -67,7 +67,9 @@ function fSst(s,g){return s*Math.exp(FW[17]*(g-3+FW[18]))}
 function examDay(){const [y,m]=String(S.set.exam||'2028-02').split('-').map(Number);return Math.floor(Date.UTC(y||2028,(m||2)-1,1)/86400000)}
 function daysLeft(){return examDay()-today()}
 function retTarget(){const L=daysLeft();return L>90?.9:L>45?.93:.95}
-function capDays(){const L=daysLeft();if(L<=0)return 45;return Math.round(fCl(L*.15,4,45))}
+// El tope baja al acercarse el examen, pero nunca tanto que no dé tiempo: con V tarjetas vistas y unos 30 repasos al día, cada una vuelve como pronto cada V/30 días
+function capFor(L,V){return L<=0?45:Math.round(fCl(Math.max(L*.15,V/30),4,45))}
+function capDays(){return capFor(daysLeft(),Object.keys(S.cards).length)}
 function fmtDay(d){return new Date(d*86400000).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})}
 function stOf(x){return x<1.5?1:x<4?2:x<10?3:x<20?4:x<35?5:x<60?6:7}
 function cardR(s,d){d=d==null?today():d;if(!s)return 1;if(!s.s)fsrsMig(null,s);return fR(d-(s.lr??d),s.s)}
@@ -91,8 +93,8 @@ function fsrsGrade(s,g,d,ce,nf,rec){
   else{iv=Math.round(fIvl(s.s,retTarget()));if(iv>=3&&!nf){const f=Math.max(1,Math.round(iv*.05));iv+=Math.round((Math.random()*2-1)*f)}
     if(s.ce){iv=Math.min(iv,3);s.ce=0} // fallo con seguridad: se vuelve a comprobar a los pocos días
     iv=fCl(iv,1,capDays())}
-  const ex=examDay();let due=d+iv;if(ex-d>2&&due>=ex)due=ex-1;
-  s.due=due;s.st=stOf(s.s);s.at=Date.now();return s}
+  s.due=d+iv; // con el tope, todas pasan al menos una vez en el último mes; si toca después del examen es que llega bien recordada
+  s.st=stOf(s.s);s.at=Date.now();return s}
 // ---------- vueltas al temario ----------
 function vuN(){return (S.vu&&S.vu.n)||1}
 function vuDone(c){const s=cs(c.id);return !!s&&(s.v||1)>=vuN()}
@@ -129,7 +131,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('.mem button');if
   if(b.classList.contains('mem-no'))body.innerHTML=memBody(k)});
 function esc(s){return String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]))}
 function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),2200)}
+function toast(m,ms){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('on'),ms||Math.max(2200,m.length*55))}
 function plain(h){return h.replace(/<br\s*\/?>/g,' ').replace(/<[^>]+>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&')}
 
 // ---------- planificación de Hoy ----------
@@ -154,9 +156,10 @@ function blkPool(b){b=b||S.set.blk;return ROUTE.filter(id=>b==='rnd'||TM[id].b==
 // Acierto en repasos (primer intento) de los últimos 7 días
 function revAcc(){const d=today();let n=0,k=0;for(let i=0;i<7;i++){const x=S.rs[d-i];if(x){n+=x[0];k+=x[1]}}return n>=15?k/n:null}
 // Freno de nuevas: si hay muchos atrasados o el acierto baja, entran menos tarjetas nuevas ese día
-const REVCAP=60;
-function brake(){const d=today(),npd=S.set.npd;const over=CARDS.filter(c=>{const s=cs(c.id);return s&&s.due<d}).length;const a=revAcc();
-  if(over>40)return {n:0,why:`Primero ponte al día: tienes ${over} repasos atrasados, así que hoy no entran tarjetas nuevas.`};
+const REVCAP=60; // como mucho, unos 20 minutos de repasos vencidos… o bloque y medio si tus bloques son más largos
+function revCap(){return Math.max(REVCAP,Math.round(Math.floor((S.set.min||20)*.65/T_REV)*1.5))}
+function brake(){const d=today(),npd=S.set.npd;const over=CARDS.filter(c=>{const s=cs(c.id);return s&&s.due<d&&cardR(s,d)<.9}).length;const a=revAcc();
+  if(over>40)return {n:Math.min(Math.ceil(npd/2),a!==null&&a<.75?3:99),why:`Tienes ${over} tarjetas atrasadas que se te están olvidando: van primero, y hoy entra la mitad de nuevas.`}; // nunca se para del todo: simulado hasta el examen, parar deja temario sin ver y baja la nota
   if(a!==null&&a<.75)return {n:Math.min(npd,3),why:`Estás acertando el ${Math.round(a*100)} % de los repasos: hoy solo ${Math.min(npd,3)} nuevas para afianzar lo que ya has visto.`};
   if(a!==null&&a<.85)return {n:Math.ceil(npd/2),why:`Estás acertando el ${Math.round(a*100)} % de los repasos (lo ideal es un 85–90 %): hoy entra la mitad de nuevas.`};
   return {n:npd,why:''}}
@@ -164,12 +167,13 @@ function newLeft(){return Math.max(0,brake().n+S.daily.extra-S.daily.nw)}
 // Bloque de sesión: un tiempo orientativo (S.set.min) repartido entre repasos y nuevas
 const T_REV=.35,T_NEW=1.5;
 function vuPending(){const d=today(),n=vuN();return CARDS.filter(c=>{const s=cs(c.id);return s&&(s.v||1)<n&&s.due>d}).sort((a,b)=>cs(a.id).due-cs(b.id).due)}
-function blockPlan(all){rollDay();const B=S.set.min||20;const allDue=dueCards();let due=all?allDue:allDue.slice(0,Math.max(0,REVCAP-(S.daily.rv||0)));
-  // a partir de la 2.ª vuelta, si quedan huecos en el bloque, se adelantan tarjetas que aún no han pasado en esta vuelta
-  if(vuN()>1){const cap=Math.max(5,Math.floor(B*.65/T_REV));if(due.length<cap)due=due.concat(vuPending().slice(0,cap-due.length))}
-  const maxRev=Math.max(5,Math.floor(B*.65/T_REV)),nr=Math.min(due.length,maxRev);
+function blockPlan(all,xtra){rollDay();const B=S.set.min||20,allDue=dueCards(),rv=S.daily.rv||0,maxRev=Math.max(5,Math.floor(B*.65/T_REV));
+  let due=all?allDue:allDue.slice(0,Math.max(0,revCap()-rv)),adv=0;const nd=due.length;
+  // a partir de la 2.ª vuelta, si lo que toca hoy no llena un bloque, se adelantan tarjetas que aún no han pasado en esta vuelta (solo en el primer bloque del día)
+  if(vuN()>1&&!all){const hueco=(xtra?maxRev:maxRev-rv)-nd;if(hueco>0){const x=vuPending().slice(0,hueco);adv=x.length;due=due.concat(x)}}
+  const nr=Math.min(due.length,maxRev);
   const nl=Math.min(newLeft(),CARDS.filter(c=>!cs(c.id)).length,Math.max(0,Math.floor((B-nr*T_REV)/T_NEW)));
-  return {due,nr,nl,B,rest:allDue.length-Math.min(allDue.length,due.length),why:brake().why}}
+  return {due,nr,nl,B,adv,rest:allDue.length-nd,risk:allDue.slice(nd).some(c=>cardR(cs(c.id))<.9),why:brake().why}}
 
 // ---------- preguntas ----------
 // opciones que se refieren a las otras: «Las dos son correctas», «Ninguna es correcta»…
@@ -184,7 +188,9 @@ function mkQ(card,qi,form){const q=card.q[qi%card.q.length];
   const it={card,q,form,lock,opts:idx.map(i=>q.o[i]),corr:idx.indexOf(q.c)};
   if(form==='vf'){const w=q.o.map((_,i)=>i).filter(i=>i!==q.c);it.truth=Math.random()<.5;it.prop=it.truth?q.o[q.c]:q.o[w[Math.floor(Math.random()*w.length)]]}
   return it}
-const OPTDEP=/\b(estos|estas|siguientes|cuál de|cual de|cuáles de|cuales de)\b/i;
+const OPTDEP=/\b(estos|estas|siguientes|cuál de|cual de|cuáles de|cuales de|incorrect[ao]s?|fals[ao]s?|verdader[ao]s?|correct[ao]s?)\b/i;
+// «¿Cuál NO es…?», «Según el temario, el GNC:», «Una polea fija:»… sin las opciones no se sabe qué se pregunta
+function optDep(p){return OPTDEP.test(p)||/\bNO\b/.test(p)||(/:\s*$/.test(p)&&(/^según/i.test(p)||p.trim().split(/\s+/).length<=6))}
 function pickForm(){return S.set.vf&&Math.random()<.3?'vf':'mc'}
 function revForm(c,qi){const rf=S.set.rf||'auto';if(rf==='fc')return 'fc';if(rf==='mc')return pickForm();if(rf==='mix')return Math.random()<.5?'fc':pickForm();return c?autoForm(c,qi||0):'mc'}
 // Acierto reciente en cada formato (media que olvida poco a poco lo antiguo), con un punto de partida prudente
@@ -198,29 +204,30 @@ function autoForm(c,qi){const s=cs(c.id)||{};const q=c.q[qi%c.q.length];
   if(q.o.some(o=>REFOP.test(o.trim())))return 'mc';
   const st=s.s||1,R=cardR(s),rf=fmtRate('fc');
   if(st>=10&&R>=.8&&!s.ce&&Math.random()<.25)return 'tc';
-  const fcOk=!OPTDEP.test(q.p)&&q.o[q.c].length<=70;
+  const fcOk=!optDep(q.p)&&q.o[q.c].length<=70;
   const thr=rf>=.8?7:rf>=.7?14:rf>=.6?30:60;
   if(fcOk&&st>=thr&&R>=.85&&!s.ce&&Math.random()<.6)return 'fc';
   if(S.set.vf!==0&&st>=5&&fmtRate('vf')>=.7&&Math.random()<.12)return 'vf';
   return 'mc'}
 
 // ---------- sesión de estudio ----------
-let SES=null;
+let SES=null,SESOLD=null;
 // La sesión de Hoy se guarda para poder volver a ella al cambiar de pestaña o recargar (solo el mismo día)
 const SESK='temario-ses';
 function saveSES(){
   if(!SES){try{localStorage.removeItem(SESK)}catch(e){}return}
   // si la pregunta actual ya estaba contestada, al volver se empieza por la siguiente (no se cuenta dos veces)
   const i=SES.ans!==null?SES.i+1:SES.i;
-  const o={d:today(),i,ok:SES.ok,ko:SES.ko,nw:SES.nw,total:SES.total,free:SES.free,st:SES.st,
+  const o={d:SES.d=today(),i,ok:SES.ok,ko:SES.ko,nw:SES.nw,total:SES.total,free:SES.free,st:SES.st,
     Q:SES.Q.map(it=>{const {card,Qi,...r}=it;return {...r,id:card.id}})};
   try{localStorage.setItem(SESK,JSON.stringify(o))}catch(e){}
 }
 function loadSES(){
-  try{const o=JSON.parse(localStorage.getItem(SESK));if(!o||o.d!==today()||!o.Q||!o.Q.length)return null;
+  try{const o=JSON.parse(localStorage.getItem(SESK));if(!o||!o.Q||!o.Q.length)return null;
     const Q=o.Q.map(x=>{const {id,...r}=x;return {...r,card:CM[id]}}).filter(x=>x.card);
     if(!Q.length)return null;
-    return {Q,i:Math.min(o.i||0,Q.length),ok:o.ok||0,ko:o.ko||0,nw:o.nw||0,total:Q.length,free:!!o.free,st:o.st||{},ans:null}
+    const x={Q,i:Math.min(o.i||0,Q.length),ok:o.ok||0,ko:o.ko||0,nw:o.nw||0,total:Q.length,free:!!o.free,st:o.st||{},ans:null,d:o.d};
+    if(o.d===today())return x;SESOLD=x;return null // de otro día: se cierra al arrancar (cierraSES)
   }catch(e){return null}
 }
 SES=loadSES();
@@ -228,17 +235,22 @@ function buildSession(opts={}){
   rollDay();
   if(opts.items){const Q=opts.items.map(q=>({k:'q',card:q.card,qi:q.qi,form:'mc',rev:1})),st={};
     Q.forEach(it=>{(st[it.card.id]=st[it.card.id]||{nw:0,fail:0,left:0}).left++});
-    SES={Q,i:0,st,ok:0,ko:0,nw:0,total:Q.length,free:true,ans:null};return SES}
-  const P=blockPlan(opts.all);
+    SES={Q,i:0,st,ok:0,ko:0,nw:0,total:Q.length,free:true,ans:null,d:today()};return SES}
+  const P=blockPlan(opts.all,opts.adv);
   let news=opts.free?[]:nextNew(P.nl);
   let revs=opts.free?shuf(CARDS.filter(c=>cs(c.id))).slice(0,Math.round(P.B/T_REV*.6)):P.due.slice(0,P.nr);
-  const Q=[],mix=mixOn();
+  let Q=[];const mix=mixOn();
   // Por temas: los temas en orden al azar y, dentro de cada uno, sus tarjetas barajadas. Mezclados: todo al azar (como en el examen).
   let rv=shuf(revs);if(!mix){const ot=shuf([...new Set(rv.map(c=>c.tema))]);rv.sort((a,b)=>ot.indexOf(a.tema)-ot.indexOf(b.tema))}
   const pushR=c=>{const qi=revQi(c);Q.push({k:'q',card:c,qi,form:revForm(c,qi),rev:1})};
   // Entre las nuevas: repasos del mismo tema (si no hay, no se mete ninguno de otro tema)
   const RV=(n,tm)=>{if(mix){rv.splice(0,n).forEach(pushR);return}
     for(let k=0;k<n;k++){const j=rv.findIndex(c=>c.tema===tm);if(j<0)break;pushR(rv.splice(j,1)[0])}};
+  // Los repasos van primero: si cortas a mitad, lo que se queda sin hacer son nuevas y no lo que se te está olvidando.
+  // Solo se guardan unos pocos para meterlos entre las nuevas (del mismo tema, o cualquiera si van mezclados).
+  {const grs=[];for(let g=0;g<news.length;g+=3)grs.push(news[g].tema);const guard=[];
+   grs.forEach(tm=>{for(let k=0;k<5;k++){const j=mix?rv.length-1:rv.findIndex(c=>c.tema===tm);if(j<0||rv.length<=8)break;guard.push(rv.splice(j,1)[0])}});
+   rv.forEach(pushR);rv=guard}
   for(let g=0;g<news.length;g+=3){
     const grp=news.slice(g,g+3);
     // antes de la primera tarjeta de un tema: su mapa (una sola vez)
@@ -263,7 +275,7 @@ function buildSession(opts={}){
     pt=it.card.tema}}
   const st={};news.forEach(c=>st[c.id]={nw:1,fail:0,left:0});revs.forEach(c=>st[c.id]={nw:0,fail:0,left:0});
   Q.forEach(it=>{if(it.k==='q'&&!it.pre)st[it.card.id].left++});
-  SES={Q,i:0,st,ok:0,ko:0,nw:news.length,total:Q.length,free:!!opts.free,ans:null};
+  SES={Q,i:0,st,ok:0,ko:0,nw:news.length,total:Q.length,free:!!opts.free,ans:null,d:today()};
   return SES;
 }
 function revQi(c){const s=cs(c.id);if(!s)return 0;const n=(s.st||0)<2?Math.min(2,c.q.length):c.q.length,k=s.qk||[],b=s.qi||0,F=factsOk(s,c.id);
@@ -288,14 +300,14 @@ function nextHint(id,r){if(!r||(SES.free&&!r.fail))return '';if(r.fail)return 'V
   const s=cs(id);if(!s)return '';const cl=JSON.parse(JSON.stringify(s));const d=today();
   fsrsGrade(cl,(r.doubt||(S.nu[id]&&S.nu[id].at>Date.now()-864e5))?2:3,d,false,true,r.f1==='mc'||r.f1==='vf');const n=cl.due-d;
   return n<=1?'Vuelve mañana.':`Vuelve dentro de ${n} días.`}
-function finishCard(id){
+function finishCard(id,dd){
   const r=SES.st[id];if(!r||r.done)return;r.done=1;if(SES.free&&!r.fail)return;
-  const d=today();let s=cs(id);
+  const d=dd||today(),hoy=d===today();let s=cs(id);
   let g=r.fail?1:(r.doubt?2:3);if(g===3&&S.nu[id]&&S.nu[id].at>Date.now()-864e5)g=2; // "No lo entiendo" hoy: vuelve antes
-  if(r.nw&&!s){s=S.cards[id]={seen:d,ok:0,ko:0,qi:1,v:vuN()};fsrsGrade(s,g,d,false);s.due=d+1;S.daily.nw++} // nueva: siempre se repasa al día siguiente (después de dormir)
+  if(r.nw&&!s){s=S.cards[id]={seen:d,ok:0,ko:0,qi:1,v:vuN()};fsrsGrade(s,g,d,false);s.due=d+1;if(hoy)S.daily.nw++} // nueva: siempre se repasa al día siguiente (después de dormir)
   else if(s){const was=isDom(s,id);fsrsGrade(s,g,d,!!(r.ce&&!r.idk),false,r.f1==='mc'||r.f1==='vf');
     if(g===3&&r.first===1){if(r.f1==='fc'||r.f1==='tc')s.rc=(s.rc||0)+1;if(r.q1!=null&&r.f1!=='tc'){s.qk=s.qk||[];if(!s.qk.includes(r.q1%((CM[id]&&CM[id].q.length)||99)))s.qk.push(r.q1%((CM[id]&&CM[id].q.length)||99))}}
-    if(!was&&isDom(s,id)){toast('Tarjeta dominada: '+(CM[id]?CM[id].t:''));SND('dom')}s.qi=(s.qi||0)+1;s.v=vuN();S.daily.rv=(S.daily.rv||0)+1}
+    if(!was&&isDom(s,id)){toast('Tarjeta dominada: '+(CM[id]?CM[id].t:''));SND('dom')}s.qi=(s.qi||0)+1;s.v=vuN();if(hoy)S.daily.rv=(S.daily.rv||0)+1}
   rq({c:id,d,g,f:r.f1||'',n:r.nw?1:0,ms:r.ms||0});
   save();
 }
@@ -377,7 +389,7 @@ function renderItem(){
    if(it.form==='fc'){REPCUR.mode='Repaso tipo tarjeta (ver respuesta)';REPCUR.detail=base+`\nRespuesta mostrada: ${Qi.q.o[Qi.q.c]}`}
    else if(it.form==='vf'){REPCUR.mode='Verdadero/falso';REPCUR.detail=base+`\nAfirmación: ${Qi.prop}\nCorrecta: ${Qi.truth?'Verdadero':'Falso'}`}
    else{REPCUR.mode='Test';REPCUR.detail=base+`\nOpciones: ${Qi.opts.join(' | ')}\nCorrecta: ${Qi.opts[Qi.corr]}`}}
-  if(it.form==='fc'&&OPTDEP.test(Qi.q.p)){it.form='mc';Qi.form='mc'}
+  if(it.form==='fc'&&optDep(Qi.q.p)){it.form='mc';Qi.form='mc'}
   if(it.form==='tc'){REPCUR.mode='Tarjeta completa';
     const gu=(typeof GUIA!=='undefined'&&GUIA[c.id])||'';
     stage.innerHTML=ctx+`<p class="note">Sin mirar, explica en voz alta:</p><div class="qq tc-t">${esc(c.t)}</div>${gu?`<ul class="tc-g">${gu.split(/\.\s+(?=[A-ZÁÉÍÓÚÑ¿«(])/).map(x=>x.replace(/\.$/,'').trim()).filter(Boolean).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:`<p class="note">De qué va, sus datos y cifras, y las excepciones.</p>`}<div class="ficha mini tc-a" hidden><div class="tx">${c.x}</div>${memH(c)}</div>`;
@@ -394,7 +406,7 @@ function renderItem(){
     panel.innerHTML=`<div class="vf"><button class="opt" data-v="1"><span class="k">V</span>Verdadero</button><button class="opt" data-v="0"><span class="k">F</span>Falso</button></div><button class="idk" type="button">No lo sé</button><p class="hint keys">Teclas V y F; 0 para «No lo sé».</p>`;
     $$('#st-panel .opt').forEach(b=>b.onclick=()=>answer(b.dataset.v==='1'===Qi.truth,b));
     $('#st-panel .idk').onclick=()=>answer(false,$('#st-panel .idk'),true);
-  }else if(it.rev&&!it.retry&&S.set.hy!==0&&!it.hyOk){
+  }else if(it.rev&&!it.retry&&S.set.hy!==0&&!it.hyOk&&!optDep(Qi.q.p)){
     // primero intenta recordar la respuesta sin opciones; luego eliges
     stage.innerHTML=ctx+`<div class="qq">${trapQ(Qi.q.p)}</div><p class="note hy-n">Piensa la respuesta antes de ver las opciones.</p>`;
     panel.innerHTML=`<button class="btn primary block" id="hy-show">Ver opciones</button><p class="hint keys">Espacio para ver las opciones</p>`;
@@ -410,7 +422,8 @@ function answer(ok,btn,idk,val){
   if(SES.ans!==null)return;const it=SES.Q[SES.i],Qi=it.Qi,c=it.card,r=SES.st[c.id];SES.ans=ok;if(!idk)SND(ok?'ok':'ko');
   const panel=$('#st-panel');
   const k=panel.querySelector('.idk');if(k){k.disabled=true;if(idk)k.classList.add('on');else k.remove()}
-  if(it.form==='fc'){$$('#st-panel .opt').forEach(b=>b.classList.add(b===btn?(ok?'good':'wrong'):'dim'))}
+  const tc=it.form==='tc';
+  if(it.form==='fc'||tc){$$('#st-panel .opt').forEach(b=>b.classList.add(b===btn?(ok?'good':'wrong'):'dim'))}
   else if(it.form==='vf'){$$('#st-panel .opt').forEach(b=>{const v=b.dataset.v==='1';if(v===Qi.truth)b.classList.add('good');else if(b===btn)b.classList.add('wrong');else b.classList.add('dim')})}
   else{$$('#st-panel .opt').forEach(b=>{const i=+b.dataset.i;if(i===Qi.corr){b.classList.add('good');const k=b.querySelector('.k');if(k){k.textContent='✓';k.classList.add('tick')}}else if(b===btn)b.classList.add('wrong');else b.classList.add('dim')})}
   const right=Qi.q.o[Qi.q.c],vfFalse=it.form==='vf'&&!Qi.truth;
@@ -423,21 +436,21 @@ function answer(ok,btn,idk,val){
     if(r.first==null){r.first=ok?1:0;r.f1=it.form;r.q1=it.qi;r.ms=Date.now()-(it.t0||Date.now());if(idk)r.idk=1;else if(!ok)r.ce=1;
       if(it.rev&&!it.retry){const dd=today();const x=S.rs[dd]||(S.rs[dd]=[0,0]);x[0]++;if(ok)x[1]++;
         const v=val!=null?val:(ok?1:0),f=S.fs[it.form]||(S.fs[it.form]=[0,0]);f[0]=+(f[0]*.97+1).toFixed(3);f[1]=+(f[1]*.97+v).toFixed(3)}}
-    const qs=S.qs[Qi.q.qid]||(S.qs[Qi.q.qid]={ok:0,ko:0});
+    const qs=tc?{}:S.qs[Qi.q.qid]||(S.qs[Qi.q.qid]={ok:0,ko:0}); // en «tarjeta completa» no se ha visto ninguna pregunta
     if(ok){SES.ok++;qs.ok++;btn.classList.add('pop')}
     else{SES.ko++;qs.ko++;r.fail++;if(!idk)btn.classList.add('shake');
       if(r.fail<=3){const at=Math.min(SES.Q.length,SES.i+6);SES.Q.splice(at,0,{k:'q',card:c,qi:retryQi(c,it.qi),form:'mc',rev:it.rev,retry:1});r.left++}}
     save();
     if(r.left<=0)SES.pf=c.id; // se cierra al pasar a la siguiente, por si marcas "Lo he dudado"
     const fb=ok?`<div class="fb ok">${pick(['¡Bien!','¡Correcto!','¡Eso es!','¡Perfecto!','¡Muy bien!'])}${vfFalse?' Lo correcto es: '+esc(right):''}</div>`
-      :`<div class="fb bad">${idk?'Sin problema. ':''}${it.form==='fc'?'Te la vuelvo a preguntar en un momento.':'Correcta: '+esc(right)}</div>`;
-    const key=ok?'':keySentence(c,right);
+      :`<div class="fb bad">${idk?'Sin problema. ':''}${it.form==='fc'?'Te la vuelvo a preguntar en un momento.':tc?'Léela otra vez: te pregunto por ella en un momento.':'Correcta: '+esc(right)}</div>`;
+    const key=ok||tc?'':keySentence(c,right);
     const nh=r.left<=0?nextHint(c.id,r):'';
-    fbBox.innerHTML=fb+exTag(Qi.q)+(nh?`<p class="next-r" id="next-r">${nh}</p>`:'')+(key?`<div class="key-s">${key}</div><details class="more-card"><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`:`<details class="more-card"${ok?'':' open'}><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`);
+    fbBox.innerHTML=fb+(tc?'':exTag(Qi.q))+(nh?`<p class="next-r" id="next-r">${nh}</p>`:'')+(tc?'':key?`<div class="key-s">${key}</div><details class="more-card"><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`:`<details class="more-card"${ok?'':' open'}><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`);
   }
   $('#st-stage').appendChild(fbBox);
   const h=panel.querySelector('.hint');if(h)h.remove();
-  if(!it.pre&&ok&&it.form!=='fc'){
+  if(!it.pre&&ok&&it.form!=='fc'&&!tc){
     const d=document.createElement('button');d.className='doubt';d.type='button';d.textContent='Lo he dudado';
     d.onclick=()=>{r.doubt=r.doubt?0:1;d.classList.toggle('on',!!r.doubt);d.textContent=r.doubt?'Marcada como dudada ✓':'Lo he dudado';{const nr=$('#next-r');if(nr&&r.left<=0)nr.textContent=nextHint(c.id,r)}saveSES()};
     panel.appendChild(d);
@@ -476,26 +489,32 @@ function keySentence(c,right){
   if(i>=0)h=esc(best.slice(0,i))+'<mark>'+esc(best.slice(i,i+right.length))+'</mark>'+esc(best.slice(i+right.length));
   return h;
 }
+function studyDays(){const D=new Set(Object.keys(S.time||{}).map(Number).filter(d=>daySecs(d)>=60));Object.keys(S.rs||{}).forEach(d=>D.add(+d));Object.values(S.cards).forEach(c=>{if(c.lr!=null)D.add(c.lr);if(c.seen!=null)D.add(c.seen)});return D}
+function streakN(hoy){const t=today(),D=studyDays(),k=S.streak||{last:0,n:0};if(hoy)D.add(t);const e=D.has(t)?t:t-1;let d=e,n=0;while(D.has(d)){n++;d--}
+  if(k.last&&k.last<=e&&d+1<=k.last+1)n=Math.max(n,e-k.last+k.n);return n} // lo anterior al registro de días sale de la racha guardada
 function pick(a){return a[Math.floor(Math.random()*a.length)]}
 function next(){if(SES.pf){finishCard(SES.pf);SES.pf=null}SES.i++;if(!SES.free&&vuCheck())renderHome();renderItem();$('.stage').scrollTop=0;saveSES()}
 function endStudy(){
   Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&r.left<=0)finishCard(id)});
   const d=today();
-  if(S.streak.last!==d){S.streak.n=(S.streak.last===d-1)?S.streak.n+1:1;S.streak.last=d}
+  S.streak={n:Math.max(1,streakN(1)),last:d};
   save();document.body.classList.remove('studying');showView('home');
   const tot=SES.ok+SES.ko;
   $('#cele-h').textContent=SES.free?'¡Repaso hecho!':(dueCards().length||newLeft()?'¡Sesión completada!':'¡Día completado!');
   {const t1=today()+1,nm=CARDS.filter(c=>{const s=cs(c.id);return s&&s.due<=t1}).length;$('#cele-sub').textContent=(tot?`${Math.round(100*SES.ok/tot)} % de respuestas correctas. `:'')+(nm?`Mañana tienes ${nm} repaso${nm===1?'':'s'}.`:'')}
   $('#cele-a').textContent=SES.ok;$('#cele-new').textContent=SES.nw;$('#cele-st').textContent=S.streak.n;
-  {const m=$('#cele-more'),P=blockPlan();m.hidden=SES.free;m.textContent=`Otro bloque de ${P.B} min`+(P.nr?` (${P.nr} repasos${P.nl?' y '+P.nl+' nuevas':''})`:'');}
+  {const m=$('#cele-more'),P=blockPlan();m.hidden=SES.free;m.textContent=`Otro bloque de ${P.B} min`+(P.nr?` (${P.nr} repaso${P.nr===1?'':'s'}${P.nl?' y '+P.nl+(P.nl===1?' nueva':' nuevas'):''})`:'');}
   if(Date.now()-LASTVU>4000)SND('dia');$('#cele').hidden=false;confetti();SES=null;saveSES();renderHome();
 }
+// Cierra una sesión a medias: lo terminado se guarda, lo fallado queda como fallado (aunque no diera tiempo a repreguntarlo)
+// y las nuevas ya leídas quedan como vistas. dd: día en que se hizo, si no es hoy.
+function closeOut(dd){if(!SES)return;const d=dd||today();
+  Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&(r.left<=0||(r.first===0&&r.fail)))finishCard(id,d)});
+  const leidas=new Set(SES.Q.slice(0,SES.i+1).filter(x=>x.k==='learn').map(x=>x.card.id));
+  Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(r.nw&&!r.done&&!cs(id)&&leidas.has(id)){S.cards[id]={st:0,due:today(),seen:d,ok:0,ko:0,qi:0,at:Date.now()};if(d===today())S.daily.nw++;r.done=1}});
+  save()}
 function exitStudy(){
-  if(SES){Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&r.left<=0)finishCard(id)});
-    // las nuevas vistas pero sin terminar quedan como recién vistas para hoy
-    Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(r.nw&&!r.done&&!cs(id)&&SES.Q.slice(0,SES.i+1).some(x=>x.card.id===id)){S.cards[id]={st:0,due:today(),seen:today(),ok:0,ko:0,qi:0,at:Date.now()};S.daily.nw++;r.done=1}});
-    if(SES.ok+SES.ko>0&&S.streak.last!==today()){S.streak.n=(S.streak.last===today()-1)?S.streak.n+1:1;S.streak.last=today()}
-    save()}
+  if(SES){closeOut();if(SES.ok+SES.ko>0)S.streak={n:Math.max(1,streakN(1)),last:today()};save()}
   SES=null;saveSES();document.body.classList.remove('studying');showView('home');renderHome();
 }
 
@@ -527,28 +546,36 @@ const capi=s=>s.charAt(0).toUpperCase()+s.slice(1);
 const f1=x=>(Math.round(x*10)/10).toLocaleString('es-ES');
 const dMonth=d=>new Date(d*86400000).getUTCMonth(),dYear=d=>new Date(d*86400000).getUTCFullYear();
 function dLong(d){const x=new Date(d*86400000);return x.getUTCDate()+' de '+MES[x.getUTCMonth()]}
-function lapsTxt(x){if(x<1)return `el ${Math.round(x*100)} % de la primera vuelta`;const w=Math.floor(x+1e-9),f=x-w,v=n=>n===1?'vuelta':'vueltas';
+function lapsTxt(x){if(x<1)return `el ${Math.round(x*100)} % de la primera vuelta`;if(x>=3)return `unas ${Math.round(x)} vueltas`;const w=Math.floor(x+1e-9),f=x-w,v=n=>n===1?'vuelta':'vueltas';
   if(f<.2)return `${w} ${v(w)}`;if(f<.4)return `${w} ${v(w)} y pico`;if(f<.65)return `${w} ${v(w)} y media`;return `casi ${w+1} vueltas`}
-// ---------- ritmo y vueltas que dan tiempo ----------
-// Ritmo de las tres últimas semanas, contando también los días sin estudio.
-// Las respuestas por día salen de S.rs (desde la 0.1.53); antes de eso se estiman con los repasos que lleva cada tarjeta.
-function pace(){const t=today(),sd=Object.values(S.cards).map(c=>c.seen).filter(x=>x!=null);if(!sd.length)return null;
-  const first=Math.min(...sd),span=Math.max(1,Math.min(21,t-first+1)),from=t-span+1;if(t-first<2)return null;
-  const nw=sd.filter(d=>d>=from).length,rs=S.rs||{},rk=Object.keys(rs).map(Number),r0=rk.length?Math.min(...rk):t+1;
-  let rev=0;for(let d=Math.max(from,r0);d<=t;d++)rev+=(rs[d]||[0])[0];
-  if(from<r0){const tot=Object.values(S.cards).reduce((a,c)=>a+Math.max(0,(c.n||0)-1),0)-rk.reduce((a,d)=>a+rs[d][0],0);
-    rev+=Math.max(0,tot)/Math.max(1,r0-first)*(Math.min(r0,t+1)-from)}
-  const np=nw/span;return {span,np,ap:np+rev/span,first}}
-// Vuelta 1: ver todas las tarjetas al ritmo de nuevas. Las siguientes: volver a pasar por todas al ritmo de respuestas.
-function proj(){const p=pace(),L=daysLeft(),N=CARDS.length;if(!p||L<=0)return null;
-  const n0=vuN(),k=CARDS.filter(vuDone).length,ap=Math.max(p.ap,.1),np=p.np,per=N/ap,ends=[],G=S.set.goal||5;let laps,need=null,needA=null;
-  if(n0===1){const U=N-k;
-    if(np<=0||U/np>=L)laps=(k+np*L)/N;
-    else{let d=U/np;laps=1+(L-d)*ap/N;while(d<L&&ends.length<12){ends.push(d);d+=per}}
-    if(laps<G){const r=fCl(np>0?ap/np:4,2,8);need=Math.ceil(((G-1)*N+U*r)/(L*r))}}
-  else{laps=(n0-1)+k/N+L*ap/N;let d=(N-k)/ap;while(d<L&&ends.length<12){ends.push(d);d+=per}
-    if(laps<G)needA=Math.ceil((G-(n0-1)-k/N)*N/L)}
-  return {...p,laps,ends,n0,need,needA,G}}
+// ---------- previsión hasta el examen ----------
+// Cómo estudias: de las tres últimas semanas, qué parte de los días y cuántos minutos en Hoy.
+function habit(){const t=today(),D=studyDays(),a=[...D].filter(d=>d<=t);if(!a.length)return null;const first=Math.min(...a);if(t-first<2)return null;
+  const span=Math.min(21,t-first+1),from=t-span+1,ds=a.filter(d=>d>=from);if(!ds.length)return null;
+  const ms=ds.filter(d=>d<t).map(d=>(daySplit(d).h||0)/60).filter(m=>m>=3);
+  // lo que fallas de más respecto a lo que esperaría el algoritmo (despistes, preguntas que aún no habías visto…)
+  let n=0,k=0;for(let d=from;d<=t;d++){const x=(S.rs||{})[d];if(x){n+=x[0];k+=x[1]}}
+  return {first,span,mal:n>=30?fCl(1-k/n-.05,0,.25):.05,freq:Math.min(1,ds.length/(D.has(t)?span:span-1)),min:ms.length?ms.reduce((x,y)=>x+y,0)/ms.length:(S.set.min||20)}}
+// Simula día a día lo que hará la app si sigues igual: mismos topes, mismo reparto y fallando como fallas ahora.
+function simPlan(h,o={}){const t0=today(),ex=examDay(),N=CARDS.length,B=o.min||h.min,npd=o.npd||S.set.npd,cap=Math.min(o.min?999:revCap(),Math.max(5,Math.floor(B*.65/T_REV))),c1=Math.min(cap,Math.max(5,Math.floor((S.set.min||20)*.65/T_REV)));
+  const C=[];let un=0,lap=vuN(),acc=0,fa=0;const ends=[];CARDS.forEach(c=>{const s=cs(c.id);if(s)C.push({s:s.s||1,d:s.d||5,lr:s.lr??t0,due:s.due??t0,v:s.v||1});else un++});
+  for(let d=t0+((S.daily.rv||S.daily.nw)?1:0);d<ex;d++){acc+=h.freq;if(acc<.999)continue;acc-=1;
+    const L=ex-d,ret=L>90?.9:L>45?.93:.95,cp=capFor(L,C.length),due=C.filter(x=>x.due<=d).sort((a,b)=>(d-b.lr)/b.s-(d-a.lr)/a.s);
+    const risk=due.filter(x=>x.due<d&&fR(d-x.lr,x.s)<.9).length;let rv=due.slice(0,cap);
+    if(lap>1&&rv.length<c1)rv=rv.concat(C.filter(x=>x.due>d&&x.v<lap).sort((a,b)=>a.due-b.due).slice(0,c1-rv.length));
+    for(const x of rv){const t=Math.max(0,d-x.lr),R=fR(t,x.s);fa+=(1-R)*.67+h.mal;if(fa>=1){fa-=1;x.s=fSko(x.d,x.s,R);x.d=fDn(x.d,1);x.due=d+1}
+      else{x.s+=((t?fSok(x.d,x.s,R,3):fSst(x.s,3))-x.s)*.8;x.d=fDn(x.d,3);x.due=d+Math.round(fCl(fIvl(x.s,ret),1,cp))}
+      x.lr=d;x.v=lap}
+    const nl=Math.min(risk>40?Math.ceil(npd/2):npd,un,Math.max(0,Math.floor((B-rv.length*T_REV)/T_NEW)));for(let i=0;i<nl;i++)C.push({s:fS0(3),d:fD0(3),lr:d,due:d+1,v:lap});un-=nl;
+    while(!un&&ends.length<40&&C.every(x=>x.v>=lap)){ends.push(d-t0+1);lap++}}
+  return {ends,laps:lap-1+(lap===1?(N-un)/N:C.filter(x=>x.v>=lap).length/N),un}}
+let PRJ={k:'',v:null};
+function proj(){const L=daysLeft(),h=habit();if(!h||L<=0)return null;const G=S.set.goal||5;
+  const k=[today(),L,G,S.set.npd,S.set.min,vuN(),Object.keys(S.cards).length,Math.round(h.min),h.freq.toFixed(2),h.mal.toFixed(2),Math.floor((S.daily.rv||0)/20)].join();if(PRJ.k===k)return PRJ.v;
+  const r=simPlan(h);let min=null;
+  // si no se llega al objetivo: con cuántos minutos al día se llegaría
+  if(r.laps<G)for(const m of [20,30,40,50,60,75,90]){if(m<=h.min+4)continue;if(simPlan(h,{min:m,npd:Math.max(S.set.npd,Math.round(m/2.5))}).laps>=G){min=m;break}}
+  const v={...h,...r,G,min2:min,n0:vuN()};PRJ={k,v};return v}
 // ---------- carretera hasta el examen ----------
 let RG=null;
 function roadGeo(){if(RG)return RG;const Y1=26,Y2=74,Y3=122,XL=32,XR=318,A=7,R=(Y2-Y1)/2,S0=196,pts=[];
@@ -565,7 +592,7 @@ function roadSVG(pr){const g=roadGeo(),ex=examDay(),td=today(),t0=Math.min(td,pr
   o.push(`<path class="rd-base" d="${g.d}"/><path class="rd-dash" d="${g.d}"/>`);
   if(hs>0)o.push(`<path class="rd-done" d="${g.d}" stroke-dasharray="${hs.toFixed(1)} 4000"/>`);
   o.push(`<rect class="rd-fin" x="${g.xf-2}" y="${g.Y3-12}" width="4" height="24" rx="1"/><text class="rd-ex" x="${g.xf+12}" y="${g.Y3-1}">Examen</text><text class="rd-lab" x="${g.xf+12}" y="${g.Y3+14}">${MES[dMonth(ex)]} de ${dYear(ex)}</text>`);
-  const posts=[];if(pr)pr.ends.forEach((e,i)=>{const d=Math.round(td+e);if(d>=ex)return;const [x,y]=g.at(pos(d));posts.push({x,y,d,n:pr.n0+i})});
+  const posts=[];if(pr)pr.ends.slice(0,12).forEach((e,i)=>{const d=Math.round(td+e);if(d>=ex)return;const [x,y]=g.at(pos(d));posts.push({x,y,d,n:pr.n0+i})});
   if(rsd>t0){const c=[g.XL+44,(g.XL+g.xf)/2,g.xf-46].find(cx=>!posts.some(p=>Math.abs(p.y-g.Y3)<1&&Math.abs(p.x-cx)<46));
     if(c)o.push(`<text class="rd-lab" x="${c.toFixed(1)}" y="${g.Y3-12}" text-anchor="middle">Recta final</text>`)}
   let lastL=null;const LB=[]; // etiquetas ya puestas: [x inicial, x final, y]
@@ -587,14 +614,11 @@ function renderRoad(){const N=CARDS.length,n0=vuN(),k=CARDS.filter(vuDone).lengt
   if(L<=0){vn.textContent='La fecha del examen ya ha pasado: cámbiala en Ajustes.';rn.textContent='';$('#road').innerHTML='';return}
   const pr=proj();$('#road').innerHTML=roadSVG(pr);
   if(!pr){vn.textContent=`Quedan ${L} días para el examen. Cuando lleves unos días estudiando, aquí verás cuántas vueltas al temario te da tiempo a dar.`;rn.textContent='';return}
-  const G=pr.G,rit=`${f1(pr.np)} nuevas y ${Math.round(pr.ap)} respuestas al día`;
-  vn.textContent=pr.laps>=G?`A este ritmo llegas al examen con ${lapsTxt(pr.laps)}, por encima de tu objetivo de ${G}.`:`A este ritmo llegas al examen con ${lapsTxt(pr.laps)}. Tu objetivo son ${G}.`;
-  if(pr.laps>=G)rn.textContent=`Tu ritmo de ${pr.span>=21?'las tres últimas semanas':'los últimos '+pr.span+' días'}: ${rit}.`;
-  else if(pr.need!=null){
-    if(pr.need>30)rn.textContent=`Para llegar a ${G} necesitarías más de 30 nuevas al día. Ahora vas a ${rit}.`;
-    else{rn.innerHTML=`Para llegar a ${G} te hacen falta ${pr.need} nuevas al día de media; ahora vas a ${rit}.`+(S.set.npd<pr.need?` <button class="lnk" id="road-fix">Poner ${pr.need} nuevas al día</button>`:'');
-      const fx=$('#road-fix');if(fx)fx.onclick=()=>{S.set.npd=pr.need;save();renderHome();toast(`Ahora verás hasta ${pr.need} tarjetas nuevas al día`)}}}
-  else rn.textContent=`Para llegar a ${G} te hacen falta ${pr.needA} respuestas al día de media; ahora vas a ${Math.round(pr.ap)}.`}
+  const G=pr.G,dm=d=>{const x=today()+d;return MES[dMonth(x)]+(dYear(x)!==dYear(today())?' de '+dYear(x):'')};
+  const hab=`unos ${r5(pr.min)} minutos ${pr.freq>.93?'cada día':`${Math.max(1,Math.round(pr.freq*7))} ${Math.round(pr.freq*7)<=1?'día':'días'} a la semana`}`;
+  vn.textContent=`Si sigues igual, llegas al examen con ${lapsTxt(pr.laps)}`+(pr.laps>=G?`, por encima de tu objetivo de ${G}.`:`. Tu objetivo son ${G}.`);
+  rn.textContent=(n0===1?(pr.ends.length?`Acabas la primera en ${dm(pr.ends[0])}. `:`Así no te da tiempo a ver todo el temario: quedarían ${pr.un} tarjetas sin ver. `):'')+`Calculado con lo que estudias ahora: ${hab}.`+
+    (pr.laps>=G?'':pr.min2?` Para llegar a ${G} necesitarías unos ${pr.min2} minutos esos mismos días.`:` ${G} vueltas no dan tiempo ni con 90 minutos esos días.`)}
 // ---------- pantalla Hoy ----------
 const r5=m=>Math.max(5,Math.round(m/5)*5);
 function renderHome(){
@@ -606,10 +630,11 @@ function renderHome(){
     t=due&&nl?`${pl(due,'repaso','repasos')} y ${pl(nl,'nueva','nuevas')}`:due?pl(due,'repaso','repasos'):pl(nl,'tarjeta nueva','tarjetas nuevas');
     const m=due*T_REV+nl*T_NEW;mn=m<4?'Menos de 5 minutos':r5(m)+' minutos';
     const w=[];if(P.why)w.push(`<span class="why">${esc(P.why)}</span>`);
-    if(due)w.push(nl&&nx?`Primero los repasos y luego ${nl===1?'una nueva':nl+' nuevas'} del tema ${nx.tema}.`:'Empiezas por lo que más se te está olvidando.');
+    if(P.adv)w.push(due===P.adv?'No te toca ningún repaso: son tarjetas que se adelantan para avanzar en esta vuelta.':`${P.adv} son tarjetas que se adelantan para avanzar en esta vuelta.`);
+    if(due&&!(P.adv&&!nl))w.push(nl&&nx?`Primero los repasos y luego ${nl===1?'una nueva':nl+' nuevas'} del tema ${nx.tema}.`:'Empiezas por lo que más se te está olvidando.');
     else if(nx)w.push(`Del tema ${nx.tema}: ${esc(TM[nx.tema].n)}.`);
     if(m>P.B+3)w.push(`Va en bloques de ${P.B} minutos: al acabar uno puedes seguir con el siguiente.`);
-    if(P.rest)w.push(`Otros ${P.rest} atrasados quedan para los próximos días.`);
+    if(P.rest)w.push(P.risk?`Otros ${P.rest} repasos quedan para los próximos días, empezando por los que más se te olvidan.`:`Otros ${P.rest} repasos pueden esperar: todavía los recuerdas bien.`);
     why=w.join(' ')}
   else{t='Hoy ya está';const m=minOf(today());if(m)mn=`Llevas ${pl(m,'minuto','minutos')}`;
     const t1=today()+1,nm=CARDS.filter(c=>{const s=cs(c.id);return s&&s.due<=t1}).length;
@@ -642,7 +667,7 @@ function renderTasks(P){const el=$('#tasks');if(!el)return;const out=[];const no
   if(done)out.push(row('cierre','flag',`Test de cierre del tema ${done}`,`Ya has visto sus ${TSZ[done]} tarjetas`,` data-tm="${done}"`));
   if(seen>=40&&now-lastTest(x=>x.k==='sem'||x.sim)>7*864e5)out.push(row('sem','doc','Test de la semana','30 preguntas de todo lo visto, como en el examen'));
   if(!unseen&&now-lastTest(x=>x.sim)>(daysLeft()<=90?7:30)*864e5)out.push(row('sim','clock','Simulacro de examen','Examen completo con tiempo'));
-  if(P.rest&&(S.daily.rv||0)>=REVCAP)out.push(row('more','redo','Seguir con los atrasados',`${P.rest} repasos que había dejado para otros días`));
+  if(P.rest&&(S.daily.rv||0)>=revCap())out.push(row('more','redo','Seguir con los atrasados',`${P.rest} repasos que había dejado para otros días`));
   el.innerHTML=trRow()+out.join('');
   $$('#tasks .task').forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t==='more'){startStudy({all:1});return}quickTest(t,+b.dataset.tm||0,'home')})}
 let TRBACK='test';
@@ -891,7 +916,7 @@ function renderSet(){
   $$('#set-rf button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.rf||'auto')));
   {const pc=f=>Math.round(100*fmtRate(f))+' %',seen=f=>((S.fs||{})[f]||[0])[0]>=3;
    const st=['mc','fc','vf'].filter(seen).map(f=>({mc:'test',fc:'recordar sin opciones',vf:'verdadero/falso'}[f]+' '+pc(f))).join(', ');
-   $('#set-rf-n').textContent=(S.set.rf||'auto')==='auto'?'La app elige el formato de cada repaso. Lo que aún tienes flojo sale tipo test (pensando antes de ver las opciones); lo que ya sabes muy bien sale para recordar sin opciones, y solo cuando ve que ese formato te sale bien. Así siempre cuesta un poco pero aciertas la mayoría.'+(st?' Tu acierto reciente: '+st+'.':''):{fc:'Ves la pregunta, piensas la respuesta, la destapas y marcas si la sabías. Es lo más rápido y lo que mejor fija la memoria.',mix:'Mitad tarjeta rápida y mitad preguntas tipo test.',mc:'Todos los repasos con opciones, como en el examen.'}[S.set.rf]}
+   $('#set-rf-n').textContent=(S.set.rf||'auto')==='auto'?'La app elige el formato de cada repaso. Lo que aún tienes flojo sale tipo test (pensando antes de ver las opciones); lo que ya sabes muy bien sale para recordar sin opciones, y solo cuando ve que ese formato te sale bien. Así siempre cuesta un poco pero aciertas la mayoría.'+(st?' Tu acierto reciente: '+st+'.':''):{fc:'Ves la pregunta, piensas la respuesta, la destapas y marcas si la sabías. Es lo más rápido y lo que mejor fija la memoria.',mix:'Mitad tarjeta rápida y mitad preguntas tipo test.',mc:'Todos los repasos con opciones, como en el examen. Así ninguna tarjeta llega a «dominada», porque para eso hay que recordarla sin opciones.'}[S.set.rf]}
   $('#npd').textContent=$('#npd2').textContent=S.set.npd;$('#goal').textContent=S.set.goal||5;
   $$('#set-snd button').forEach(b=>b.classList.toggle('on',+b.dataset.v===(S.set.snd===0?0:1)));$$('#set-trap button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.trap||'auto')));$$('#set-mix button').forEach(b=>b.classList.toggle('on',b.dataset.v===(S.set.mix||'auto')));renderAdj();
 }
@@ -909,19 +934,21 @@ function weakT(){return ROUTE.map(id=>{let ok=0,ko=0;CARDS.forEach(c=>{if(c.tema
 function weakTest(id){if(TR&&!TR.done&&!confirmDrop(()=>weakTest(id)))return;showView('test');TRBACK='prog';TT.dif='all';TT.time=false;TT.mode='now';TT.sel=new Set([id]);
   const p=QS.filter(q=>q.card.tema===id&&cs(q.card.id));TT.src=p.length>=5?'seen':'all';TT.n=15;renderTestSetup();
   const L=p.filter(q=>S.qs[q.qid]).sort((a,b)=>fr(b)-fr(a)).slice(0,10),r=shuf(p.filter(q=>!L.includes(q))).slice(0,15-L.length);startTest(false,L.length+r.length?L.concat(r):null);if(TR){TR.wk=id;saveTR()}}
-// Nota aproximada si el examen fuera hoy. Cada tarjeta vista cuenta con lo que probablemente recuerdas (FSRS) y, si no te acuerdas,
+// Nota aproximada si el examen fuera hoy. Cada tarjeta vista cuenta con lo que probablemente recuerdas (FSRS), solo a medias en los datos de la tarjeta que aún no has acertado, y si no te acuerdas,
 // con acertar 1 de cada 3. Lo no visto se deja en blanco. Se pondera 20 % común y 80 % específico, por temas, como en las bases.
-function estN(){const d=today(),B={1:[],2:[]};ROUTE.forEach(id=>{let net=0,n=0;CARDS.forEach(c=>{if(c.tema!==id)return;n++;const s=cs(c.id);if(!s)return;const R=cardR(s,d),p=R+(1-R)/3;net+=p-(1-p)/3});B[TM[id].b].push(n?net/n:0)});
+function estN(){const d=today(),B={1:[],2:[]};ROUTE.forEach(id=>{let net=0,n=0;CARDS.forEach(c=>{if(c.tema!==id)return;n++;const s=cs(c.id);if(!s)return;const k=Math.min(1,factsOk(s,c.id).size/Math.max(1,nFacts(c.id))),R=cardR(s,d)*(.5+.5*k),p=R+(1-R)/3;net+=p-(1-p)/3});B[TM[id].b].push(n?net/n:0)});
   const m=a=>a.reduce((x,y)=>x+y,0)/Math.max(1,a.length);return 10*(.2*m(B[1])+.8*m(B[2]))}
 function estH(){const seen=CARDS.filter(c=>cs(c.id)),d=today();if(seen.length<20)return '<p class="note">Cuando hayas visto 20 tarjetas, aquí verás cuánto recuerdas y qué nota sacarías.</p>';
   const R=seen.reduce((a,c)=>a+cardR(cs(c.id),d),0)/seen.length,pv=seen.length/CARDS.length;
-  return `<div class="stats est"><div class="stat"><b>${Math.round(100*R)} %</b><span>recuerdas de lo visto</span></div><div class="stat"><b>${Math.round(100*pv)} %</b><span>del temario visto</span></div><div class="stat"><b>${f1(Math.max(0,estN()))}</b><span>nota si fuera hoy</span></div></div><p class="note">Es una estimación: supone que dejas en blanco lo que no has visto y no cuenta los temas 36 a 40, que no están en la app. Lo que importa es que vaya subiendo.</p>`}
+  return `<div class="stats est"><div class="stat"><b>${Math.round(100*R)} %</b><span>recuerdas de lo visto</span></div><div class="stat"><b>${Math.round(100*pv)} %</b><span>del temario visto</span></div><div class="stat"><b>${f1(Math.max(0,estN()))}</b><span>nota si fuera hoy</span></div></div><p class="note">Es una estimación: supone que dejas en blanco lo que no has visto y no cuenta los temas 36 a 40, que no están en la app. Lo que importa es que vaya subiendo.${simM()}</p>`}
+// media de los tres últimos simulacros: es la medida más fiable
+function simM(){const t=S.tests.filter(x=>x.sim).slice(-3);if(!t.length)return ' Para saberlo de verdad, haz un simulacro.';const m=t.reduce((a,x)=>a+x.nota,0)/t.length;return ` En ${t.length===1?'tu último simulacro sacaste':`tus ${t.length} últimos simulacros has sacado de media`} un <b>${f1(m)}</b>, y eso es lo más fiable.`}
 function renderProg(){renderPlan();const td=today(),N=CARDS.length;
   const act=new Set(activeDays());Object.values(S.cards).forEach(c=>{if(c.seen!=null)act.add(c.seen);if(c.lr!=null)act.add(c.lr)});Object.keys(S.rs||{}).forEach(d=>act.add(+d));
   const wd=(new Date(td*86400000).getUTCDay()+6)%7,start=td-wd-28;
   let h='<div class="cal" role="img" aria-label="Días con estudio de las últimas cinco semanas">'+['L','M','X','J','V','S','D'].map(x=>`<span>${x}</span>`).join('');
   for(let d=start;d<start+35;d++){const m=minOf(d);h+=`<i class="${d>td?'fut':act.has(d)?'l'+Math.max(1,lvl(m)):''}${d===td?' today':''}" title="${fmtDay(d)}${m?': '+m+' min':''}"></i>`}
-  h+='</div>';const days=[...act].filter(d=>d<=td).sort((a,b)=>a-b),st=(S.streak.last>=td-1)?S.streak.n:0;
+  h+='</div>';const days=[...act].filter(d=>d<=td).sort((a,b)=>a-b),st=streakN();
   h+=`<p class="note">${days.length?`${days.length} día${days.length===1?'':'s'} de estudio desde el ${dLong(days[0])}. `:'Aún no has estudiado ningún día. '}${st>1?`Llevas ${st} días seguidos.`:st===1?'Llevas 1 día seguido.':''}</p>`;
   $('#pg-cal').innerHTML=h;
   const F=[['mc','Tipo test'],['vf','Verdadero o falso'],['fc','Sin opciones']].filter(([f])=>((S.fs||{})[f]||[0])[0]>=3);
@@ -963,10 +990,10 @@ function renderTemario(){const el=$('#tm-list'),list=TMV==null;$('#tm-top').hidd
     $('#fon-open').onclick=()=>{$('#fon').hidden=false};$$('#tm-list .hit').forEach(b=>b.onclick=()=>openViewer(ids,ids.indexOf(b.dataset.c)))}
   else if(TMV){const t=TM[TMV],s=temaStats(TMV),v=s.n-s.cnt[0],cur=curTema()===TMV,id=t.id;
     el.innerHTML=back+`<div class="tm-h"><span class="tn">${id}</span><div><h1>${esc(t.n)}</h1><p class="sub">Bloque ${t.b===1?'común':'específico'}. Has visto ${v} de sus ${s.n} tarjetas.</p></div></div>
-      ${cur?'':`<button class="btn block" id="tm-go">Estudiar este tema a continuación</button>`}
+      ${cur||v>=s.n?'':`<button class="btn block" id="tm-go">Estudiar este tema a continuación</button>`}
       <div class="seg" id="tm-tabs4"><button data-v="map">Mapa</button><button data-v="cards">Tarjetas</button><button data-v="pdf">PDF</button><button data-v="tab" id="tm-tab">Tablas</button></div><div class="tm-body" id="tm-body"></div>`;
     $$('#tm-tabs4 button').forEach(b=>{b.classList.toggle('on',b.dataset.v===TMTAB);b.onclick=()=>{TMTAB=b.dataset.v;TMOPEN=null;renderTemario()}});
-    const go_=$('#tm-go');if(go_)go_.onclick=()=>{S.set.cur=id;S.set.blk=t.b===1?'com':'esp';S.set.cb=S.set.cb||{};S.set.cb[S.set.blk]=id;save();TMV=null;go('home');toast('El tema '+id+' será lo siguiente que estudies')};
+    const go_=$('#tm-go');if(go_)go_.onclick=()=>{S.set.cur=id;if(S.set.blk!=='rnd')S.set.blk=t.b===1?'com':'esp';S.set.cb=S.set.cb||{};S.set.cb[t.b===1?'com':'esp']=id;save();TMV=null;go('home');toast('El tema '+id+' será lo siguiente que estudies')};
     const body=$('#tm-body'),m=(typeof TMAP!=='undefined'&&TMAP[id])||null;
     if(TMTAB==='map'){body.innerHTML=`<div class="mp">${m?`<p>${esc(m.d)}</p>`:''}</div><h2>Partes</h2><div class="parts">${GO[id].map((li,k)=>{const l=t.L[li],cc=CARDS.filter(c=>c.tema===id&&c.li===li),sv=cc.filter(c=>cs(c.id)).length;
         return `<button class="part" data-li="${li}"><span>${k+1}</span><span>${esc(l.t)}</span><span class="ct">${sv}/${cc.length}</span><div class="bar"><i style="width:${cc.length?(100*sv/cc.length).toFixed(1):0}%;background:${sv===cc.length?'var(--ok)':'var(--accent)'}"></i></div></button>`}).join('')}</div>
@@ -1140,7 +1167,7 @@ async function openPdf(key,go){
   $('#pv-t').textContent=PDFS[key].n;$('#pv-pt').textContent='…';$('#pv-pi').value='';$('#pv-pages').innerHTML='<div class="pv-msg">Cargando el PDF…</div>';$('#pv-panel').hidden=true;$('#pv-search').hidden=true;
   PV={key,doc:null,z:1,un:[],re:[],tp:new Map(),act:null,txt:{},q:'',hits:[],hi:-1,cur:1};pvTools();
   if(SB.u)sbSync().then(pvRedrawAll);
-  PV.poll=setInterval(()=>{if(SB.u&&!PV.act)sbSync().then(pvRedrawAll)},20000);
+  PV.poll=setInterval(()=>{if(SB.u&&!PV.act&&!document.hidden&&(!SB.dirty||Date.now()-(SB.up||0)>6e4))sbSync().then(ch=>{if(ch)pvRedrawAll()})},20000);
   try{
     const [lib,buf]=await Promise.all([pdfLib(),pdfData(key)]);if(!PV||PV.key!==key)return;
     PV.doc=await lib.getDocument({data:new Uint8Array(buf.slice(0))}).promise;
@@ -1458,7 +1485,7 @@ $('#st-exit').onclick=exitStudy;
 $$('[data-npd]').forEach(b=>b.onclick=()=>{S.set.npd=Math.max(1,Math.min(30,S.set.npd+ +b.dataset.npd));save();renderHome();renderSet()});
 $('#cele-x').onclick=()=>{$('#cele').hidden=true};
 $('#cele-more').onclick=()=>{$('#cele').hidden=true;moreBlock()};
-function moreBlock(){const P=blockPlan();if(!P.nr&&!P.nl){if(CARDS.some(c=>!cs(c.id))){S.daily.extra+=Math.max(3,Math.round(P.B/T_NEW));save()}else{startStudy({free:true});return}}startStudy()}
+function moreBlock(){const P=blockPlan();if(!P.nr&&!P.nl){if(vuN()>1&&vuPending().length){startStudy({adv:1});return}if(CARDS.some(c=>!cs(c.id))){S.daily.extra+=Math.max(3,Math.round(P.B/T_NEW));save()}else{startStudy({free:true});return}}startStudy()}
 $('#tt-all').onclick=()=>{T.forEach(t=>TT.sel.add(t.id));renderTestSetup()};
 $('#tt-none').onclick=()=>{TT.sel.clear();renderTestSetup()};
 $$('#tt-src button').forEach(b=>b.onclick=()=>{TT.src=b.dataset.v;renderTestSetup()});
@@ -1485,7 +1512,7 @@ $$('#set-min button').forEach(b=>b.onclick=()=>{S.set.min=+b.dataset.v;save();re
 $$('#set-rf button').forEach(b=>b.onclick=()=>{S.set.rf=b.dataset.v;save();renderSet()});
 $('#set-exp').onclick=async()=>{const box=$('#set-box');box.hidden=false;box.value=btoa(unescape(encodeURIComponent(JSON.stringify(S))));box.select();try{await navigator.clipboard.writeText(box.value);toast('Copia copiada al portapapeles')}catch(e){toast('Selecciona el texto y cópialo')}};
 $('#set-imp').onclick=()=>{const box=$('#set-box');box.hidden=false;box.value='';box.focus();$('#set-imp-ok').hidden=false};
-$('#set-imp-ok').onclick=()=>{try{const j=JSON.parse(decodeURIComponent(escape(atob($('#set-box').value.trim()))));if(!j.cards)throw 0;S=deep(DEF,j);save();applyTheme();toast('Progreso restaurado');$('#set-imp-ok').hidden=true;$('#set-box').hidden=true;renderSet()}catch(e){toast('Esa copia no es válida')}};
+$('#set-imp-ok').onclick=()=>{try{const j=JSON.parse(decodeURIComponent(escape(atob($('#set-box').value.trim()))));if(!j.cards)throw 0;const rst=S.rst,uid=S.uid;S=deep(DEF,j);if(rst)S.rst=Math.max(rst,S.rst||0);if(uid)S.uid=uid;SETJ=JSON.stringify(S.set);S.sat=Date.now();SES=null;saveSES();save();if(SB.u)sbSync();applyTheme();toast('Progreso restaurado');$('#set-imp-ok').hidden=true;$('#set-box').hidden=true;renderSet()}catch(e){toast('Esa copia no es válida')}};
 function resetStep(n){const box=$('#set-reset-box');box.hidden=false;
   if(n===1){box.innerHTML='<p><b>¿Borrar todo el progreso?</b><br>Se borrarán las tarjetas estudiadas, los tests, las notas y el tiempo de estudio. No se puede deshacer.</p><div class="row"><button class="btn small" id="rs-no">Cancelar</button><button class="btn small" id="rs-yes" style="background:#c62828;border-color:#c62828;color:#fff">Sí, seguir</button></div>';
     $('#rs-no').onclick=resetClose;$('#rs-yes').onclick=()=>resetStep(2);return}
@@ -1500,6 +1527,8 @@ function resetClose(){const box=$('#set-reset-box');box.hidden=true;box.innerHTM
 $('#set-reset').onclick=()=>resetStep(1);
 document.addEventListener('keydown',e=>{
   if(e.target.tagName==='TEXTAREA'||e.target.tagName==='INPUT')return;
+  if(PV||VW||$('#rep-dlg')||e.ctrlKey||e.metaKey||e.altKey)return; // con el PDF, una tarjeta o un aviso delante, las teclas son suyas
+  if((e.key==='Enter'||e.key===' ')&&e.target.closest&&e.target.closest('button,summary,a,select'))return; // el botón que tiene el foco manda
   if(!$('#cele').hidden&&(e.key==='Enter'||e.key==='Escape')){$('#cele').hidden=true;e.preventDefault();return}
   const k=e.key.toLowerCase();
   if(SES&&$('#v-study').classList.contains('on')){
@@ -1512,12 +1541,14 @@ document.addEventListener('keydown',e=>{
     if(it.form==='vf'){if(k==='v')$('#st-panel .opt[data-v="1"]').click();if(k==='f')$('#st-panel .opt[data-v="0"]').click()}
     else{const i={'1':0,'2':1,'3':2,a:0,b:1,c:2}[k];if(i!==undefined)$$('#st-panel .opt')[i].click()}
   }else if(PR&&PR.k==='reto'&&!PR.done&&$('#v-prac').classList.contains('on')){const i={'1':0,'2':1,'3':2,a:0,b:1,c:2}[k];if(i!==undefined&&$$('#pr-panel .opt')[i])$$('#pr-panel .opt')[i].click()
-  }else if(TR&&!TR.done){const i={'1':0,'2':1,'3':2,a:0,b:1,c:2}[k];if(i!==undefined)$$('#tr-panel .opt')[i]&&$$('#tr-panel .opt')[i].click();
+  }else if(TR&&!TR.done&&!TR.pau&&CURV==='test'){const i={'1':0,'2':1,'3':2,a:0,b:1,c:2}[k];if(i!==undefined)$$('#tr-panel .opt')[i]&&$$('#tr-panel .opt')[i].click();
     if(k==='enter'&&TR.mode==='now'&&TR.items[TR.i].a!==null){($('#tq-next')||$('#tq-end')).click();e.preventDefault()}
     if(k==='arrowright'&&$('#tq-next'))$('#tq-next').click();if(k==='arrowleft'&&$('#tq-prev'))$('#tq-prev').click()}
 });
 if(!S.set.r2){S.set.r2=1;S.set.cur=ROUTE.find(id=>unseenOf(id).length)||ROUTE[0]}
 if(!TM[S.set.cur])S.set.cur=ROUTE[0];
+SETJ=JSON.stringify(S.set);
+if(SESOLD){SES=SESOLD;SESOLD=null;closeOut(SES.d);SES=null;saveSES()}
 applyTheme();renderHome();
 // ---------- sincronización con tu cuenta (si la página la ofrece) ----------
 function cloudPush(){if(!CL.doc)return;CL.dirty=true;clearTimeout(CL.t);CL.t=setTimeout(cloudFlush,2500)}
@@ -1550,7 +1581,7 @@ function mergeS(a,b){
   o.prac.reto=Math.max(o.prac.reto||0,b.prac.reto||0);for(const k in b.prac.pj||{})if(!o.prac.pj[k]||b.prac.pj[k]<o.prac.pj[k])o.prac.pj[k]=b.prac.pj[k];
   for(const k in b.cards){const x=o.cards[k],y=b.cards[k];if(!x||(y.at||0)>(x.at||0)||(!y.at&&!x.at&&((y.n||0)>(x.n||0)||(y.st||0)>(x.st||0))))o.cards[k]=y}
   for(const k in b.qs){const x=o.qs[k]||{},y=b.qs[k]||{};o.qs[k]=Object.assign({},x,y,{ok:Math.max(x.ok||0,y.ok||0),ko:Math.max(x.ko||0,y.ko||0)})}
-  const seen=new Set(o.tests.map(t=>t.at));b.tests.forEach(t=>{if(!seen.has(t.at))o.tests.push(t)});o.tests.sort((p,q)=>(p.at||0)-(q.at||0));
+  const seen=new Set(o.tests.map(t=>t.at));b.tests.forEach(t=>{if(!seen.has(t.at))o.tests.push(t)});o.tests.sort((p,q)=>(p.at||0)-(q.at||0));o.tests=o.tests.slice(-50);
   if(b.daily.d>o.daily.d)o.daily=b.daily;else if(b.daily.d===o.daily.d){o.daily.nw=Math.max(o.daily.nw,b.daily.nw);o.daily.extra=Math.max(o.daily.extra,b.daily.extra);o.daily.rv=Math.max(o.daily.rv||0,b.daily.rv||0)}
   for(const k of ['maps','tc','nu','mq'])for(const t in (b[k]||{})){const x=o[k][t],y=b[k][t];if(!x||((y&&y.at)||0)>((x&&x.at)||0))o[k][t]=y}
   for(const f in (b.fs||{})){const x=o.fs[f],y=b.fs[f];if(!x||(y&&y[0]>x[0]))o.fs[f]=y}
@@ -1563,7 +1594,8 @@ function mergeS(a,b){
     o.time[d]=x}
   for(const k in (b.pdfh||{})){const m={};(o.pdfh[k]||[]).concat(b.pdfh[k]||[]).forEach(h=>{const x=m[h.id];if(!x||(h.at||0)>(x.at||0))m[h.id]=h});o.pdfh[k]=Object.values(m)}
   for(const k in (b.pdfp||{})){const x=o.pdfp[k],y=b.pdfp[k];if(!x||(y.at||0)>(x.at||0))o.pdfp[k]=y}
-  if((b.sat||b.at||0)>(o.sat||o.at||0)){o.set=b.set;if(b.sat)o.sat=b.sat}o.at=Math.max(o.at||0,b.at||0);return o}
+  // ajustes: gana el último cambio hecho a mano; si solo un dispositivo tiene cambios apuntados, gana ese
+  if(b.sat?(b.sat>(o.sat||0)):(!o.sat&&(b.at||0)>(o.at||0))){o.set=b.set;if(b.sat)o.sat=b.sat}o.at=Math.max(o.at||0,b.at||0);return o}
 const ADMIN='albertoraez1998@gmail.com';
 const hasTok=()=>{try{return Object.keys(localStorage).some(k=>/^sb-.*-auth-token$/.test(k))}catch(e){return false}};
 function gateUI(){const g=$('#gate');if(!g||!SB.gate)return;g.hidden=!!SB.u||((SB.off||navigator.onLine===false)&&hasTok())}
@@ -1575,15 +1607,31 @@ async function admList(){const el=$('#adm-list');if(!el||!SB.u||SB.u.email!==ADM
 function sbUI(m){const u=SB.u;gateUI();const ad=$('#adm-card');if(ad){ad.hidden=!(u&&u.email===ADMIN);if(!ad.hidden&&$('#v-set').classList.contains('on')&&!SB.admT){SB.admT=1;admList()}}
   if(u&&SB.c&&SB.logged!==u.id){SB.logged=u.id;SB.c.rpc('temario_log_acceso').then(()=>{},()=>{})}$('#sb-in').hidden=!!u;$('#sb-sync').hidden=!u;$('#sb-out').hidden=!u;
   $('#sb-msg').textContent=m||(u?'Sesión iniciada como '+(u.email||'usuario')+'. Tu progreso se sincroniza automáticamente.':'Inicia sesión con Google para guardar tu progreso en la nube y tenerlo igual en el móvil y el PC.')}
-async function sbSync(manual){if(!SB.c||!SB.u||SB.busy)return;SB.busy=true;SB.dirty=false;
-  try{const r=await SB.c.from(SUPA.tb).select('data').eq('user_id',SB.u.id).maybeSingle();if(r.error)throw r.error;
-    const rm=r.data&&r.data.data;const before=JSON.stringify(S);
-    if(rm&&rm.cards){S=mergeS(S,rm);fsrsMigAll();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
-    const w=await SB.c.from(SUPA.tb).upsert({user_id:SB.u.id,data:S,updated_at:new Date().toISOString()});if(w.error)throw w.error;
-    rqFlush();if(JSON.stringify(S)!==before){applyTheme();renderHome();if($('#v-set').classList.contains('on'))renderSet()}
+// Cada cuenta tiene su progreso: si entra otra en este dispositivo, lo de la anterior se aparta y se carga lo suyo
+function uidOk(u){if(S.uid===u)return true;const put=(k,v)=>localStorage.setItem(k,v);
+  if(!S.uid){S.uid=u;return true}
+  let n=null;try{put(KEY+'@'+S.uid,JSON.stringify(S));put(RQK+'@'+S.uid,localStorage.getItem(RQK)||'[]');n=JSON.parse(localStorage.getItem(KEY+'@'+u))}catch(e){return false}
+  S=n&&n.cards?deep(DEF,n):JSON.parse(JSON.stringify(DEF));S.uid=u;SETJ=JSON.stringify(S.set);SES=null;saveSES();if(TR){clearInterval(TR.tk);TR=null;saveTR()}
+  try{put(RQK,localStorage.getItem(RQK+'@'+u)||'[]');put(KEY,JSON.stringify(S))}catch(e){}
+  document.body.classList.remove('studying');applyTheme();go('home');return true}
+const stab=o=>JSON.stringify(o,(k,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.keys(v).sort().reduce((a,x)=>{a[x]=v[x];return a},{}):v);
+function pinta(){applyTheme();if(CURV==='home')renderHome();else if(CURV==='set')renderSet();else if(CURV==='prog')renderProg()}
+// Primero pregunta solo la hora de la copia de la nube: si no ha cambiado, no la baja; y si aquí no hay nada nuevo, no sube nada.
+// Devuelve true si han llegado cambios de otro dispositivo.
+async function sbSync(manual){if(!SB.c||!SB.u||SB.busy)return false;SB.busy=true;let up=SB.dirty||!!manual,ch=false;SB.dirty=false;const id=SB.u.id,tb=()=>SB.c.from(SUPA.tb);
+  try{if(!uidOk(id))throw new Error('no queda sitio en este dispositivo');
+    let baja=true;
+    if(SB.rev&&!manual){const q=await tb().select('updated_at').eq('user_id',id).maybeSingle();if(q.error)throw q.error;baja=!q.data||q.data.updated_at!==SB.rev}
+    if(baja){const r=await tb().select('data,updated_at').eq('user_id',id).maybeSingle();if(r.error)throw r.error;
+      const rm=r.data&&r.data.data;
+      if(rm&&rm.cards){const antes=stab(S);S=mergeS(S,rm);S.uid=id;fsrsMigAll();SETJ=JSON.stringify(S.set);try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+        const ya=stab(S);SB.rev=r.data.updated_at;ch=ya!==antes;up=ya!==stab(rm)}
+      else up=true}
+    if(up){const w=await tb().upsert({user_id:id,data:S,updated_at:new Date().toISOString()}).select('updated_at').maybeSingle();if(w.error)throw w.error;SB.rev=w.data?w.data.updated_at:null;SB.up=Date.now()}
+    rqFlush();if(ch)pinta();
     sbUI();if(manual)toast('Progreso sincronizado')}
-  catch(e){SB.dirty=true;sbUI(navigator.onLine===false?'Sin conexión: tu progreso está guardado en este dispositivo y se subirá al volver.':'No se pudo sincronizar: '+(e.message||e))}
-  SB.busy=false}
+  catch(e){SB.dirty=SB.dirty||up;sbUI(navigator.onLine===false?'Sin conexión: tu progreso está guardado en este dispositivo y se subirá al volver.':'No se pudo sincronizar: '+(e.message||e))}
+  SB.busy=false;return ch}
 function sbLoad(){return new Promise((ok,ko)=>{if(window.supabase)return ok();const s=document.createElement('script');s.src='estatico/supabase-2.45.4.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s)})}
 async function sbSes(){let x;try{x=await SB.c.auth.getSession()}catch(e){x={data:{},error:e}}SB.u=x.data.session&&x.data.session.user||null;SB.off=!SB.u&&!!x.error;sbUI();if(SB.u)await sbSync()}
 async function sbInit(){if(!/^https?:/.test(location.protocol)||/claude/.test(location.host)){$('#sb-card').hidden=true;return}
@@ -1602,8 +1650,17 @@ $('#sb-out').onclick=async()=>{if(SB.c){await SB.c.auth.signOut();SB.u=null;sbUI
 $('#sb-sync').onclick=()=>sbSync(true);
 const _save=save;save=function(){_save();SB.dirty=true};
 addEventListener('online',()=>{if(SB.c)sbSes();else sbInit()});
-setInterval(()=>{if(SB.dirty)sbSync()},60000);
-document.addEventListener('visibilitychange',()=>{if(SB.u&&(document.hidden?SB.dirty:true))sbSync()});
+setInterval(()=>{if(SB.dirty&&!PV)sbSync()},120000); // además se sube al salir de la app, al cerrar el PDF y al volver
+// Al volver a la app otro día (en el móvil se queda abierta en segundo plano), la pantalla se pone al día
+let DIA=today(),OCULTA=0;
+function nuevoDia(){const t=today();if(t===DIA)return;DIA=t;
+  if(SES&&SES.d<t&&(CURV!=='study'||(OCULTA&&Date.now()-OCULTA>3*36e5))){closeOut(SES.d);SES=null;saveSES();if(CURV==='study'){document.body.classList.remove('studying');go('home')}}
+  rollDay();pinta()}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)OCULTA=Date.now();else nuevoDia();if(SB.u&&(document.hidden?SB.dirty:true))sbSync()});
+setInterval(()=>{if(!document.hidden)nuevoDia()},30000);
+// Los dibujos de las tarjetas (unos 3 MB) se guardan poco a poco en segundo plano para que se vean sin conexión
+setTimeout(async()=>{const K='temario-dib',n=String(CARDS.filter(c=>c.i).length);try{if(localStorage.getItem(K)===n||!navigator.serviceWorker||!navigator.serviceWorker.controller||(navigator.connection&&navigator.connection.saveData))return;
+  for(const c of CARDS)if(c.i){const x=await fetch(c.i);if(!x.ok)return;await new Promise(r=>setTimeout(r,120))}localStorage.setItem(K,n)}catch(e){}},15000);
 if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.host)){
   const had=!!navigator.serviceWorker.controller;let tocado=false;['pointerdown','keydown'].forEach(e=>addEventListener(e,()=>{tocado=true},{once:true}));
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had)return;

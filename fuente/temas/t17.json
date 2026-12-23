@@ -13,15 +13,15 @@
  "x":"Los EPI se utilizan cuando los riesgos <b>no se hayan podido evitar o limitar suficientemente</b> por medios técnicos de <b>protección colectiva</b> o mediante medidas, métodos o procedimientos de organización del trabajo.<br>Son, por tanto, la <b>última opción</b> preventiva.",
  "q":[
   ["¿Cuándo deben utilizarse los EPI?",["Cuando los riesgos no se puedan evitar o limitar suficientemente con protección colectiva u organización del trabajo","Siempre, como primera medida preventiva, aunque existan medios de protección colectiva suficientes","Cuando lo solicite el trabajador o su representante, aunque el riesgo ya se haya eliminado"],0],
-  ["Según el art. 4 del RD 773/1997, ¿qué posición ocupan los EPI entre las medidas de protección?",["La última opción de protección","La primera opción","La protección colectiva","Opcionales siempre"],0,"n"],
+  ["Según el art. 4 del RD 773/1997, ¿qué posición ocupan los EPI entre las medidas de protección?",["La última opción","La primera opción","La misma que la protección colectiva","La previa a evitar el riesgo"],0,"n"],
   ["Un riesgo puede eliminarse con una protección colectiva eficaz. Según el art. 4 del RD 773/1997:",["Tiene preferencia la protección colectiva sobre el EPI","Debe usarse el EPI en lugar de la protección colectiva","Es indiferente elegir una u otra"],0,"n"]]},
 
 {"t":"Arts. 3, 5 y 6: obligaciones del empresario",
  "x":"El empresario debe: determinar los puestos que requieren EPI; <b>elegir</b> los EPI adecuados; <b>proporcionarlos gratuitamente</b>; velar por su uso y mantenimiento; informar y formar.<br>Los EPI deben cumplir la normativa de comercialización (<b>marcado CE</b>) y ser adecuados al riesgo, a las condiciones del puesto, a la persona y compatibles entre sí.",
  "q":[
   ["¿Quién debe costear los EPI de los trabajadores?",["El empresario, que debe proporcionarlos gratuitamente","El trabajador, que puede deducir su coste","El empresario y el trabajador a partes iguales"],0],
-  ["Según los arts. 3, 5 y 6 del RD 773/1997, ¿cómo debe proporcionar el empresario los EPI?",["Gratuitamente","Con descuento","Con coste al trabajador","Con depósito"],0,"n"],
-  ["¿Qué marcado deben llevar los EPI?",["CE","ISO","AENOR obligatorio","UNE"],0,"n"]]},
+  ["Según los arts. 3, 5 y 6 del RD 773/1997, ¿cómo debe proporcionar el empresario los EPI?",["Gratis","Con descuento","A cargo del trabajador","Con un depósito"],0,"n"],
+  ["¿Qué marcado deben llevar los EPI?",["El CE","El ISO","El AENOR","El UNE"],0,"n"]]},
 
 {"t":"Arts. 7, 8 y 10",
  "x":"7: los EPI se usan según las instrucciones del fabricante; son de <b>uso personal</b> (si se comparten, se toman medidas higiénicas).<br>8: el empresario <b>informa y forma</b> a los trabajadores, con sesiones de entrenamiento si es necesario.<br>10: el trabajador debe <b>utilizar y cuidar</b> los EPI, colocarlos en su lugar tras su uso e <b>informar de defectos</b> a su superior.",
@@ -34,10 +34,10 @@
  "x":"<b>Categoría I</b>: riesgos mínimos; basta la autocertificación del fabricante.<br><b>Categoría II</b>: riesgos intermedios; examen de tipo.<br><b>Categoría III</b>: riesgos <b>mortales o irreversibles</b>; examen de tipo y además control de la producción.<br>El <b>ERA</b> y la <b>mascarilla</b> autofiltrante son EPI de <b>categoría III</b>.",
  "q":[
   ["¿De qué categoría es un equipo de respiración autónomo?",["Categoría III","Categoría II","Categoría I"],0],
-  ["¿Qué riesgos cubre un EPI de categoría I?",["Riesgos mínimos, autocertificación","Riesgos intermedios","Riesgos mortales","Control de producción"],0,"n"],
+  ["¿Qué riesgos cubre un EPI de categoría I?",["Riesgos mínimos (autocertificación)","Riesgos intermedios (examen de tipo)","Riesgos mortales (control de producción)","Riesgos irreversibles (control de producción)"],0,"n"],
   ["¿Qué riesgos cubre un EPI de categoría III?",["Riesgos mortales o irreversibles, con examen de tipo y control de la producción","Riesgos intermedios, con examen de tipo","Riesgos mínimos, con autocertificación del fabricante"],0,"n"],
-  ["¿Qué requiere un EPI de categoría II para su certificación?",["Examen de tipo","Control de la producción además","Autocertificación","Nada"],0,"d"],
-  ["Además del examen de tipo, ¿qué requiere un EPI de categoría III?",["Control de la producción","Autocertificación","Marcado voluntario","Certificado médico"],0,"d"],
+  ["¿Qué requiere un EPI de categoría II para su certificación?",["Un examen de tipo","Un examen de tipo y control de la producción","Una autocertificación del fabricante","Ningún trámite"],0,"d"],
+  ["Además del examen de tipo, ¿qué requiere un EPI de categoría III?",["Un control de la producción","Una autocertificación","Un marcado voluntario","Un certificado médico"],0,"d"],
   ["Según el RD 1407/1992 que regula las condiciones de los EPI, ¿cuáles de los siguientes equipos de protección individual debe incluir en los procedimientos de evaluación de conformidad con la declaración de conformidad, marcado CE y examen CE?",["EPI de categoría I y II","EPI de categoría II y III","EPI de categoría III"],1,"n","E21-12"]]}]},
 
 {"nv":1,"t":"Riesgos respiratorios","c":[
@@ -73,18 +73,18 @@
  "ic":"Clasificación de los equipos respiratorios",
  "q":[
   ["¿Qué adaptador facial cubre las vías respiratorias y los ojos, prácticamente todo el rostro?",["La máscara o careta","La mascarilla","La boquilla"],0],
-  ["¿En qué situación no sirven los equipos de protección respiratoria filtrantes?",["Falta de oxígeno","Polvo","Aerosoles","Humos"],0,"n"],
-  ["¿De dónde suministran aire los equipos aislantes?",["Un sistema independiente","El ambiente","Un filtro","Una máscara"],0,"n"]]},
+  ["¿En qué situación no sirven los equipos de protección respiratoria filtrantes?",["Cuando falta oxígeno","Cuando hay polvo","Cuando hay aerosoles","Cuando hay humos con oxígeno suficiente"],0,"n"],
+  ["¿De dónde suministran aire los equipos aislantes?",["De un sistema independiente del ambiente","Del ambiente, sin tratar","Del ambiente, a través de un filtro","Del ambiente, a través de una capucha"],0,"n"]]},
 
 {"t":"Filtros de partículas",
- "x":"Filtros <b>físicos</b> (celulosa, fibra de vidrio), color <b>blanco</b>. No protegen contra gases ni con falta de oxígeno.<br><b>P1</b>: menor protección, solo sólidos. <b>P2</b>: nivel medio. <b>P3</b>: mayor protección.<br>S: solo sólidos; SL: sólidos y líquidos.",
+ "x":"Filtros <b>físicos</b> (celulosa, fibra de vidrio), color <b>blanco</b>. No protegen contra gases ni con falta de oxígeno.<br><b>P1</b>: menor protección, solo sólidos. <b>P2</b>: nivel medio. <b>P3</b>: mayor protección.<br>S: solo sólidos; SL: sólidos y líquidos.<br>En los de partículas, más clase = <b>más protección</b> (retienen más); en los químicos, más clase = <b>más duración</b>.",
  "i":"img/t17-particulas.webp",
  "ic":"Filtro de partículas",
  "q":[
   ["¿De qué color se identifican los filtros de partículas?",["Blanco","Marrón","Amarillo"],0],
   ["¿Qué filtro de partículas ofrece mayor protección?",["P3","P1","P2"],0],
   ["Los filtros de partículas:",["Las dos son correctas","No protegen contra gases","No protegen cuando hay falta de oxígeno"],0,"n"],
-  ["¿Qué nivel de protección ofrece el filtro de partículas P3?",["Mayor protección","Menor","Media","Solo sólidos"],0,"n"],
+  ["¿Qué nivel de protección ofrece el filtro de partículas P3?",["El más alto","El más bajo","El intermedio","Solo frente a sólidos"],0,"n"],
   ["¿Qué protege un filtro de partículas P1?",["Solo partículas sólidas, con la menor protección","Partículas sólidas y líquidas, con la mayor protección","Gases y vapores orgánicos"],0,"n"],
   ["Respecto a la clasificación y propiedades de los filtros utilizados en los equipos de protección respiratoria dependientes del medio ambiente, señale la afirmación CORRECTA:",["Los filtros químicos se identifican por un código de colores según el contaminante y se dividen en clases (1, 2 o 3); en este caso, cada clase superior implica una mayor duración del filtro, pero no un mayor nivel de protección o eficacia que las clases inferiores.","En los filtros físicos (para partículas), la clasificación en clase P1, P2 o P3 viene determinada por su capacidad de adsorción, donde una clase superior implica una mayor duración del filtro frente al contaminante, pero no una mayor eficacia de filtración.","Tanto en los filtros físicos (identificados con el código de color blanco) como en los químicos, el paso de una clase a otra (p. ej., de clase 1 a clase 2) supone siempre un incremento proporcional tanto en la eficacia de la filtración como en el tiempo de vida útil del equipo."],0,"n","B26-64"]]},
 
@@ -95,7 +95,7 @@
   ["En los filtros químicos, ¿qué significa una clase superior?",["Mayor duración del filtro, no mayor protección","Mayor protección","Que protege contra más gases"],0],
   ["¿Qué protege un filtro químico A de color marrón?",["Gases y vapores orgánicos con punto de ebullición superior a 65 ºC","Gases y vapores orgánicos con punto de ebullición inferior a 65 ºC","Gases y vapores inorgánicos como cloro o H₂S"],0,"n"],
   ["¿Qué protege un filtro químico B de color gris?",["Gases inorgánicos como cloro, H₂S o HCN","Amoniaco y sus derivados","Dióxido de azufre y cloruro de hidrógeno"],0,"n"],
-  ["¿Qué protege un filtro químico K de color verde?",["Amoniaco","Monóxido","Mercurio","SO₂"],0,"n"],
+  ["¿De qué protege un filtro químico K, de color verde?",["Del amoniaco","Del monóxido de carbono","Del mercurio","Del dióxido de azufre"],0,"n"],
   ["¿Qué protege un filtro químico E de color amarillo?",["Dióxido de azufre y cloruro de hidrógeno","Amoniaco y sus derivados","Gases inorgánicos como cloro o H₂S"],0,"n"],
   ["¿Qué protege un filtro químico AX de color marrón?",["Gases y vapores orgánicos con punto de ebullición inferior a 65 ºC","Gases y vapores orgánicos con punto de ebullición superior a 65 ºC","Gases y vapores inorgánicos como cloro o H₂S"],0,"d"],
   ["¿Cuánto dura como máximo un filtro Hg?",["50 h","8 h","100 h","24 h"],0,"d"]]},
@@ -107,7 +107,7 @@
  "q":[
   ["¿Cómo se llama el proceso por el que las moléculas contaminantes se fijan en la superficie del carbón activado?",["Adsorción","Absorción","Oxidación"],0],
   ["¿Qué usan los filtros químicos para retener los gases?",["Carbón activado","Celulosa","Fibra de vidrio","Silicona"],0,"n"],
-  ["En la adsorción de los filtros químicos, ¿dónde se fijan las moléculas?",["La superficie del carbón","El interior","El filtro físico","El visor"],0,"n"]]}]},
+  ["En la adsorción de los filtros químicos, ¿dónde se fijan las moléculas?",["En la superficie del carbón","En el prefiltro de papel","En la carcasa del filtro","En el visor"],0,"n"]]}]},
 
 {"nv":2,"t":"Equipos aislantes","c":[
 {"t":"Semiautónomos (línea de aire)",
@@ -131,7 +131,7 @@
  "x":"El aire viene de una botella y el exhalado sale al exterior.<br><b>A demanda</b>: el usuario aspira y crea depresión. <b>Presión positiva</b>: presión en la máscara ligeramente superior a la atmosférica, para que no entre aire contaminado.<br><b>Monobotella</b>: unos <b>45 min</b> nominales (15–20 en intervención). <b>Bibotella</b>: unos 90 min; para intervenciones de no más de 60 min.",
  "q":[
   ["¿Qué ventaja tiene un equipo de presión positiva frente a uno a demanda?",["Mantiene en la máscara una presión ligeramente superior a la atmosférica y evita que entre aire contaminado","Consume bastante menos aire en cada respiración y aumenta así la autonomía del equipo","Permite respirar sin máscara facial, porque el aire se suministra directamente a la boca"],0],
-  ["¿Qué ocurre con el aire exhalado en un equipo de circuito abierto?",["Sale al exterior","Se regenera","Vuelve a la botella","Va al filtro"],0,"n"],
+  ["¿Qué ocurre con el aire exhalado en un equipo de circuito abierto?",["Que sale al exterior","Que se regenera","Que vuelve a la botella","Que pasa por un filtro"],0,"n"],
   ["Según el temario, un ERA bibotella:",["Tiene unos 90 minutos nominales y se usa en intervenciones de no más de 60 minutos","Tiene unos 45 minutos nominales y se usa en intervenciones de 15 a 20 minutos","Tiene unos 60 minutos nominales y se usa en intervenciones de no más de 45 minutos"],0,"n"]]}]},
 
 {"nv":2,"t":"La máscara","c":[
@@ -141,8 +141,8 @@
  "ic":"Partes de la máscara",
  "q":[
   ["¿A qué temperatura se prueba la estanqueidad de la máscara para su homologación?",["1.000 ºC durante 10 minutos","500 ºC durante 30 minutos","1.500 ºC durante 1 minuto"],0],
-  ["La estanqueidad de la máscara del ERA se prueba a… durante 10 min",["1.000 ºC","500 ºC","200 ºC","1.500 ºC"],0,"n"],
-  ["¿Qué material y ángulo de visión tiene el visor de la máscara?",["Policarbonato, 180º","Vidrio","Acrílico, 90º","Metal"],0,"n"],
+  ["¿A qué temperatura se prueba, durante 10 minutos, la estanqueidad de la máscara del ERA?",["1.000 ºC","500 ºC","200 ºC","1.500 ºC"],0,"n"],
+  ["¿Qué material y ángulo de visión tiene el visor de la máscara?",["Policarbonato y 180º","Vidrio y 180º","Acrílico y 90º","Policarbonato y 90º"],0,"n"],
   ["¿Qué elemento de la máscara permite la comunicación oral?",["La membrana fónica","La válvula de exhalación","El pulmoautomático"],0,"n"]]},
 
 {"t":"Normativa de la máscara",
@@ -150,7 +150,7 @@
  "q":[
   ["¿Qué clase de máscara según la EN 136 es la de equipos de emergencia y bomberos?",["Clase 3","Clase 2","Clase 1"],0],
   ["¿Qué norma regula la máscara del equipo de respiración?",["EN 136","EN 137","EN 144","EN 1146"],0,"n"],
-  ["El ERA tipo 2 (bomberos) solo se conecta a máscaras de clase…",["3","1","2","Cualquiera"],0,"n"],
+  ["¿A qué clase de máscaras se conecta únicamente el ERA tipo 2 (el de los bomberos)?",["A las de clase 3","A las de clase 1","A las de clase 2","A las de cualquier clase"],0,"n"],
   ["Las tres clases de máscara de la EN 136:",["Tienen el mismo nivel de protección","Protegen más cuanto mayor es la clase","Se diferencian en el tipo de filtro que admiten"],0,"n"]]},
 
 {"t":"Uso y mantenimiento",
@@ -189,15 +189,15 @@
   ["¿Cuántos litros de aire contiene una botella de 6 litros cargada a 300 bar?",["1.800 litros","300 litros","600 litros"],0],
   ["¿Cada cuánto se someten las botellas a prueba hidráulica o retimbrado?",["Cada tres años","Cada año","Cada cinco años"],0],
   ["¿Cuál es la presión de servicio de las botellas de un ERA?",["200 o 300 bar","100 bar","500 bar","150 bar"],0,"n"],
-  ["6 l × 300 bar =",["1.800 l","1.500 l","2.000 l","600 l"],0,"n"],
-  ["¿Cada cuánto tiempo se realiza el retimbrado de la botella?",["3 años","1 año","5 años","10 años"],0,"n"],
+  ["¿Cuánto aire contiene una botella de 6 litros a 300 bar?",["1.800 l","1.500 l","2.000 l","600 l"],0,"n"],
+  ["¿Cada cuánto tiempo se realiza el retimbrado de la botella?",["Cada 3 años","Cada año","Cada 5 años","Cada 10 años"],0,"n"],
   ["¿Cuál es el punto más vulnerable de la botella del ERA?",["El grifo","El cuerpo","La base","La ojiva"],0,"n"]]},
 
 {"t":"Cálculo de autonomía",
  "x":"Aire útil hasta la alarma = (presión − 50 bar) × litros. Botella de 6 l a 300 bar: (300 − 50) × 6 = <b>1.500 l</b>.<br>Reposo, 15 l/min: <b>100 min</b>. Medio rendimiento, 50 l/min: <b>30 min</b>. Alto rendimiento, 90 l/min: unos <b>16 min</b>.",
  "q":[
   ["Con una botella de 6 l a 300 bar y un consumo de 50 l/min, ¿cuánto aire útil hay antes de la alarma?",["Unos 30 minutos","Unos 100 minutos","Unos 16 minutos"],0],
-  ["Aire útil hasta la alarma =",["(presión − 50) × litros","presión × litros","(presión − 100) × litros","presión / litros"],0,"n"],
+  ["¿Cómo se calcula el aire útil de una botella hasta que suena la alarma?",["(presión − 50) × litros","presión × litros","(presión − 100) × litros","presión ÷ litros"],0,"n"],
   ["¿Qué autonomía tiene una botella de 1.500 l de aire útil en reposo (15 l/min)?",["100 min","30 min","16 min","60 min"],0,"n"],
   ["¿Qué autonomía tiene una botella de 1.500 l de aire útil a medio rendimiento (50 l/min)?",["30 min","100 min","16 min","60 min"],0,"n"],
   ["¿Qué autonomía tiene una botella de 1.500 l de aire útil a alto rendimiento (90 l/min)?",["Unos 16 min","30 min","100 min","60 min"],0,"n"],
@@ -208,7 +208,7 @@
  "q":[
   ["¿Qué norma regula los equipos de respiración autónomos de circuito abierto de aire comprimido?",["UNE-EN 137","UNE-EN 136","UNE-EN 149"],0],
   ["¿De qué categoría de EPI es el equipo de respiración autónomo?",["III","I","II","IV"],0,"n"],
-  ["¿A qué tipo de ERA se refiere la norma UNE-EN 137?",["Circuito abierto","Circuito cerrado","Línea de aire","Capucha"],0,"n"],
+  ["¿A qué tipo de ERA se refiere la norma UNE-EN 137?",["A los de circuito abierto","A los de circuito cerrado","A los de línea de aire","A las capuchas de rescate"],0,"n"],
   ["¿Qué norma fija la calidad del aire respirable?",["UNE-EN 12021","UNE-EN 137","EN 136","EN 1146"],0,"n"]]}]},
 
 {"nv":3,"t":"Compresor, capucha y mascarilla","c":[
@@ -218,8 +218,8 @@
  "ic":"Compresor de aire",
  "q":[
   ["¿Cada cuántas horas de funcionamiento se cambia el aceite mineral de un compresor?",["1.000 horas, y al menos una vez al año","2.000 horas, y al menos cada dos años","500 horas, y al menos cada seis meses"],0],
-  ["¿Cada cuántas horas se cambia el aceite mineral del compresor de aire?",["1.000 h","2.000 h","500 h","100 h"],0,"n"],
-  ["¿Cada cuántas horas se cambia el aceite sintético del compresor?",["2.000 h","1.000 h","500 h","5.000 h"],0,"n"]]},
+  ["¿Cada cuántas horas se cambia el aceite mineral del compresor de aire?",["Cada 1.000 h","Cada 2.000 h","Cada 500 h","Cada 100 h"],0,"n"],
+  ["¿Cada cuántas horas se cambia el aceite sintético del compresor?",["Cada 2.000 h","Cada 1.000 h","Cada 500 h","Cada 5.000 h"],0,"n"]]},
 
 {"t":"Capucha de rescate",
  "x":"Equipo de <b>escape</b> de aire comprimido de <b>flujo constante</b>, para aislar a la <b>víctima</b> de un ambiente tóxico.<br>Autonomía de <b>10 a 15 min</b> a unos <b>40 l/min</b>; botella de acero de <b>2 l a 200 bar</b> (400 l).<br>Alarma a <b>10 bar</b>. Norma <b>EN 1146</b>. Sin mantenimiento durante <b>10 años</b>.",
@@ -229,7 +229,7 @@
   ["¿Qué autonomía tiene aproximadamente una capucha de rescate?",["Entre 10 y 15 minutos","Entre 30 y 45 minutos","Unos 5 minutos"],0],
   ["¿Por qué norma se certifica la capucha de rescate?",["EN 1146","EN 137","EN 149"],0],
   ["¿Qué tipo de flujo de aire tiene la capucha de rescate?",["Constante","A demanda","Variable","Nulo"],0,"n"],
-  ["La botella de la capucha de rescate es de… a 200 bar",["2 l","6 l","9 l","4 l"],0,"n"],
+  ["¿Qué capacidad tiene la botella de la capucha de rescate, a 200 bar?",["2 l","6 l","9 l","4 l"],0,"n"],
   ["La capucha de rescate:",["Las dos son correctas","Tiene una autonomía de 10 a 15 minutos a unos 40 l/min","No necesita mantenimiento durante 10 años"],0,"n"]]},
 
 {"t":"Mascarilla",
@@ -258,7 +258,7 @@
  "q":[
   ["¿Quién paga los EPI?",["El empresario, gratuitamente para el trabajador, y debe reponerlos cuando sea necesario","El trabajador, que puede reclamar su coste en la nómina","El servicio de prevención ajeno contratado por la empresa"],0],
   ["¿Cuándo se usan los EPI como medida transitoria?",["Mientras se implantan las medidas técnicas u organizativas de protección","Cuando no exista evaluación de riesgos del puesto","Solo en situaciones de emergencia declarada"],0],
-  ["Según el RD 773/1997, ¿con qué determina el empresario los puestos que requieren EPI?",["La evaluación de riesgos","Su criterio","Los sindicatos","El fabricante"],0,"n"]]},
+  ["Según el RD 773/1997, ¿con qué determina el empresario los puestos que requieren EPI?",["Con la evaluación de riesgos","Con su propio criterio","Con lo que pidan los sindicatos","Con lo que diga el fabricante"],0,"n"]]},
 
 {"t":"Condiciones y elección (arts. 5 y 6)",
  "x":"Deben proteger eficazmente <b>sin crear riesgos adicionales</b> ni molestias innecesarias: adaptados al lugar (calor, humedad, oxígeno, atmósferas explosivas), al trabajador (ergonomía, salud) y <b>compatibles</b> entre sí.<br>Elección: 1) analizar y evaluar los riesgos que no se pueden evitar, 2) <b>definir las características</b> necesarias, 3) <b>comparar</b> con los del mercado y verificar que cumplen el art. 5.",
@@ -273,7 +273,7 @@
   ["¿Según qué instrucciones se mantienen y limpian los EPI?",["Las del fabricante","Las del trabajador","Las de la mutua"],0],
   ["¿A quién informa el trabajador de un defecto en su EPI?",["A su superior jerárquico directo","Al fabricante del EPI","Al Delegado de Prevención"],0],
   ["¿Qué factor NO determina el tiempo de uso de un EPI según el art. 7?",["El precio del equipo","La gravedad del riesgo","La frecuencia de exposición"],0],
-  ["Según el RD 773/1997, ¿según qué indicaciones se hace el mantenimiento y la limpieza de los EPI?",["El fabricante","El empresario","El trabajador","La Inspección"],0,"n"]]}]},
+  ["Según el RD 773/1997, ¿según qué indicaciones se hace el mantenimiento y la limpieza de los EPI?",["Según las del fabricante","Según las del empresario","Según las del trabajador","Según las de la Inspección"],0,"n"]]}]},
 
 {"nv":2,"t":"Ampliación: Apéndice 4 de la Guía (tipos de EPI)","c":[
 {"t":"Protección de pies y piernas",

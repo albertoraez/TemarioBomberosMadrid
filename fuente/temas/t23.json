@@ -27,7 +27,7 @@
   ["¿A qué temperatura rinde de forma óptima el catalizador?",["Entre 400 y 700 ºC","Entre 100 y 200 ºC","Por encima de 1.000 ºC"],0],
   ["¿Qué válvula recircula gases de escape hacia la admisión?",["EGR","Lambda","Wastegate"],0],
   ["¿Qué vida media tiene un catalizador?",["Unos 150.000 km","Unos 20.000 km","Toda la vida del vehículo"],0],
-  ["¿Entre qué temperaturas es óptimo el rendimiento del catalizador?",["400 y 700 ºC","100 y 200 ºC","1.000 y 1.500 ºC","50 y 100 ºC"],0,"n"],
+  ["¿Entre qué temperaturas es óptimo el rendimiento del catalizador?",["Entre 400 y 700 ºC","Entre 100 y 200 ºC","Entre 1.000 y 1.500 ºC","Entre 50 y 100 ºC"],0,"n"],
   ["¿Qué porcentaje de gases tóxicos reduce el catalizador?",["95 % de los gases tóxicos","50 %","70 %","20 %"],0,"n"],
   ["¿Cuál es la vida media de un catalizador?",["150.000 km","50.000 km","300.000 km","15.000 km"],0,"n"],
   ["¿Cuál es la razón por la que el catalizador debe instalarse cerca del motor?",["Para facilitar su sustitución, este protegido y pueda recoger los gases","Porque necesita de una alta presión para que tenga un óptimo rendimiento","Porque requiere alta temperatura para que tenga un óptimo rendimiento"],2,"n","E26-46"]]},
@@ -49,7 +49,7 @@
   ["¿Qué presión mínima debe tener el aceite?",["Unos 2 bar","Unos 8 bar","Unos 0,2 bar"],0],
   ["¿Qué parte de la energía del carburante se pierde sumando escape, refrigeración y rozamientos?",["El 60 %","El 40 %","El 27 %","El 25 %"],0,"n"],
   ["¿Qué porcentaje de la energía del carburante va a los gases de escape?",["27 %","40 %","25 %","8 %"],0,"n"],
-  ["¿Qué presión máxima suele alcanzar la lubricación a presión, limitada por una válvula?",["Unos 8 bar","Unos 2 bar","Unos 20 bar","Unos 0,8 bar"],0,"n"],
+  ["¿Qué presión máxima suele alcanzar la lubricación a presión, limitada por una válvula?",["Unos 8 bar","Unos 2 bar","Unos 20 bar","Unos 80 bar"],0,"n"],
   ["¿Qué porcentaje de la energía se pierde en rozamientos?",["8 %","25 %","27 %","40 %"],0,"n"]]},
 
 {"t":"Clasificación de aceites",
@@ -60,7 +60,7 @@
   ["En la clasificación API, la primera letra C indica motores…",["Diésel","De gasolina","Comerciales ligeros"],0],
   ["¿Qué viscosidad SAE tienen las valvulinas?",["80 a 120","0 a 70","10 a 40","150 a 200"],0,"n"],
   ["Según la clasificación ACEA de aceites, la letra C corresponde a:",["Motores diésel de más de 4.000 cm³","Motores diésel de menos de 4.000 cm³","Motores de gasolina"],0,"n"],
-  ["¿Para qué motores es la clasificación de aceites ACEA A?",["Gasolina","Diésel","Gas","Híbridos"],0,"n"],
+  ["¿Para qué motores es la clasificación de aceites ACEA A?",["Para los de gasolina","Para los diésel","Para los de gas","Para los híbridos"],0,"n"],
   ["Según la clasificación ACEA de los aceites, la letra B corresponde a:",["Motores diésel de menos de 4.000 cm³","Motores de gasolina","Motores diésel de más de 4.000 cm³"],0,"d"]]},
 
 {"t":"Mantenimiento del aceite",
@@ -69,7 +69,7 @@
   ["¿Cada cuánto se cambia el filtro de aceite con aceite mineral?",["Cada 2 cambios de aceite","En cada cambio","Cada 5 cambios"],0],
   ["¿Hasta cuántos kilómetros puede durar un aceite sintético?",["60.000 km","15.000 km","5.000 km"],0],
   ["El nivel de aceite se comprueba con la varilla…",["Cada día","Cada mes","Cada año","Cada 10.000 km"],0,"n"],
-  ["¿Cada cuántos kilómetros se cambia aproximadamente el aceite mineral?",["15.000 km","60.000 km","100.000 km","5.000 km"],0,"n"]]}]},
+  ["¿Cada cuántos kilómetros se cambia aproximadamente el aceite mineral?",["Cada 15.000 km","Cada 60.000 km","Cada 100.000 km","Cada 5.000 km"],0,"n"]]}]},
 
 {"nv":2,"t":"Refrigeración","c":[
 {"t":"Componentes",
@@ -87,7 +87,7 @@
   ["¿A qué temperatura regula el termostato el líquido refrigerante?",["Sobre los 90 ºC","Sobre los 60 ºC","Sobre los 120 ºC"],0],
   ["Una correa de la bomba de agua defectuosa también puede afectar a…",["La batería","Los frenos","La dirección"],0],
   ["¿Cuál es la temperatura óptima del líquido refrigerante?",["85-100 ºC","50-60 ºC","120-140 ºC","30-40 ºC"],0,"n"],
-  ["¿A qué temperatura regula el termostato?",["90 ºC","50 ºC","120 ºC","70 ºC"],0,"n"],
+  ["¿A qué temperatura regula el termostato?",["A 90 ºC","A 50 ºC","A 120 ºC","A 70 ºC"],0,"n"],
   ["¿Cómo está el termostato cuando el motor está frío?",["Cerrado","Abierto","Averiado","Parcial"],0,"n"]]}]},
 
 {"nv":3,"t":"Sistemas eléctricos","c":[
@@ -100,7 +100,7 @@
   ["¿Qué polo se desemborna antes de trabajar en el sistema eléctrico?",["El negativo","El positivo","Ambos a la vez"],0],
   ["Si se conectan dos baterías de 12 V en paralelo:",["La tensión se mantiene en 12 V y la capacidad se dobla","La tensión sube a 24 V y la capacidad se mantiene","La tensión sube a 24 V y la capacidad se dobla"],0,"n"],
   ["¿Cuántos voltios da cada vaso de una batería?",["2 V","12 V","6 V","1 V"],0,"n"],
-  ["¿Cómo se conectan las dos baterías de 12 V de los vehículos industriales?",["Serie (24 V)","Paralelo","Cruz","Estrella"],0,"n"],
+  ["¿Cómo se conectan las dos baterías de 12 V de los vehículos industriales?",["En serie (dan 24 V)","En paralelo (dan 12 V)","En cruz","En estrella"],0,"n"],
   ["Si se conectan en paralelo dos baterías de 12 V y 150 Ah, el conjunto tendrá:",["12 V y 300 Ah","24 V y 150 Ah","24 V y 300 Ah"],0,"d"]]},
 
 {"t":"Arranque y desconectador",
@@ -124,7 +124,7 @@
  "q":[
   ["¿Qué ocurre con un fusible cuando la intensidad que circula supera su valor nominal?",["Se funde y corta el circuito","Se calienta y limita la intensidad","Desvía la corriente hacia la masa","Aumenta su resistencia sin cortar el paso"],0,"n"],
   ["En el sistema de climatización, ¿qué elemento comprime el refrigerante?",["El compresor","El condensador","El evaporador","El termostato"],0,"n"],
-  ["¿Qué informa el indicador de presión de aceite del cuadro de instrumentos?",["La presión del circuito de lubricación","El nivel de refrigerante","La tensión de la batería","La temperatura de los gases de escape"],0,"n"]]},
+  ["¿Qué informa el indicador de presión de aceite del cuadro de instrumentos?",["De la presión del circuito de lubricación","Del nivel de refrigerante","De la tensión de la batería","De la temperatura de los gases de escape"],0,"n"]]},
 
 {"t":"Limpiaparabrisas",
  "x":"El <b>equipo motor de limpiaparabrisas</b> es un motor eléctrico que mueve los brazos mediante un sistema de varillaje. Se alimenta desde la batería a través de un fusible y se controla con un mando en el habitáculo.",

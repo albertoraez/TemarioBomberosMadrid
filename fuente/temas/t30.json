@@ -7,7 +7,7 @@
  "q":[
   ["¿Qué tipo de infracción es la conducción temeraria?",["Muy grave","Grave","Leve"],0],
   ["Según el Reglamento General de Circulación, ¿qué infracción es conducir de forma negligente?",["Grave","Muy grave","Leve"],0],
-  ["Según los arts. 2 y 3 del RGC, ¿cómo está prohibido conducir?",["Negligente o temerario","Lento","Silencioso","Nocturno"],0,"n"]]},
+  ["Según los arts. 2 y 3 del RGC, ¿cómo está prohibido conducir?",["De forma negligente o temeraria","De forma lenta","En silencio","De noche"],0,"n"]]},
 
 {"t":"Art. 5. Obstáculos y servicios de urgencia",
  "x":"Quien cree un obstáculo debe retirarlo cuanto antes y señalizarlo de día y de noche. Los resaltos legales no son obstáculos.<br>Las intervenciones usan solo los <b>recursos idóneos y estrictamente necesarios</b>. La autoridad de tráfico (JCT, autonómica o local) o sus agentes deciden quién permanece en la zona y <b>dónde se sitúan los vehículos de urgencia</b>.<br>Los servicios de urgencia ocupan el <b>mínimo de calzada</b>, sin crear un nuevo peligro.<br>Parar o estacionar en lugar distinto al fijado por los agentes: <b>infracción grave</b>.",
@@ -16,16 +16,16 @@
   ["Estacionar un vehículo de urgencia en un lugar distinto al fijado por los agentes es infracción…",["Grave","Leve","Muy grave"],0],
   ["¿Son obstáculos los resaltos en los pasos de peatones que cumplen la regulación?",["No","Sí, siempre","Solo de noche"],0],
   ["Según el art. 5 del RGC, ¿qué debe hacer quien cree un obstáculo en la vía?",["Retirarlo cuanto antes y señalizarlo de día y de noche mientras tanto","Dejarlo y avisar a la autoridad de tráfico","Cubrirlo con una lona hasta que lo retire la grúa"],0,"n"],
-  ["Según el art. 5 del RGC, ¿qué son los resaltos legales?",["No son obstáculos","Son obstáculos","Se señalizan siempre","Se retiran de noche"],0,"n"]]}]},
+  ["Según el art. 5 del RGC, ¿se consideran obstáculos los resaltos en los pasos para peatones?",["No, si cumplen la regulación básica","Sí, siempre","Sí, si no están pintados","No, solo si son provisionales"],0,"n"]]}]},
 
 {"nv":2,"t":"RGC: carga y transporte","c":[
 {"t":"Arts. 8 a 10. Transporte de personas",
- "x":"No se puede llevar más personas que plazas autorizadas ni superar la <b>MMA</b>.<br>Exceder en un <b>50 %</b> las plazas (sin contar al conductor; salvo autobuses urbanos e interurbanos) es <b>muy grave</b> e implica <b>inmovilización</b>.<br>Prohibido llevar personas fuera del lugar acondicionado (salvo en la caja de los de mercancías, según su normativa). Si llevan a la vez personas y carga, deben tener una <b>protección</b> que impida que la carga dañe a los ocupantes.",
+ "x":"No se puede llevar más personas que plazas autorizadas ni superar la <b>MMA</b>.<br>Exceder en un <b>50 %</b> las plazas (sin contar al conductor; salvo autobuses urbanos e interurbanos) es <b>muy grave</b> según el RGC e implica <b>inmovilización</b>.<br><b>Ojo:</b> la Ley de Tráfico vigente (art. 76, tema 29) la clasifica como <b>grave</b>; el RGC remite a una ley anterior.<br>Prohibido llevar personas fuera del lugar acondicionado (salvo en la caja de los de mercancías, según su normativa). Si llevan a la vez personas y carga, deben tener una <b>protección</b> que impida que la carga dañe a los ocupantes.",
  "q":[
-  ["¿Qué exceso de ocupación es infracción muy grave?",["Superar en un 50 % las plazas autorizadas","Llevar una persona de más","Superar en un 20 %"],0],
-  ["Llevar un 50 % más de personas que plazas autorizadas es infracción muy grave. Para calcular ese 50 %, ¿se cuenta al conductor?",["No","Sí","Solo en autobuses"],0],
-  ["Según los arts. 8 a 10 del RGC, ¿cuántas personas se pueden llevar en un vehículo?",["Plazas autorizadas","Cinco","Las que quepan","Dos"],0,"f"],
-  ["Exceder en un 50 % las plazas (sin contar al conductor) es infracción…",["Muy grave, e implica la inmovilización del vehículo","Grave, sin inmovilización","Leve, con advertencia"],0,"d"],
+  ["Según el texto del art. 9 del RGC, ¿qué exceso de ocupación es infracción muy grave?",["Superar en un 50 % las plazas autorizadas","Llevar una persona de más","Superar en un 20 %"],0],
+  ["Según el RGC, para calcular si se superan en un 50 % las plazas autorizadas, ¿se cuenta al conductor?",["No","Sí","Solo en autobuses"],0],
+  ["Según los arts. 8 a 10 del RGC, ¿cuántas personas se pueden llevar en un vehículo?",["Tantas como plazas autorizadas","Cinco como máximo","Las que quepan","Dos por fila"],0,"f"],
+  ["Según el texto del art. 9 del RGC, exceder en un 50 % las plazas (sin contar al conductor) es infracción…",["Muy grave, e implica la inmovilización del vehículo","Grave, y no implica la inmovilización del vehículo","Leve, salvo que haya menores en el vehículo"],0,"d"],
   ["Según el artículo 10 del Reglamento General de Circulación (R.D. 1428/2003), respecto al emplazamiento y acondicionamiento de las personas:",["Queda prohibido en todo caso y sin excepción alguna transportar personas en el lugar reservado a la carga en vehículos destinados al transporte de mercancías o cosas","Está prohibido transportar personas en emplazamiento distinto al destinado y acondicionado para ellas en los vehículos. No obstante, lo dispuesto en el apartado anterior, en los vehículos de transporte de mercancías o cosas podrán viajar personas en el lugar reservado a la carga, en las condiciones que se establecen en las disposiciones que regulan la materia","En los vehículos de transporte de mercancías se podrá viajar en la zona de carga siempre que el vehículo no supere la velocidad de 50 km/h"],1,"n","E26-64"]]},
 
 {"t":"Arts. 13 y 14. Dimensiones y disposición de la carga",
@@ -33,7 +33,7 @@
  "q":[
   ["¿Cómo deben ir las materias que producen polvo?",["Cubiertas total y eficazmente","Mojadas","Atadas con eslingas"],0],
   ["Según los arts. 13 y 14 del RGC, ¿qué necesitan las cargas indivisibles que superan las dimensiones permitidas?",["Autorización complementaria","Nada","Escolta siempre","Seguro especial"],0,"n"],
-  ["Según el art. 14 del RGC, la carga de un vehículo no puede:",["Ocultar las luces, las placas o las señales manuales del conductor","Superar los 1.000 kg en turismos","Ir sujeta con cuerdas"],0,"n"]]},
+  ["Según el art. 14 del RGC, la carga de un vehículo no puede:",["Ocultar las luces, las placas o las señales manuales del conductor","Ir sujeta con cuerdas o redes, aunque no sobresalga del vehículo","Superar los 100 kg cuando se lleva en un turismo particular"],0,"n"]]},
 
 {"t":"Art. 15. Carga que sobresale",
  "x":"Vehículos de mercancías con carga indivisible:<br>· Longitud del vehículo <b>&gt;5 m</b>: <b>2 m por delante y 3 m por detrás</b>.<br>· <b>≤5 m</b>: <b>un tercio</b> de su longitud por cada extremo.<br>· Lateral: hasta <b>0,40 m</b> por lado, con ancho total ≤ <b>2,55 m</b>.<br>Otros vehículos: por detrás hasta el <b>10 %</b> de su longitud (<b>15 %</b> si es indivisible).<br>Vehículos de menos de 1 m de ancho: 0,50 m a cada lado del eje, nada por delante y 0,25 m por detrás.<br>Señal <b>V-20</b> en el extremo trasero (dos en «V» invertida si ocupa todo el ancho). De noche: <b>luz roja</b> detrás y <b>blanca</b> delante.",
@@ -48,12 +48,12 @@
 
 {"nv":2,"t":"RGC: obligaciones del conductor","c":[
 {"t":"Art. 18. Atención a la conducción",
- "x":"Libertad de movimientos, campo de visión y atención permanente.<br>Incompatibles en marcha: pantallas con internet, TV, vídeo o DVD. Se permiten <b>GPS</b>, cámaras de maniobra y monitores de acceso de pasajeros.<br>Prohibidos <b>auriculares</b> o cascos de audio y el <b>móvil</b>, salvo <b>manos libres</b> sin auriculares o intercomunicadores homologados en el casco de moto. Exentos los <b>agentes</b> en servicio y las Fuerzas Armadas en convoy.<br>Prohibidos <b>inhibidores</b> y <b>detectores de radar</b>; permitidos los avisadores de posición. Infracciones <b>graves</b>.",
+ "x":"Libertad de movimientos, campo de visión y atención permanente.<br>Incompatibles en marcha: pantallas con internet, TV, vídeo o DVD. Se permiten <b>GPS</b>, cámaras de maniobra y monitores de acceso de pasajeros.<br>Prohibidos <b>auriculares</b> o cascos de audio y el <b>móvil</b>, salvo <b>manos libres</b> sin auriculares o intercomunicadores homologados en el casco de moto. Exentos los <b>agentes</b> en servicio y las Fuerzas Armadas en convoy.<br>Prohibidos <b>inhibidores</b> y <b>detectores de radar</b>; permitidos los avisadores de posición. Infracciones <b>graves</b> según el RGC.<br><b>Ojo:</b> conducir con un <b>inhibidor</b> instalado es <b>muy grave</b> en el art. 77 de la Ley de Tráfico (tema 29).",
  "q":[
   ["¿Se puede usar un detector de radar?",["No, está prohibido","Sí, si no interfiere","Solo en autopista"],0],
   ["¿Quién está exento de la prohibición de usar el móvil al conducir?",["Los agentes de la autoridad en el ejercicio de sus funciones","Los bomberos en servicio de urgencia","Los conductores profesionales con manos libres"],0],
   ["¿Qué tipo de infracciones son las del art. 18 del RGC (atención a la conducción)?",["Graves","Leves","Muy graves"],0],
-  ["Según el art. 18 del RGC, ¿qué dispositivos son compatibles con la conducción en marcha?",["GPS y cámaras de maniobra","TV","Vídeo","Pantallas con internet"],0,"n"],
+  ["Según el art. 18 del RGC, ¿qué dispositivos son compatibles con la conducción en marcha?",["El GPS y las cámaras de maniobra","La televisión","El reproductor de vídeo","Las pantallas con internet"],0,"n"],
   ["Según el art. 18 del RGC, ¿qué está prohibido al conducir?",["Auriculares o cascos conectados a aparatos receptores o reproductores de sonido","El navegador GPS, las cámaras de maniobra y las pantallas del cuadro de mandos","El manos libres integrado en el vehículo, aunque no lleve auriculares"],0,"n"]]},
 
 {"t":"Art. 19. Visibilidad",
@@ -74,7 +74,7 @@
   ["Según el art. 20 del RGC, la tasa máxima de alcohol para los conductores profesionales y noveles es:",["0,3 g/l en sangre y 0,15 mg/l en aire espirado","0,5 g/l en sangre y 0,25 mg/l en aire espirado","0,2 g/l en sangre y 0,1 mg/l en aire espirado"],0,"f"],
   ["¿Cuál es la tasa general de alcohol en aire espirado para conductores?",["0,25 mg/l","0,15 mg/l","0,5 mg/l","0,60 mg/l"],0,"n"],
   ["Para profesionales (transporte, urgencias…) la tasa en sangre es…",["0,3 g/l","0,5 g/l","0,1 g/l","0,8 g/l"],0,"n"],
-  ["Se aplica la tasa reducida de profesionales, entre otros, a…",["Los conductores de servicios de urgencia y de mercancías peligrosas","Solo los conductores de taxi","Los conductores mayores de 60 años"],0,"d"],
+  ["Se aplica la tasa reducida de profesionales, entre otros, a…",["Los conductores de servicios de urgencia y de mercancías peligrosas","Los conductores de taxi, pero no los de los servicios de urgencia","Los conductores mayores de 60 años, sea cual sea el vehículo"],0,"d"],
   ["Según el R.D 1428/2003, de 21 de noviembre, por el que se aprueba el Reglamento General de Circulación, en su artículo 20, ¿cuál es la tasa máxima de alcohol permitida para los conductores de vehículos destinados a servicio de urgencia o transportes especiales?",["0,2 gramos por litro en sangre o 0,10 miligramos por litro en aire espirado","0,3 gramos por litro en sangre o 0,15 miligramos por litro en aire espirado","0,0 gramos por litro en sangre o 0,0 miligramos por litro en aire espirado"],1,"n","E26-65"]]},
 
 {"t":"Arts. 21 y 22. Quién debe hacer la prueba",
@@ -91,7 +91,7 @@
   ["Si el análisis de contraste da negativo, el importe depositado…",["Se devuelve al interesado","Se queda la Administración","Se paga a medias"],0],
   ["¿Qué tipo de infracción es conducir con alcohol por encima de la tasa (vía administrativa)?",["Muy grave","Grave","Leve"],0],
   ["Según el art. 23 del RGC, si el análisis de contraste sale negativo:",["Se devuelve al interesado el importe depositado","El interesado paga igualmente el importe","El importe se destina a la Jefatura de Tráfico"],0,"n"],
-  ["Según los arts. 23 a 25 del RGC, ¿qué contraste puede pedir el interesado tras la prueba de alcohol?",["Análisis","Informe","Testigos","Vídeo"],0,"n"]]},
+  ["Según los arts. 23 a 25 del RGC, ¿qué contraste puede pedir el interesado tras la prueba de alcohol?",["Un análisis clínico","Un informe del fabricante","Una prueba con testigos","Una grabación en vídeo"],0,"n"]]},
 
 {"t":"Arts. 27 y 28. Drogas",
  "x":"No pueden circular quienes hayan tomado <b>estupefacientes, psicotrópicos, estimulantes</b> o <b>medicamentos</b> que alteren su estado.<br>Prueba: <b>reconocimiento médico</b> y análisis clínicos (médico forense o facultativo). Están obligados los mismos que en el art. 21.<br>Si se niega: <b>inmovilización</b>. Infracciones <b>muy graves</b>.",
@@ -106,7 +106,7 @@
  "q":[
   ["En intersecciones señalizadas con visibilidad prácticamente nula, la velocidad no debe exceder de…",["50 km/h","30 km/h","40 km/h"],0],
   ["Fuera de poblado, al acercarse a vehículos de auxilio prestando servicio hay que…",["Moderar la velocidad","Mantenerla","Adelantar rápido"],0],
-  ["Según los arts. 45 y 46 del RGC, ¿cerca de qué lugares hay que moderar la velocidad?",["Colegios y mercados","Autopistas","Túneles","Estaciones de servicio"],0,"n"]]},
+  ["Según los arts. 45 y 46 del RGC, ¿cerca de qué lugares hay que moderar la velocidad?",["De colegios y mercados","De autopistas","De polígonos industriales","De estaciones de servicio"],0,"n"]]},
 
 {"t":"Art. 50. Vías urbanas y travesías",
  "x":"<b>20 km/h</b>: plataforma única de calzada y acera.<br><b>30 km/h</b>: un carril por sentido.<br><b>50 km/h</b>: dos o más carriles por sentido (los carriles reservados no cuentan).<br>Mercancías peligrosas en vías de 2+ carriles y travesías: <b>40 km/h</b>.<br>Travesías: <b>50 km/h</b>. Autopistas y autovías dentro de poblado: <b>80 km/h</b>.<br>El ayuntamiento puede bajar los límites, o subir a 50 la de un carril por sentido.",
@@ -144,7 +144,7 @@
   ["En autopista, ¿por dónde puede circular en sentido contrario un vehículo prioritario?",["Por el arcén","Por el carril izquierdo","Por cualquier carril"],0],
   ["Según el art. 68 del RGC, los vehículos prioritarios en servicio urgente pueden usar solo la señal luminosa:",["Cuando la omisión de la señal acústica no entrañe peligro","Siempre que circulen de noche","Nunca, deben usar las dos señales a la vez"],0],
   ["Según el art. 68 del RGC, en autopista o autovía un vehículo prioritario puede, excepcionalmente:",["Las dos son correctas","Hacer media vuelta o marcha atrás","Circular en sentido contrario por el arcén o entrar en la mediana"],0,"n"],
-  ["Según el art. 68 del RGC, ¿bajo qué responsabilidad actúan los agentes en el ejercicio de sus facultades?",["Exclusiva responsabilidad","Responsabilidad del Estado","Seguro","Jefe de dotación"],0,"n"],
+  ["Según el art. 68 del RGC, ¿bajo qué responsabilidad dejan de cumplir las normas los conductores de vehículos prioritarios?",["Bajo su exclusiva responsabilidad","Bajo la responsabilidad del Estado","Bajo la responsabilidad de la aseguradora","Bajo la responsabilidad del jefe de dotación"],0,"n"],
   ["Según el art. 68 del RGC, los vehículos prioritarios en servicio urgente pueden dejar de cumplir las normas de los títulos…",["II, III y IV","I y II","IV y V","Todos"],0,"d"],
   ["¿Un vehículo de extinción de incendios circulando en servicio urgente está obligado a utilizar en todo caso las señales luminosas y acústicas de forma simultánea?",["Sí, siempre, es obligatorio.","No, puede llevarlas desconectadas completamente ambas señales.","No."],2,"n","E21-82"]]},
 
@@ -202,7 +202,7 @@
  "x":"<b>Art. 3</b>: conducir respetando las restricciones codificadas del permiso; llevarlo encima, válido y vigente, y enseñarlo a los agentes.<br><b>Art. 10</b>: comunicar cualquier cambio de datos o de domicilio en <b>15 días</b> a la Jefatura Provincial de Tráfico.<br><b>Art. 11</b>: duplicado por sustracción, extravío o deterioro. Si aparece el original, se devuelve; tener los dos supone su retirada inmediata.",
  "q":[
   ["¿En qué plazo hay que comunicar un cambio de domicilio a Tráfico?",["15 días","10 días","1 mes"],0],
-  ["Si encuentras el permiso original tras pedir un duplicado por extravío, debes…",["Devolverlo a la Jefatura Provincial de Tráfico","Conservar ambos permisos","Destruir el duplicado"],0],
+  ["Si encuentras el permiso original tras pedir un duplicado por extravío, debes…",["Devolverlo a la Jefatura Provincial de Tráfico","Conservar los dos, llevando solo el duplicado","Destruir el original y avisar a la Policía Municipal"],0],
   ["Según el art. 10 del Reglamento General de Conductores, los cambios de datos o de domicilio se comunican a la Jefatura Provincial de Tráfico en:",["15 días","1 mes","3 meses"],0,"n"],
   ["Tener a la vez el permiso original y su duplicado supone:",["La recogida inmediata del original","Una pérdida de seis puntos","Ninguna consecuencia"],0,"n"]]},
 
@@ -248,7 +248,7 @@
   ["¿Qué frenado mantiene el vehículo inmóvil por acción puramente mecánica?",["El de estacionamiento","El de servicio","El de socorro"],0],
   ["Según el anexo VIII del Reglamento General de Vehículos, ¿qué usa el frenado semicontinuo?",["Dos fuentes de energía independientes","Una sola fuente de energía","La inercia del remolque"],0],
   ["¿Qué frenado actúa si el remolque se separa del tractor?",["El automático","El de socorro","El graduable"],0],
-  ["¿Qué función tiene el freno de servicio?",["Detiene de forma segura, rápida y eficaz","Mantiene inmóvil","Actúa si falla el de servicio","Es de motor"],0,"n"],
+  ["¿Qué función tiene el freno de servicio?",["Detener de forma segura, rápida y eficaz","Mantener inmóvil el vehículo aparcado","Actuar cuando falla el de socorro","Retener el vehículo con el motor"],0,"n"],
   ["¿Qué función tiene el freno de socorro?",["Detener el vehículo en una distancia razonable si falla el freno de servicio","Mantener el vehículo inmóvil en pendiente sin conductor","Frenar el remolque si se separa del tractor"],0,"n"]]},
 
 {"t":"Anexo XI. Señal V-1",
@@ -258,5 +258,5 @@
   ["¿A qué distancia mínima debe ser visible la V-1?",["50 m","100 m","25 m"],0],
   ["¿Requiere autorización administrativa la utilización de la señal V-1?",["No","Sí, de Tráfico","Sí, de Industria"],0],
   ["¿Qué vehículo indica la señal V-1?",["Un vehículo de servicio urgente: policía, extinción de incendios, protección civil y salvamento o asistencia sanitaria","Un vehículo que realiza obras, servicios o tareas de conservación en la vía, y circula a velocidad reducida","Un vehículo que transporta mercancías peligrosas o cargas que superan las dimensiones reglamentarias"],0,"f"],
-  ["Según el anexo XI del Reglamento General de Vehículos, ¿junto con qué puede usarse la señal V-1?",["La señal acústica","Nada","Placas","Bocina de aire"],0,"n"],
+  ["Según el anexo XI del Reglamento General de Vehículos, ¿junto con qué puede usarse la señal V-1?",["Con la señal acústica","Con las luces de emergencia apagadas","Con unas placas reflectantes","Con una bocina de aire"],0,"n"],
   ["Según el anexo XI del Reglamento General de Vehículos, la señal V-1:",["Las dos son correctas","No requiere autorización administrativa para su utilización","Debe ser visible en todas direcciones a 50 m como mínimo"],0,"n"]]}]}]}

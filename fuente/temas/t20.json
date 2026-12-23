@@ -11,10 +11,10 @@
   ["En España hay unos… heridos al día en accidentes de tráfico",["350","100","1.000","35"],0,"n"]]},
 
 {"t":"Pautas de comunicación",
- "x":"<b>Presentarse</b> con nombre y profesión («Hola, soy Jorge, bombero, estamos aquí para ayudarte») y preguntar su nombre.<br>Transmitir seguridad y control. Si el rescatista se ve sobrepasado, debe <b>informar al mando</b> y pedir ayuda.<br>Conducta <b>PAS</b>: Proteger, Alertar y Socorrer. Proteger dura toda la intervención.",
+ "x":"<b>Presentarse</b> con nombre y profesión («Hola, soy Jorge, bombero, estamos aquí para ayudarte») y preguntar su nombre.<br>Transmitir seguridad y control. Si el rescatista se ve sobrepasado, debe <b>informar al mando</b> y pedir ayuda.<br>Conducta <b>PAS</b>: Proteger, Alertar (en el tema 31, Avisar) y Socorrer. Proteger dura toda la intervención.",
  "q":[
-  ["¿Qué significa PAS?",["Proteger, Alertar y Socorrer","Prevenir, Avisar y Salvar","Parar, Asegurar y Sacar"],0],
-  ["Con el herido hay que presentarse con nombre y…",["Profesión, y preguntar su nombre","Rango","Apellidos solamente","Nada"],0,"n"],
+  ["Según el manual de rescate en tráfico (tema 20), ¿qué significa PAS?",["Proteger, Alertar y Socorrer","Prevenir, Auxiliar y Salvar","Parar, Asegurar y Sacar"],0],
+  ["Con el herido hay que presentarse con nombre y…",["Profesión, y preguntarle el suyo","Rango, sin preguntarle nada más","Número de carné profesional","Parque, y pedirle la documentación"],0,"n"],
   ["Si un rescatador se siente sobrepasado durante el rescate, debe:",["Informar al mando y pedir ayuda","Seguir hasta terminar la maniobra","Decírselo a la víctima"],0,"n"]]},
 
 {"t":"Pautas durante la intervención",
@@ -32,28 +32,28 @@
  "ic":"Control cervical bimanual",
  "q":[
   ["¿Qué maniobra se usa para abrir la vía aérea en un paciente traumático?",["Subluxación mandibular","Frente-mentón","Heimlich"],0],
-  ["¿Qué movimiento NO impide el collarín cervical?",["La lateralización y la rotación","La flexión","La extensión"],0],
+  ["¿Qué movimiento NO impide el collarín cervical?",["La lateralización y la rotación","La flexión hacia delante","La extensión hacia atrás"],0],
   ["En la valoración del herido, si habla, ¿cómo está la vía aérea?",["Permeable","Obstruida","Dudosa","Alterada"],0,"n"],
-  ["En un herido traumático, ¿qué maniobra se usa para abrir la vía aérea?",["Mandibular (tracción)","Cervical","Occipital","Lingual"],0,"n"]]},
+  ["En un herido traumático, ¿qué maniobra se usa para abrir la vía aérea?",["La tracción mandibular","La hiperextensión del cuello","La flexión de la cabeza","El giro de la cabeza"],0,"n"]]},
 
 {"t":"B (ventilación)",
- "x":"Descubrir el tórax y observar expansión, musculatura accesoria, heridas soplantes o <b>volet costal</b>.<br>Frecuencia en adulto: apnea · lenta <b>&lt;10</b> · normal <b>10–20</b> · rápida <b>20–30</b> · muy rápida <b>&gt;30</b>.<br>Niños: 0–6 meses 30–50 · 6 m–1 año 20–40 · 1–2 años 20–30 · 2–6 años 15–25 · 6–10 años 15–20.<br>Oxígeno a <b>alto flujo</b> si hay orden médica o autorización.",
+ "x":"Descubrir el tórax y observar expansión, musculatura accesoria, heridas soplantes o <b>volet costal</b>.<br>Frecuencia en adulto: apnea · lenta <b>&lt;10</b> · normal <b>10–20</b> · rápida <b>20–30</b> · muy rápida <b>&gt;30</b>. (En el tema 32, normal 12-16; en el 33, 12-20.)<br>Niños: 0–6 meses 30–50 · 6 m–1 año 20–40 · 1–2 años 20–30 · 2–6 años 15–25 · 6–10 años 15–20.<br>Oxígeno a <b>alto flujo</b> si hay orden médica o autorización.",
  "q":[
-  ["¿Cuál es la frecuencia respiratoria normal de un adulto?",["10–20 por minuto","20–30 por minuto","5–10 por minuto"],0],
+  ["Según el manual de rescate en tráfico (tema 20), ¿cuál es la frecuencia respiratoria normal de un adulto?",["10–20 por minuto","20–30 por minuto","5–10 por minuto"],0],
   ["Una frecuencia respiratoria de 35 en un adulto se considera…",["Muy rápida","Normal","Rápida"],0],
-  ["¿Cuál es la frecuencia respiratoria normal de un adulto en la valoración del herido?",["10-20","20-30","<10","30-40"],0,"n"],
-  ["¿Cuál se considera una frecuencia respiratoria rápida en el adulto?",["20-30","10-20","<10",">30"],0,"n"],
-  ["¿Cuál se considera una frecuencia respiratoria muy rápida en el adulto?",[">30","20-30","10-20","<10"],0,"n"],
+  ["En la valoración del herido del manual de rescate en tráfico (tema 20), ¿qué frecuencia respiratoria de un adulto es normal?",["Entre 10 y 20","Entre 20 y 30","Menos de 10","Entre 30 y 40"],0,"n"],
+  ["Según el tema 20, ¿qué frecuencia respiratoria se considera rápida en un adulto?",["Entre 20 y 30","Entre 10 y 20","Menos de 10","Más de 30"],0,"n"],
+  ["Según el tema 20, ¿qué frecuencia respiratoria se considera muy rápida en un adulto?",["Más de 30","Entre 20 y 30","Entre 10 y 20","Menos de 10"],0,"n"],
   ["En la valoración de la ventilación de un adulto, una frecuencia respiratoria de 25 respiraciones por minuto se considera:",["Rápida","Normal","Muy rápida"],0,"d"]]},
 
 {"t":"C (circulación)",
- "x":"En hemorragias <b>masivas exanguinantes</b> se comprime primero (orden <b>CAB</b>).<br>Hemorragia externa: presión directa con gasas; si es masiva en una extremidad, <b>torniquete</b>.<br>Pulsos: carotídeo, braquial (niños), radial, femoral, poplíteo y pedio. En hemorragias masivas, el <b>carotídeo es el último en desaparecer</b>.<br>Piel rosada = buena perfusión; pálida = deficiente; cianótica = sin oxígeno. <b>Relleno capilar &lt; 2 s</b>; el frío puede alterarlo.",
+ "x":"En hemorragias <b>masivas exanguinantes</b> se comprime primero (orden <b>CAB</b>).<br>Hemorragia externa: presión directa con gasas; si es masiva en una extremidad, <b>torniquete</b>.<br>Pulsos: carotídeo, braquial (niños), radial, femoral, poplíteo y pedio. En hemorragias masivas, el <b>carotídeo es el último en desaparecer</b>.<br>Piel rosada = buena perfusión; pálida = deficiente; cianótica = sin oxígeno. <b>Relleno capilar &lt; 2 s</b> (en el tema 32, menos de 3 s); el frío puede alterarlo.",
  "q":[
   ["En hemorragias masivas, ¿qué pulso es el último en desaparecer?",["Carotídeo","Radial","Pedio"],0],
-  ["¿Qué tiempo de relleno capilar es normal?",["Menos de 2 segundos","Menos de 5 segundos","Más de 3 segundos"],0],
+  ["Según el manual de rescate en tráfico (tema 20), ¿qué tiempo de relleno capilar es normal?",["Menos de 2 segundos","Menos de 5 segundos","Entre 3 y 4 segundos"],0],
   ["¿Qué pulso es muy utilizado en niños?",["Braquial","Poplíteo","Femoral"],0],
-  ["Ante hemorragias exanguinantes, ¿qué orden de valoración se aplica?",["CAB","ABC","BAC","ACB"],0,"n"],
-  ["Ante una hemorragia masiva en una extremidad, ¿qué se aplica?",["Torniquete","Vendaje flojo","Elevación solo","Hielo"],0,"n"]]},
+  ["Ante hemorragias exanguinantes, ¿qué orden de valoración se aplica?",["El CAB","El ABC","El BAC","El ACB"],0,"n"],
+  ["Ante una hemorragia masiva en una extremidad, ¿qué se aplica?",["Un torniquete","Un vendaje flojo","Hielo","Solo la elevación del miembro"],0,"n"]]},
 
 {"t":"D y E",
  "x":"<b>D</b>: <b>Escala de Glasgow</b>, de <b>15</b> (mejor) a <b>3</b> (peor). Ocular <b>4</b> · verbal <b>5</b> · motora <b>6</b>. Se recomienda dar cada parte por separado.<br>Alternativa: <b>AVDN</b> (Alerta, Verbal, Dolor, No responde). Valorar pupilas.<br><b>E</b>: exponer el cuerpo de forma <b>cráneo-caudal y anteroposterior</b>, protegiendo la intimidad, y tapar cuanto antes para evitar la pérdida de calor.",
@@ -61,11 +61,11 @@
   ["¿Qué puntuación mínima tiene la escala de Glasgow?",["3","0","1"],0],
   ["¿Cuántos puntos tiene como máximo la respuesta motora en Glasgow?",["6","5","4"],0],
   ["¿Qué significa la D de AVDN?",["Dolor","Despierto","Desorientado"],0],
-  ["¿Qué rango de puntuación tiene la escala de Glasgow?",["15 (mejor) a 3 (peor)","3 (mejor) a 15","1 a 10","0 a 15"],0,"n"],
+  ["¿Qué rango de puntuación tiene la escala de Glasgow?",["De 3 (peor) a 15 (mejor)","De 3 (mejor) a 15 (peor)","De 1 a 10","De 0 a 15"],0,"n"],
   ["¿Cuántos puntos tiene la respuesta ocular en la escala de Glasgow (máxima)?",["4","5","6","3"],0,"n"],
   ["¿Cuántos puntos tiene la respuesta verbal en la escala de Glasgow (máxima)?",["5","4","6","3"],0,"n"],
   ["En la escala de Glasgow, la puntuación máxima es:",["Ocular 4, verbal 5 y motora 6","Ocular 5, verbal 4 y motora 6","Ocular 4, verbal 6 y motora 5"],0,"n"],
-  ["En la escala AVDN, ¿qué significa la N?",["No responde","Nervioso","Normal","Neurológico"],0,"n"]]}]},
+  ["En la escala AVDN, ¿qué significa la N?",["Que no responde","Que está nervioso","Que está normal","Que tiene un daño neurológico"],0,"n"]]}]},
 
 {"nv":2,"t":"Atrapamiento y valoración secundaria","c":[
 {"t":"Niveles de atrapamiento",
@@ -75,7 +75,7 @@
   ["Una persona atropellada que queda bajo el vehículo tiene un atrapamiento…",["Físico 2","Físico 1","Mecánico"],0],
   ["¿Qué nivel de atrapamiento se da cuando la deformación del vehículo le atrapa algún miembro a la víctima?",["Físico 2","Físico 1","Mecánico"],0],
   ["¿Qué significa atrapamiento mecánico de una víctima?",["La víctima no puede salir por motivos estructurales, como puertas bloqueadas","La víctima no puede salir por sus lesiones","La deformación del vehículo le atrapa algún miembro"],0,"n"],
-  ["¿Qué significa atrapamiento físico de una víctima?",["No sale por sus lesiones","Por puertas bloqueadas","Por el cristal","Por el airbag"],0,"n"],
+  ["¿Qué significa atrapamiento físico de una víctima?",["Que no puede salir por sus lesiones","Que no puede salir por las puertas bloqueadas","Que el vehículo la aprisiona","Que el airbag no la deja moverse"],0,"n"],
   ["Durante la valoración de una víctima en un accidente de tráfico, se observa que el habitáculo mantiene un espacio de supervivencia suficiente y ninguna parte del vehículo comprime directamente al ocupante. Sin embargo, la víctima presenta una sospecha de lesión medular y los sanitarios desaconsejan cualquier movilización no controlada debido al riesgo de agravamiento. Según la clasificación del Manual DGT-APRAT, ¿cómo debe catalogarse esta situación?",["Atrapamiento mecánico","Atrapamiento físico 1","Atrapamiento físico 2"],1,"n","E26-40"]]},
 
 {"t":"Valoración secundaria",
@@ -83,7 +83,7 @@
  "q":[
   ["¿Qué significa la L de SAMPLE?",["Última ingesta","Lesiones","Lucidez"],0],
   ["¿Cómo se conoce el hematoma retroauricular?",["Signo de Battle","Ojos de mapache","Signo de Cullen"],0],
-  ["¿Cómo es la valoración secundaria respecto a la primaria?",["Cefalocaudal, tras la primaria","Antes de la primaria","Solo del tórax","De pies a cabeza"],0,"n"],
+  ["¿Cómo es la valoración secundaria respecto a la primaria?",["De la cabeza a los pies, después de la primaria","De la cabeza a los pies, antes de la primaria","Solo del tórax, después de la primaria","De los pies a la cabeza, después de la primaria"],0,"n"],
   ["En la valoración secundaria se busca el signo de Battle, que es:",["Un hematoma retroauricular","Un hematoma periorbitario","Un hematoma en la zona del cinturón"],0,"n"]]}]},
 
 {"nv":2,"t":"Planes de excarcelación","c":[
@@ -93,7 +93,7 @@
   ["¿Quién define los planes de excarcelación?",["El mando de bomberos","El jefe sanitario","La ATGC"],0],
   ["Un vehículo con riesgo de incendio inmediato es un entorno…",["Inseguro","Seguro","Controlado"],0],
   ["Según el temario, ¿cuál de estas situaciones de la víctima supone riesgo vital inminente?",["Las dos son correctas","Una vía aérea no resoluble","Un sangrado incontrolable"],0,"n"],
-  ["¿Cómo se define un entorno inseguro para elegir el plan de extracción?",["Fuego, explosión, tóxicos","Aceite, pequeños derrames","Cristales","Barro"],0,"n"]]},
+  ["¿Cómo se define un entorno inseguro para elegir el plan de extracción?",["Por el riesgo de fuego, explosión o tóxicos","Por el aceite o los pequeños derrames","Por los cristales rotos","Por el barro"],0,"n"]]},
 
 {"t":"Plan A, Plan B y Emergencia",
  "x":"<b>Plan A (salida segura)</b>: máximos huecos interiores y exteriores; extracción con tabla a ángulo 0º. Unos <b>20 min</b>.<br><b>Plan B (salida rápida)</b>: máximo hueco interior y mínimo exterior, con tabla. Unos <b>10 min</b>.<br><b>Plan de Emergencia</b>: salida más rápida <b>sin tabla ni inmovilización</b>. Unos <b>3 min</b>.<br>Prevalece: <b>vida → función → estética</b>.",
@@ -110,7 +110,7 @@
  "q":[
   ["Si hay dos planes, ¿cuál se ejecuta primero?",["El de menor espacio y tiempo","El de mayor espacio","El que elija el sanitario"],0],
   ["Con entorno seguro y víctima inestable, ¿qué planes se preparan?",["B y Emergencia","A y B","Solo A"],0],
-  ["Si el entorno es seguro y el paciente estable, ¿qué planes se usan?",["A y B","B y Emergencia","Emergencia","A y Emergencia"],0,"n"],
+  ["Si el entorno es seguro y el paciente estable, ¿qué planes se usan?",["El A y el B","El B y el de Emergencia","Solo el de Emergencia","El A y el de Emergencia"],0,"n"],
   ["Con entorno seguro y víctima estable, ¿qué planes se preparan?",["Plan A (20 min) y plan B (10 min)","Plan B (10 min) y plan de emergencia (3 min)","Solo el plan de emergencia"],0,"n"],
   ["Según el procedimiento unificado de rescate en accidentes de tráfico DGT-APRAT, en la selección y desarrollo de planes de excarcelación, cuando se han elegido dos planes distintos, el procedimiento establece que:",["Debe ejecutarse primero el plan de mayor espacio para garantizar la alineación espinal.","Debe desarrollarse inicialmente el plan de menor espacio y menor tiempo de ejecución.","Ambos planes deben desarrollarse simultáneamente por equipos independientes."],1,"n","B26-31"]]}]},
 

@@ -13,9 +13,9 @@
   ["¿Qué materias comprende la clase 2 de mercancías peligrosas?",["Gases","Explosivos","Líquidos inflamables","Radiactivas"],0,"n"],
   ["¿Qué materias comprende la clase 3 de mercancías peligrosas?",["Líquidos inflamables","Gases","Sólidos inflamables","Comburentes"],0,"n"],
   ["¿Qué materias comprende la clase 5.1 de mercancías peligrosas?",["Comburentes","Peróxidos orgánicos","Tóxicas","Corrosivas"],0,"n"],
-  ["¿Qué materias comprende la clase 4.3 de mercancías peligrosas?",["Desprenden gases inflamables con agua","Inflamación espontánea","Sólidos inflamables","Comburentes"],0,"d"],
+  ["¿Qué materias comprende la clase 4.3 de mercancías peligrosas?",["Las que desprenden gases inflamables con el agua","Las de inflamación espontánea","Los sólidos inflamables","Las comburentes"],0,"d"],
   ["¿Qué materias comprende la clase 6.2 de mercancías peligrosas?",["Infecciosas","Tóxicas","Radiactivas","Peróxidos"],0,"d"],
-  ["¿Qué materias comprende la clase 4.2 de mercancías peligrosas?",["Inflamación espontánea","Sólidos inflamables","Gases","Corrosivas"],0,"d"]]},
+  ["¿Qué materias comprende la clase 4.2 de mercancías peligrosas?",["Las de inflamación espontánea","Los sólidos inflamables","Los gases","Las corrosivas"],0,"d"]]},
 
 {"t":"Clase 3 y grupos de embalaje",
  "x":"Clase 3: líquidos con punto de inflamación <b>≤ 60 ºC</b>.<br>Grupos de embalaje según peligrosidad: <b>I</b> = muy peligrosa, <b>II</b> = medianamente, <b>III</b> = poco peligrosa.<br>En la clase 1, la división <b>1.1</b> (explosión en masa) es la más peligrosa.",
@@ -24,7 +24,7 @@
   ["¿Qué indica el grupo de embalaje I?",["Muy peligrosa","Poco peligrosa","No peligrosa"],0],
   ["En la clase 1 de explosivos, la división 1.1 corresponde a:",["Materias con riesgo de explosión en masa, la más peligrosa","Materias con riesgo de proyección, sin explosión en masa","Materias que no presentan riesgo considerable"],0,"n"],
   ["El grupo de embalaje III corresponde a materias:",["Poco peligrosas","Medianamente peligrosas","Muy peligrosas"],0,"n"],
-  ["¿Qué significa la división 1.1 de explosivos?",["Explosión en masa","Proyección","Incendio","Sin riesgo"],0,"n"]]}]},
+  ["¿Qué significa la división 1.1 de explosivos?",["Riesgo de explosión en masa","Riesgo de proyección","Riesgo de incendio","Sin riesgo notable"],0,"n"]]}]},
 
 {"nv":1,"t":"Identificación del vehículo","c":[
 {"t":"Panel naranja",
@@ -36,7 +36,7 @@
   ["El panel naranja de mercancías peligrosas:",["Mide 40 × 30 cm, con un borde negro de 1,5 cm","Debe resistir el fuego durante 2 horas","Las dos son correctas"],0,"n"],
   ["El panel naranja de las mercancías peligrosas debe ser de color naranja y además:",["Retrorreflectante","Fosforescente","Magnético","Transparente"],0,"n"],
   ["¿Qué número va en la parte superior del panel naranja?",["El número de peligro","El número ONU","El código de cisterna","La matrícula"],0,"n"],
-  ["En la parte inferior del panel naranja de mercancías peligrosas va el número ONU, que tiene… cifras",["4","3","2","5"],0,"d"],
+  ["¿Cuántas cifras tiene el número ONU, que va en la parte inferior del panel naranja?",["4","3","2","5"],0,"d"],
   ["¿Cuánto mide el borde negro del panel naranja?",["1,5 cm","3 cm","5 mm","1 cm"],0,"d"]]},
 
 {"t":"Código NIP",
@@ -70,7 +70,7 @@
  "q":[
   ["¿Cuánto miden las placas-etiquetas de vehículos y cisternas?",["25 × 25 cm","10 × 10 cm","40 × 30 cm"],0],
   ["¿Qué marca identifica el transporte de materias en caliente?",["Triángulo rojo","Círculo amarillo","Rombo azul"],0],
-  ["¿Qué forma y tamaño tienen las etiquetas de peligro en bultos?",["Rombo de 10 cm","25 × 25 cm","15 cm","5 cm"],0,"n"],
+  ["¿Qué forma y tamaño tienen las etiquetas de peligro en bultos?",["Rombo de 10 cm","Rombo de 25 cm","Triángulo de 15 cm","Cuadrado de 5 cm"],0,"n"],
   ["Las etiquetas de peligro en bultos son:",["Rombos de 10 cm","Rombos de 25 cm","Rectángulos de 40 × 30 cm"],0,"n"]]}]},
 
 {"nv":2,"t":"Otros sistemas y colores","c":[
@@ -125,7 +125,7 @@
   ["¿Qué transporta una cisterna circular con fondos esféricos?",["Gases a muy alta presión","Productos petrolíferos a baja presión","Solo bultos"],0],
   ["¿Qué indica normalmente un parasol sobre la cisterna?",["GLP","Ácidos","Sólidos granulados"],0],
   ["¿En qué tipo de cisternas suelen ir los productos petrolíferos?",["Elípticas de fondos planos","Circulares de fondos esféricos","De caja abierta"],0],
-  ["¿Para qué se usa solo la cisterna de caja?",["Bultos","Líquidos","Gases","Sólidos a granel"],0,"n"],
+  ["¿Para qué se usa solo la cisterna de caja?",["Para bultos","Para líquidos","Para gases","Para sólidos a granel"],0,"n"],
   ["¿Para qué se usa la cisterna circular de fondos planos?",["Productos muy peligrosos, como los corrosivos, a presión moderada","Líquidos o sólidos a baja presión, como los petrolíferos","Gases comprimidos o licuados a muy alta presión"],0,"n"]]},
 
 {"t":"Lugar del incidente o emergencia",
@@ -171,7 +171,7 @@
   ["¿Dónde se indica el color del riesgo de una botella de gas?",["En la ojiva","En el cuerpo","En la base"],0],
   ["Según la UNE-EN 1089-3, ¿de qué color es la ojiva de una botella de oxígeno?",["Blanco","Negro","Azul"],0],
   ["La única información concreta del gas de una botella está en…",["La etiqueta","El color del cuerpo","El color de la ojiva"],0],
-  ["En las botellas de gas, ¿dónde se indica el riesgo?",["La ojiva","El cuerpo","La base","El grifo"],0,"n"],
+  ["En las botellas de gas, ¿dónde se indica el riesgo?",["En la ojiva","En el cuerpo","En la base","En el grifo"],0,"n"],
   ["Según la UNE-EN 1089-3, el cuerpo de una botella de gas:",["Es de color libre, salvo en gases medicinales, y no informa del riesgo","Indica el riesgo principal del gas que contiene","Indica la presión de llenado del gas"],0,"n"]]}]},
 
 {"nv":1,"t":"Materia, estados y cambios de estado","c":[
@@ -285,7 +285,7 @@
  "q":[
   ["Según la Ley 20/1986, ¿qué define a un residuo tóxico y peligroso?",["Contener sustancias en cantidades o concentraciones que representen un riesgo para la salud o el medio ambiente y que su productor destine al abandono","Contener sustancias tóxicas en cualquier concentración, aunque el productor los destine a su reutilización","Haber sido clasificados como mercancía peligrosa para su transporte por carretera"],0,"n"],
   ["¿Qué dimensiones mínimas tiene la etiqueta de un residuo tóxico y peligroso?",["10 × 10 cm","5 × 5 cm","20 × 15 cm","15 × 15 cm"],0,"n"],
-  ["¿Qué letra de la etiqueta indica el riesgo comburente?",["O","C","F","T"],0,"n"]]}]},
+  ["¿Qué letra de la etiqueta de un residuo peligroso indica que es comburente?",["La O","La C","La F","La T"],0,"n"]]}]},
 
 {"nv":2,"t":"Ampliación: técnicas de mitigación","c":[
 {"t":"Dejar arder",

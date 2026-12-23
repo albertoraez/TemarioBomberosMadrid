@@ -15,7 +15,7 @@
   ["¿Cómo se llama el espacio de los ocupantes que debe conservarse sin deformar?",["Célula de supervivencia","Zona de deformación","Habitáculo autoportante"],0],
   ["¿Qué tipo de bastidor se usa en la construcción de autobuses?",["De celosía","Autoportante","De un solo larguero"],0],
   ["¿Cuál es la construcción más convencional del bastidor de un vehículo?",["Dos largueros y varios travesaños","Una sola viga central","Un tubo"],0],
-  ["¿Qué forman bastidor y carrocería en los turismos?",["Carrocería autoportante","Cabina","Caja","Plataforma"],0,"n"],
+  ["¿Qué forman bastidor y carrocería en los turismos?",["Una carrocería autoportante","Una cabina","Una caja","Una plataforma"],0,"n"],
   ["Además de dos largueros, ¿qué tiene un bastidor habitual?",["Travesaños","Pilares","Ejes","Muelles"],0,"n"]]},
 
 {"t":"Fuerzas sobre el vehículo",
@@ -30,8 +30,8 @@
  "x":"El motor transforma energía para mover el vehículo. Tendencia: más potencia con menos cilindrada.<br><b>Encendido provocado</b> (chispa): gasolina. <b>Encendido por compresión</b>: gasóleo; el <b>100 % de los vehículos industriales</b> (camiones, autobuses).<br><b>Eléctricos</b>: transforman energía eléctrica (batería o pila de hidrógeno) en mecánica.",
  "q":[
   ["¿Qué motor usan el 100 % de los vehículos industriales?",["El motor de encendido por compresión (gasóleo)","El motor de encendido provocado por chispa (gasolina)","El motor eléctrico de batería"],0],
-  ["¿Qué motor funciona con encendido por compresión?",["Gasóleo","Gasolina","GLP","Hidrógeno"],0,"n"],
-  ["¿Qué motor funciona con encendido provocado por chispa?",["Gasolina","Gasóleo","Eléctrico","Biodiésel"],0,"n"]]},
+  ["¿Qué motor funciona con encendido por compresión?",["El de gasóleo","El de gasolina","El de GLP","El de hidrógeno"],0,"n"],
+  ["¿Qué motor funciona con encendido provocado por chispa?",["El de gasolina","El de gasóleo","El eléctrico","El de biodiésel"],0,"n"]]},
 
 {"t":"Elementos fijos y móviles",
  "x":"<b>Fijos</b>: <b>tapa de balancines</b>, <b>culata</b>, <b>bloque</b> (parte central, cilindros en línea o en V) y <b>cárter</b> (abajo, aloja el cigüeñal). La <b>junta de culata</b> resiste presión y temperatura.<br><b>Móviles</b>: pistones, bielas, <b>cigüeñal</b>, volante de inercia y distribución.<br>El movimiento <b>rectilíneo</b> del pistón se convierte en <b>circular</b> mediante <b>biela y cigüeñal</b>. El <b>bulón</b> une pistón y biela.",
@@ -42,7 +42,7 @@
   ["¿Qué pieza une el pistón con la biela?",["El bulón","El cojinete","El taqué"],0],
   ["¿Dónde se aloja el cigüeñal?",["En la cámara que forman el bloque y el cárter","En la culata, sobre las válvulas","En la tapa de balancines"],0],
   ["¿Qué aloja el cárter en el motor?",["El cigüeñal","La culata","Las válvulas","Los pistones"],0,"n"],
-  ["¿Cuáles son los elementos móviles del motor?",["Pistones, bielas y cigüeñal","Culata y bloque","Cárter","Tapa de balancines"],0,"n"]]},
+  ["¿Cuáles son los elementos móviles del motor?",["Los pistones, las bielas y el cigüeñal","La culata y el bloque","El cárter","La tapa de balancines"],0,"n"]]},
 
 {"t":"Distribución y cilindros",
  "x":"<b>Distribución</b>: válvulas (al menos dos), <b>árbol de levas</b> sincronizado con los pistones y mecanismo de accionamiento. Necesita holgura: <b>juego de taqués</b>. En camiones y autobuses, engranajes en cascada.<br>Cilindros: <b>4, 6, 8 o 10</b>, en línea o en <b>V</b> (lo más usado, a <b>90º</b>).",
@@ -50,7 +50,7 @@
   ["¿Cómo se llama la holgura necesaria en el sistema de distribución?",["Juego de taqués","Juego de bielas","Cilindrada"],0],
   ["¿Qué ángulo es el más utilizado en los motores en V?",["90º","60º","120º"],0],
   ["¿Qué es el juego de taqués?",["La holgura necesaria en el sistema de distribución","La presión de compresión de los cilindros","La separación entre el pistón y la culata en el PMS"],0,"n"],
-  ["¿Cómo es la distribución en camiones y autobuses?",["Engranajes en cascada","Correa","Cadena","Cable"],0,"n"]]},
+  ["¿Cómo es la distribución en camiones y autobuses?",["Por engranajes en cascada","Por correa","Por cadena","Por cable"],0,"n"]]},
 
 {"t":"Ciclo diésel de 4 tiempos",
  "x":"<b>Admisión → compresión → combustión (expansión) → escape</b>. Un ciclo = <b>4 carreras</b> del pistón y <b>2 vueltas</b> del cigüeñal.<br>El cilindro se llena solo de <b>aire</b>; al inyectar el gasóleo, este <b>se autoinflama</b>.<br>Relación de compresión diésel: <b>22/1 a 24/1</b>. Inyección a <b>más de 1.000 bar</b>. Régimen máximo en motores grandes: no supera las <b>3.000 rpm</b>.<br>La potencia se regula variando la cantidad de carburante inyectado.",
@@ -60,7 +60,7 @@
   ["En el diésel, durante la admisión entra en el cilindro…",["Solo aire","Mezcla de aire y gasóleo","Solo gasóleo"],0],
   ["El ciclo diésel de 4 tiempos: admisión, compresión, combustión y…",["Escape","Inyección","Encendido","Carga"],0,"n"],
   ["En el ciclo diésel de 4 tiempos, un ciclo completo equivale a:",["4 carreras del pistón y 2 vueltas del cigüeñal","2 carreras del pistón y 1 vuelta del cigüeñal","4 carreras del pistón y 4 vueltas del cigüeñal"],0,"n"],
-  ["En la admisión del ciclo diésel de 4 tiempos, ¿de qué se llena el cilindro?",["Aire","Mezcla","Gasóleo","Gas"],0,"n"]]},
+  ["En la admisión del ciclo diésel de 4 tiempos, ¿de qué se llena el cilindro?",["De aire","De mezcla de aire y gasóleo","De gasóleo","De gases de escape"],0,"n"]]},
 
 {"t":"Características del motor",
  "x":"<b>Cilindrada unitaria</b>: volumen que recorre el pistón del PMS al PMI. La <b>total</b> = unitaria × nº de cilindros.<br><b>Relación de compresión</b> = volumen total del cilindro / volumen de la cámara de compresión (p. ej., 17 a 1).<br><b>Par motor</b> en <b>Nm</b>. <b>Potencia</b>: trabajo en un tiempo. <b>Régimen</b>: vueltas del cigüeñal por minuto. <b>Consumo específico</b> en <b>g/kWh</b>; en el ejemplo, mínimo hacia las <b>1.600 rpm</b>.",
@@ -95,7 +95,7 @@
  "q":[
   ["¿Cuándo se acciona el arranque en un diésel con bujías de precalentamiento?",["Cuando se apaga el testigo","Nada más encenderse el testigo","Da igual"],0],
   ["¿Qué tipo de filtros de aire son los más usados?",["Secos","En baño de aceite","Húmedos","Magnéticos"],0,"n"],
-  ["En el arranque en frío de un motor diésel, ¿qué bujías se usan?",["Precalentamiento","Encendido","Arranque","Compresión"],0,"n"]]},
+  ["En el arranque en frío de un motor diésel, ¿qué bujías se usan?",["Las de precalentamiento","Las de encendido","Las de chispa","Las de compresión"],0,"n"]]},
 
 {"t":"Sobrealimentación",
  "x":"<b>Atmosférico</b>: aspira solo por la depresión de los pistones (~1 atm). <b>Sobrealimentado</b>: hasta unas 2 atm. Todos los motores actuales de camiones y autobuses lo son.<br><b>Turbocompresor</b>: <b>turbina</b> en el escape y <b>compresor</b> en la admisión unidos por un eje; más de <b>100.000 rpm</b>. La <b>válvula de descarga</b> desvía gases para limitar la presión.<br><b>Intercooler</b>: enfría el aire comprimido (aire/aire) a la mitad de temperatura. Turbo + intercooler: hasta <b>+50 %</b> de potencia (70 → 105 kW).",
@@ -106,7 +106,7 @@
   ["¿Para qué sirve el intercooler?",["Para enfriar el aire de admisión","Para enfriar el aceite","Para calentar el gasóleo"],0],
   ["¿Qué aumento de potencia permite un turbo con intercooler?",["Del orden del 50 %","Un 10 %","El doble"],0],
   ["¿Hasta qué presión aproximada alcanza un motor sobrealimentado?",["2 atm","1 atm","10 atm","0,5 atm"],0,"n"],
-  ["¿Cómo aspira el aire un motor atmosférico?",["La depresión de los pistones","El turbo","El compresor","La presión exterior alta"],0,"n"],
+  ["¿Cómo aspira el aire un motor atmosférico?",["Por la depresión que crean los pistones","Por el empuje del turbo","Por el empuje del compresor","Por una bomba eléctrica"],0,"n"],
   ["¿Cuál de estos elementos tiene la misión de enfriar el aire de admisión?",["Intercooler","Radiador","Turbocompresor"],0,"n","E26-45"]]},
 
 {"t":"Circuito de carburante",
@@ -175,7 +175,7 @@
  "q":[
   ["¿Qué regula automáticamente el juego de taqués?",["Los taqués hidráulicos","El termostato","El árbol de levas"],0],
   ["¿Cómo se arrastra el árbol de levas en la mayoría de camiones y autobuses?",["Con engranajes en cascada","Con correa dentada","Con cadena"],0],
-  ["Además de abrir las válvulas, el árbol de levas puede mover:",["La bomba de inyección, el compresor o la bomba de aceite","El cigüeñal y las bielas","El motor de arranque"],0,"n"]]},
+  ["Además de abrir las válvulas, el árbol de levas puede mover:",["La bomba de inyección, el compresor o la bomba de aceite","El cigüeñal, las bielas o los pistones del motor","El motor de arranque, el alternador o la batería"],0,"n"]]},
 
 {"t":"Cilindros: número y disposición",
  "x":"4, 6, 8 o 10 cilindros. <b>En línea</b>: uno al lado del otro, suelen ser <b>seis</b>. <b>En V</b>: dos bloques; el ángulo más utilizado es <b>90º</b>.<br><b>Cilindrada unitaria</b> = π × D² × L / 4 (D diámetro, L carrera). Total = unitaria × número de cilindros.<br><b>Relación de compresión</b> = volumen total ÷ volumen de la cámara.",

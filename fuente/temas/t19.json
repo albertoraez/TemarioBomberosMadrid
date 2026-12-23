@@ -18,14 +18,14 @@
   ["En autovía, un vehículo de urgencia puede circular en sentido contrario…",["Por el arcén, excepcionalmente","Por cualquier carril","Nunca"],0],
   ["Durante el desplazamiento prioritario, para indicar maniobras se usan…",["Los intermitentes","La luz de avería","Las ráfagas"],0],
   ["Los vehículos prioritarios están en los arts. del RGC…",["67 y 68","10 y 11","20 y 21","90 y 91"],0,"n"],
-  ["¿Qué títulos del RGC pueden incumplir los vehículos prioritarios?",["II, III y IV del RGC","I y II","V","Ninguno"],0,"n"]]},
+  ["¿Qué títulos del RGC pueden incumplir los vehículos prioritarios?",["El II, el III y el IV","El I y el II","El V","Ninguno"],0,"n"]]},
 
 {"t":"Funciones de cada servicio",
  "x":"<b>Guardia Civil de Tráfico (ATGC)</b>: control del tráfico, <b>situación de los vehículos de emergencia</b> y del helicóptero, orden público, protección de vestigios, atestado, contacto con el juez y autorización para retirar vehículos.<br><b>Sanitarios</b>: atención, clasificación y estabilización de víctimas, evacuación y <b>certificación de fallecidos</b>.<br><b>Bomberos</b>: <b>rescate de atrapados</b>, control de riesgos (incendios, derrames, airbags no activados), estabilización de vehículos, retirada de obstáculos y limpieza.<br>Todos pueden hacer un <b>rescate precoz</b> ante riesgo vital inminente.",
  "q":[
   ["¿Quién determina la ubicación de los vehículos de emergencia en el lugar del accidente?",["La Guardia Civil de Tráfico (ATGC)","El mando de bomberos","El primer vehículo en llegar"],0],
   ["¿A qué servicio corresponde la certificación de fallecidos?",["A los servicios sanitarios","A los bomberos","A la Guardia Civil de Tráfico"],0],
-  ["En un accidente de tráfico, ¿de qué se encarga la Guardia Civil de Tráfico?",["El control del tráfico y el atestado","La extricación","La atención sanitaria","El corte eléctrico"],0,"n"],
+  ["En un accidente de tráfico, ¿de qué se encarga la Guardia Civil de Tráfico?",["Del control del tráfico y del atestado","De la extricación","De la atención sanitaria","Del corte de corriente"],0,"n"],
   ["Usted ha sido activado para acudir con un vehículo prioritario de bomberos a un accidente de tráfico en el que se han visto involucrados dos vehículos ligeros con 2 víctimas con atrapamiento mecánico en el p.k. 19,000 de la A-2 y a su llegada ya se encuentran en el punto los agentes de la autoridad responsables de la vigilancia, regulación y control de tráfico competentes y les indican dónde deben situar su vehículo. ¿cómo debe proceder?",["Nunca hacer caso en estas situaciones porque se trata de una emergencia propia de bomberos y nosotros somos los agentes de la autoridad competentes","Hacer caso omiso y estacionar mi vehículo de emergencias en el lugar que mejor se ajuste a las pautas de su procedimiento operativo de trabajo, aún sabiendo que son los agentes de la autoridad competentes en la regulación del tráfico","Hacer caso a las indicaciones del agente de la autoridad responsable en la regulación de tráfico y estacionar mi vehículo de emergencias donde me indique, a pesar de que sus indicaciones vayan en contra de las pautas de su procedimiento operativo de trabajo"],2,"n","E26-38"]]}]},
 
 {"nv":1,"t":"Emplazamiento y zonificación","c":[
@@ -49,14 +49,14 @@
   ["Atendiendo a las normas generales de ubicación de los vehículos de emergencias marcadas por el Manual de la DGT-APRAT, ¿cómo se debe estacionar el vehículo en su aproximación al lugar del incidente?",["Se debe estacionar en un punto anterior al punto del accidente en sentido de la marcha, ocupando la parte disponible del arcén derecho, y sin orientación alguna, es decir, en paralelo al eje longitudinal medio de la vía.","Se debe estacionar en un punto anterior al punto del accidente en sentido de la marcha, ocupando la parte disponible del arcén derecho con el vehículo orientado hacia el eje longitudinal de la vía en el sentido de la marcha.","Ninguna de las anteriores es correcta."],0,"n","E26-39"]]},
 
 {"t":"Señalización",
- "x":"<b>Triángulos</b>: uno por delante y otro por detrás a <b>50 m como mínimo</b>, visibles desde <b>100 m</b>. En sentido único o más de 3 carriles, basta uno.<br>Un bombero con ropa reflectante preseñaliza a esa distancia hasta que llegan los agentes.<br>Primera señal de preseñalización: <b>250 m</b> (100 m en vías convencionales).<br>El <b>corte total</b> de la circulación solo si es necesario y el mínimo tiempo; en accidentes en carriles centrales se recomienda inicialmente.",
+ "x":"<b>Triángulos</b>: uno por delante y otro por detrás a <b>50 m como mínimo</b>, visibles desde <b>100 m</b>. En sentido único o más de 3 carriles, basta uno.<br><b>Ojo:</b> para los conductores, desde el 1-1-2026 los triángulos se sustituyen por la baliza <b>V-16 conectada</b>; el manual aún los cita.<br>Un bombero con ropa reflectante preseñaliza a esa distancia hasta que llegan los agentes.<br>Primera señal de preseñalización: <b>250 m</b> (100 m en vías convencionales).<br>El <b>corte total</b> de la circulación solo si es necesario y el mínimo tiempo; en accidentes en carriles centrales se recomienda inicialmente.",
  "i":"img/t19-croquis.webp",
  "ic":"Croquis de ubicación de vehículos",
  "q":[
   ["¿A qué distancia mínima se colocan los triángulos de preseñalización?",["50 m","25 m","100 m"],0],
   ["¿A qué distancia se coloca la primera señal de preseñalización (vía no convencional)?",["250 m","100 m","500 m"],0],
-  ["¿A cuántos metros como mínimo se colocan los triángulos?",["50 m como mínimo","10 m","25 m","200 m"],0,"n"],
-  ["¿Desde qué distancia deben ser visibles los triángulos?",["100 m","50 m","200 m","25 m"],0,"n"],
+  ["¿A cuántos metros como mínimo se colocan los triángulos?",["A 50 m","A 10 m","A 25 m","A 200 m"],0,"n"],
+  ["¿Desde qué distancia deben ser visibles los triángulos?",["Desde 100 m","Desde 50 m","Desde 200 m","Desde 25 m"],0,"n"],
   ["Al preseñalizar un accidente con triángulos, en una vía de sentido único o de más de 3 carriles basta con colocar…",["Uno","Dos","Tres","Ninguno"],0,"n"]]},
 
 {"t":"Helicóptero sanitario",
@@ -75,8 +75,8 @@
  "q":[
   ["En el reconocimiento, ¿dónde nos situamos para hablar a un herido atrapado?",["En la dirección hacia la que mira","Detrás de él","Siempre por la puerta del conductor"],0],
   ["¿Cómo se considera a un herido inconsciente en un accidente de tráfico?",["Crítico hasta que se demuestre lo contrario","Estable mientras respire por sí mismo","Fallecido hasta que lo valore el sanitario"],0],
-  ["¿Desde dónde se habla al herido en el reconocimiento?",["La dirección hacia donde mira","Detrás","Un lado cualquiera","El techo"],0,"n"],
-  ["¿A quién se busca en primer lugar en el reconocimiento?",["Inconscientes","Conscientes","Ilesos","Vehículos"],0,"n"]]},
+  ["¿Desde dónde se habla al herido en el reconocimiento?",["Desde la dirección hacia la que mira","Desde detrás","Desde un lado cualquiera","Desde el techo del vehículo"],0,"n"],
+  ["¿A quién se busca en primer lugar en el reconocimiento?",["A los inconscientes","A los conscientes","A los ilesos","A los conductores"],0,"n"]]},
 
 {"t":"Prioridades iniciales y acceso",
  "x":"Primera prioridad: <b>el abordaje seguro del sanitario</b>. Identificar y neutralizar riesgos y crear un acceso.<br>Maniobra <b>más sencilla</b>, por el lado <b>menos deformado</b>.<br>Si se rompe un cristal: el <b>más alejado del herido</b>, protegiéndolo; usar láminas adhesivas. Evitar al principio el <b>parabrisas laminado</b>: su corte genera polvo de vidrio dañino.<br>Para que el sanitario entre, el vehículo debe estar estabilizado. El sanitario informa del estado y del <b>nivel de atrapamiento</b>.",
@@ -84,7 +84,7 @@
   ["Si hay que romper un cristal para acceder, se elige…",["El más alejado del herido","El parabrisas","El más cercano al herido"],0],
   ["¿Por qué se evita al principio acceder por el parabrisas laminado?",["Porque su corte genera polvo de vidrio dañino","Porque es imposible de cortar con las herramientas de rescate","Porque en él va alojado el airbag frontal"],0],
   ["¿Cuál es la primera prioridad inicial en el rescate?",["El abordaje seguro del sanitario","La extricación","El corte de batería","El triaje"],0,"n"],
-  ["¿Por qué lado del vehículo se accede al herido atrapado?",["Menos deformado","Más deformado","Del conductor siempre","Más bajo"],0,"n"],
+  ["¿Por qué lado del vehículo se accede al herido atrapado?",["Por el menos deformado","Por el más deformado","Siempre por el del conductor","Por el más bajo"],0,"n"],
   ["Si hay que romper un cristal del vehículo, ¿cuál se rompe?",["El más alejado del herido, protegiéndolo","El más cercano al herido, para acceder antes","El parabrisas laminado, por ser el más amplio"],0,"d"]]}]},
 
 {"nv":2,"t":"Control de riesgos: airbag","c":[
@@ -96,8 +96,8 @@
   ["¿Qué tipo de sistema de seguridad es el ABS?",["Activa","Pasiva","Terciaria"],0],
   ["¿Qué tipo de colisión es la más frecuente?",["Frontal","Lateral","Vuelco"],0],
   ["¿Qué significa SRS?",["Sistema de Retención Suplementario","Sistema de Rescate Seguro","Sensor de Rueda y Suspensión"],0],
-  ["¿Qué función tiene la seguridad activa del vehículo?",["Previene el accidente","Reduce las consecuencias","Es el airbag","Son los pretensores"],0,"n"],
-  ["¿Qué función tiene la seguridad pasiva del vehículo?",["Reduce las consecuencias","Previene","Es el ABS","Es el control de estabilidad"],0,"n"],
+  ["¿Qué función tiene la seguridad activa del vehículo?",["Prevenir el accidente","Reducir sus consecuencias","Avisar a emergencias","Proteger al rescatador"],0,"n"],
+  ["¿Qué función tiene la seguridad pasiva del vehículo?",["Reducir las consecuencias del accidente","Prevenir el accidente","Mejorar la frenada","Controlar la estabilidad"],0,"n"],
   ["¿Con qué sigla se conoce el sistema de airbag?",["SRS","ABS","ESP","ROPS"],0,"n"]]},
 
 {"t":"Componentes del airbag",
@@ -131,8 +131,8 @@
  "q":[
   ["¿Qué airbags indica una etiqueta SIPS?",["Laterales","Frontales","De rodilla"],0],
   ["¿Cuántos años de vida tiene un airbag?",["10","5","20"],0],
-  ["¿Qué airbag identifica la sigla SRS?",["Frontal","Lateral","De rodilla","De cortina"],0,"n"],
-  ["¿Qué airbag identifica la sigla SIPS?",["Lateral","Frontal","De rodilla","Central"],0,"n"],
+  ["¿Qué airbag identifica la sigla SRS?",["El frontal","El lateral","El de rodilla","El de cortina"],0,"n"],
+  ["¿Qué airbag identifica la sigla SIPS?",["El lateral","El frontal","El de rodilla","El central"],0,"n"],
   ["¿Cuántos años duran los airbags?",["10 años","5 años","20 años","3 años"],0,"n"]]}]},
 
 {"nv":2,"t":"Control de riesgos: otros sistemas","c":[
@@ -150,15 +150,15 @@
  "q":[
   ["¿Dónde está oculto el sistema ROPS?",["Tras los reposacabezas traseros","En los montantes A","En el techo"],0],
   ["¿Qué activa el reposacabezas activo?",["La presión del cuerpo en la zona lumbar ante un alcance trasero","Un detonador controlado por la unidad del airbag","La deceleración medida por el sensor piezoeléctrico"],0],
-  ["¿En qué vehículos van los ROPS o arcos antivuelco?",["Descapotables","Camiones","Motos","Furgonetas"],0,"n"],
+  ["¿En qué vehículos van los ROPS o arcos antivuelco?",["En los descapotables","En los camiones","En las motos","En las furgonetas"],0,"n"],
   ["¿En cuánto tiempo aproximado se despliegan los ROPS y el reposacabezas activo?",["0,25 s","2 s","5 s","1 min"],0,"n"]]},
 
 {"t":"Precauciones",
  "x":"Usar primero los sistemas eléctricos (puertas, ventanillas, volante, respaldos, capota) y <b>después desembornar la batería</b>.<br>Prever la activación accidental del airbag (condensadores).<br>No usar herramientas que hagan <b>chispas o calor</b> cerca del generador ni trabajar cerca de la <b>unidad de control</b>.<br>En incendio, usar <b>ERA</b> y traje: los airbags pueden explotar por temperatura.",
  "q":[
-  ["¿Qué se hace antes de desembornar la batería?",["Utilizar los sistemas eléctricos del vehículo, como puertas, ventanillas, volante, respaldos o capota","Cortar los montantes para crear el acceso inicial","Nada, desembornar la batería es siempre lo primero"],0],
+  ["¿Qué se hace antes de desembornar la batería?",["Utilizar los sistemas eléctricos, como puertas, ventanillas, volante o respaldos","Cortar los montantes con la cizalla para crear cuanto antes el acceso inicial","Nada: desembornar la batería es siempre lo primero, antes de tocar el vehículo"],0],
   ["En un vehículo incendiado con airbags:",["Hay que usar ERA y traje, porque los airbags pueden explotar por temperatura","Se pueden usar herramientas con chispas cerca del generador si no hay combustible","Basta con desembornar la batería para evitar que se disparen"],0,"n"],
-  ["¿Qué tipo de herramientas no se deben usar en las precauciones de rescate en vehículos?",["Chispas o calor","Ruido","Presión","Vibración"],0,"n"],
+  ["¿Qué tipo de herramientas no se deben usar en las precauciones de rescate en vehículos?",["Las que producen chispas o calor","Las que hacen ruido","Las que trabajan a presión","Las que vibran"],0,"n"],
   ["En un accidente de tráfico, en relación con los airbags y durante las operaciones de rescate, el manual DGT-APRAT advierte que:",["Una vez desplegado un airbag, todos los sistemas asociados quedan totalmente desactivados.","Los airbags de dos etapas pueden volver a activarse incluso después del primer despliegue.","Los airbags de cortina carecen de elementos presurizados peligrosos tras la colisión."],1,"n","B26-30"]]}]},
 
 {"nv":3,"t":"Estabilización y acceso inicial","c":[
@@ -193,5 +193,5 @@
  "x":"<b>Estabilización de emergencia</b>: el personal sujeta el vehículo mientras otro accede a la víctima grave.<br><b>Compleja</b>: 1) asegura, 2) apuntala imaginando hacia dónde se moverá, 3) <b>únelo todo</b>. Con un vehículo sobre otro: primero el de abajo.<br><b>Acceso inicial</b>: el mando asigna a un bombero buscar un acceso rápido. Si se abre una puerta en vuelco lateral, asegurarla.",
  "q":[
   ["Con un vehículo encima de otro, ¿qué se asegura primero?",["Lo más urgente del vehículo de abajo","El de arriba","Ambos a la vez sin orden"],0],
-  ["En la estabilización compleja, tras asegurar y apuntalar, ¿qué se hace?",["Únelo todo","Corta","Eleva","Gira"],0,"n"],
+  ["En la estabilización compleja, tras asegurar y apuntalar, ¿cuál es el paso siguiente?",["Unirlo todo","Cortar","Elevar","Girar el vehículo"],0,"n"],
   ["Unos bomberos sujetan el vehículo con las manos mientras un compañero accede a una víctima grave. Es una estabilización:",["De emergencia","Compleja","Secundaria"],0,"n"]]}]}]}

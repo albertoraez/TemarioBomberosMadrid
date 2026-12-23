@@ -14,8 +14,8 @@
  "q":[
   ["¿Dónde se sitúa el embrague?",["Entre el volante de inercia y la caja de velocidades","Entre la caja y el diferencial","En las ruedas"],0],
   ["¿A qué presión actúa el mando neumático del embrague?",["3,5–4 bar","8–10 bar","1 bar"],0],
-  ["¿Entre qué elementos va colocado el embrague?",["El volante de inercia y la caja","La caja y el diferencial","El motor y la bomba","El cigüeñal y la leva"],0,"n"],
-  ["¿Cómo acopla el embrague?",["Progresiva y elástica","Brusca","Rígida","Instantánea"],0,"n"],
+  ["¿Entre qué elementos va colocado el embrague?",["Entre el volante de inercia y la caja de cambios","Entre la caja de cambios y el diferencial","Entre el motor y la bomba de agua","Entre el cigüeñal y el árbol de levas"],0,"n"],
+  ["¿Cómo acopla el embrague?",["De forma progresiva y elástica","De forma brusca","De forma rígida","De forma instantánea"],0,"n"],
   ["Un embrague hidráulico (convertidor) que funciona a muchas revoluciones resbala aproximadamente:",["Un 2 %","Un 10 %","Un 20 %"],0,"d"]]},
 
 {"t":"Caja de velocidades y diferencial",
@@ -23,12 +23,12 @@
  "q":[
   ["¿Qué mecanismo permite que las ruedas de un eje giren a distinta velocidad en curva?",["El diferencial","El grupo cónico","La caja de velocidades"],0],
   ["¿Qué sistema regula el deslizamiento de las ruedas motrices?",["ASR","ABS","EGR"],0],
-  ["¿Qué magnitud convierte la caja de velocidades?",["Par","Potencia","Energía","Velocidad angular"],0,"n"],
-  ["¿Cómo se calcula la relación de transmisión R en una caja de velocidades?",["n1/n2 = z2/z1","z1/z2","n2/n1 = z2/z1","n1+n2"],0,"n"]]}]},
+  ["¿Qué magnitud convierte la caja de velocidades?",["El par","La potencia","La energía","La cilindrada"],0,"n"],
+  ["¿Cómo se calcula la relación de transmisión R en una caja de velocidades?",["n₁/n₂ = z₂/z₁","n₁/n₂ = z₁/z₂","n₂/n₁ = z₂/z₁","n₁ + n₂ = z₁ + z₂"],0,"n"]]}]},
 
 {"nv":1,"t":"Ruedas y neumáticos","c":[
 {"t":"La rueda",
- "x":"Único lazo entre el suelo y el vehículo; absorbe hasta un <b>10 %</b> de las irregularidades.<br><b>Llanta</b>: parte metálica (de disco de acero o aleación ligera). En <b>12J x 22.5</b>, «x» indica una pieza y «–», varias.<br><b>Cubierta</b>: <b>carcasa</b> (estructura que soporta la carga y la presión), <b>cinturón</b> y <b>banda de rodamiento</b> (la de mayor desgaste). Si pone <b>REGROOVABLE</b>, admite regrabado.",
+ "x":"Único lazo entre el suelo y el vehículo; absorbe hasta un <b>10 %</b> de las irregularidades.<br><b>Llanta</b>: parte metálica (de disco de acero o aleación ligera). En <b>12J x 22.5</b>: 12, ancho del perfil en pulgadas; <b>J</b>, forma de la pestaña; <b>«x»</b>, una sola pieza («–», varias); 22.5, diámetro en pulgadas.<br><b>Cubierta</b>: <b>carcasa</b> (estructura que soporta la carga y la presión), <b>cinturón</b> y <b>banda de rodamiento</b> (la de mayor desgaste). Si pone <b>REGROOVABLE</b>, admite regrabado.",
  "q":[
   ["¿Qué parte de la cubierta soporta la masa del vehículo y la presión de inflado?",["La carcasa","La banda de rodamiento","La llanta"],0],
   ["¿Qué significa una cubierta marcada REGROOVABLE?",["Se puede regrabar","Es de invierno","Es recauchutada"],0],
@@ -44,8 +44,8 @@
   ["En un neumático, ¿qué velocidad indica la letra M?",["130 km/h","140 km/h","120 km/h"],0],
   ["En el marcado de un neumático «152/146», el índice de carga más alto corresponde al montaje…",["Simple","Gemelo","Delantero en gemelo"],0],
   ["¿Qué indica «1018» en el flanco?",["Semana 10 del año 2018","Carga de 1.018 kg","Modelo 10 de 18 pulgadas"],0],
-  ["En el marcado de neumático 295/80 R 22.5, ¿qué indica 295?",["El ancho en mm","El perfil","El diámetro","La carga"],0,"n"],
-  ["En el marcado del neumático, ¿qué indica el número 80?",["Perfil (altura/ancho) %","Ancho","Diámetro","Índice de carga"],0,"n"],
+  ["En el marcado de neumático 295/80 R 22.5, ¿qué indica 295?",["El ancho en mm","El perfil en %","El diámetro en pulgadas","La carga en kg"],0,"n"],
+  ["En el marcado del neumático, ¿qué indica el número 80?",["El perfil: altura entre ancho, en %","El ancho en mm","El diámetro en pulgadas","El índice de carga"],0,"n"],
   ["En el marcado del neumático, ¿qué indica la letra R?",["Radial","Rígido","Remolque","Reforzado"],0,"n"],
   ["En el marcado 295/80 R 22.5 152/146 M:",["El índice 146 corresponde al montaje gemelo","El 80 indica el diámetro de la llanta en pulgadas","Las dos son correctas"],0,"d"],
   ["En el marcado de un neumático, ¿qué velocidad máxima indica el índice N?",["140 km/h","130 km/h","120 km/h","110 km/h"],0,"d"],
@@ -74,7 +74,7 @@
  "q":[
   ["Los autobuses de más de 12 m pueden llevar…",["Un tercer eje trasero directriz","Dirección en las cuatro ruedas siempre","Dos volantes"],0],
   ["El ángulo que forma el eje del pivote con la vertical es el…",["Ángulo de salida","Ángulo de caída","Ángulo de convergencia"],0],
-  ["¿Qué tienen los autobuses de más de 12 m en la dirección?",["Tercer eje trasero directriz","Dos ejes delanteros","Solo tracción","Ejes rígidos"],0,"n"],
+  ["¿Qué tienen los autobuses de más de 12 m en la dirección?",["El tercer eje, trasero, también gira","Los dos ejes delanteros no giran","Dirección solo en el eje motriz","Todos los ejes rígidos"],0,"n"],
   ["¿Qué hace la caja de dirección?",["Convierte el giro del volante en movimiento lineal y reduce el esfuerzo","Reparte el par motor entre las ruedas para que giren a distinta velocidad","Mantiene constante la altura de la carrocería cuando cambia la carga"],0,"n"]]},
 
 {"t":"Suspensión",
@@ -112,7 +112,7 @@
   ["El freno eléctrico genera el par de frenado mediante…",["Corrientes de Foucault","Aceite","Aire comprimido"],0],
   ["¿Qué contrapresión crea el freno motor?",["2 a 5 bar","10 a 20 bar","0,5 bar","50 bar"],0,"n"],
   ["¿Qué lleva el retardador hidráulico?",["Un rotor y un estator con aceite, a la salida de la caja de cambios","Electroimanes que generan corrientes de Foucault","Una mariposa en el escape que crea contrapresión"],0,"n"],
-  ["¿Qué corrientes usa el freno eléctrico o ralentizador?",["Foucault","Ohm","Joule","Tesla"],0,"n"]]},
+  ["¿Qué corrientes usa el freno eléctrico o ralentizador?",["Las de Foucault","Las de Ohm","Las de Joule","Las de Tesla"],0,"n"]]},
 
 {"t":"Nuevas tecnologías de frenado",
  "x":"<b>ESP</b> (Electronic Stability Program): mejora el seguimiento de la trayectoria actuando sobre los frenos o el motor para evitar derrapes. <b>BAS</b> (Brake Assistance System): aumenta la presión de frenado en una frenada de urgencia. <b>EBV</b> (Electronic Brake Variation): reparte la frenada entre el eje delantero y el trasero según la masa que recae sobre cada uno. <b>EBS</b> (Electronically controlled Brake System): activa a la vez los cilindros de freno de todos los ejes, de forma inmediata y uniforme.",

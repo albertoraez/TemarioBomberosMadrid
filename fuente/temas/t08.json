@@ -81,7 +81,7 @@
  "q":[
   ["¿Cuáles son los instrumentos esenciales para aplicar el plan de prevención?",["La evaluación de riesgos laborales y la planificación de la actividad preventiva","La vigilancia de la salud y la formación de los trabajadores","El concierto con un servicio de prevención ajeno y la auditoría"],0],
   ["Según el art. 16 LPRL, ¿qué debe incluir la planificación de cada actividad preventiva?",["Plazo, responsables y recursos","Solo el presupuesto","La firma del inspector"],0],
-  ["Según el art. 16 LPRL, ¿en qué integra la prevención el plan de prevención?",["La gestión de la empresa","El convenio","El Comité","La Inspección"],0,"n"],
+  ["Según el art. 16 LPRL, ¿en qué integra la prevención el plan de prevención?",["En la gestión de la empresa","En el convenio colectivo","En el Comité de Empresa","En la Inspección de Trabajo"],0,"n"],
   ["Según el art. 16 LPRL, la evaluación inicial de riesgos se actualizará:",["Cuando cambien las condiciones de trabajo","Solo cuando lo requiera expresamente la Inspección de Trabajo y Seguridad Social","Las dos son correctas"],0,"n"],
   ["Según el artículo 16.1 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, la integración de la actividad preventiva en la empresa:",["Se limitará a los puestos de trabajo identificados como de riesgo grave e inminente en la evaluación inicial, sin perjuicio de las medidas de coordinación que deban adoptarse cuando concurran varios empresarios en un mismo centro de trabajo.","Deberá producirse en el sistema general de gestión de la empresa, tanto en el conjunto de sus actividades como en todos los niveles jerárquicos de esta, a través de la implantación y aplicación de un plan de prevención de riesgos laborales.","Corresponderá al servicio de prevención propio o ajeno designado por el empresario, que será el responsable exclusivo de la elaboración, aplicación y seguimiento del plan de prevención en todos los niveles de la organización."],1,"n","B26-12"]]},
 
@@ -98,7 +98,7 @@
   ["Los riesgos específicos del puesto de trabajo se informan…",["Directamente a cada trabajador","Exclusivamente a través de los representantes de los trabajadores","Mediante el tablón de anuncios del centro de trabajo"],0],
   ["Según los arts. 18 y 19 LPRL, ¿cuándo debe impartirse la formación preventiva?",["Dentro de la jornada de trabajo o, en su defecto, en otras horas pero con descuento del tiempo invertido","Fuera de la jornada de trabajo, sin coste para el trabajador","Dentro de la jornada solo para los trabajadores con contrato indefinido"],0],
   ["Según el art. 19 LPRL, la formación en materia preventiva debe impartirse:",["Las dos son correctas","En el momento de la contratación, cualquiera que sea su modalidad o duración","Cuando se produzcan cambios en las funciones o se introduzcan nuevas tecnologías o cambios en los equipos"],0,"n"],
-  ["Según los arts. 18 y 19 LPRL, además de consultarles, ¿qué permite el empresario a los trabajadores?",["Participación de los trabajadores","Elección de EPI","Fijación de salarios","Contratación"],0,"n"],
+  ["Según los arts. 18 y 19 LPRL, además de consultarles, ¿qué permite el empresario a los trabajadores?",["Que participen","Que elijan los EPI","Que fijen los salarios","Que decidan la contratación"],0,"n"],
   ["A fin de dar cumplimiento al deber de protección establecido en la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, según el artículo 18, el empresario adoptará las medidas adecuadas para que los trabajadores reciban todas las informaciones necesarias en relación con:",["Los procedimientos de contratación y las modalidades de jubilación.","Los riesgos para la seguridad y la salud de los trabajadores en el trabajo, tanto aquellos que afecten a la empresa en su conjunto como a cada tipo de puesto de trabajo o función.","Las condiciones económicas del contrato de trabajo y las retribuciones salariales."],1,"n","B26-16"],
   ["Según el artículo 19 de la Ley 31/1995, la formación en materia preventiva:",["Se impartirá dentro de la jornada de trabajo o, en su defecto, en otras horas pero descontando de aquella el tiempo invertido, y su coste no recaerá nunca sobre los trabajadores","Se impartirá fuera de la jornada de trabajo, salvo acuerdo con los representantes, y la empresa asumirá la mitad de su coste","Se impartirá dentro de la jornada de trabajo o en otras horas, sin descontar el tiempo invertido, y su coste podrá repartirse con los trabajadores"],0,"d"]]}]},
 
@@ -173,12 +173,12 @@
   ["¿Cuál es el número máximo de Delegados de Prevención?",["8","10","6"],0],
   ["Para contratos de hasta un año, cada cuántos días trabajados se computa un trabajador más?",["200","365","100"],0],
   ["Según el art. 35 LPRL, en las empresas de 31 a 49 trabajadores habrá:",["Un Delegado de Prevención, elegido por y entre los Delegados de Personal","Dos Delegados de Prevención, elegidos por y entre los Delegados de Personal","El propio Delegado de Personal, sin necesidad de elección"],0,"f"],
-  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 31 a 49 trabajadores?",["1 Delegado de Prevención","2","3","Ninguno"],0,"n"],
-  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 50 a 100 trabajadores?",["2 Delegados","1","3","4"],0,"n"],
-  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 101 a 500 trabajadores?",["3 Delegados","2","4","5"],0,"d"],
-  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 501 a 1.000 trabajadores?",["4 Delegados","3","5","6"],0,"d"],
-  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 1.001 a 2.000 trabajadores?",["5 Delegados","4","6","7"],0,"d"],
-  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 2.001 a 3.000 trabajadores?",["6 Delegados","5","7","8"],0,"d"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 31 a 49 trabajadores?",["1 Delegado","2 Delegados","3 Delegados","Ninguno"],0,"n"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 50 a 100 trabajadores?",["2 Delegados","1 Delegado","3 Delegados","4 Delegados"],0,"n"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 101 a 500 trabajadores?",["3 Delegados","2 Delegados","4 Delegados","5 Delegados"],0,"d"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 501 a 1.000 trabajadores?",["4 Delegados","3 Delegados","5 Delegados","6 Delegados"],0,"d"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 1.001 a 2.000 trabajadores?",["5 Delegados","4 Delegados","6 Delegados","7 Delegados"],0,"d"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 2.001 a 3.000 trabajadores?",["6 Delegados","5 Delegados","7 Delegados","8 Delegados"],0,"d"],
   ["En una empresa de 1000 trabajadores se elegirán…",["2 Delegados de Prevención","3 Delegados de Prevención","4 Delegados de Prevención"],2,"n","E26-14"]]},
 
 {"t":"Art. 36. Competencias de los Delegados",
@@ -186,8 +186,8 @@
  "q":[
   ["¿En qué plazo deben emitir sus informes los Delegados de Prevención?",["15 días","10 días","1 mes"],0],
   ["La decisión negativa del empresario a las medidas propuestas por el Delegado debe ser…",["Motivada","Verbal","Comunicada a la Inspección"],0],
-  ["Según el art. 36 LPRL, ¿qué hacen los Delegados de Prevención si no hay Comité de Seguridad y Salud?",["Asumen sus competencias","No pueden actuar","Pasan a la empresa","Pasan a la Mutua"],0,"n"],
-  ["Según el art. 36 LPRL, ¿a quiénes pueden acompañar los Delegados de Prevención?",["Técnicos e inspectores","Concejales","Periodistas","Auditores"],0,"n"]]}]},
+  ["Según el art. 36 LPRL, ¿qué hacen los Delegados de Prevención si no hay Comité de Seguridad y Salud?",["Asumen sus competencias","Dejan de actuar","Las ejerce la empresa","Las ejerce la mutua"],0,"n"],
+  ["Según el art. 36 LPRL, ¿a quiénes pueden acompañar los Delegados de Prevención?",["A los técnicos y a los inspectores","A los concejales","A los periodistas","A los auditores de cuentas"],0,"n"]]}]},
 
 {"nv":3,"t":"Comité de Seguridad y Salud y fabricantes (arts. 38–41)","c":[
 {"t":"Art. 38. Comité de Seguridad y Salud",

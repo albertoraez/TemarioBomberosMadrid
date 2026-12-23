@@ -9,8 +9,8 @@
   ["¿Qué se exige de los miembros de los órganos de selección?",["Imparcialidad y profesionalidad","Antigüedad en la Administración","Haber sido designados por sorteo"],0],
   ["¿Qué debe haber entre el contenido del proceso selectivo y las funciones del puesto?",["Adecuación","Identidad","Independencia"],0],
   ["El acceso al empleo público se rige por los principios de igualdad, mérito y…",["Capacidad","Antigüedad","Confianza","Experiencia"],0,"f"],
-  ["Según el art. 55 TREBEP, además de con imparcialidad, ¿cómo actúan los órganos de selección?",["Profesionalidad","Libre designación","Autonomía política","Confidencialidad"],0,"n"],
-  ["Según el art. 55 TREBEP, ¿de qué garantizan la publicidad los procesos selectivos?",["Convocatorias y bases","Solo los resultados","Los miembros del tribunal únicamente","Las puntuaciones parciales"],0,"n"]]},
+  ["Según el art. 55 TREBEP, además de con imparcialidad, ¿cómo actúan los órganos de selección?",["Con profesionalidad","Por libre designación","Con autonomía política","Con discrecionalidad"],0,"n"],
+  ["Según el art. 55 TREBEP, ¿de qué garantizan la publicidad los procesos selectivos?",["De las convocatorias y sus bases","Solo de los resultados","Solo de los miembros del tribunal","Solo de las puntuaciones parciales"],0,"n"]]},
 
 {"t":"Art. 56: requisitos generales",
  "x":"a) <b>Nacionalidad española</b> (salvo art. 57).<br>b) <b>Capacidad funcional</b> para las tareas.<br>c) Tener cumplidos <b>16 años</b> y no exceder la edad máxima de <b>jubilación forzosa</b> (solo por ley puede fijarse otra edad máxima).<br>d) No haber sido <b>separado mediante expediente disciplinario</b> de ninguna Administración ni estar <b>inhabilitado</b> por resolución judicial.<br>e) Poseer la <b>titulación</b> exigida.<br>Se prevé la selección de personal capacitado en CCAA con <b>dos lenguas oficiales</b>. Pueden exigirse otros requisitos específicos con <b>relación objetiva y proporcionada</b> con las funciones, de manera abstracta y general.",
@@ -20,10 +20,10 @@
   ["Según el art. 56.3 TREBEP, podrá exigirse el cumplimiento de otros requisitos específicos siempre que:",["Guarden relación objetiva y proporcionada con las funciones asumidas y se establezcan de forma abstracta y general","Los apruebe el tribunal calificador antes de la publicación de la convocatoria","Se fijen en cada convocatoria atendiendo a las circunstancias de los aspirantes"],0],
   ["¿Qué circunstancia impide participar en los procesos selectivos?",["Haber sido separado mediante expediente disciplinario de cualquier Administración o estar inhabilitado por resolución judicial","Haber sido sancionado con apercibimiento por falta leve en los últimos dos años","Encontrarse en situación de suspensión provisional de funciones como cautelar"],0],
   ["Según el art. 56 TREBEP, para poder participar en los procesos selectivos es necesario:",["Poseer la capacidad funcional para el desempeño de las tareas","Tener cumplidos dieciocho años y no exceder, en su caso, de la edad máxima de jubilación forzosa","Las dos son correctas"],0,"f"],
-  ["Según el art. 56 TREBEP, ¿mediante qué no se debe haber sido separado para acceder al empleo público?",["Expediente disciplinario de ninguna Administración","Sentencia penal condenatoria","Despido improcedente","Excedencia"],0,"n"],
+  ["Según el art. 56 TREBEP, ¿mediante qué no se debe haber sido separado para acceder al empleo público?",["Mediante expediente disciplinario de cualquier Administración","Mediante un despido improcedente","Mediante una excedencia","Mediante un traslado forzoso"],0,"n"],
   ["La edad máxima de acceso es, con carácter general, la de…",["Jubilación forzosa","65 años","60 años","55 años"],0,"n"],
   ["Para fijar otra edad máxima de acceso distinta de la jubilación forzosa se requiere…",["Una ley","Un decreto","Las bases de la convocatoria","Un acuerdo sindical"],0,"d"],
-  ["Según el art. 56 TREBEP, ¿por qué causa no se debe estar inhabilitado para el empleo público?",["Resolución judicial","Resolución administrativa","Informe médico","Acuerdo del Pleno"],0,"d"],
+  ["Según el art. 56 TREBEP, ¿por qué causa no se debe estar inhabilitado para el empleo público?",["Por resolución judicial","Por resolución administrativa","Por informe médico","Por acuerdo del Pleno"],0,"d"],
   ["Según el artículo 56 del Texto Refundido del Estatuto Básico del Empleado Público, para poder participar en los procesos selectivos será necesario:",["Tener cumplidos dieciséis años y no exceder, en su caso, la edad máxima de jubilación forzosa","Tener cumplidos dieciocho años y no exceder la edad máxima de jubilación forzosa","Tener cumplidos dieciocho años y no superar los sesenta y cinco"],0,"d"]]},
 
 {"t":"Art. 62: adquisición de la condición de funcionario de carrera",
@@ -53,8 +53,8 @@
   ["Según el art. 64 TREBEP, ¿cómo debe manifestarse la renuncia a la condición de funcionario?",["Por escrito","Verbalmente","Por comparecencia ante testigos"],0],
   ["Según el art. 64 TREBEP, ¿cuándo no puede aceptarse la renuncia de un funcionario a su condición?",["Si está sujeto a expediente disciplinario o se ha dictado contra él auto de procesamiento o de apertura de juicio oral","Si no han transcurrido cinco años desde su toma de posesión como funcionario de carrera","Si tiene pendiente el disfrute de vacaciones o permisos del año en curso"],0],
   ["Según el art. 64 TREBEP, ¿quien renuncia a la condición de funcionario queda inhabilitado para volver a ingresar?",["No","Sí, durante cinco años","Sí, para siempre"],0],
-  ["Según el art. 64 TREBEP, ¿cómo debe manifestarse la renuncia voluntaria a la condición de funcionario?",["Por escrito y se acepta expresamente","Verbalmente","Tácitamente","Por silencio positivo"],0,"n"],
-  ["Según el art. 64 TREBEP, ¿qué puede hacer el funcionario tras la renuncia?",["Puede volver a ingresar mediante selección","Queda inhabilitado","Pierde derechos pasivos","No puede reingresar nunca"],0,"n"],
+  ["Según el art. 64 TREBEP, ¿cómo debe manifestarse la renuncia voluntaria a la condición de funcionario?",["Por escrito, y la Administración la acepta expresamente","Verbalmente, ante el superior jerárquico","Tácitamente, dejando de acudir al puesto","Por silencio positivo"],0,"n"],
+  ["Según el art. 64 TREBEP, ¿puede volver a ser funcionario quien renunció a serlo?",["Sí, superando de nuevo un proceso selectivo","No, queda inhabilitado","Sí, basta con pedir el reingreso","No, hasta que pasen 10 años"],0,"n"],
   ["Según el art. 64 TREBEP, la renuncia voluntaria a la condición de funcionario:",["No inhabilita para ingresar de nuevo en la Administración a través del procedimiento de selección establecido","Inhabilita para ingresar de nuevo en la misma Administración durante cinco años","Inhabilita para ingresar de nuevo en cualquier Administración en el mismo cuerpo o escala"],0,"d"]]},
 
 {"t":"Art. 65: pérdida de la nacionalidad",
@@ -70,7 +70,7 @@
   ["¿Qué efecto tiene la inhabilitación absoluta firme?",["Pérdida de todos los empleos o cargos","Pérdida solo del cargo ocupado","Suspensión temporal"],0],
   ["Según el art. 66 TREBEP, ¿qué supone para un funcionario la pena firme de inhabilitación especial?",["La pérdida de la condición de funcionario respecto de los empleos o cargos especificados en la sentencia","La pérdida de la condición de funcionario respecto de todos los empleos o cargos que tuviere","La suspensión de funciones durante el tiempo de la condena, sin pérdida de la condición"],0],
   ["¿Qué artículo del TREBEP regula la pena de inhabilitación absoluta o especial como causa de pérdida de la condición de funcionario?",["El art. 66","El art. 64","El art. 68"],0,"n"],
-  ["Según el art. 66 TREBEP, ¿qué produce la inhabilitación absoluta firme?",["De todos los empleos o cargos que tuviere","Solo del puesto actual","De los cargos electivos","Del último destino"],0,"n"]]},
+  ["Según el art. 66 TREBEP, ¿a qué empleos afecta la inhabilitación absoluta firme?",["A todos los empleos o cargos que tuviere","Solo al puesto actual","Solo a los cargos electivos","Solo al último destino"],0,"n"]]},
 
 {"t":"Art. 67: jubilación",
  "x":"Clases: <b>voluntaria</b> (a solicitud, cumpliendo los requisitos de Seguridad Social), <b>forzosa</b> y por <b>incapacidad permanente</b> (declaración de incapacidad o pensión de incapacidad permanente absoluta o total).<br>La forzosa se declara de oficio a los <b>65 años</b>; se puede solicitar prolongar el servicio activo hasta los <b>70 años</b>, resolviendo la Administración de forma <b>motivada</b>. En el Régimen General de la Seguridad Social, la edad forzosa es la que permita la pensión contributiva sin coeficiente reductor.",
@@ -166,7 +166,7 @@
   ["¿Quién pasa a servicios especiales por cargo electivo local?",["Quien desempeñe un cargo electivo retribuido y de dedicación exclusiva en las entidades locales","Quien sea elegido concejal, con independencia de su dedicación o retribución","Quien desempeñe un cargo electivo local con dedicación parcial y retribución"],0],
   ["Según el art. 87 TREBEP, ¿a partir de qué duración una misión en organismos internacionales da lugar a la situación de servicios especiales?",["Superior a seis meses","Superior a un año","Superior a tres meses"],0],
   ["¿Computa el tiempo en servicios especiales para trienios y ascensos?",["Sí","No","Solo para trienios"],0],
-  ["Según el art. 87 TREBEP, ¿quién pasa a la situación de servicios especiales?",["Miembro del Gobierno","Funcionario en prácticas","Excedente voluntario","Suspendido"],0,"n"],
+  ["Según el art. 87 TREBEP, ¿quién pasa a la situación de servicios especiales?",["Quien es nombrado miembro del Gobierno","Quien está en prácticas","Quien pide una excedencia voluntaria","Quien está suspendido de funciones"],0,"n"],
   ["La misión en organismos internacionales da lugar a servicios especiales si es superior a…",["6 meses","3 meses","1 año","12 meses"],0,"n"],
   ["Según el art. 87 TREBEP, ¿qué caso no da lugar a servicios especiales?",["Ser funcionario con comisión de servicios inferior a 6 meses","Ser Diputado con retribución periódica","Ser alto cargo","Ser adscrito al Tribunal Constitucional"],0,"d"]]},
 
@@ -186,7 +186,7 @@
   ["Según el art. 89 TREBEP, en la excedencia voluntaria por interés particular:",["Las dos son correctas","No se devengan retribuciones","El tiempo no computa a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social"],0],
   ["Según el art. 89 TREBEP, ¿cuál de estas NO es una modalidad de excedencia de los funcionarios de carrera?",["Excedencia por incompatibilidad","Excedencia por razón de violencia terrorista","Excedencia voluntaria por agrupación familiar"],0],
   ["La excedencia por interés particular exige servicios efectivos de…",["5 años","3 años","2 años","10 años"],0,"f"],
-  ["Según el art. 89 TREBEP, ¿a qué está subordinada la excedencia por interés particular?",["Las necesidades del servicio","La antigüedad en el grupo","La autorización del Pleno","El estado civil"],0,"n"],
+  ["Según el art. 89 TREBEP, ¿a qué está subordinada la excedencia por interés particular?",["A las necesidades del servicio","A la antigüedad en el grupo","A la autorización del Pleno","Al estado civil"],0,"n"],
   ["Los 5 años de servicios exigidos en la excedencia por interés particular deben ser…",["Inmediatamente anteriores, en cualquier Administración","En la misma Administración","Cualquier momento de la carrera","En los últimos 10 años"],0,"d"],
   ["Los funcionarios de carrera podrán obtener la excedencia voluntaria por interés particular cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de…",["Dos años inmediatamente anteriores","Cinco años inmediatamente anteriores","Diez años inmediatamente anteriores"],1,"n","E26-8"]]},
 
@@ -235,7 +235,7 @@
  "q":[
   ["¿Quién incurre en la misma responsabilidad que el autor de una falta?",["Quien induce a otros a cometerla","Quien la presencia","Quien la denuncia tarde"],0],
   ["¿Cuándo es responsable quien encubre faltas?",["Si son faltas muy graves o graves consumadas y de ellas se deriva daño grave para la Administración o los ciudadanos","Si son faltas de cualquier clase, aunque no se derive daño para la Administración","Si son faltas leves reiteradas en el plazo de un año"],0],
-  ["Según el art. 93 TREBEP, ¿quiénes incurren en responsabilidad disciplinaria, además de los autores?",["Induzcan a otros a cometer una falta","Denuncien una falta","Colaboren con la inspección","Soliciten un traslado"],0,"n"]]},
+  ["Según el art. 93 TREBEP, ¿quiénes incurren en responsabilidad disciplinaria, además de los autores?",["Quienes induzcan a otros a cometer una falta","Quienes denuncien una falta","Quienes colaboren con la inspección","Quienes soliciten un traslado"],0,"n"]]},
 
 {"t":"Art. 94: ejercicio de la potestad disciplinaria",
  "x":"Principios: <b>legalidad y tipicidad</b>; <b>irretroactividad</b> de lo no favorable y <b>retroactividad</b> de lo favorable; <b>proporcionalidad</b>; <b>culpabilidad</b>; <b>presunción de inocencia</b>.<br>Sin perjuicio de la responsabilidad patrimonial o penal. Si hay <b>indicios fundados de criminalidad</b>, se <b>suspende</b> el procedimiento y se pone en conocimiento del <b>Ministerio Fiscal</b>; los hechos probados por resoluciones judiciales firmes <b>vinculan</b> a la Administración.",
@@ -273,7 +273,7 @@
   ["¿Duración máxima de la suspensión firme de funciones?",["6 años","3 años","10 años"],0],
   ["¿En qué consiste el demérito?",["En la penalización a efectos de carrera, promoción o movilidad voluntaria","En la pérdida de un trienio y de la paga extraordinaria del año","En el traslado forzoso a otra localidad durante un año"],0],
   ["¿Qué supone la separación del servicio para un funcionario interino?",["La revocación de su nombramiento","El traslado forzoso","Una suspensión"],0],
-  ["Según el art. 96 TREBEP, ¿por qué faltas procede la separación del servicio?",["Muy graves","Graves","Leves","Graves reiteradas"],0,"n"],
+  ["Según el art. 96 TREBEP, ¿por qué faltas procede la separación del servicio?",["Por faltas muy graves","Por faltas graves","Por faltas leves","Por faltas leves reiteradas"],0,"n"],
   ["Según el art. 96 TREBEP, el despido disciplinario del personal laboral:",["Las dos son correctas","Solo puede sancionar la comisión de faltas muy graves","Comporta la inhabilitación para ser titular de un nuevo contrato de trabajo con funciones similares"],0,"n"],
   ["Según el art. 96 TREBEP, la suspensión firme de funciones, o de empleo y sueldo en el caso del personal laboral, tendrá una duración máxima de:",["6 años","5 años","3 años"],0,"d"],
   ["Según el art. 96 TREBEP, ¿cuál de estas NO es una sanción disciplinaria?",["La deducción proporcional de haberes","El demérito","El apercibimiento"],0,"d"],
@@ -298,8 +298,8 @@
  "q":[
   ["¿Cómo se sancionan las faltas leves?",["Por procedimiento sumario con audiencia al interesado","Sin procedimiento","Con el mismo procedimiento que las muy graves"],0],
   ["Según el art. 98 TREBEP, en el procedimiento disciplinario, ¿cómo deben estar la fase instructora y la sancionadora?",["Separadas, en órganos distintos","Unificadas","En el mismo órgano"],0],
-  ["Según el art. 98 TREBEP, ¿cómo se tramitan las faltas leves?",["Procedimiento sumario con audiencia al interesado","El mismo procedimiento que las muy graves","Resolución verbal","Sin trámite"],0,"n"],
-  ["Según el art. 98 TREBEP, ¿a quién corresponden las fases instructora y sancionadora?",["Órganos distintos","El mismo órgano","El Alcalde","El Pleno"],0,"n"],
+  ["Según el art. 98 TREBEP, ¿cómo se tramitan las faltas leves?",["Por procedimiento sumario con audiencia al interesado","Por el mismo procedimiento que las muy graves","Por resolución verbal del superior","Sin ningún trámite"],0,"n"],
+  ["Según el art. 98 TREBEP, ¿a quién corresponden las fases instructora y sancionadora?",["A órganos distintos","Al mismo órgano","Al Alcalde","Al Pleno"],0,"n"],
   ["Según el art. 98 TREBEP, ¿para qué faltas hace falta siempre el procedimiento previamente establecido?",["Las graves y muy graves","Solo las muy graves","Las leves"],0,"n"]]},
 
 {"t":"Art. 98: medidas provisionales",

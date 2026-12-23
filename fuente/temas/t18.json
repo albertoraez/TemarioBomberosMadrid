@@ -27,7 +27,7 @@
   ["La manguera de devanadera o carrete de pronto socorro tiene un diámetro de…",["25 mm","45 mm","70 mm"],0],
   ["¿Qué manguera exuda agua para humedecerse y no quemarse?",["La forestal","La de doble chaqueta","La Blindex"],0],
   ["La manguera Blindex se diferencia de la Armtex en…",["Una capa añadida de caucho RLH","Una cubierta exterior textil para petroquímica","Su diámetro, de 25 mm frente a 45 mm"],0],
-  ["¿En qué situación está la manguera de lino?",["Desuso","Auge","Obligatoriedad","Uso forestal"],0,"n"],
+  ["¿En qué situación está la manguera de lino?",["En desuso","En auge","Obligatoria en los vehículos","Reservada al uso forestal"],0,"n"],
   ["¿Dónde se usa la manguera de doble chaqueta?",["Intervenciones petroquímicas","Incendios forestales","Primeros auxilios desde carrete"],0,"n"]]},
 
 {"t":"Datos técnicos",
@@ -49,8 +49,8 @@
   ["¿Qué plegado de manguera es útil para instalaciones verticales?",["En zeta","En madeja","Cleveland"],0],
   ["¿Qué ocurre con una manguera que se recoge en madeja?",["Queda fuera de servicio hasta lavarla y recogerla correctamente","Está lista para usar en el siguiente servicio","Es el plegado más adecuado para instalaciones verticales"],0],
   ["En el plegado Cleveland, antes del pliegue se extienden…",["Entre 1,5 y 2 m","5 m","Toda la manguera"],0],
-  ["¿Qué hay que hacer si la lanza queda suelta?",["Hay que abrazarla","Soltarla","Apartarse","Cerrar de golpe"],0,"n"],
-  ["¿Cómo no se debe abrir o cerrar nunca una lanza?",["Bruscamente","Despacio","Con guantes","En posición baja"],0,"n"]]}]},
+  ["¿Qué hay que hacer si la lanza queda suelta?",["Abrazarla","Soltarla","Apartarse","Cerrarla de golpe"],0,"n"],
+  ["¿Cómo no se debe abrir o cerrar nunca una lanza?",["De forma brusca","Despacio","Con guantes","En posición baja"],0,"n"]]}]},
 
 {"nv":1,"t":"Piezas de unión","c":[
 {"t":"Bifurcaciones",
@@ -61,7 +61,7 @@
   ["¿Qué tipo de válvulas llevan las bifurcaciones?",["De bola de ¼ de vuelta","De compuerta","De mariposa"],0],
   ["¿Qué salidas tiene una bifurcación de 70 mm?",["45 mm","25 mm","70 mm"],0],
   ["¿Qué permite una bifurcación en una instalación de mangueras?",["Que de una manguera salgan dos de diámetro menor","Que de una manguera salgan tres del mismo diámetro","Unir dos mangueras en una de diámetro mayor","Que de una manguera salgan cuatro de 25 mm"],0,"n"],
-  ["¿En qué se divide una bifurcación de 70 mm?",["2×45","2×25","3×25","2×70"],0,"n"],
+  ["¿En qué se divide una bifurcación de 70 mm?",["En dos de 45 mm","En dos de 25 mm","En tres de 25 mm","En dos de 70 mm"],0,"n"],
   ["Una bifurcación para hidrantes tiene:",["Una entrada de 100 mm y dos salidas de 70 mm","Una entrada de 70 mm y dos salidas de 45 mm","Una entrada de 45 mm y dos salidas de 25 mm"],0,"d"]]},
 
 {"t":"Reducciones",
@@ -80,7 +80,7 @@
  "q":[
   ["El colector de dos bocas (pantalón) se usa para…",["Introducir agua a una bomba desde dos mangueras de 70 mm","Dividir un tendido de 70 mm en dos de 45 mm","Reducir el diámetro de un tendido de 70 a 45 mm"],0],
   ["El colector de dos bocas es útil, por ejemplo, para:",["Alimentar una columna seca en grandes desniveles","Dividir el caudal entre dos lanzas de 25 mm","Aspirar agua desde un depósito abierto"],0,"n"],
-  ["¿Para qué se usa el colector de dos bocas (pantalón)?",["Meter agua a la bomba","Tendidos","Aspiración","Impulsión"],0,"n"]]}]},
+  ["¿Para qué se usa el colector de dos bocas (pantalón)?",["Para meter agua a la bomba","Para hacer tendidos","Para aspirar de un pozo","Para dividir la impulsión"],0,"n"]]}]},
 
 {"nv":2,"t":"Lanzas, monitores y otros","c":[
 {"t":"Tipos de chorro",
@@ -121,7 +121,7 @@
   ["¿Para qué NO está indicado el acortinador?",["Para extinguir","Para proteger de la radiación","Para proteger estructuras"],0],
   ["¿A qué presión trabaja el acortinador?",["8 bar","4 bar","16 bar"],0],
   ["¿Cuántos litros tiene un galón (GPM)?",["3,8","4,5","1"],0],
-  ["¿De qué protege el acortinador?",["La radiación","El humo","El fuego directo","Los gases"],0,"n"],
+  ["¿De qué protege el acortinador?",["De la radiación","Del humo","Del contacto con la llama","De los gases"],0,"n"],
   ["El acortinador o «pavo real»:",["Crea una pantalla de agua que protege de la radiación, pero no sirve para extinguir","Crea una pantalla de agua para extinguir fuegos de líquidos","Sirve para extinguir pequeños conatos sin altas temperaturas"],0,"n"],
   ["¿Qué caudal tiene un acortinador con entrada de 70 mm?",["1.200 l/min","1.100 l/min","500 l/min","2.000 l/min"],0,"n"]]}]},
 
@@ -131,8 +131,8 @@
  "q":[
   ["¿Con qué clase de espumógenos funciona la espuma óleo-fóbica?",["B","A","D"],0],
   ["Concentraciones típicas de espumógeno:",["1 %, 3 % o 6 %","5 %, 10 % o 15 %","0,5 % y 2 %"],0],
-  ["¿Qué líquidos repele el espumógeno óleo-fóbico?",["Líquidos apolares","Polares","Agua","Gases"],0,"n"],
-  ["¿Para qué fuegos se emplean los espumógenos de clase B?",["Fuegos de líquidos apolares, como los derivados del petróleo","Fuegos de sólidos con brasa","Fuegos de metales"],0,"n"]]},
+  ["¿Qué líquidos repele el espumógeno óleo-fóbico?",["Los apolares","Los polares","El agua","Los disolventes en gas"],0,"n"],
+  ["¿Para qué fuegos se emplean los espumógenos de clase B?",["Los de líquidos apolares, como los derivados del petróleo","Los de sólidos con brasa, como la madera o el papel","Los de metales, como el magnesio o el sodio"],0,"n"]]},
 
 {"t":"Químicos y mecánicos",
  "x":"<b>Químicos</b>: la espuma se forma por reacción química. <b>Mecánicos</b> (los más usados): mezcla física con agua y luego con aire.<br><b>Proteínicos</b> (origen animal): baratos, espuma estable y resistente al calor; <b>incompatibles</b> con polvo químico seco, disolventes polares, depósitos de acero inoxidable o aluminio y tuberías galvanizadas. Fluoroproteínicos, <b>FFFP</b> y <b>FFFP-AR</b>.<br><b>Sintéticos</b>: <b>AFFF</b> (película acuosa, no vale para disolventes polares), <b>AFFF-AR</b> (antialcohol, con polímeros), de <b>alta expansión</b> (inundar el riesgo) y de <b>clase A</b>.",
@@ -163,7 +163,7 @@
   ["¿Qué caudal tiene un proporcionador Z4?",["400 l/min","200 l/min","800 l/min"],0],
   ["¿Qué pérdida de carga introduce un hidromezclador?",["Entre el 35 y el 40 %","Un 5 %","Un 70 %"],0],
   ["¿Qué capacidad tiene el depósito del Propak?",["10 litros","20 litros","5 litros"],0],
-  ["¿Por qué efecto funciona el proporcionador?",["Venturi","Pascal","Torricelli","Bernoulli inverso"],0,"n"],
+  ["¿Por qué efecto funciona el proporcionador?",["Por el efecto Venturi","Por el principio de Pascal","Por el teorema de Torricelli","Por el golpe de ariete"],0,"n"],
   ["¿Hasta qué porcentaje dosifica el proporcionador?",["6 %","10 %","3 %","1 %"],0,"n"],
   ["¿Qué caudal tiene el proporcionador de espuma modelo Z2?",["200 l/min","400 l/min","100 l/min","800 l/min"],0,"n"],
   ["¿Qué pérdida de presión provoca el proporcionador?",["35-40 %","10 %","5 %","60 %"],0,"d"],
@@ -197,7 +197,7 @@
   ["¿Qué capacidad tiene el extintor de mochila?",["15–20 litros","5–10 litros","30–40 litros"],0],
   ["La bomba de la mochila es de doble efecto porque…",["Impulsa agua tanto en el movimiento hacia delante como hacia atrás","Tiene dos depósitos, uno de agua y otro de retardante","Permite elegir entre chorro y pulverizado"],0],
   ["¿Qué capacidad tiene un extintor de mochila?",["15-20 l","5 l","50 l","100 l"],0,"n"],
-  ["¿Dónde va siempre la lanza del extintor de mochila?",["Por encima del depósito","Por debajo","A un lado","Colgada"],0,"n"]]},
+  ["¿Dónde va siempre la lanza del extintor de mochila?",["Por encima del depósito","Por debajo del depósito","A un lado","Colgada del cinturón"],0,"n"]]},
 
 {"t":"Antorcha de goteo",
  "x":"Para <b>contrafuegos</b> y quemas controladas. Tubo con <b>bucle</b> para que el fuego no retroceda. Combustible: <b>queroseno y gasóleo, 30 % y 70 %</b>. Capacidades de <b>0,65 a 5 l</b>.<br>Encender sobre una pequeña pila de hojarasca. Solo la usan expertos.",
@@ -206,9 +206,9 @@
  "q":[
   ["¿Qué mezcla usa la antorcha de goteo?",["Queroseno y gasóleo al 30/70 %","Gasolina y aceite al 50 %","Solo gasóleo"],0],
   ["¿Para qué sirve el bucle del tubo de la antorcha?",["Impedir que el fuego retroceda al depósito","Regular el caudal de combustible que gotea","Mezclar el queroseno con el gasóleo"],0],
-  ["La antorcha de goteo usa… % de gasóleo",["70 %","30 %","50 %","100 %"],0,"n"],
+  ["¿Qué porcentaje de gasóleo lleva la mezcla de la antorcha de goteo?",["70 %","30 %","50 %","100 %"],0,"n"],
   ["¿Qué porcentaje de queroseno lleva la mezcla de la antorcha de goteo?",["30 %","70 %","50 %","10 %"],0,"n"],
-  ["¿Para qué se emplea la antorcha de goteo?",["Contrafuegos y quemas controladas","Extinción en interior","Rescates","Ventilación"],0,"n"]]},
+  ["¿Para qué se emplea la antorcha de goteo?",["Para contrafuegos y quemas controladas","Para la extinción en interiores","Para los rescates","Para la ventilación"],0,"n"]]},
 
 {"t":"Ventiladores",
  "x":"Mejoran la visibilidad, bajan la temperatura y reducen el riesgo de <b>flashover y backdraft</b>. Crean una junta de aire en la entrada.<br>Tipos: <b>turboventilador</b> (motor de explosión), <b>hidroventilador</b> (turbina movida por agua; puede pulverizar agua) y <b>electroventilador</b>.<br>No arrancar con olor a gas. Repostar en otro lugar, esperando <b>2 minutos</b> tras parar, y dejar <b>1 cm</b> libre en el depósito.<br>Mantenimiento: aceite a las <b>5 primeras horas</b>; cada <b>8 h</b> revisar nivel; cada <b>25 h</b> aceite y prefiltro; cada <b>50 h</b> aceite y filtro de carburante; cada <b>100 h</b> filtro de aire y bujía.",
@@ -218,5 +218,5 @@
   ["¿Qué ventilador usa el agua de una motobomba para mover su turbina?",["El hidroventilador","El turboventilador","El electroventilador"],0],
   ["¿Cuánto hay que esperar tras parar el motor para repostar el ventilador?",["2 minutos","10 minutos","No hace falta esperar"],0],
   ["¿Cada cuántas horas se cambia la bujía del ventilador?",["100","50","25"],0],
-  ["¿Con qué funciona el hidroventilador?",["Turbina movida por agua","Motor de explosión","Batería","Aire comprimido"],0,"n"],
-  ["¿Qué riesgos reducen los ventiladores en un incendio?",["Flashover y backdraft","Cavitación","Golpe de ariete","Radiación"],0,"n"]]}]}]}
+  ["¿Con qué funciona el hidroventilador?",["Con una turbina movida por agua","Con un motor de explosión","Con una batería","Con aire comprimido"],0,"n"],
+  ["¿Qué riesgos reducen los ventiladores en un incendio?",["El flashover y el backdraft","La cavitación","El golpe de ariete","La electrocución"],0,"n"]]}]}]}

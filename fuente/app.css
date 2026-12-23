@@ -8,7 +8,7 @@
 :root{
   --bg:#E9ECEE; --surface:#ffffff; --ink:#22272B; --muted:#5D666D; --line:#D3D8DB; --seg:#DADEE1; --segon:#ffffff; --track:#D9DDE0;
   --accent:#B3121F; --accent-ink:#ffffff; --accent-soft:#F4DEE0; --accent-2:#D42A33; --link:#B3121F; --btn:#B3121F;
-  --ok:#1E7A4C; --ok-soft:#DCEFE4; --bad:#B42318; --bad-soft:#F7E0DD; --warn:#94590A; --warn-soft:#F3E7D0;
+  --ok:#19683F; --ok-soft:#DCEFE4; --bad:#B42318; --bad-soft:#F7E0DD; --warn:#94590A; --warn-soft:#F3E7D0;
   --sign:#1F5AA6; --road:#3A4046; --dash:#E9ECEE; --lab:#4F575E; --postb:#B9C0C5;
   --m0:#C9CFD3; --m1:#E3A9AE; --m2:#C9707A; --m3:#6FA88A; --m4:#1E7A4C;
   --f-display:"Barlow Semi Condensed","Arial Narrow",Arial,sans-serif;
@@ -601,3 +601,18 @@ b.trap{font-weight:700;text-decoration:underline;text-decoration-color:var(--acc
   .ficha h3{font-size:30px}.ficha .tx{font-size:18px}.qq{font-size:21px}.opt{font-size:17px;min-height:56px}
   #h-t{font-size:46px}
 }
+
+/* respuestas largas: el panel nunca echa los botones fuera de la pantalla */
+.panel{max-height:66vh;max-height:66dvh;overflow-y:auto;overscroll-behavior:contain}
+#st-panel>#go,#tr-panel>.row:last-child,#pr-panel>.row:last-child{position:sticky;bottom:-2px;z-index:1;background-color:var(--surface);box-shadow:0 0 0 8px var(--surface)}
+#st-panel>#go{background-color:var(--accent)}
+/* en los test, lo elegido va en azul: el rojo queda para los fallos */
+.opt.sel,.opt.pj-b.sel{border-color:var(--sign);background:color-mix(in srgb,var(--sign) 11%,var(--surface))}.opt.sel .k{border-color:var(--sign);background:var(--sign);color:#fff}
+.cf-r .chip.on{border-color:var(--sign);color:var(--ink);background:color-mix(in srgb,var(--sign) 14%,var(--surface))}
+/* contraste y tamaño de lo que se toca */
+.opt.dim{opacity:1;color:var(--muted);background:none}
+.tag{color:var(--link)}
+.seg button{color:var(--lab)}
+.pdf-lk,.fon-b{position:relative;min-height:30px}.pdf-lk::after,.fon-b::after{content:"";position:absolute;inset:-7px}
+#tt-b1 .chip,#tt-b2 .chip{min-height:40px}.toggle{min-height:44px}
+.sheet-h{position:sticky;top:-10px;z-index:2;background:var(--surface);margin:-10px -20px 0;padding:10px 20px 8px}

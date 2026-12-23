@@ -16,7 +16,7 @@
   ["¿Qué debe verificar el conductor sobre las placas de matrícula?",["Que no presentan obstáculos que dificulten su lectura","Que son de la serie más reciente","Que están limpias de noche"],0],
   ["Según el art. 10 de la Ley de Tráfico, el titular del vehículo debe:",["Mantener el vehículo en condiciones y someterlo a las inspecciones exigidas","Conducir el vehículo personalmente en todo caso","Comunicar cada desplazamiento a la Jefatura de Tráfico"],0],
   ["El conductor debe actuar con especial cuidado respecto a…",["Los usuarios más vulnerables","Los vehículos pesados","Los conductores profesionales","Los agentes"],0,"d"],
-  ["El usuario no debe entorpecer indebidamente la circulación ni causar…",["Peligro, perjuicios, molestias o daños a bienes o al medioambiente","Retenciones, en todo caso","Ruido, en vías urbanas"],0,"d"]]},
+  ["El usuario no debe entorpecer indebidamente la circulación ni causar…",["Peligro, perjuicios, molestias o daños a bienes o al medioambiente","Retenciones de tráfico, aunque sean leves y no dependan de él","Ruido superior al permitido, solo cuando circule por vías urbanas"],0,"d"]]},
 
 {"t":"Art. 11 y 11 bis. Obligaciones del titular",
  "x":"<b>Titular</b>: facilitar a la Administración la <b>identificación del conductor</b> en el momento de la infracción (con el número de permiso) e impedir la conducción por quien nunca obtuvo el permiso. Si el conductor no está en el Registro de Conductores e Infractores, tener copia de su autorización para conducir en España (en alquiler sin conductor, vale la copia del contrato).<br>Puede comunicar al Registro de Vehículos de la <b>Jefatura Central de Tráfico</b> la identidad del <b>conductor habitual</b>, que asume las obligaciones. Si hay arrendamiento a largo plazo, las asume el arrendatario y el titular debe comunicar su identidad.<br><b>Art. 11 bis</b>: el titular de un sistema de <b>conducción automatizado</b> comunica al Registro las capacidades, funcionalidades y su <b>dominio de diseño operativo</b>, al matricular y en cada actualización.",
@@ -25,7 +25,7 @@
   ["Según el art. 11 de la Ley de Tráfico, si el conductor no figura en el Registro de Conductores e Infractores, el titular debe:",["Disponer de copia de la autorización que le habilite para conducir en España","Comunicarlo de inmediato a la Guardia Civil","Solicitar un permiso provisional para ese conductor"],0],
   ["¿Ante qué registro se comunica el conductor habitual?",["El Registro de Vehículos de la Jefatura Central de Tráfico","El Registro de Conductores e Infractores","El Registro Mercantil de la provincia"],0],
   ["El titular del vehículo debe facilitar la identificación del conductor en…",["El momento de la infracción","Un plazo de 1 año","El momento de la ITV","Cualquier momento"],0,"d"],
-  ["Según el art. 11 de la Ley de Tráfico, ¿a quién debe impedir conducir el titular del vehículo?",["Nunca obtuvo el permiso","Tiene sanciones","Es mayor de 70","Es extranjero"],0,"d"]]},
+  ["Según el art. 11 de la Ley de Tráfico, ¿a quién debe impedir conducir el titular del vehículo?",["A quien nunca obtuvo el permiso","A quien tiene sanciones pendientes","A quien es mayor de 70 años","A quien es extranjero"],0,"d"]]},
 
 {"t":"Art. 12. Obras y actividades prohibidas",
  "x":"Obras, instalaciones, contenedores o mobiliario en la vía: <b>autorización previa del titular de la vía</b>; las obras se comunican antes de empezar a la Jefatura Central de Tráfico o a la autoridad autonómica o local.<br>Se <b>prohíbe</b>: arrojar, depositar o abandonar objetos que entorpezcan la circulación; arrojar objetos que puedan causar incendios; emitir perturbaciones electromagnéticas, ruidos, gases o contaminantes; cargar de forma distinta a la reglamentaria; circular con ruido o humos superiores a los límites o con reforma de importancia no autorizada.<br>Quien cree un obstáculo o peligro debe <b>hacerlo desaparecer lo antes posible</b> y, entretanto, señalizarlo. Todos los conductores deben colaborar en las pruebas de detección de deficiencias.",
@@ -67,7 +67,7 @@
  "q":[
   ["En una calzada de doble sentido y tres carriles separados por marcas discontinuas, ¿por cuál se circula?",["Por el de la derecha, nunca por el de más a la izquierda","Por el central, salvo para adelantar","Por cualquiera de los tres, indistintamente"],0],
   ["Según los arts. 15 a 19 de la Ley de Tráfico, ¿cómo se circula por la derecha?",["Lo más cerca posible del borde de la calzada","Por el centro del carril derecho","Por el arcén, si es transitable"],0,"d"],
-  ["Según los arts. 15 a 19 de la Ley de Tráfico, ¿por dónde no se debe circular?",["El arcén, salvo emergencia","El carril derecho","El carril bus","La mediana"],0,"d"],
+  ["Según los arts. 15 a 19 de la Ley de Tráfico, ¿por dónde no se debe circular?",["Por el arcén, salvo emergencia","Por el carril derecho","Por el carril de la izquierda al adelantar","Por el carril central"],0,"d"],
   ["En calzada de doble sentido y 2 carriles se circula por…",["El de la derecha","El de la izquierda","Cualquiera","El central"],0,"d"]]},
 
 {"t":"Art. 20. Autopistas y autovías",
@@ -75,7 +75,7 @@
  "q":[
   ["¿Pueden circular las bicicletas por el arcén de una autovía?",["Sí, salvo que se prohíba mediante señalización por razones de seguridad vial","No, en ningún caso, porque están reservados a los vehículos de motor averiados","Solo de día y con chaleco reflectante, si van como mucho dos en paralelo"],0],
   ["¿Quién no puede circular por autopistas ni autovías?",["Ciclomotores y vehículos de movilidad personal","Las motos de gran cilindrada","Los autobuses"],0],
-  ["Según el art. 20 de la Ley de Tráfico, ¿con qué vehículos está prohibido circular por autopistas y autovías?",["Bicicletas y ciclomotores","Motos","Turismos","Furgonetas"],0,"d"],
+  ["Según el art. 20 de la Ley de Tráfico, ¿con qué vehículos está prohibido circular por autopistas y autovías?",["Con bicicletas y ciclomotores","Con motocicletas","Con turismos","Con furgonetas"],0,"d"],
   ["Según el art. 20 de la Ley de Tráfico, está prohibido circular por autopistas y autovías con:",["Vehículos de tracción animal y ciclomotores","Turismos que arrastren un remolque ligero","Las dos son correctas"],0,"d"]]},
 
 {"t":"Art. 21. Límites de velocidad",
@@ -84,7 +84,7 @@
   ["¿Con cuánta antelación mínima comunica el titular de la vía los cambios de velocidad?",["Un mes","Una semana","Tres meses"],0],
   ["¿Dentro de qué espacio debe poder detenerse siempre el conductor?",["Dentro de su campo de visión, ante cualquier obstáculo","Dentro de los 100 metros siguientes","Dentro del carril por el que circula"],0],
   ["¿Quién puede rebajar el límite de velocidad en una travesía especialmente peligrosa?",["La autoridad municipal con el titular de la vía","Solo la Jefatura de Tráfico","El conductor"],0],
-  ["Según el art. 21 de la Ley de Tráfico, ¿dentro de qué espacio debe poder detenerse el conductor?",["Campo de visión","Distancia de frenado","Velocidad máxima","Carril"],0,"d"],
+  ["Según el art. 21 de la Ley de Tráfico, ¿dentro de qué espacio debe poder detenerse el conductor?",["Dentro de su campo de visión","Dentro de la distancia de reacción","Dentro de los 50 m siguientes","Dentro de su carril"],0,"d"],
   ["Debe adecuar la velocidad a sus condiciones físicas y psíquicas, vía, vehículo, carga, meteorología y…",["Tráfico","Hora","Edad","Matrícula"],0,"d"]]},
 
 {"t":"Art. 22. Distancias",
@@ -111,8 +111,8 @@
   ["Un grupo de ciclistas a efectos de preferencia se considera…",["Una única unidad móvil","Cada ciclista por separado","Un vehículo especial"],0],
   ["¿Quién tiene preferencia al girar si hay peatones cruzando la vía aunque no haya paso?",["Los peatones","El conductor","El más próximo"],0],
   ["Según el art. 25 de la Ley de Tráfico, el conductor no tiene preferencia sobre los peatones:",["Las dos son correctas","En los pasos para peatones, aceras y zonas peatonales","Cuando gire para entrar en otra vía y haya peatones cruzándola"],0],
-  ["Según el art. 25 de la Ley de Tráfico, ¿dónde NO tiene preferencia el conductor sobre los peatones?",["Pasos para peatones","Calzada","Cruces con semáforo en verde","Autovías"],0,"d"],
-  ["Según el art. 25 de la Ley de Tráfico, ¿en qué caso tampoco se puede girar si hay peatones?",["Peatones cruzando","Ciclistas","Motos","Coches"],0,"d"]]},
+  ["Según el art. 25 de la Ley de Tráfico, ¿dónde NO tiene preferencia el conductor sobre los peatones?",["En los pasos para peatones","En la calzada fuera de los pasos","En los cruces con semáforo en verde para él","En las autovías"],0,"d"],
+  ["Según el art. 25 de la Ley de Tráfico, ¿en qué caso tampoco se puede girar si hay peatones?",["Cuando hay peatones cruzando","Cuando hay peatones en la acera","Cuando hay peatones esperando el autobús","Cuando hay peatones detrás"],0,"d"]]},
 
 {"t":"Art. 26 y 27. Ceder el paso y vehículos con preferencia",
  "x":"<b>Art. 26</b>: quien cede el paso no inicia ni continúa la marcha hasta asegurarse de que no obliga al preferente a modificar bruscamente su trayectoria o velocidad, y lo muestra con antelación (<b>reduciendo paulatinamente</b>). Aun con preferencia, no entrar en intersección o paso de peatones si puede quedar detenido <b>obstruyendo</b>. Si queda detenido en semáforo, debe <b>salir sin esperar</b> a que se permita su dirección, si no entorpece.<br><b>Art. 27</b>: <b>preferencia</b> de vehículos de <b>urgencia</b> en servicio, equipos de mantenimiento de la vía y vehículos de auxilio en carretera; pueden superar límites de velocidad y están exentos de otras normas o señales.",
@@ -129,7 +129,7 @@
  "q":[
   ["¿Quién circula por el arcén derecho si es transitable y suficiente?",["Ciclos, ciclomotores, vehículos de tracción animal y de movilidad reducida","Turismos averiados y vehículos especiales","Camiones de más de 3.500 kg"],0],
   ["¿Por qué lado de las isletas se circula en vía de doble sentido?",["Por la derecha de las mismas","Por la izquierda","Por cualquiera"],0],
-  ["¿Se permite circular en posición paralela a los vehículos del art. 17?",["No, salvo bicicletas y ciclomotores de dos ruedas","Sí, en todo caso","Solo en vías urbanas"],0]]},
+  ["¿Pueden circular en paralelo los vehículos que van por el arcén (ciclomotores, bicicletas, tracción animal…)?",["No, salvo las bicicletas y los ciclomotores de dos ruedas","Sí, siempre que quepan en el arcén","Solo en vías urbanas, y de dos en dos"],0]]},
 
 {"t":"Art. 28 y 29. Incorporación a la circulación",
  "x":"<b>Art. 28</b>: quien se incorpora (parado, accesos, zonas de servicio, propiedad colindante) se cerciora, avisa y cede el paso; con carril de aceleración, se incorpora a la velocidad adecuada.<br><b>Art. 29</b>: los demás conductores <b>facilitan</b> la incorporación, sobre todo del autobús desde parada señalizada.",
@@ -146,7 +146,7 @@
  "q":[
   ["¿Dónde está prohibido el cambio de sentido?",["En pasos a nivel, túneles y autopistas y autovías, salvo en los lugares habilitados","En vías urbanas de doble sentido con línea discontinua","En todas las vías interurbanas, salvo en las glorietas"],0],
   ["Al cambiar de carril, ¿quién tiene preferencia?",["El que circula por el carril que se pretende ocupar","El que realiza el cambio de carril, si señaliza con antelación","El vehículo de mayor tamaño"],0],
-  ["Según los arts. 30 a 32 de la Ley de Tráfico, ¿a quién hay que advertir con antelación antes de girar?",["Quien viene detrás","Quien viene de frente","El peatón","El agente"],0,"d"],
+  ["Según los arts. 30 a 32 de la Ley de Tráfico, ¿a quién hay que advertir con antelación antes de girar?",["A quien viene detrás","Solo a quien viene de frente","Solo a los peatones","A los agentes de tráfico"],0,"d"],
   ["Según los arts. 30 a 32 de la Ley de Tráfico, ¿qué requiere además el giro a la izquierda?",["Visibilidad suficiente","Doble intermitente","Ceder paso a todos","Pasar rápido"],0,"d"]]},
 
 {"t":"Art. 33 y 34. Adelantamiento: lado y comprobaciones previas",
@@ -155,7 +155,7 @@
  "q":[
   ["¿Cuándo se adelanta por la derecha?",["Cuando el adelantado indica claramente giro a la izquierda o parada en ese lado, y a los tranvías por la zona central","Siempre que el carril derecho esté libre y haya espacio suficiente, también en carreteras de doble sentido","Solo en vías urbanas con varios carriles en el mismo sentido y cuando el adelantado sea un vehículo pesado"],0],
   ["Si el vehículo que precede ha indicado adelantar y tras un tiempo prudencial no lo hace…",["Se le avisa con señal acústica u óptica y se puede iniciar el adelantamiento","Se espera siempre a que complete su adelantamiento","Se adelanta por la derecha sin necesidad de avisar"],0],
-  ["Según los arts. 33 a 36 de la Ley de Tráfico, ¿por qué lado se adelanta como norma general?",["La izquierda","La derecha","Cualquiera","El arcén"],0,"d"],
+  ["Según los arts. 33 a 36 de la Ley de Tráfico, ¿por qué lado se adelanta como norma general?",["Por la izquierda","Por la derecha","Por cualquiera","Por el arcén"],0,"d"],
   ["Según el art. 34 de la Ley de Tráfico, antes de adelantar hay que comprobar:",["Que hay espacio libre suficiente en el carril que se va a utilizar","Que el vehículo al que se va a adelantar circula a más de 60 km/h","Las dos son correctas"],0,"d"]]},
 
 {"t":"Art. 37 y 38. Prohibiciones de adelantar",
@@ -164,14 +164,14 @@
   ["¿Dónde se puede adelantar aun en una intersección?",["En una glorieta","En cualquiera","En ningún caso"],0],
   ["¿Se puede rebasar un vehículo inmovilizado en tramo donde está prohibido adelantar?",["Sí, si la inmovilización no responde a las necesidades del tráfico y es seguro","No, en ningún caso, aunque el vehículo esté averiado y no venga nadie de frente","Solo si es un vehículo pesado y lo señala un agente de la autoridad en ese momento"],0],
   ["Según el art. 37 de la Ley de Tráfico, en las intersecciones y sus proximidades se permite adelantar:",["A vehículos de dos ruedas","En un paso para peatones señalizado","Las dos son correctas"],0,"d"],
-  ["Según los arts. 37 y 38 de la Ley de Tráfico, además de en pasos para peatones señalizados, ¿dónde se prohíbe adelantar?",["Pasos a nivel","Puentes","Túneles","Rotondas siempre"],0,"d"]]},
+  ["Según los arts. 37 y 38 de la Ley de Tráfico, además de en pasos para peatones señalizados, ¿dónde se prohíbe adelantar?",["En los pasos a nivel","En los puentes","En las rectas","En las vías de sentido único"],0,"d"]]},
 
 {"t":"Art. 39. Parada y estacionamiento",
  "x":"<b>Vías interurbanas</b>: <b>fuera de la calzada</b>, lado derecho, dejando libre la parte transitable del arcén.<br><b>Vías urbanas</b>: lo más cerca posible del <b>borde derecho</b> (en sentido único, también el izquierdo).<br>No obstaculizar ni crear riesgo; colocar el vehículo evitando que se ponga en movimiento sin el conductor. Se permite la parada de <b>grúas de auxilio</b> el tiempo indispensable.<br>El régimen urbano se regula por <b>ordenanza municipal</b>, con limitaciones horarias y medidas correctoras (retirada o <b>inmovilización</b> si no hay título o se excede el tiempo).",
  "q":[
   ["Según el art. 39 de la Ley de Tráfico, ¿cómo se hace la parada en vía interurbana?",["Fuera de la calzada, en el lado derecho, dejando libre la parte transitable del arcén","En el arcén derecho, ocupándolo por completo si es necesario","En la calzada, lo más cerca posible del borde derecho"],0],
   ["¿Cómo se regula la parada y el estacionamiento urbano?",["Por ordenanza municipal","Por el Reglamento de Vehículos","Por la Jefatura Central"],0],
-  ["Según el art. 39 de la Ley de Tráfico, ¿dónde se estaciona en vías interurbanas?",["Fuera de la calzada, lado derecho","En la calzada","En el arcén izquierdo","En el carril"],0,"d"],
+  ["Según el art. 39 de la Ley de Tráfico, ¿dónde se estaciona en vías interurbanas?",["Fuera de la calzada, en el lado derecho","En la calzada, junto al borde derecho","En el arcén izquierdo","En la mediana"],0,"d"],
   ["Según el art. 39 de la Ley de Tráfico, en vías urbanas de sentido único:",["También se puede parar o estacionar en el lado izquierdo","Solo se puede parar en el lado derecho","Está prohibido estacionar"],0,"d"]]},
 
 {"t":"Art. 40. Prohibiciones de parada y estacionamiento",
@@ -182,7 +182,7 @@
   ["Según el art. 40 de la Ley de Tráfico, está prohibido parar:",["En las intersecciones y sus proximidades","En cualquier vía urbana de un solo carril por sentido","Las dos son correctas"],0],
   ["¿Dónde se puede parar en una autovía?",["Solo en las zonas habilitadas","En el arcén siempre","En cualquier lugar"],0],
   ["Según el art. 40 de la Ley de Tráfico, ¿en cuál de estos lugares está prohibido parar?",["En pasos para peatones y túneles","En zonas de carga y descarga fuera de horario","En calles de un solo sentido"],0,"d"],
-  ["Según el art. 40 de la Ley de Tráfico, ¿en qué otro caso está prohibido parar o estacionar además de los pasos para peatones?",["La señalización","La puerta","El semáforo solo","La acera"],0,"d"]]},
+  ["Según el art. 40 de la Ley de Tráfico, ¿en qué otro caso está prohibido parar o estacionar además de los pasos para peatones?",["Donde se tape la señalización","Donde haya una farola","Donde haya un árbol","Donde haya línea discontinua"],0,"d"]]},
 
 {"t":"Art. 35 y 36. Ejecución del adelantamiento y deberes del adelantado",
  "x":"<b>Art. 35</b>: velocidad <b>notoriamente superior</b> y separación lateral suficiente; si surgen dificultades, reducir y volver. Al volver al carril, <b>pronto y gradualmente</b>. A ciclos y ciclomotores: <b>1,5 m</b> de separación lateral (con varios carriles, <b>cambio completo de carril</b>).<br><b>Art. 36</b>: el adelantado se <b>ciñe a la derecha</b> (a la izquierda si va a girar o parar ahí), <b>no aumenta la velocidad</b> y debe disminuirla si surge peligro tras iniciarse la maniobra.",
@@ -222,7 +222,7 @@
  "q":[
   ["¿Cuándo hay que parar el motor aunque el conductor no abandone su puesto?",["En un túnel, en un lugar cerrado o durante la carga de combustible","Siempre que el vehículo se detenga más de dos minutos","Solo durante la carga de combustible"],0],
   ["Según el art. 47 de la Ley de Tráfico, el casco para ciclistas es obligatorio:",["En vías interurbanas para todos, y en vías urbanas para los menores de 16 años","Solo en vías interurbanas, para todos","Solo para los menores de 16 años, en cualquier vía"],0],
-  ["Según los arts. 45 a 48 de la Ley de Tráfico, ¿cuándo se pueden abrir las puertas del vehículo?",["Inmovilización completa","Parada de motor","Llegada","Señalización"],0,"d"],
+  ["Según los arts. 45 a 48 de la Ley de Tráfico, ¿cuándo se pueden abrir las puertas del vehículo?",["Cuando está completamente inmovilizado","Cuando se para el motor, aunque siga rodando","Cuando se está llegando al destino","Cuando se pone el intermitente"],0,"d"],
   ["Se para el motor en túnel, lugar cerrado o durante…",["La carga de combustible","El cambio de marchas","El desayuno","El semáforo"],0,"d"]]},
 
 {"t":"Art. 49 a 52. Peatones, animales, accidentes y publicidad",
@@ -231,7 +231,7 @@
   ["¿Por qué lado circulan los peatones fuera de poblado?",["Por la izquierda","Por la derecha","Por el centro"],0],
   ["¿Qué debe hacer quien presencia un accidente?",["Auxiliar o pedir auxilio, colaborar y esclarecer los hechos","Continuar la marcha si no está implicado","Avisar solo si hay víctimas mortales"],0],
   ["¿Qué publicidad de vehículos está prohibida?",["La que incite a la velocidad excesiva o cree una falsa sensación de seguridad","Cualquier publicidad relacionada con vehículos","La que se emita en horario nocturno"],0],
-  ["Según los arts. 49 a 52 de la Ley de Tráfico, ¿por qué lado circula el peatón fuera de poblado?",["La izquierda","La derecha","El centro","Cualquier lado"],0,"d"],
+  ["Según los arts. 49 a 52 de la Ley de Tráfico, ¿por qué lado circula el peatón fuera de poblado?",["Por la izquierda","Por la derecha","Por el centro","Por cualquiera"],0,"d"],
   ["Según el art. 49 de la Ley de Tráfico, fuera de poblado los peatones circulan:",["Por la izquierda","Por la derecha","Por el centro del arcén"],0,"d"]]}]},
 
 {"nv":1,"t":"Ley de Tráfico: autorizaciones y permiso por puntos (arts. 59-73)","c":[
@@ -241,15 +241,15 @@
   ["¿Cuántos titulares pueden constar en una autorización administrativa de circulación?",["Uno solo","Hasta dos","Los que se quiera"],0],
   ["Según el art. 60 de la Ley de Tráfico, la Dirección Electrónica Vial (DEV) se asigna a una persona física:",["Solo si la solicita voluntariamente","Automáticamente al obtener el permiso","Solo si tiene vehículos a su nombre"],0],
   ["Según el art. 59 de la Ley de Tráfico, el conductor debe llevar y exhibir a los agentes:",["Las dos son correctas","El permiso o licencia de conducir","El permiso de circulación y la tarjeta de inspección técnica"],0],
-  ["Según los arts. 59 y 60 de la Ley de Tráfico, además del permiso y del permiso de circulación, ¿qué lleva el conductor?",["Tarjeta de ITV","Seguro en papel obligatorio","Carnet de bombero","Matrícula antigua"],0,"d"],
-  ["Según los arts. 59 y 60 de la Ley de Tráfico, además de en formato físico, ¿cómo se puede acreditar la autorización?",["Digital","Telefónico","Verbal","Postal"],0,"d"]]},
+  ["Según los arts. 59 y 60 de la Ley de Tráfico, además del permiso y del permiso de circulación, ¿qué lleva el conductor?",["La tarjeta de ITV","El seguro en papel","El certificado médico","La factura del vehículo"],0,"d"],
+  ["Según los arts. 59 y 60 de la Ley de Tráfico, además de en formato físico, ¿cómo se puede acreditar la autorización?",["En formato digital","Por teléfono","De palabra","Por correo postal"],0,"d"]]},
 
 {"t":"Art. 61 y 62. Permisos y centros",
  "x":"Permiso o licencia: verifican <b>capacidad, conocimientos y habilidad</b>. Pueden tener <b>vigencia limitada</b>, condicionada a no haber perdido el crédito de puntos.<br><b>Centros de formación</b>: autorización previa, válida en todo el territorio si hay secciones o sucursales; profesores y directores acreditados con pruebas objetivas; se puede autorizar la <b>enseñanza no profesional</b>. <b>Centros de reconocimiento</b> (aptitudes psicofísicas) y centros de <b>cursos de sensibilización y reeducación vial</b>: autorización previa. Duración, contenido y requisitos de los cursos: <b>orden del Ministerio del Interior</b>.",
  "q":[
   ["¿Qué verifica el permiso de conducción?",["La capacidad, los conocimientos y la habilidad necesarios para conducir","La edad mínima y el estado de salud","El conocimiento de las normas, exclusivamente"],0],
   ["¿Quién fija la duración y contenido de los cursos de reeducación vial?",["El Ministerio del Interior, mediante orden","Cada centro de formación de conductores","La Jefatura Provincial de Tráfico"],0],
-  ["Según los arts. 61 y 62 de la Ley de Tráfico, además de capacidad y conocimientos, ¿qué verifica el permiso?",["Habilidad","Edad","Domicilio","Salud siempre"],0,"d"],
+  ["Según los arts. 61 y 62 de la Ley de Tráfico, además de capacidad y conocimientos, ¿qué verifica el permiso?",["La habilidad","La experiencia","El domicilio","La solvencia económica"],0,"d"],
   ["Según los arts. 61 y 62 de la Ley de Tráfico, ¿qué necesitan los centros de formación de conductores?",["Autorización previa","Notificación posterior","Nada","Licencia municipal"],0,"d"]]},
 
 {"t":"Art. 63. Asignación de puntos",
@@ -261,7 +261,7 @@
   ["¿Cuántos puntos se bonifican durante los tres primeros años sin sanción?",["2","1","3"],0],
   ["Según el art. 63 de la Ley de Tráfico, el crédito de puntos:",["Es único para todas las autorizaciones de las que sea titular","Es independiente para cada clase de permiso","Solo se aplica al permiso de clase B"],0,"d"],
   ["Según el art. 63 de la Ley de Tráfico, quien no haya sido sancionado:",["Recibe 2 puntos durante los 3 primeros años y 1 punto los 3 siguientes, hasta 15","Recibe 1 punto cada año, hasta un máximo de 12","Recibe 3 puntos a los 3 años, hasta un máximo de 15"],0,"d"],
-  ["Según el art. 63 de la Ley de Tráfico, ¿para qué autorizaciones es único el crédito de puntos?",["Todas las autorizaciones","Cada clase","Cada vehículo","Cada año"],0,"d"]]},
+  ["Según el art. 63 de la Ley de Tráfico, ¿para qué autorizaciones es único el crédito de puntos?",["Para todas las que tenga el conductor","Para cada clase por separado","Para cada vehículo por separado","Solo para la del permiso B"],0,"d"]]},
 
 {"t":"Art. 64. Pérdida de puntos",
  "x":"Se pierden por <b>sanción firme en vía administrativa</b> de infracciones graves o muy graves que lleven aparejada pérdida de puntos (anexos II y IV). La resolución indica cuántos se restan.<br>Afecta al permiso de <b>cualquier clase</b>.<br>Máximo <b>8 puntos por acumulación en un solo día</b>, salvo muy graves a), c), d), e), f), g), h) e i) del art. 77.<br>Los puntos se descuentan <b>automáticamente al anotar</b> la infracción en el registro; si pasa <b>un año desde la firmeza</b> sin anotarse, no se detraen.",
@@ -269,7 +269,7 @@
   ["¿Cuántos puntos se pueden perder como máximo por infracciones en un solo día?",["8","6","12"],0],
   ["¿Cuándo prescribe la detracción de puntos si la infracción no se anota?",["Pasado un año desde la firmeza de la sanción","Pasados dos años desde la comisión de la infracción","Pasados seis meses desde la notificación"],0],
   ["¿Cuándo se pierden los puntos?",["Con sanción firme en vía administrativa","Al denunciar la infracción","Al recibir la propuesta de sanción"],0],
-  ["Según el art. 64 de la Ley de Tráfico, ¿por qué tipo de sanción se pierden los puntos?",["Firme en vía administrativa","En cualquier vía","Leve","En el acto"],0,"d"],
+  ["Según el art. 64 de la Ley de Tráfico, ¿por qué tipo de sanción se pierden los puntos?",["Por la firme en vía administrativa","Por la impuesta aún sin firmeza","Por cualquier sanción leve","Por la notificada en el acto"],0,"d"],
   ["Según el art. 64 de la Ley de Tráfico, la pérdida de puntos:",["Afecta al permiso de cualquier clase del que sea titular","Afecta solo al permiso de la clase del vehículo usado","Afecta solo a los conductores profesionales"],0,"d"],
   ["¿Cuál es el máximo de puntos que se pueden perder por acumulación en un mismo día?",["8 puntos","6 puntos","12 puntos","4 puntos"],0,"d"]]},
 
@@ -289,8 +289,8 @@
   ["¿Qué ocurre si se circula sin permiso de circulación?",["Se inmoviliza el vehículo","Solo se multa","Se retira el carnet"],0],
   ["¿Cuándo hay que renovar el permiso de circulación?",["Cuando varía la titularidad registral del vehículo","Cada cinco años, coincidiendo con la ITV","Cada año, con el impuesto de circulación"],0],
   ["¿Quién puede autorizar una matrícula distinta por Seguridad Nacional?",["El Secretario de Estado de Seguridad","El Director de la DGT","El Ministro de Justicia"],0],
-  ["Según los arts. 66 a 68 de la Ley de Tráfico, ¿con qué se extingue el permiso de circulación?",["La baja","El cambio de titular","La ITV","La multa"],0,"d"],
-  ["Según los arts. 66 a 68 de la Ley de Tráfico, ¿cuándo se renueva el permiso de circulación?",["Titularidad registral","Matrícula","Pintura","Aseguradora"],0,"d"]]},
+  ["Según los arts. 66 a 68 de la Ley de Tráfico, ¿con qué se extingue el permiso de circulación?",["Con la baja del vehículo","Con el cambio de titular","Con la ITV desfavorable","Con una multa"],0,"d"],
+  ["Según los arts. 66 a 68 de la Ley de Tráfico, ¿cuándo se renueva el permiso de circulación?",["Cuando cambia la titularidad registral","Cuando caduca la ITV","Cuando se pinta el vehículo","Cuando se cambia de aseguradora"],0,"d"]]},
 
 {"t":"Art. 69 y 70. Nulidad, lesividad y pérdida de vigencia por aptitudes",
  "x":"<b>Art. 69</b>: nulidad o lesividad según la normativa de procedimiento administrativo común.<br><b>Art. 70</b>: la vigencia exige mantener los requisitos; la Jefatura puede declarar la <b>pérdida de vigencia</b> si desaparecen conocimientos, habilidades o aptitudes psicofísicas, notificando antes al interesado para que pueda acreditarlos.",
@@ -306,7 +306,7 @@
   ["¿Con cuántos puntos se obtiene el nuevo permiso tras condena de más de 2 años?",["8","12","6"],0],
   ["Si la condena es de 2 años o menos, para volver a conducir…",["Basta el curso de reeducación y sensibilización vial","Hay que repetir todas las pruebas","No hay que hacer nada"],0],
   ["¿Qué ocurre si se condena a una privación del derecho a conducir superior a 2 años?",["Pierde la vigencia y, cumplida la condena, obtiene un permiso con 8 puntos tras curso y pruebas","Solo se suspende el permiso durante la condena, sin pérdida de puntos","Pierde 4 puntos y debe hacer un examen teórico"],0,"d"],
-  ["Según el art. 73 de la Ley de Tráfico, además de un curso, ¿qué requiere obtener un nuevo permiso?",["Pruebas","Solo pago","Entrevista","Informe"],0,"d"]]},
+  ["Según el art. 73 de la Ley de Tráfico, además de un curso, ¿qué requiere obtener un nuevo permiso?",["Superar unas pruebas","Pagar una tasa, sin más","Pasar una entrevista","Presentar un informe policial"],0,"d"]]},
 
 {"t":"Art. 71 y 72. Pérdida de todos los puntos y suspensión cautelar",
  "x":"<b>Art. 71</b>: al perder <b>todos los puntos</b>, la Jefatura declara la pérdida de vigencia y lo notifica en <b>15 días</b>. No se puede obtener nuevo permiso hasta pasados <b>6 meses</b> (<b>3 meses</b> si son profesionales). Si se vuelve a perder el total <b>durante los 3 años siguientes</b>: <b>12 meses</b> (<b>6 meses</b> profesionales). Para obtenerlo: <b>curso</b> de reeducación (máximo <b>30 horas</b>) y pruebas.<br><b>Art. 72</b>: <b>suspensión cautelar</b> si mantener la autorización entraña grave peligro para el tráfico, por resolución motivada con intervención inmediata.",
@@ -314,7 +314,7 @@
  "q":[
   ["¿En cuántos días notifica la Administración la pérdida de vigencia por pérdida de puntos?",["15 días","30 días","Un mes"],0],
   ["¿Cuánto hay que esperar para obtener un nuevo permiso tras perder todos los puntos?",["6 meses (3 si es profesional)","12 meses","3 meses para todos"],0],
-  ["Según el art. 71 de la Ley de Tráfico, para obtener un nuevo permiso tras perder todos los puntos hay que:",["Realizar un curso de reeducación de máximo 30 horas y superar las pruebas","Esperar 3 años sin ninguna sanción","Superar únicamente un examen teórico"],0],
+  ["Según el art. 71 de la Ley de Tráfico, para obtener un nuevo permiso tras perder todos los puntos hay que:",["Realizar un curso de reeducación de máximo 30 horas y superar las pruebas","Esperar 3 años sin sanciones y pagar la tasa de un permiso nuevo","Superar solo un examen teórico en la Jefatura Provincial de Tráfico"],0],
   ["¿Cuántas horas máximo dura el curso para obtener un nuevo permiso?",["30 horas","15 horas","60 horas"],0]]}]},
 
 {"nv":1,"t":"Ley de Tráfico: infracciones y sanciones (arts. 74-82, 85, 89)","c":[
@@ -324,8 +324,8 @@
   ["¿Cómo se clasifican las infracciones de la ley?",["Leves, graves y muy graves","Leves y graves","Administrativas y penales"],0],
   ["Según los arts. 74 y 75 de la Ley de Tráfico, ¿qué tipo de infracción es el impago de un peaje?",["Leve","Grave","Muy grave"],0],
   ["Según los arts. 74 y 75 de la Ley de Tráfico, ¿qué se aplica si la conducta puede constituir delito?",["El art. 85: se pasa al Ministerio Fiscal","La sanción administrativa más alta","Nada"],0],
-  ["Según los arts. 74 y 75 de la Ley de Tráfico, ¿cómo se clasifican las infracciones administrativas?",["Muy graves","Críticas","Máximas","Penales"],0,"d"],
-  ["Según los arts. 74 y 75 de la Ley de Tráfico, ¿qué artículo se aplica si la conducta puede ser delito?",["85","74","80","90"],0,"d"]]},
+  ["Según los arts. 74 y 75 de la Ley de Tráfico, ¿cómo se clasifican las infracciones administrativas?",["Leves, graves y muy graves","Leves y muy graves","Leves, críticas y máximas","Administrativas y penales"],0,"d"],
+  ["Según los arts. 74 y 75 de la Ley de Tráfico, ¿qué artículo se aplica si la conducta puede ser delito?",["El 85","El 74","El 80","El 90"],0,"d"]]},
 
 {"t":"Art. 76. Infracciones graves (I)",
  "x":"Graves (si no son delito): <b>límites de velocidad</b> (o velocidad media por tramo); obras sin comunicar; incumplir <b>preferencia, adelantamientos, cambios de dirección o sentido, marcha atrás, sentido, carriles y arcenes</b>; parar o estacionar en <b>carril bus, carril bici, curvas, cambios de rasante, plazas de discapacitados, túneles, pasos inferiores, intersecciones</b>; circular sin <b>alumbrado</b>; <b>auriculares</b>; <b>móvil con la mano</b> o llevar detector de radares; no usar bien <b>cinturón, SRI, casco</b>; menores de 12 años en moto o en asientos no permitidos; no respetar <b>señales o agentes</b>; <b>semáforo en rojo</b>; <b>stop o ceda el paso</b>; <b>conducción negligente</b>.",
@@ -335,17 +335,17 @@
   ["Según el art. 76 de la Ley de Tráfico, es infracción grave parar o estacionar:",["En el carril bus, en plazas de personas con discapacidad o en intersecciones","En doble fila en cualquier vía urbana","En zona de estacionamiento regulado sin ticket"],0],
   ["Según el art. 76 de la Ley de Tráfico, ¿cuál de estas es una infracción grave?",["La conducción negligente","La conducción temeraria","Circular en sentido contrario"],0],
   ["Según el art. 76 de la Ley de Tráfico, ¿cuál de las siguientes es una infracción grave?",["Incumplir los límites de velocidad","Bici sin alumbrado","Impago de peaje","No llevar prenda en bici"],0,"d"],
-  ["Según el art. 76 de la Ley de Tráfico, ¿dónde es infracción grave parar o estacionar?",["Carril bus o carril bici","Zona azul pagando","Vado propio","Acera autorizada"],0,"d"],
+  ["Según el art. 76 de la Ley de Tráfico, ¿dónde es infracción grave parar o estacionar?",["En el carril bus o en el carril bici","En la zona azul con el tique pagado","En su propio vado","En una zona habilitada"],0,"d"],
   ["De acuerdo con la Ley 6/2015, de 30 de octubre sobre tráfico, Circulación de vehículos a motor y seguridad vial, es infracción grave:",["La conducción negligente y temeraria","Conducción negligente, sin retirada de puntos","Ninguna de las opciones es correcta"],1,"n","E21-80"],
   ["¿Qué consideración tendrán las infracciones como consecuencia de una conducción negligente?",["Grave","Leve","Muy grave."],0,"n","E21-83"]]},
 
 {"t":"Art. 76. Infracciones graves (II)",
- "x":"<b>No mantener la distancia de seguridad</b>; arrojar objetos que obstaculicen; circular con condiciones técnicas incumplidas (no muy grave) o infracciones de la ITV; placas de matrícula con obstáculos; no facilitar identidad ni datos del vehículo tras un accidente; <b>carga mal acondicionada</b> o con peligro de caída; conducir con el permiso <b>suspendido cautelarmente</b> o con el vehículo suspendido; <b>ocupación excesiva</b> (más del <b>50 %</b> de las plazas, sin contar al conductor); no impedir que conduzca quien <b>nunca tuvo permiso</b>; circular por vías prohibidas; en <b>posición paralela</b> con vehículos que no pueden; incumplir normas de cursos de conducción segura; no respetar restricciones por <b>contaminación y zonas de bajas emisiones</b> (z3).",
+ "x":"<b>No mantener la distancia de seguridad</b>; arrojar objetos que obstaculicen; circular con condiciones técnicas incumplidas (no muy grave) o infracciones de la ITV; placas de matrícula con obstáculos; no facilitar identidad ni datos del vehículo tras un accidente; <b>carga mal acondicionada</b> o con peligro de caída; conducir con el permiso <b>suspendido cautelarmente</b> o con el vehículo suspendido; <b>ocupación excesiva</b> (aumentar en un <b>50 %</b> las plazas, sin contar al conductor; ojo: el RGC, tema 30, la llama muy grave); no impedir que conduzca quien <b>nunca tuvo permiso</b>; circular por vías prohibidas; en <b>posición paralela</b> con vehículos que no pueden; incumplir normas de cursos de conducción segura; no respetar restricciones por <b>contaminación y zonas de bajas emisiones</b> (z3).",
  "q":[
-  ["¿Qué ocupación excesiva es infracción grave?",["Superar en un 50 % las plazas autorizadas, sin contar al conductor","Llevar una persona más de las plazas autorizadas","Superar en un 10 % las plazas autorizadas"],0],
+  ["Según el art. 76 de la Ley de Tráfico, ¿qué ocupación excesiva es infracción grave?",["Superar en un 50 % las plazas autorizadas, sin contar al conductor","Llevar una persona más de las plazas autorizadas","Superar en un 10 % las plazas autorizadas"],0],
   ["No respetar las restricciones de las zonas de bajas emisiones es…",["Grave","Leve","Muy grave"],0],
   ["Según el art. 76 de la Ley de Tráfico, también es infracción grave:",["Las dos son correctas","No respetar las restricciones de las zonas de bajas emisiones","No facilitar la identidad ni los datos del vehículo tras un accidente"],0],
-  ["Según el art. 76 de la Ley de Tráfico, ¿qué distancia es infracción grave no mantener?",["La distancia de seguridad","El orden de marcha","Los neumáticos limpios","Los espejos plegados"],0,"d"],
+  ["Según el art. 76 de la Ley de Tráfico, ¿qué distancia es infracción grave no mantener?",["La de seguridad con el de delante","La de 5 m con el bordillo","La de 1 m con la línea central","La de 3 m con los árboles"],0,"d"],
   ["Según el art. 76 de la Ley de Tráfico, también es infracción grave no facilitar la identidad ni los datos del vehículo tras…",["Un accidente","Una ITV","Un adelantamiento","Una parada"],0,"d"]]},
 
 {"t":"Art. 77. Infracciones muy graves",
@@ -357,7 +357,7 @@
   ["Según el art. 77 de la Ley de Tráfico, es infracción muy grave:",["Alterar el tacógrafo o el limitador de velocidad","Circular con la inspección técnica del vehículo caducada","Las dos son correctas"],0],
   ["Según el art. 77 de la Ley de Tráfico, es infracción muy grave aumentar los tiempos de conducción o reducir los de descanso en más de un:",["50 %","20 %","30 %"],0],
   ["Según el art. 77 de la Ley de Tráfico, ¿cuál de las siguientes es una infracción muy grave?",["Conducción temeraria","Bici sin luz","No pagar peaje","No llevar reflectante"],0,"d"],
-  ["Según el art. 77 de la Ley de Tráfico, ¿negarse a qué pruebas es infracción muy grave?",["Alcohol y drogas","ITV","Velocidad","Peso"],0,"d"]]},
+  ["Según el art. 77 de la Ley de Tráfico, ¿negarse a qué pruebas es infracción muy grave?",["A las de alcohol y drogas","A la de la ITV","A la de la vista","A la del peso del vehículo"],0,"d"]]},
 
 {"t":"Art. 78 y 79. Seguro y publicidad",
  "x":"<b>Seguro (78)</b>: las infracciones por no asegurar se rigen por su <b>legislación específica</b>. Las <b>ITV</b> exigen acreditar el seguro obligatorio en cada inspección; sin ello, el resultado <b>no puede ser favorable</b>.<br><b>Publicidad (79)</b>: las infracciones del art. 52 se sancionan según la legislación de <b>defensa de consumidores y usuarios</b>.",
@@ -386,7 +386,7 @@
   ["¿En cuánto puede incrementarse la multa por graduación?",["Un 30 %","Un 50 %","Un 10 %"],0],
   ["Si el infractor es menor de 18 años, ¿quién responde solidariamente de la multa?",["Sus padres, tutores, acogedores y guardadores, por este orden","Solo el propio menor","El titular del vehículo, en todo caso"],0],
   ["¿Quién responde de las infracciones de documentación y de las revisiones del vehículo?",["El titular o el arrendatario a largo plazo del vehículo","El conductor en el momento de la infracción","El taller que realizó la última revisión"],0],
-  ["Según los arts. 81 y 82 de la Ley de Tráfico, ¿en qué porcentaje pueden incrementarse las multas?",["30 %","10 %","50 %","20 %"],0,"d"],
+  ["Según los arts. 81 y 82 de la Ley de Tráfico, ¿en qué porcentaje pueden incrementarse las multas?",["En un 30 %","En un 10 %","En un 50 %","En un 20 %"],0,"d"],
   ["Según los arts. 81 y 82 de la Ley de Tráfico, ¿cuál es uno de los criterios de graduación de las sanciones?",["La reincidencia","El color del coche","La edad del coche","El domicilio"],0,"d"],
   ["Según el artículo 82.f del Real Decreto Legislativo 6/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial, señale la respuesta correcta:",["El conductor, será en todo caso responsable de las infracciones relativas a la documentación del vehículo, a los reconocimientos periódicos y a su estado de conservación, cuando las deficiencias afecten a las condiciones de seguridad del vehículo","El conductor será en todo caso responsable de las infracciones relativas a la documentación del vehículo, correspondiendo al titular, o el arrendatario a largo plazo, en el supuesto de que constase en el Registro de Vehículos del organismo autónomo Jefatura Central de Tráfico las relativas a los reconocimientos periódicos y a su estado de conservación, cuando las deficiencias afecten a las condiciones de seguridad del vehículo","El titular, o el arrendatario a largo plazo, en el supuesto de que constase en el Registro de Vehículos del organismo autónomo Jefatura Central de Tráfico, será en todo caso responsable de las infracciones relativas a la documentación del vehículo, a los reconocimientos periódicos y a su estado de conservación, cuando las deficiencias afecten a las condiciones de seguridad del vehículo"],2,"n","E26-61"]]},
 
@@ -414,8 +414,8 @@
   ["¿A partir de qué exceso de velocidad en vía urbana es delito?",["Más de 60 km/h sobre lo permitido","Más de 50 km/h sobre lo permitido","Más de 80 km/h sobre lo permitido"],0],
   ["Según el art. 379.1 del Código Penal, ¿a partir de qué exceso de velocidad es delito en vía interurbana?",["Más de 80 km/h sobre lo permitido","Más de 60 km/h sobre lo permitido","Más de 100 km/h sobre lo permitido"],0],
   ["Los trabajos en beneficio de la comunidad del art. 379 van de…",["31 a 90 días","10 a 40 días","30 a 60 días"],0],
-  ["Delito de velocidad: más de… km/h en vía urbana",["60","80","50","40"],0,"d"],
-  ["En vía interurbana, ¿en cuánto hay que superar la velocidad permitida para que sea delito (art. 379.1)?",["80 km/h","60 km/h","100 km/h","50 km/h"],0,"d"],
+  ["¿En cuánto hay que superar la velocidad permitida en vía urbana para que sea delito (art. 379.1 CP)?",["En 60 km/h","En 80 km/h","En 50 km/h","En 40 km/h"],0,"d"],
+  ["En vía interurbana, ¿en cuánto hay que superar la velocidad permitida para que sea delito (art. 379.1)?",["En 80 km/h","En 60 km/h","En 100 km/h","En 50 km/h"],0,"d"],
   ["¿Qué pena prevé el art. 379.1 del Código Penal por exceso de velocidad?",["Prisión de 3 a 6 meses, multa o trabajos","Prisión de 6 a 12 meses","Solo multa","Prisión de 1 a 2 años"],0,"d"],
   ["Según el art. 379.1 del Código Penal, el delito de exceso de velocidad se castiga, entre otras, con:",["Privación del permiso de más de 1 y hasta 4 años","Privación del permiso de 1 a 2 años","Privación del permiso de más de 1 y hasta 6 años"],0,"d"]]},
 
@@ -424,7 +424,7 @@
  "q":[
   ["¿A partir de qué tasa en aire espirado es siempre delito conducir?",["Más de 0,60 mg/l","Más de 0,25 mg/l","Más de 0,50 mg/l"],0],
   ["Según el art. 379.2 del Código Penal, conducir es delito en todo caso si la tasa de alcohol en sangre supera…",["Más de 1,2 g/l","Más de 0,5 g/l","Más de 0,8 g/l"],0],
-  ["Delito en todo caso superar… en aire espirado",["0,60 mg/l","0,25 mg/l","0,50 mg/l","1,2 mg/l"],0,"d"],
+  ["¿A partir de qué tasa en aire espirado es delito conducir con alcohol en todo caso?",["0,60 mg/l","0,25 mg/l","0,50 mg/l","1,2 mg/l"],0,"d"],
   ["¿A partir de qué tasa en sangre es delito conducir con alcohol en todo caso?",["1,2 g/l","0,5 g/l","0,8 g/l","0,3 g/l"],0,"d"],
   ["Constituye un delito contra la seguridad vial conducir con una tasa de alcohol en aire espirado superior a…",["0,40 mg/l","0,50 mg/l","0,60 mg/l"],2,"n","E26-62"]]},
 

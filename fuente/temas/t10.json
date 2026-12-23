@@ -8,7 +8,7 @@
   ["¿Qué diferencia a la masa del peso?",["La masa es una magnitud escalar y el peso es vectorial","La masa es vectorial y el peso escalar","Ambas son magnitudes vectoriales"],0],
   ["¿En qué unidades se expresa el peso específico?",["N/m³","kg/m³","Pa"],0],
   ["¿Qué tipo de magnitud es la masa?",["Escalar","Vectorial","Tensorial","Derivada"],0,"f"],
-  ["¿Por qué magnitud se divide la masa para obtener la densidad?",["Volumen","Superficie","Longitud","Tiempo"],0,"f"],
+  ["¿Por qué magnitud se divide la masa para obtener la densidad?",["El volumen","La superficie","La longitud","El tiempo"],0,"f"],
   ["Según el temario, la densidad y el peso específico se diferencian en que:",["La densidad es masa por volumen (kg/m³) y el peso específico es peso por volumen (N/m³)","La densidad es peso por volumen (N/m³) y el peso específico es masa por volumen (kg/m³)","La densidad es masa por superficie (kg/m²) y el peso específico es peso por superficie (N/m²)"],0,"n"]]},
 
 {"t":"Densidad relativa",
@@ -29,9 +29,9 @@
  "q":[
   ["¿Cómo varía la viscosidad de los gases al aumentar la temperatura?",["Aumenta","Disminuye","No varía"],0],
   ["¿Cómo se llama un fluido que carece de viscosidad?",["Fluido ideal","Fluido newtoniano","Fluido laminar"],0],
-  ["¿Cuándo se manifiesta la viscosidad de un fluido?",["En movimiento","En reposo","Frío","Comprimido"],0,"n"],
-  ["¿Qué ocurre con la viscosidad de los líquidos al subir la temperatura?",["Baja","Sube","Permanece","Se duplica"],0,"n"],
-  ["¿Qué ocurre con la viscosidad de los gases al subir la temperatura?",["Sube","Baja","Permanece","Se anula"],0,"n"]]},
+  ["¿Cuándo se manifiesta la viscosidad de un fluido?",["Cuando está en movimiento","Cuando está en reposo","Cuando está frío","Cuando está comprimido"],0,"n"],
+  ["¿Qué ocurre con la viscosidad de los líquidos al subir la temperatura?",["Que baja","Que sube","Que no cambia","Que se duplica"],0,"n"],
+  ["¿Qué ocurre con la viscosidad de los gases al subir la temperatura?",["Que sube","Que baja","Que no cambia","Que se anula"],0,"n"]]},
 
 {"t":"Capa límite",
  "x":"\"Un fluido en contacto con una frontera sólida tiene la <b>misma velocidad que la frontera</b>\" (Goldstein, 1939).<br>Por eso el rozamiento de un barco no es entre barco y agua, sino entre la capa de agua pegada al barco y la siguiente.",
@@ -72,7 +72,7 @@
   ["¿Qué toma como referencia la presión relativa?",["La presión atmosférica","El cero absoluto","La presión de vapor"],0],
   ["Según el temario, la presión absoluta:",["Toma como referencia el cero absoluto","Toma como referencia la presión atmosférica","Es la que miden los manómetros"],0,"n"],
   ["¿Qué tipo de presión miden los manómetros?",["Relativa","Absoluta","Dinámica","Total"],0,"n"],
-  ["¿Cómo se calcula la presión total?",["Estática + dinámica","Absoluta + relativa","Estática + atmosférica","Dinámica + hidrostática"],0,"n"]]},
+  ["¿Cómo se calcula la presión total?",["Sumando la estática y la dinámica","Sumando la absoluta y la relativa","Restando la dinámica a la estática","Multiplicando la estática por la dinámica"],0,"n"]]},
 
 {"t":"Equivalencias",
  "x":"<b>1 atm = 1,033 kg/cm² = 10,33 m.c.a. = 760 mm de Hg</b>.<br><b>1 bar = 100.000 Pa ≈ 1,019 kg/cm²</b>.<br>En la práctica: <b>10 m.c.a. ≈ 1 bar ≈ 1 kg/cm²</b>.",
@@ -89,7 +89,7 @@
  "q":[
   ["En un fluido en reposo, la presión en un punto depende de…",["La profundidad, no de la forma del recipiente","La forma y el volumen del recipiente","La superficie libre del líquido"],0],
   ["En un fluido en reposo la presión aumenta con…",["La profundidad","El volumen del recipiente","La forma del recipiente","La temperatura únicamente"],0,"n"],
-  ["La presión hidrostática depende de la profundidad y no de…",["La forma del recipiente","La densidad","La gravedad","La profundidad"],0,"n"],
+  ["La presión hidrostática depende de la profundidad y no de…",["La forma del recipiente","La densidad del líquido","La gravedad","La altura de líquido que hay encima"],0,"n"],
   ["Dos depósitos de forma distinta tienen la misma altura de agua. La presión en el fondo es:",["Igual en los dos","Mayor en el más ancho","Mayor en el que tenga más litros"],0,"n"]]},
 
 {"t":"Principio de Pascal",
@@ -119,7 +119,7 @@
   ["¿En qué régimen funcionan la mayoría de instalaciones de bomberos?",["Turbulento","Laminar","De transición"],0],
   ["¿Por debajo de qué número de Reynolds el flujo es laminar?",["2.000","4.000","1.000","10.000"],0,"n"],
   ["Según el temario, el régimen turbulento se produce por:",["Las dos son correctas","Velocidades altas del fluido","Cambios bruscos de dirección o sección, como codos o estrechamientos"],0,"n"],
-  ["¿Qué régimen de flujo hay con un número de Reynolds entre 2.000 y 4.000?",["Transición","Laminar","Turbulento","Estático"],0,"d"],
+  ["¿Qué régimen de flujo hay con un número de Reynolds entre 2.000 y 4.000?",["El de transición","El laminar","El turbulento","El estático"],0,"d"],
   ["Según el número de Reynolds, el régimen de un fluido se considera turbulento cuando dicho número es:",["Superior a 4.000","Inferior a 2.000","Superior a 1.000"],0,"d"]]},
 
 {"t":"Caudal y continuidad",
@@ -138,7 +138,7 @@
   ["Según Bernoulli, si baja la sección en tubería horizontal…",["Aumenta la velocidad y disminuye la presión","Aumenta la presión y disminuye la velocidad","Aumentan la velocidad y la presión"],0,"n"],
   ["En una tubería horizontal por la que circula un fluido ideal e incompresible, existe un tramo en el que el conducto se estrecha y posteriormente recupera su diámetro original. ¿Cuál de las siguientes afirmaciones es correcta respecto al comportamiento del fluido en la zona más estrecha?",["La velocidad disminuye y la presión aumenta.","La velocidad aumenta y la presión disminuye.","La velocidad y la presión aumentan simultáneamente."],1,"n","E26-35"],
   ["Un fluido ideal sube por una tubería de sección constante. Según Bernoulli:",["Gana energía potencial a costa de la presión","Gana presión a costa de la velocidad","Mantiene la misma presión"],0,"n"],
-  ["Según Bernoulli, en un fluido ideal permanece constante la suma de:",["Presión, velocidad y altura, como energías","Presión y caudal","Densidad y temperatura"],0,"n"]]},
+  ["Según Bernoulli, en un fluido ideal permanece constante la suma de:",["Presión, velocidad y altura, como energías","Presión, caudal y temperatura, como energías","Densidad, sección y viscosidad del fluido"],0,"n"]]},
 
 {"t":"Torricelli",
  "x":"Aplicación de Bernoulli: la velocidad de salida por un orificio de un depósito es la de un cuerpo en <b>caída libre</b> desde la superficie del líquido hasta el orificio (v = √2gh).<br>En la práctica sirve para calcular el <b>caudal en lanza</b>, con un factor K entre <b>0,9 y 0,98</b> por la contracción de la vena líquida.",
@@ -162,7 +162,7 @@
   ["¿Qué otro nombre recibe el golpe de ariete?",["Pulso de Zhukowski","Efecto Venturi","Cavitación"],0],
   ["¿Cómo se minimiza el golpe de ariete?",["Abriendo y cerrando las llaves de forma lenta y controlada","Aumentando la presión de la bomba","Usando chorro sólido"],0],
   ["¿Qué produce el golpe de ariete?",["Variación brusca del caudal","Sobrecalentamiento","Aire en la bomba","Falta de cebado"],0,"n"],
-  ["¿Con qué otro nombre se conoce el golpe de ariete?",["Zhukowski","Torricelli","Reynolds","Pascal"],0,"n"]]},
+  ["¿Con qué otro nombre se conoce el golpe de ariete?",["Pulso de Zhukowski","Efecto Torricelli","Número de Reynolds","Principio de Pascal"],0,"n"]]},
 
 {"t":"Minimización del golpe de ariete",
  "x":"El golpe de ariete produce un incremento súbito de la presión que se traduce en una reacción brusca de la instalación. Para reducirlo se aconseja que las <b>aperturas y cierres</b> se hagan de forma <b>lenta y controlada</b>, aumentando el tiempo de maniobra, de modo que la variación de caudal no sea brusca y la instalación absorba el esfuerzo progresivamente.",
@@ -187,7 +187,7 @@
  "ic":"Curva característica de la bomba",
  "q":[
   ["¿Cuándo es máxima la altura manométrica de una bomba centrífuga?",["Con caudal nulo, válvulas cerradas","Con caudal máximo","En el punto óptimo de rendimiento"],0],
-  ["En la curva característica de una bomba, ¿con qué caudal es máxima la altura manométrica?",["Nulo (válvulas cerradas)","Máximo","Medio","Óptimo"],0,"n"],
+  ["En la curva característica de una bomba, ¿con qué caudal es máxima la altura manométrica?",["Con caudal nulo (válvulas cerradas)","Con el caudal máximo","Con un caudal medio","Con el caudal óptimo"],0,"n"],
   ["En la curva característica el eje X es el…",["Caudal","Presión","Rendimiento","Potencia"],0,"n"]]},
 
 {"t":"Aspiración",
@@ -205,7 +205,7 @@
  "q":[
   ["¿En qué caso no es necesario cebar la bomba?",["Cuando el agua a aspirar está por encima de la bomba","Cuando el caudal es bajo","Cuando la bomba gira a pocas revoluciones"],0],
   ["¿Qué aprovecha el cebado por eyector de gases?",["El efecto Venturi de los gases de escape del motor","Una bomba de vacío eléctrica","Un depósito de agua auxiliar"],0],
-  ["¿Qué debe hacerse con una bomba centrífuga antes de arrancarla, ya que apenas aspira?",["Inundarse antes de arrancar","Arrancar en seco","Trabajar sin agua","Aspirar de pie"],0,"n"],
+  ["¿Qué debe hacerse con una bomba centrífuga antes de arrancarla, ya que apenas aspira?",["Inundarla (cebarla)","Hacerla girar en seco","Vaciarla de agua","Abrir la impulsión"],0,"n"],
   ["¿Qué le ocurre al rodete de una bomba centrífuga si gira sin cebar?",["Gira sin lubricación ni refrigeración y puede averiarse","Genera demasiada presión y revienta las mangueras","Comprime el aire y lo envía a la lanza","Consume el aceite del motor"],0,"n"]]},
 
 {"t":"Cavitación",
@@ -222,9 +222,9 @@
  "x":"<b>En paralelo</b>: misma altura manométrica, <b>se suman los caudales</b>.<br><b>En serie</b>: mismo caudal, <b>se suman las presiones</b>. Adecuado para impulsiones a <b>gran altura</b>.",
  "q":[
   ["Para impulsar agua a gran altura, ¿cómo conviene acoplar las bombas?",["En serie, para sumar presiones","En paralelo, para sumar caudales","En paralelo, para sumar presiones"],0],
-  ["¿Qué ocurre al acoplar dos bombas en paralelo?",["Se suman los caudales","Se suman las presiones","Se suman alturas","Se anula el caudal"],0,"n"],
-  ["¿Qué ocurre al acoplar dos bombas en serie?",["Mismo caudal, se suman presiones","Se suman caudales","Misma presión","Se anula la altura"],0,"n"],
-  ["¿Para qué es adecuado el acoplamiento de bombas en serie?",["Impulsiones a gran altura","Grandes caudales","Aspiración","Estanques"],0,"n"]]}]},
+  ["¿Qué ocurre al acoplar dos bombas en paralelo?",["Que se suman los caudales","Que se suman las presiones","Que se restan los caudales","Que se anula el caudal"],0,"n"],
+  ["¿Qué ocurre al acoplar dos bombas en serie?",["Que se suman las presiones con el mismo caudal","Que se suman los caudales con la misma presión","Que se restan las presiones","Que se anula la altura"],0,"n"],
+  ["¿Para qué es adecuado el acoplamiento de bombas en serie?",["Para impulsar a gran altura","Para dar grandes caudales","Para aspirar a más profundidad","Para llenar estanques"],0,"n"]]}]},
 
 {"nv":3,"t":"Instalación hidráulica","c":[
 {"t":"Ecuación de línea",
@@ -232,7 +232,7 @@
  "q":[
   ["En la ecuación de línea PB = PL + HG + PC, ¿qué representa HG?",["El desnivel entre la bomba y la lanza","Las pérdidas de carga","La presión en punta de lanza"],0],
   ["En PB = PL + HG + PC, PL es…",["La presión en punta de lanza","La presión en bomba","La pérdida de carga","La altura geométrica"],0,"n"],
-  ["En la ecuación de la línea, ¿cuándo es positiva la altura geométrica (HG)?",["Se sube","Se baja","Hay pérdida","Hay lanza"],0,"n"],
+  ["En la ecuación de la línea, ¿cuándo es positiva la altura geométrica (HG)?",["Cuando se sube","Cuando se baja","Cuando hay pérdida de carga","Cuando se cierra la lanza"],0,"n"],
   ["Señalar la opción falsa. Las pérdidas de carga de una manguera son:",["Proporcionales al cuadrado de la velocidad","Proporcionales al diámetro de la manguera","Proporcionales a la rugosidad interna de la manguera"],1,"n","E26-17"]]},
 
 {"t":"Pérdidas de carga",
@@ -266,7 +266,7 @@
  "q":[
   ["¿Con qué configuración se consigue el alcance máximo de una lanza?",["Efecto chorro y apertura máxima de caudal","Cono abierto a 90º","Caudal mínimo y presión máxima"],0],
   ["El alcance depende sobre todo del diámetro de la lanza y de…",["La presión a su entrada","El caudal de la bomba","La altura","La temperatura"],0,"n"],
-  ["¿Con qué tipo de chorro y apertura se logra el máximo alcance?",["Chorro y apertura máxima","Cono abierto","Niebla","Cortina"],0,"n"]]},
+  ["¿Con qué tipo de chorro y apertura se logra el máximo alcance?",["Con chorro y la apertura máxima","Con cono abierto","Con niebla","Con cortina"],0,"n"]]},
 
 {"t":"Reacción en lanza",
  "x":"Por acción y reacción la lanza produce un <b>retroceso</b> sobre el portador. Aumenta con la presión y con el diámetro.<br>Con cono abierto el empuje baja hasta anularse hacia los <b>180º</b>. Un tendido en espera debe dejarse en <b>cortina de protección</b>.",
@@ -275,7 +275,7 @@
   ["¿En qué posición debe dejarse un tendido en espera?",["En cortina de protección","En chorro sólido","Con la lanza cerrada y la bomba a máxima presión"],0],
   ["El retroceso de la lanza aumenta con la presión y con…",["El diámetro","La longitud","El material","La temperatura"],0,"n"],
   ["Según el temario, la reacción en lanza:",["Aumenta con la presión y con el diámetro de salida","Aumenta al abrir el cono y es máxima hacia los 180º","Las dos son correctas"],0,"n"],
-  ["¿Cómo se deja un tendido de manguera en espera?",["Cortina de protección","Chorro","Niebla","Cono cerrado"],0,"n"]]}]},
+  ["¿Cómo se deja un tendido de manguera en espera?",["En cortina de protección","En chorro","En niebla","En cono cerrado"],0,"n"]]}]},
 
 {"nv":2,"t":"Ampliación: empuje y unidades","c":[
 {"t":"Empuje hidrostático y unidades de presión",

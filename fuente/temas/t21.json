@@ -20,7 +20,7 @@
   ["¿De qué color son los cables de alto voltaje en VE y VH?",["Naranja","Rojo","Amarillo"],0],
   ["¿Dónde suelen ir las baterías AV en los autobuses?",["En el techo","Bajo el piso","En el motor"],0],
   ["¿Qué tensión pueden alcanzar los cables de alto voltaje?",["750 V","230 V","1.500 V"],0],
-  ["¿Entre qué tensiones trabajan las baterías de alto voltaje?",["100 y 600 V","12 y 24 V","1.000 y 2.000 V","10 y 50 V"],0,"n"],
+  ["¿Entre qué tensiones trabajan las baterías de alto voltaje?",["Entre 100 y 600 V","Entre 12 y 24 V","Entre 1.000 y 2.000 V","Entre 10 y 50 V"],0,"n"],
   ["Según el temario, en un vehículo se considera «alto voltaje»:",["El de los componentes de tracción, aunque sea baja tensión según el REBT","Solo el superior a 1.000 V en alterna y 1.500 V en continua","El de la batería auxiliar de 12 V"],0,"n"]]},
 
 {"t":"Identificación y seguridad",
@@ -48,9 +48,9 @@
   ["¿A qué presión se almacena el GNC?",["200 bar","2–15 bar","7–10 bar"],0],
   ["En caso de fuga, ¿qué gas se acumula en las zonas bajas?",["GLP","GNC","GNL"],0],
   ["¿A qué temperatura se licúa el GNL?",["−161 ºC","−42 ºC","−20 ºC"],0],
-  ["¿Por qué gases está formado el GLP?",["Butano y propano","Metano","Etano","Hidrógeno"],0,"n"],
+  ["¿Por qué gases está formado el GLP?",["Por butano y propano","Por metano","Por etano","Por hidrógeno"],0,"n"],
   ["¿Hasta qué porcentaje se llena un depósito de GLP?",["80 %","100 %","50 %","95 %"],0,"n"],
-  ["¿Cómo es el GLP respecto al aire?",["Pesado","Ligero","Igual","Frío"],0,"n"],
+  ["¿Cómo es el GLP respecto al aire?",["Más pesado","Más ligero","Igual de pesado","Más frío"],0,"n"],
   ["Según el temario, el GNC:",["Es metano comprimido a 200 bar, más ligero que el aire, que se disipa","Es butano y propano licuados a 2-15 bar, más pesados que el aire","Es metano licuado a −161 ºC y 7-10 bar"],0,"d"],
   ["¿Cuáles son los límites de inflamabilidad del GLP?",["2 % - 9 %","5 % - 15 %","1 % - 5 %","10 % - 50 %"],0,"d"],
   ["Los combustibles gaseosos más utilizados para la automoción son GLP, GNC y GNL. Indique cuál de las siguientes afirmaciones describe correctamente su composición principal.",["El GLP está compuesto principalmente por metano, mientras que el GNC y el GNL están formados por una mezcla de propano y butano","El GLP y el GNC están compuesto principalmente por metano, mientras que el GNL está formado por una mezcla de propano y butano","El GLP está compuesto principalmente por una mezcla de propano y butano, mientras que tanto el GNC, como el GNL están compuestos casi en su totalidad por metano"],2,"n","E26-42"],
@@ -64,7 +64,7 @@
   ["¿Qué forma tiene habitualmente el depósito de GLP de un turismo convertido?",["Toroidal, en el hueco de la rueda de repuesto, o cilíndrica","Esférica, en el techo del vehículo","De composite, bajo los asientos traseros"],0],
   ["¿Cómo funciona un vehículo Bi-Fuel?",["Gasolina o gas alternativamente","Gas y diésel mezclados","Solo gas"],0],
   ["¿Qué es un sistema de combustible Bi-Fuel?",["Un vehículo de gasolina convertido a gas, con conmutador en el salpicadero","Un vehículo que usa una mezcla de gas y diésel a la vez","Un vehículo que funciona solo con gas"],0,"n"],
-  ["¿Qué es un sistema de combustible Dual Fuel?",["Mezcla de gas y diésel","Gasolina y gas","Solo GLP","Eléctrico y gas"],0,"n"]]},
+  ["¿Qué es un sistema de combustible Dual Fuel?",["El que usa una mezcla de gas y diésel","El que usa gasolina o gas, a elegir","El que solo usa GLP","El que combina electricidad y gas"],0,"n"]]},
 
 {"t":"Seguridad y riesgos del gas",
  "x":"Válvulas: límite de llenado (GLP y GNL), <b>exceso de flujo</b>, <b>sobrepresión</b> (GLP y GNL), <b>termofusible</b> (abre a unos <b>110 ºC</b>), electroválvula y llave de cierre manual. Caja estanca en turismos.<br>Riesgos: <b>antorcha de fuego</b>, explosión del depósito o de la fuga, asfixia en recinto cerrado.<br><b>GLP</b>: la válvula de sobrepresión libera a <b>27 bar</b> de forma intermitente; si el vehículo está <b>volcado</b>, la fase líquida la bloquea (riesgo de explosión).<br><b>GNC</b>: solo termofusible; en depósitos largos el fuego puede debilitar una zona alejada de la válvula.",
@@ -96,13 +96,13 @@
   ["Ante una antorcha de gas natural en un recinto confinado…",["No se extingue la antorcha y se protege el entorno","Se apaga inmediatamente con polvo químico","Se cubre con espuma de alta expansión"],0],
   ["¿Qué perímetro es aconsejable en un incendio de vehículo con baterías de alto voltaje o gas?",["50 m","10 m","100 m","200 m"],0,"n"],
   ["En un incendio de vehículo, en la aproximación (10 m) y extinción se emplean:",["125 l/min con cono de 45º","250 l/min a chorro","500 l/min con cono de 90º"],0,"n"],
-  ["¿Qué caudal y cono se emplean en la aproximación (10 m) y extinción de un vehículo incendiado?",["125 l/min y cono de 45º","250 l/min a chorro","500 l/min","50 l/min"],0,"n"]]},
+  ["¿Qué caudal y cono se emplean en la aproximación (10 m) y extinción de un vehículo incendiado?",["125 l/min y cono de 45º","250 l/min a chorro","500 l/min y cono de 90º","50 l/min a chorro"],0,"n"]]},
 
 {"t":"Accidente, fuga e inmersión",
  "x":"<b>Accidente</b>: los apoyos de la estabilización no deben coincidir con componentes de AV o gas; no cortar en esas zonas. Una fuga de electrolito es poco probable (celdas estancas); absorberla con EPI.<br><b>Fuga de gas</b>: perímetro de <b>50 m</b>, sin fuentes de ignición, agua presurizada, explosímetro, priorizar el <b>cierre de depósitos</b>, diluir la nube y ventilar. Riesgo de <b>quemadura por frío</b>.",
  "q":[
   ["¿Qué perímetro se recomienda ante una fuga de gas vehicular?",["50 m","10 m","200 m"],0],
-  ["¿Con qué no deben coincidir los apoyos de estabilización en un vehículo de gas o alto voltaje?",["Componentes de AV o gas","El suelo","Las ruedas","El chasis"],0,"n"],
+  ["¿Con qué no deben coincidir los apoyos de estabilización en un vehículo de gas o alto voltaje?",["Con los componentes de alto voltaje o de gas","Con el suelo","Con las ruedas","Con el chasis"],0,"n"],
   ["En una fuga de gas de un vehículo se debe priorizar:",["El cierre de los depósitos","El corte del pilar A","La retirada inmediata del vehículo con grúa"],0,"n"]]}]},
 
 {"nv":3,"t":"Técnicas de conducción","c":[
@@ -114,7 +114,7 @@
   ["¿A qué distancia debe estar el reposacabezas de la cabeza?",["4–6 cm, nunca más de 9","10–15 cm","Pegado"],0],
   ["¿Qué inclinación máxima del asiento evita el efecto submarino?",["25º","45º","10º"],0],
   ["¿Qué distancia mínima debe haber entre volante y conductor por el airbag?",["30 cm","10 cm","50 cm"],0],
-  ["En la postura de conducción, con los brazos estirados, ¿dónde debe tocar la muñeca?",["La parte superior del volante","El centro","La parte inferior","El freno"],0,"n"]]},
+  ["En la postura de conducción, con los brazos estirados, ¿dónde debe tocar la muñeca?",["En la parte superior del volante","En el centro del volante","En la parte inferior del volante","En la palanca de cambios"],0,"n"]]},
 
 {"t":"Conducción de emergencia",
  "x":"Objetivo: llegar <b>rápido pero con seguridad</b>, nunca a cualquier precio. Conducción <b>defensiva</b>.<br>El tren de salida va en <b>convoy</b> (al ritmo del más lento) o de forma independiente.<br>Rectas para ganar velocidad; curvas a velocidad <b>moderada y constante</b>. Frenar fuerte <b>en línea recta</b>, reducir sin dejar de frenar, y <b>soltar el freno justo al inicio de la curva</b>; manos en las <b>tres menos cuarto</b> y salir acelerando.",
@@ -123,7 +123,7 @@
  "q":[
   ["¿Cuándo se suelta el freno al tomar una curva en conducción de emergencia?",["Justo al inicio de la curva","A mitad de la curva","Antes de reducir"],0],
   ["¿En qué posición van las manos al trazar la curva?",["Las tres menos cuarto","Las doce","Las diez y diez"],0],
-  ["¿Cuál es el objetivo de la conducción de emergencia?",["Llegar rápido pero con seguridad","A cualquier precio","Primero llegar","Reducir consumo"],0,"n"]]},
+  ["¿Cuál es el objetivo de la conducción de emergencia?",["Llegar rápido pero con seguridad","Llegar el primero","Llegar a cualquier precio","Reducir el consumo"],0,"n"]]},
 
 {"t":"Conducción 4x4",
  "x":"<b>Tracción permanente</b>: diferencial central; bloquearlo reparte la fuerza a partes iguales (hielo, nieve, barro). <b>Conectable</b>: 4x2 con conexión 4x4.<br>Palancas: <b>2H</b> carretera · <b>4H</b> campo con poca adherencia · <b>N</b> toma de fuerza (cabrestante) · <b>4L</b> reductora para gran dificultad.<br><b>Reductora</b>: más fuerza y menos velocidad. Bloqueo simulado del diferencial con freno de mano (trasero) o de servicio (delantero).<br>Ángulos de <b>ataque</b>, <b>salida</b> y <b>ventral</b>; altura libre; profundidad de vadeo (admisión de aire).",
@@ -133,8 +133,8 @@
   ["¿Qué posición de palanca usa la reductora en tracción conectable?",["4L","4H","2H"],0],
   ["La posición N de la palanca del 4x4 sirve para…",["La toma de fuerza (cabrestante, bomba)","Circular por carretera","Bloquear el diferencial"],0],
   ["El ángulo formado por las líneas desde los neumáticos hasta el centro de los bajos es el…",["Ángulo ventral","Ángulo de ataque","Ángulo de salida"],0],
-  ["¿Para qué tipo de conducción se usa la posición 2H en un 4x4?",["Carretera","Campo con poca adherencia","Neutro","Reductora"],0,"n"],
-  ["¿Para qué tipo de conducción se usa la posición 4H en un 4x4?",["Campo con poca adherencia","Carretera","Neutro","Autopista"],0,"n"],
+  ["¿Para qué tipo de conducción se usa la posición 2H en un 4x4?",["Para carretera","Para campo con poca adherencia","Para remolcar en punto muerto","Para pendientes, con reductora"],0,"n"],
+  ["¿Para qué tipo de conducción se usa la posición 4H en un 4x4?",["Para campo con poca adherencia","Para carretera seca","Para remolcar en punto muerto","Para autopista"],0,"n"],
   ["En un vehículo 4x4 conectable, la posición 4L de la palanca corresponde a:",["Tracción a las cuatro ruedas con reductora, para gran dificultad","Tracción a las cuatro ruedas para carretera","Punto muerto para utilizar la toma de fuerza"],0,"d"]]},
 
 {"t":"Arena, barro y nieve",
@@ -144,7 +144,7 @@
   ["En arena blanda, la presión de los neumáticos no debe bajar de…",["1,5 bar","0,5 bar","3 bar"],0],
   ["¿Qué se recomienda en barro atrapador?",["Cadenas, reductora y marchas cortas","Marchas largas y sin reductora","Frenar a menudo"],0],
   ["Según el temario, en barro atrapador se recomienda:",["Cadenas, reductora y marchas cortas","Marchas largas y altas revoluciones, siguiendo las roderas","Neumáticos a la máxima presión y sin reductora"],0,"n"],
-  ["¿A qué hora del día se conduce mejor sobre arena?",["Primera hora","Mediodía","Tarde","Noche"],0,"n"]]},
+  ["¿A qué hora del día se conduce mejor sobre arena?",["A primera hora","A mediodía","Por la tarde","A cualquier hora"],0,"n"]]},
 
 {"t":"Ángulos y altura libre de la 4x4",
  "x":"<b>Ángulo de ataque</b>: máximo que puede formar el suelo con la parte delantera sin tocarla. <b>Ángulo de salida</b>: lo mismo para la parte trasera. <b>Ángulo ventral</b>: el que puede formar el suelo con la parte central. <b>Altura libre</b>: distancia desde el suelo hasta el punto más bajo del vehículo. <b>Profundidad de vadeo</b>: altura máxima de agua que puede atravesar.",

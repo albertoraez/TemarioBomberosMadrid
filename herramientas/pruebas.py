@@ -128,6 +128,79 @@ async def atras(p):
     si('atrás en una sesión la deja a medias', await p.evaluate("CURV==='home'&&SES!==null&&document.querySelector('#b-study').textContent==='Continuar sesión'"))
     await p.evaluate("()=>{SES=null;saveSES();renderHome()}")
 
+async def botones(p, alto):
+    """Ninguna pregunta deja los botones fuera de la pantalla, ni en la sesión ni en el simulacro."""
+    r = await p.evaluate("""()=>{const fuera=[];document.body.classList.add('studying');
+      const visible=e=>{const r=e.getBoundingClientRect();return r.height>0&&r.top>=0&&r.bottom<=innerHeight+1};
+      const largas=QS.filter(q=>q.o.join('').length+q.p.length>230);
+      showView('study');for(const q of largas){SES=null;buildSession({items:[{card:q.card,qi:q.qi}]});SES.Q[0].hyOk=1;renderItem();
+        document.querySelector('#st-panel .opt').click();const g=document.querySelector('#go');if(!g||!visible(g))fuera.push('sesión '+q.qid)}
+      SES=null;saveSES();showView('test');document.querySelector('#test-setup').style.display='none';document.querySelector('#test-run').style.display='flex';
+      TR={sim:1,items:largas.map(q=>({...mkQ(q.card,q.qi,'mc'),a:0,cf:'s'})),i:1,mode:'end',time:false,t0:Date.now(),done:false};
+      for(;TR.i<TR.items.length-1;TR.i++){renderTQ();if(!visible(document.querySelector('#tq-next')))fuera.push('test '+TR.items[TR.i].q.qid)}
+      TR=null;saveTR();closeTest(1);document.body.classList.remove('studying');go('home');return [largas.length,fuera]}""")
+    si(f'botones dentro de la pantalla a {alto} px de alto ({r[0]} preguntas largas)', r[0] > 200 and not r[1], (len(r[1]), r[1][:5]))
+
+# nube falsa: guarda una fila por usuario, con su hora, y cuenta lo que se baja y se sube
+NUBE = """()=>{window.F=window.F||{filas:{},bajadas:0,subidas:0,miradas:0};let n=0;
+  const q=(id,cols)=>({maybeSingle:async()=>{const f=F.filas[id];if(cols==='updated_at')F.miradas++;else F.bajadas++;return {data:f?JSON.parse(JSON.stringify(cols==='updated_at'?{updated_at:f.updated_at}:f)):null}}});
+  SB.c={rpc:async()=>({}),auth:{signOut:async()=>{}},from:t=>({insert:async()=>({}),select:c=>({eq:(_,id)=>q(id,c)}),
+    upsert:o=>({select:()=>({maybeSingle:async()=>{F.subidas++;F.filas[o.user_id]={data:JSON.parse(JSON.stringify(o.data)),updated_at:'t'+(++window.HORA||(window.HORA=1))};return {data:{updated_at:F.filas[o.user_id].updated_at}}}})})})};
+  SB.u={id:'u1',email:'a@b.c'};SB.rev=null;SB.busy=false}"""
+async def nube(p):
+    await p.evaluate(NUBE); n = await p.evaluate("Object.keys(S.cards).length")
+    await p.evaluate("sbSync()"); await p.evaluate("sbSync()"); await p.evaluate("sbSync()")
+    r = await p.evaluate("[F.bajadas,F.subidas,F.miradas]"); si('sin cambios no baja ni sube nada', r[0] == 1 and r[1] == 1 and r[2] == 2, r)
+    # otro dispositivo cambia la fecha del examen
+    await p.evaluate("()=>{const f=F.filas.u1;f.data.set.exam='2028-05';f.data.sat=Date.now()+10;f.updated_at='otro'}"); await p.evaluate("sbSync()")
+    si('un ajuste hecho en otro dispositivo llega', await p.evaluate("S.set.exam") == '2028-05')
+    # primer ajuste nada más abrir
+    await p.evaluate("()=>{S.sat=1;S.set.npd=11;save()}"); si('el primer ajuste tras abrir apunta su hora', await p.evaluate("S.sat>1"))
+    # borrar, restaurar y sincronizar
+    r = await p.evaluate("""async()=>{const copia=btoa(unescape(encodeURIComponent(JSON.stringify(S))));S=JSON.parse(JSON.stringify(DEF));S.uid='u1';S.rst=Date.now();save();await sbSync();const a=Object.keys(S.cards).length;
+      document.querySelector('#set-box').value=copia;document.querySelector('#set-imp-ok').click();await new Promise(r=>setTimeout(r,200));await sbSync();return [a,Object.keys(S.cards).length,Object.keys(F.filas.u1.data.cards).length]}""")
+    si('borrar → restaurar → sincronizar conserva la copia', r == [0, n, n], r)
+    # otra cuenta en el mismo dispositivo
+    r = await p.evaluate("""async()=>{SB.u={id:'u2',email:'c@d.e'};SB.rev=null;await sbSync();const a=[Object.keys(S.cards).length,Object.keys(F.filas.u2.data.cards).length];SB.u={id:'u1',email:'a@b.c'};SB.rev=null;await sbSync();return [...a,Object.keys(S.cards).length]}""")
+    si('dos cuentas no mezclan su progreso', r == [0, 0, n], r)
+    await p.evaluate("()=>{SB.c=null;SB.u=null}")
+
+async def dias(p):
+    # fallar y salir deja la tarjeta fallada; salir en el mapa no da nada por visto
+    r = await p.evaluate("""()=>{SES=null;const c=CARDS.find(c=>cs(c.id)&&cs(c.id).s>15);const a={...cs(c.id)};buildSession({items:[{card:c,qi:0}]});SES.free=false;showView('study');renderItem();const h=document.querySelector('#hy-show');if(h)h.click();
+      const it=SES.Q[0];document.querySelectorAll('#st-panel .opt')[(it.Qi.corr+1)%3].click();exitStudy();const b=cs(c.id);return [a.s,b.s,(b.l||0)-(a.l||0)]}""")
+    si('fallar y salir cuenta como fallo', r[1] < r[0] and r[2] == 1, r)
+    r = await p.evaluate("""()=>{const g=JSON.stringify(S);S=JSON.parse(JSON.stringify(DEF));SES=null;startStudy();const k=SES.Q[0].k;exitStudy();const n=Object.keys(S.cards).length;S=JSON.parse(g);save();renderHome();return [k,n]}""")
+    si('salir en el mapa no da tarjetas por vistas', r == ['map', 0], r)
+    # sesión de ayer sin acabar, y app abierta de un día para otro
+    r = await p.evaluate("""()=>{const g=JSON.stringify(S),T0=today;S=JSON.parse(JSON.stringify(DEF));CARDS.forEach(c=>{S.maps[c.tema]={at:1};S.mq[c.tema]={done:1,at:1}});buildSession({});SES.i=SES.Q.findIndex(x=>x.k==='learn');saveSES();go('home');
+      const h=document.querySelector('#h-date').textContent;today=()=>T0()+1;nuevoDia();const o=[SES===null,Object.keys(S.cards).length,S.daily.d===T0()+1,S.daily.nw];today=T0;DIA=T0();S=JSON.parse(g);save();renderHome();return o}""")
+    si('al cambiar de día se cierra la sesión y lo leído queda visto', r == [True, 1, True, 0], r)
+    r = await p.evaluate("""()=>{const b=JSON.parse(JSON.stringify(S.streak)),D=S.rs;const n=streakN();return n>=12}"""); si('racha', r)
+
+async def teclas(p):
+    await p.evaluate("()=>{SES=null;TT.src='all';TT.n=10;TT.mode='end';showView('test');renderTestSetup();startTest(false);pauseTest();go('home')}")
+    for k in ('a', '1', 'ArrowRight'): await p.keyboard.press(k)
+    si('un test en pausa no se contesta desde Hoy', await p.evaluate("TR.i===0&&TR.items.every(x=>x.a===null)"))
+    await p.evaluate("()=>{TR=null;saveTR();const c=CARDS.find(c=>cs(c.id));buildSession({items:[{card:c,qi:0},{card:c,qi:1}]});SES.Q[0].hyOk=1;document.body.classList.add('studying');showView('study');renderItem();document.querySelectorAll('#st-panel .opt')[SES.Q[0].Qi.corr].click();document.querySelector('.doubt').focus()}")
+    await p.keyboard.press('Enter'); si('Intro en «Lo he dudado» no avanza', await p.evaluate("SES.i===0&&!!document.querySelector('.doubt.on')"))
+    await p.evaluate("()=>{SES=null;saveSES();document.body.classList.remove('studying');go('home')}")
+
+async def hasta_examen(nav):
+    """Simula el motor real hasta el examen: 20 minutos al día, seis días de cada siete."""
+    p = await pagina(nav, semilla=False)
+    r = await p.evaluate("""()=>{let sd=3;Math.random=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};save=()=>{};toast=()=>{};rq=()=>{};S.set.snd=0;
+      S=JSON.parse(JSON.stringify(DEF));S.set.snd=0;CARDS.forEach(c=>{S.maps[c.tema]={at:1};S.mq[c.tema]={done:1,at:1}});const D0=today();let DIAX=D0,todas=0,pred=0,parada=0;today=()=>DIAX;
+      for(let k=0;daysLeft()>0;k++,DIAX++){rollDay();if(k%7===6)continue;const P=blockPlan();if(!P.nr&&!P.nl)continue;if(!todas&&!brake().n)parada++;buildSession({});S.time[DIAX]={x:{h:1200,t:0,p:0}};
+        for(const id of Object.keys(SES.st)){const s=cs(id),it=SES.Q.find(q=>q.k==='q'&&!q.pre&&q.card.id===id);let ok=true;if(s){ok=Math.random()<cardR(s)*.95;const x=S.rs[DIAX]||(S.rs[DIAX]=[0,0]);x[0]++;if(ok)x[1]++}
+          Object.assign(SES.st[id],{first:ok?1:0,f1:it.form,q1:it.qi,left:0,fail:ok?0:1});finishCard(id)}
+        SES=null;vuCheck();if(!todas&&CARDS.every(c=>cs(c.id)))todas=k;if(k===91)pred=proj().laps}
+      return {todas,parada,vueltas:vuN()-1+CARDS.filter(vuDone).length/CARDS.length,pred,R:CARDS.reduce((a,c)=>a+(cs(c.id)?cardR(cs(c.id)):0),0)/CARDS.length,nota:estN()}}""")
+    si('en 13 meses da tiempo a todo el temario', 0 < r['todas'] < 330 and r['parada'] == 0, r)
+    si('llega al examen recordando más del 90 %', r['R'] > .9, r)
+    si('la previsión de vueltas acierta a ojo', abs(r['pred'] - r['vueltas']) <= max(1.5, r['vueltas'] * .5), r)
+    print('  simulación:', {k: round(v, 2) for k, v in r.items()})
+
 async def pantallas(p, pre):
     for t in ('home', 'pl', 'temario', 'prog'):
         await p.evaluate(f"go('{t}')"); await p.wait_for_timeout(120); await cap(p, f'{pre}-{t}')
@@ -140,14 +213,17 @@ async def main():
     async with async_playwright() as pw:
         nav = await pw.chromium.launch(channel='chrome')
         p = await pagina(nav)
-        for f in (contenido, motor, sesion, teclado, tests, atras): 
+        for f in (contenido, motor, sesion, teclado, tests, atras, dias, teclas, nube):
             try: await f(p)
             except Exception as e: mal.append(f'{f.__name__}: {str(e)[:300]}')
         await pantallas(p, 'movil'); si('sin errores en móvil', not p.errores, p.errores[:3])
         for pre, w, h, o, m in (('estrecho', 320, 640, False, True), ('tablet', 820, 1180, False, True), ('pc', 1366, 768, False, False), ('oscuro', 390, 844, True, True)):
-            q = await pagina(nav, w, h, oscuro=o, movil=m); await pantallas(q, pre); si(f'sin errores en {pre}', not q.errores, q.errores[:3])
+            q = await pagina(nav, w, h, oscuro=o, movil=m); await pantallas(q, pre)
+            if h <= 844: await botones(q, h)
+            si(f'sin errores en {pre}', not q.errores, q.errores[:3])
         q = await pagina(nav, semilla=False); await cap(q, 'nuevo-hoy'); await q.click('#b-study'); await q.wait_for_timeout(150); await cap(q, 'nuevo-mapa')
         await pantallas(q, 'nuevo'); si('sin errores desde cero', not q.errores, q.errores[:3])
+        await hasta_examen(nav)
         await nav.close()
     print(bien, 'bien'); print('FALLOS' if mal else 'sin fallos', *mal, sep='\n  ')
     sys.exit(bool(mal))

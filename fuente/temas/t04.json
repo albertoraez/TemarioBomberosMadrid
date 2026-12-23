@@ -53,7 +53,7 @@
   ["¿A quién corresponden las funciones que implican ejercicio de potestades públicas?",["Exclusivamente a funcionarios públicos","También al personal laboral","Al personal eventual"],0],
   ["¿Cuál es el carácter de los servicios del funcionario de carrera?",["Permanente","Temporal","Eventual"],0],
   ["El funcionario de carrera está vinculado a la Administración en virtud de…",["Nombramiento legal","Contrato de trabajo","Contrato administrativo","Designación política"],0,"n"],
-  ["Según el art. 9 TREBEP, ¿a quién corresponde en exclusiva la participación en potestades públicas?",["Funcionarios de carrera","Personal laboral fijo","Interinos","Personal eventual"],0,"n"]]},
+  ["Según el art. 9 TREBEP, ¿a quién corresponde en exclusiva la participación en potestades públicas?",["A los funcionarios públicos","Al personal laboral fijo","Al personal laboral temporal","Al personal eventual"],0,"n"]]},
 
 {"t":"Art. 10: funcionarios interinos",
  "x":"Nombrados por <b>necesidad y urgencia</b> con carácter temporal para funciones de funcionario de carrera, en estos casos:<br>a) <b>Vacantes</b> que no puedan cubrirse por funcionarios de carrera: máximo <b>3 años</b>.<br>b) <b>Sustitución transitoria</b> de titulares.<br>c) <b>Programas temporales</b>: hasta <b>3 años</b>, ampliables <b>12 meses</b> más.<br>d) <b>Exceso o acumulación de tareas</b>: máximo <b>9 meses dentro de 18</b>.<br>Selección pública (igualdad, mérito, capacidad, publicidad y celeridad); no da la condición de funcionario de carrera. Cese sin compensación por: cobertura reglada del puesto, supresión del puesto, fin del plazo o fin de la causa. Pasados <b>3 años</b> desde el nombramiento, la vacante solo puede ocuparla personal de carrera (salvo proceso desierto o convocatoria publicada en plazo).",
@@ -83,7 +83,7 @@
   ["¿Cuándo cesa el personal eventual?",["Cuando cese la autoridad a la que preste su función de confianza o asesoramiento","Cuando transcurran cuatro años desde su nombramiento","Cuando se cubra el puesto por un funcionario de carrera"],0],
   ["Según el art. 12 TREBEP, ¿haber sido personal eventual constituye mérito para acceder a la Función Pública?",["No","Sí","Solo en promoción interna"],0],
   ["Según el art. 12 TREBEP, ¿qué funciones realiza el personal eventual?",["Funciones expresamente calificadas como de confianza o asesoramiento especial","Funciones directivas profesionales definidas en las normas de cada Administración","Funciones de confianza que impliquen el ejercicio de potestades públicas"],0,"f"],
-  ["Según el art. 12 TREBEP, ¿cuándo cesa el personal eventual?",["Cesa la autoridad a la que asesora","Cumple 5 años","Se agota el presupuesto","Lo decide el Pleno"],0,"n"],
+  ["Según el art. 12 TREBEP, ¿cuándo cesa el personal eventual?",["Cuando cesa la autoridad a la que asesora","Cuando cumple 5 años en el puesto","Cuando se agota el presupuesto","Cuando lo decide el Pleno"],0,"n"],
   ["Según el art. 12 TREBEP, ¿cómo es el nombramiento del personal eventual?",["Libre y no permanente","Por concurso","Por oposición","Permanente"],0,"n"],
   ["Según el art. 12 TREBEP, ¿qué valor tiene el tiempo de servicio como personal eventual?",["No constituirá mérito para el acceso a la Función Pública ni para la promoción interna","Constituirá mérito para la promoción interna, pero no para el acceso","Constituirá mérito para el acceso, con el límite que fije cada convocatoria"],0,"d"]]},
 
@@ -121,8 +121,8 @@
   ["¿Qué es la promoción interna vertical?",["Ascenso desde un cuerpo a otro de un subgrupo superior","Acceso a cuerpos del mismo subgrupo","Ascenso de grado dentro del puesto"],0],
   ["Según el art. 16 TREBEP, ¿en qué consiste la promoción interna horizontal?",["Acceso a cuerpos o escalas del mismo subgrupo","Ascenso de subgrupo","Cambio de puesto por libre designación"],0],
   ["Según el art. 16 TREBEP, ¿qué modalidad de carrera consiste en el acceso a cuerpos o escalas de un subgrupo superior?",["La promoción interna vertical","La promoción interna horizontal","La carrera vertical"],0,"n"],
-  ["Según el art. 16 TREBEP, ¿cómo se realiza la carrera vertical?",["Los procedimientos de provisión de puestos","La evaluación del desempeño","La antigüedad","La promoción cruzada"],0,"n"],
-  ["Según el art. 16 TREBEP, ¿en qué consiste la promoción interna vertical?",["A un cuerpo o escala del subgrupo superior","Dentro del mismo cuerpo","Entre Administraciones","A un puesto de libre designación"],0,"d"],
+  ["Según el art. 16 TREBEP, ¿cómo se realiza la carrera vertical?",["Mediante los procedimientos de provisión de puestos","Mediante la evaluación del desempeño","Por antigüedad","Por promoción cruzada"],0,"n"],
+  ["Según el art. 16 TREBEP, ¿en qué consiste la promoción interna vertical?",["En ascender a un cuerpo o escala de un subgrupo superior","En subir de grado dentro del mismo cuerpo","En pasar a otra Administración","En ocupar un puesto de libre designación"],0,"d"],
   ["Según el artículo 18 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el Texto Refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué deberán reunir para la promoción interna los funcionarios de carrera?",["Deberán poseer los requisitos exigidos para el ingreso, tener una antigüedad de, al menos, dos años de servicio activo en el inferior subgrupo, o grupo de clasificación profesional, en el supuesto de que este no tenga subgrupo y superar las correspondientes pruebas selectivas.","Deberán poseer los requisitos exigidos para el ingreso, tener una antigüedad de, al menos, tres años de servicio activo en el inferior subgrupo, o grupo de clasificación profesional, en el supuesto de que este no tenga subgrupo y superar las correspondientes pruebas selectivas.","Deberán poseer los requisitos exigidos para el ingreso, tener una antigüedad de, al menos, un año de servicio activo en el inferior subgrupo, o grupo de clasificación profesional, en el supuesto de que este no tenga subgrupo y superar las correspondientes pruebas selectivas."],0,"n","B26-7"]]},
 
 {"t":"Art. 17 y 18: carrera horizontal y promoción interna",
@@ -165,7 +165,7 @@
   ["¿Pueden los funcionarios participar en el importe de las multas impuestas?",["No","Sí, en un porcentaje","Solo los agentes"],0],
   ["¿Cómo se clasifican las retribuciones de los funcionarios de carrera?",["Básicas y complementarias","Fijas y variables","Ordinarias y extraordinarias"],0],
   ["Según el art. 22 TREBEP, las retribuciones básicas son las que retribuyen al funcionario según:",["La adscripción de su cuerpo o escala a un subgrupo y su antigüedad en el mismo","Las características del puesto de trabajo que desempeña y su rendimiento","La progresión en la carrera y el desempeño de su puesto de trabajo"],0,"f"],
-  ["Según el art. 22 TREBEP:",["Los funcionarios no pueden participar en la recaudación de tributos ni en el importe de multas","Las pagas extraordinarias serán tres al año","Las dos son correctas"],0,"n"],
+  ["Según el art. 22 TREBEP:",["Los funcionarios no pueden participar en la recaudación de tributos ni en el importe de multas","Las pagas extraordinarias serán tres al año, por el importe de una mensualidad completa cada una","Las retribuciones complementarias serán iguales en todas las Administraciones públicas"],0,"n"],
   ["Cada paga extra incluye una mensualidad de básicas y…",["La totalidad de las retribuciones complementarias, salvo las de los apartados c) y d) del art. 24","El 50 % de las retribuciones complementarias, incluidas las de los apartados c) y d) del art. 24","Solo los trienios, sin ninguna retribución complementaria"],0,"n"]]},
 
 {"t":"Art. 23: retribuciones básicas",
@@ -174,8 +174,8 @@
   ["¿Qué componentes integran únicamente las retribuciones básicas?",["Sueldo y trienios","Sueldo, trienios y productividad","Sueldo y complemento de destino"],0],
   ["¿Cada cuánto se devenga un trienio?",["Cada tres años de servicio","Cada año","Cada cinco años"],0],
   ["Según el art. 23 TREBEP, además del sueldo, ¿qué forma parte de las retribuciones básicas?",["Los trienios","Los quinquenios","El complemento de destino","La productividad"],0,"f"],
-  ["Según el art. 23 TREBEP, ¿cada cuánto tiempo se devenga un trienio?",["Tres años de servicio","Cinco años de servicio","Dos años de servicio","Un año de servicio"],0,"n"],
-  ["Según el art. 23 TREBEP, ¿dónde se fijan las retribuciones básicas?",["La Ley de Presupuestos Generales del Estado","Las leyes de cada Administración","El convenio","La ordenanza municipal"],0,"d"],
+  ["Según el art. 23 TREBEP, ¿cada cuánto tiempo se devenga un trienio?",["Cada tres años de servicio","Cada cinco años de servicio","Cada dos años de servicio","Cada año de servicio"],0,"n"],
+  ["Según el art. 23 TREBEP, ¿dónde se fijan las retribuciones básicas?",["En la Ley de Presupuestos Generales del Estado","En las leyes de cada Administración","En el convenio","En la ordenanza municipal"],0,"d"],
   ["Según el art. 23 TREBEP, las retribuciones básicas:",["Se fijan en la Ley de Presupuestos Generales del Estado","Se fijan en las leyes de Función Pública de cada Administración","Se fijan en la relación de puestos de trabajo de cada Administración"],0,"d"]]},
 
 {"t":"Art. 24: retribuciones complementarias",
@@ -184,8 +184,8 @@
   ["¿Qué retribución complementaria corresponde al apartado c) del art. 24 TREBEP?",["El interés, la iniciativa o el esfuerzo con que se desempeña el trabajo y el rendimiento o resultados","Los servicios extraordinarios prestados fuera de la jornada normal de trabajo","La especial dificultad técnica, responsabilidad o dedicación del puesto"],0],
   ["¿Los servicios extraordinarios fuera de la jornada forman parte de…?",["Las retribuciones complementarias","Las básicas","Las indemnizaciones"],0],
   ["Según el art. 24 TREBEP, ¿quién fija las retribuciones complementarias?",["Las leyes de cada Administración","La Ley de Presupuestos Generales del Estado","El Pleno municipal únicamente","Los sindicatos"],0,"n"],
-  ["Según el art. 24 TREBEP, ¿cuándo son complementarias las retribuciones por servicios extraordinarios?",["Fuera de la jornada normal","Dentro de la jornada","De los trienios","De la jubilación"],0,"n"],
-  ["La especial dificultad técnica, responsabilidad o dedicación del puesto se retribuye por el apartado… del art. 24 TREBEP",["b) del art. 24","a) del art. 24","c) del art. 24","d) del art. 24"],0,"d"]]},
+  ["Según el art. 24 TREBEP, ¿cuándo son complementarias las retribuciones por servicios extraordinarios?",["Cuando se prestan fuera de la jornada normal","Cuando se prestan dentro de la jornada","Cuando ya se cobran tres trienios","Cuando falta un año para la jubilación"],0,"n"],
+  ["¿Qué apartado del art. 24 TREBEP retribuye la especial dificultad técnica, la responsabilidad o la dedicación del puesto?",["El b)","El a)","El c)","El d)"],0,"d"]]},
 
 {"t":"Art. 25 a 27: interinos, prácticas y laborales",
  "x":"<b>Interinos</b>: básicas y pagas extra del subgrupo, y complementarias de los apartados b), c) y d) del art. 24 más las de la categoría de entrada; se reconocen los trienios.<br><b>Funcionarios en prácticas</b>: como mínimo, el <b>sueldo del subgrupo</b> al que aspiran a ingresar.<br><b>Personal laboral</b>: según la legislación laboral, el convenio colectivo y el contrato, respetando el art. 21.",
@@ -265,7 +265,7 @@
  "x":"<b>22 días hábiles</b> retribuidos por año natural, o los proporcionales si el tiempo de servicio fue menor. Los <b>sábados no se consideran hábiles</b> (salvo horarios especiales).<br>Si <b>maternidad, incapacidad temporal</b> o riesgos impiden disfrutarlas en el año, se pueden disfrutar aunque haya terminado el año natural, hasta <b>18 meses</b> después del final del año en que se originaron.<br><b>No pueden sustituirse por dinero</b>; solo si la relación de servicios acaba por causas ajenas a su voluntad (jubilación por incapacidad permanente, fallecimiento…) hay compensación, hasta un máximo de 18 meses.",
  "q":[
   ["¿Cuántos días de vacaciones retribuidas tienen los funcionarios por año natural?",["22 días hábiles","30 días naturales","25 días hábiles"],0],
-  ["Según el art. 50 TREBEP, a efectos de vacaciones:",["No se consideran días hábiles los sábados, sin perjuicio de las adaptaciones para horarios especiales","Los sábados se consideran días hábiles en todo caso","Los sábados cuentan como medio día hábil"],0],
+  ["Según el art. 50 TREBEP, a efectos de vacaciones:",["No se consideran días hábiles los sábados, salvo adaptaciones para horarios especiales","Los sábados se consideran días hábiles en todo caso, también en los horarios especiales","Los sábados cuentan como medio día hábil cuando el horario es de lunes a viernes"],0],
   ["¿Pueden sustituirse las vacaciones por una compensación económica?",["No, salvo que la relación de servicios finalice por causas ajenas a la voluntad del funcionario","Sí, cuando lo solicite el funcionario y lo autorice su superior","Sí, si no se han podido disfrutar por necesidades del servicio"],0],
   ["Según el art. 50 TREBEP, las vacaciones anuales retribuidas son de:",["22 días hábiles por año natural, o los días proporcionales si el tiempo de servicio fue menor","22 días naturales por año natural, o los días proporcionales si el tiempo de servicio fue menor","30 días naturales por año natural, sin reducción por tiempo de servicio menor"],0,"f"],
   ["¿Qué artículo del TREBEP regula las vacaciones de los funcionarios públicos?",["El art. 50","El art. 48","El art. 49"],0,"n"],
@@ -293,8 +293,8 @@
   ["¿Qué artículos del TREBEP recogen los principios que integran el Código de Conducta?",["Los artículos 53 y 54","Los artículos 14 y 15","Los artículos 93 y 94"],0],
   ["Según el art. 52 TREBEP, los principios y reglas del Código de Conducta:",["Informarán la interpretación y aplicación del régimen disciplinario de los empleados públicos","Sustituyen al régimen disciplinario de los empleados públicos","Solo se aplican a los funcionarios de carrera"],0],
   ["¿Cuál de estos es uno de los principios del art. 52 TREBEP (deberes de los empleados públicos)?",["Austeridad","Rentabilidad","Competitividad"],0],
-  ["¿Cuál es principio del art. 52 TREBEP?",["Ejemplaridad","Clientelismo","Corporativismo","Discrecionalidad"],0,"n"],
-  ["Según el art. 52 TREBEP, ¿con qué deben desempeñar sus tareas los empleados públicos?",["Diligencia","Lealtad personal","Autonomía","Rapidez"],0,"n"]]},
+  ["¿Cuál es uno de los principios que recoge el art. 52 TREBEP?",["La ejemplaridad","El clientelismo","El corporativismo","La discrecionalidad"],0,"n"],
+  ["Según el art. 52 TREBEP, ¿con qué deben desempeñar sus tareas los empleados públicos?",["Con diligencia","Con lealtad personal","Con autonomía","Con rapidez"],0,"n"]]},
 
 {"t":"Art. 53: principios éticos (1 a 6)",
  "x":"1. Respetar la <b>Constitución</b> y el ordenamiento.<br>2. Perseguir el <b>interés general</b>, con imparcialidad, al margen de posiciones personales, familiares, corporativas o clientelares.<br>3. <b>Lealtad y buena fe</b> con la Administración, superiores, compañeros, subordinados y ciudadanos.<br>4. Respeto a los <b>derechos fundamentales</b>, evitando la discriminación.<br>5. <b>Abstenerse</b> en asuntos con interés personal y de actividades privadas que puedan generar conflicto de intereses.<br>6. No contraer obligaciones económicas ni intervenir en operaciones financieras que supongan conflicto de intereses.",
@@ -312,7 +312,7 @@
   ["Según el art. 53.8 TREBEP, ¿cómo deben actuar los empleados públicos en su gestión?",["Con eficacia, economía y eficiencia","Con rentabilidad y competitividad","Con rapidez y discreción"],0],
   ["Según el art. 53 TREBEP, ¿qué deben hacer los empleados públicos con los procedimientos de su competencia?",["Resolverlos dentro de plazo","Resolverlos cuando haya tiempo","Resolverlos en orden de llegada"],0],
   ["Según el art. 53 TREBEP, además de tratos de favor, ¿qué no deben aceptar los empleados públicos?",["Situaciones de privilegio injustificado","Gratificaciones oficiales","Dietas","Ascensos"],0,"n"],
-  ["Según el art. 53 TREBEP, además de con eficacia y economía, ¿cómo se debe actuar?",["Eficiencia","Celeridad","Austeridad","Lealtad"],0,"n"]]},
+  ["Según el art. 53 TREBEP, además de con eficacia y economía, ¿cómo se debe actuar?",["Con eficiencia","Con celeridad","Con austeridad","Con lealtad"],0,"n"]]},
 
 {"t":"Art. 54: principios de conducta",
  "x":"1. Tratar con <b>atención y respeto</b> a ciudadanos, superiores y compañeros.<br>2. Desempeño <b>diligente</b>, cumpliendo jornada y horario.<br>3. <b>Obedecer</b> las instrucciones salvo <b>infracción manifiesta</b> del ordenamiento: se ponen inmediatamente en conocimiento de los <b>órganos de inspección</b>.<br>4. <b>Informar</b> a los ciudadanos y facilitar el ejercicio de sus derechos.<br>5. Administrar los recursos con <b>austeridad</b> y no usarlos en provecho propio.<br>6. <b>Rechazar regalos</b>, favores o servicios en condiciones ventajosas que vayan más allá de los usos habituales, sociales y de cortesía (sin perjuicio del Código Penal).<br>7. Garantizar la <b>constancia de los documentos</b>.<br>8. Mantener actualizada la <b>formación</b>.<br>9. Observar las normas de <b>seguridad y salud laboral</b>.<br>10. Proponer mejoras.<br>11. Garantizar la atención al ciudadano en la <b>lengua oficial</b> que solicite.",
@@ -321,5 +321,5 @@
   ["Según el art. 54 TREBEP, ¿qué regalos puede aceptar un empleado público?",["Ninguno que vaya más allá de los usos habituales, sociales y de cortesía","Los que no superen el valor fijado anualmente por cada Administración","Cualquiera, siempre que lo comunique a su superior jerárquico"],0],
   ["Según el art. 54 TREBEP, si un empleado público recibe una orden que constituye una infracción manifiesta del ordenamiento, ¿qué hace?",["La pondrá inmediatamente en conocimiento de los órganos de inspección procedentes","La cumplirá y después la pondrá en conocimiento de su superior","La pondrá en conocimiento del Ministerio Fiscal en el plazo de diez días"],0],
   ["Según el art. 54 TREBEP, ¿en qué lengua debe garantizar el empleado público la atención al ciudadano?",["En la lengua que lo solicite el ciudadano, siempre que sea oficial en el territorio","En castellano, salvo que el empleado conozca la lengua cooficial","En la lengua oficial que elija el empleado público"],0],
-  ["Según el art. 54 TREBEP, ¿en qué caso no se obedecen las instrucciones recibidas?",["Infracción manifiesta del ordenamiento","Que sean verbales","Que vengan de un compañero","Que sean urgentes"],0,"n"],
-  ["Según el art. 54 TREBEP, ¿a quién se comunican las instrucciones manifiestamente ilegales?",["De los órganos de inspección","Del Alcalde","Del juez","De los sindicatos"],0,"n"]]}]}]}
+  ["Según el art. 54 TREBEP, ¿en qué caso no se obedecen las instrucciones recibidas?",["Cuando constituyen una infracción manifiesta del ordenamiento","Cuando son verbales","Cuando no se comparten","Cuando son urgentes"],0,"n"],
+  ["Según el art. 54 TREBEP, ¿a quién se comunican las instrucciones manifiestamente ilegales?",["A los órganos de inspección","Al Alcalde","Al juez","A los sindicatos"],0,"n"]]}]}]}

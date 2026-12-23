@@ -27,7 +27,7 @@
  "q":[
   ["¿Cuándo debe emplearse el ataque directo?",["Cuando se ha localizado visualmente el foco y hay certeza de que el agua impactará en él","Como primera técnica nada más entrar, aunque no se vea el foco","Cuando no hay visibilidad, para inundar el recinto de vapor"],0],
   ["Según el temario, el ataque directo:",["Es la técnica más efectiva cuando se ha localizado el foco","Enfría sobre todo el colchón de gases, sin actuar sobre el combustible","Las dos son correctas"],0,"n"],
-  ["¿Qué proceso corta el ataque directo?",["La pirólisis","La radiación","La convección","El humo"],0,"n"]]},
+  ["¿Qué proceso corta el ataque directo?",["El de pirólisis","El de radiación","El de convección","El de conducción"],0,"n"]]},
 
 {"t":"Enfriamiento de gases",
  "x":"Su objetivo es <b>reducir la inflamabilidad del colchón</b> para que el equipo progrese seguro frente a flashover y backdraft.<br><b>No extingue</b>: al localizar el foco hay que pasar a ataque directo o indirecto.<br>Bien hecho, el colchón <b>se contrae</b> más de lo que se expande el vapor y se mantiene la estratificación.",
@@ -35,7 +35,7 @@
  "ic":"Enfriamiento de gases con pulsos",
  "q":[
   ["¿Cuál es el objetivo del enfriamiento de gases?",["Reducir la inflamabilidad del colchón para que el equipo progrese seguro frente a flashover y backdraft","Extinguir el foco del incendio sin necesidad de localizarlo","Inundar el recinto de vapor desde una posición exterior"],0],
-  ["¿Qué efecto tiene el enfriamiento de gases sobre el incendio?",["No extingue","Extingue","Sustituye al directo","Ventila"],0,"n"],
+  ["¿Qué efecto tiene el enfriamiento de gases sobre el incendio?",["Lo controla, pero no lo extingue","Lo extingue por completo","Sustituye al ataque directo","Aumenta su potencia"],0,"n"],
   ["Bien realizado el enfriamiento de gases:",["El colchón se contrae más de lo que se expande el vapor y se mantiene la estratificación","El vapor se expande más de lo que se contrae el colchón y se rompe la estratificación","El plano neutro baja hasta el suelo y desaparece el colchón"],0,"n"]]},
 
 {"t":"Ataque defensivo contra la propagación",
@@ -51,7 +51,7 @@
   ["En el ataque exterior ofensivo, ¿cómo se aplica el agua?",["Con chorro sólido contra un punto fijo del techo a través de una ventana, sin bloquear la salida de gases","Con cono abierto en barrido a través de la ventana, cubriendo toda la apertura","Con pulsaciones cortas de 1 a 5 segundos dirigidas a las esquinas del fondo"],0],
   ["¿Por qué no se usa cono abierto en el ataque exterior ofensivo?",["Porque bloquearía la salida de gases y los desplazaría hacia el interior","Porque tiene poco alcance y no llega al foco","Porque consume demasiada agua para el resultado que da"],0],
   ["Según los estudios de UL, NIST y FDNY, el ataque exterior ofensivo:",["Las dos son correctas","Baja la temperatura también en estancias conectadas","Aumenta la supervivencia de las posibles víctimas"],0,"n"],
-  ["Después del ablandado, que no extingue, ¿qué hace falta?",["Progresión interior","Ventilación","Cortina","Retirada"],0,"n"]]}]},
+  ["Después del ablandado, que no extingue, ¿qué hace falta?",["Progresar al interior","Ventilar el recinto","Poner una cortina","Retirarse"],0,"n"]]}]},
 
 {"nv":2,"t":"Parámetros de cada técnica","c":[
 {"t":"Ataque indirecto: parámetros",
@@ -94,8 +94,8 @@
  "x":"Si el agua se evapora en el colchón entre un <b>30 % y un 100 %</b>, el volumen final es igual o menor y se conserva la estratificación.<br>Por debajo del <b>30 %</b> el colchón se expande y se rompe el equilibrio térmico.<br>Las gotas que chocan contra las paredes enfrían paredes, no gases, y hacen bajar el plano neutro.",
  "q":[
   ["¿Por debajo de qué porcentaje de evaporación en el colchón se produce una expansión que rompe el equilibrio térmico?",["30 %","70 %","10 %"],0],
-  ["Si el agua se evapora en el colchón entre un 30 % y 100 %…",["Se conserva la estratificación","El colchón se expande","Se rompe el equilibrio","Se enciende"],0,"n"],
-  ["Si se evapora menos del 30 % del agua en el colchón de gases, ¿qué ocurre?",["El colchón se expande","Se contrae","No cambia","Se apaga"],0,"n"]]}]},
+  ["Si se evapora en el colchón de gases entre un 30 % y un 100 % del agua, ¿qué ocurre?",["Que se conserva la estratificación","Que el colchón se expande","Que se rompe el equilibrio","Que el colchón se inflama"],0,"n"],
+  ["Si se evapora menos del 30 % del agua en el colchón de gases, ¿qué ocurre?",["Que el colchón se expande","Que el colchón se contrae","Que nada cambia","Que el foco se apaga"],0,"n"]]}]},
 
 {"nv":2,"t":"Acceso y caudal","c":[
 {"t":"Acceso a través de puerta",
@@ -105,7 +105,7 @@
  "q":[
   ["En el procedimiento de acceso por puerta, ¿dónde se realiza la primera pulsación?",["Sobre el tercio superior de la puerta cerrada","En la cerradura","En la parte baja de la puerta"],0],
   ["En el acceso por puerta, la pulsación se da sobre el…",["Tercio superior de la puerta cerrada","Tercio inferior de la puerta cerrada","Picaporte o cerradura de la puerta"],0,"n"],
-  ["¿Cuántas fases tiene el procedimiento de acceso a través de puerta?",["Dos fases","Tres fases","Una fase","Cuatro fases"],0,"n"],
+  ["¿Cuántas fases tiene el procedimiento de acceso a través de puerta?",["Dos","Tres","Una","Cuatro"],0,"n"],
   ["En el acceso por puerta, si se observa colchón de gases, se dan dos pulsaciones:",["Profundas, a las esquinas superiores del fondo","Cortas, al suelo de la entrada","Continuas, hacia el foco"],0,"n"]]},
 
 {"t":"Tipos de caudal",
@@ -130,7 +130,7 @@
  "x":"Privar al incendio de aire fresco para limitar su crecimiento; especialmente útil en <b>ILV</b>. Evita que los gases inunden escaleras y pasillos comunes, que deben protegerse con prioridad.<br>Se cierran puertas y ventanas o se usan <b>cortinas de bloqueo de humo</b>. Inconveniente: el plano neutro baja hasta el suelo.",
  "q":[
   ["¿Qué espacios deben protegerse con prioridad mediante el confinamiento?",["La caja de escalera y los pasillos comunes","El recinto del incendio y su ventilación","La cubierta y los patios interiores"],0],
-  ["¿En qué tipo de incendios es especialmente útil la antiventilación?",["ILV","ILC","Exteriores","Forestales"],0,"n"],
+  ["¿En qué tipo de incendios es especialmente útil la antiventilación?",["En los limitados por la ventilación (ILV)","En los limitados por el combustible (ILC)","En los de exteriores","En los forestales"],0,"n"],
   ["¿Cuál es un inconveniente de la antiventilación o confinamiento?",["El plano neutro baja hasta el suelo","El incendio recibe más aire fresco","Los gases inundan escaleras y pasillos comunes"],0,"n"]]},
 
 {"t":"Control de puerta de acceso",
@@ -152,13 +152,13 @@
  "q":[
   ["¿Qué relación entre entrada y salida de gases es muy recomendable?",["Entrada al menos el doble que la salida","Salida el doble que la entrada","Entrada y salida exactamente iguales siempre"],0],
   ["En ventilación, ¿qué tamaño debe tener como mínimo la entrada respecto a la salida?",["Igual que la salida","La mitad","El triple","Menor"],0,"n"],
-  ["Una relación entrada/salida de 0,5 da un rendimiento de…",["90 %","71 %","50 %","100 %"],0,"n"],
-  ["¿Qué rendimiento tiene la ventilación con una relación entrada/salida r = 1?",["71 %","90 %","50 %","100 %"],0,"d"],
+  ["Con una entrada del doble que la salida (r = 0,5), ¿qué rendimiento tiene la ventilación?",["90 %","71 %","50 %","100 %"],0,"n"],
+  ["Con una entrada igual que la salida (r = 1), ¿qué rendimiento tiene la ventilación?",["71 %","90 %","50 %","100 %"],0,"d"],
   ["Para conseguir una relación r = 0,5, ¿qué no hay que hacer nunca?",["Reducir la salida","Ampliar la entrada","Abrir otra entrada","Doblar la entrada"],0,"d"],
   ["En ventilación por presión positiva, se considera muy recomendable que la relación entre la superficie de entrada y la de salida sea:",["La entrada el doble que la salida (r = 0,5)","La salida el doble que la entrada (r = 2)","La entrada la mitad que la salida"],0,"d"]]},
 
 {"t":"Ventilación forzada: VPP y VPN",
- "x":"<b>VPP</b> (presión positiva): ventilador en el exterior, en la puerta de acceso; presuriza todo el interior. El ventilador nunca queda expuesto a los gases.<br><b>VPN</b> (presión negativa o extracción): extractores en la salida; expone el equipo a los gases, rinde menos y no admite motores de explosión. Se limita a <b>túneles y garajes</b>.",
+ "x":"<b>VPP</b> (presión positiva): ventilador en el exterior, en la puerta de acceso; presuriza todo el interior. El ventilador nunca queda expuesto a los gases.<br><b>VPN</b> (presión negativa o extracción): extractores en la salida; expone el equipo a los gases, rinde menos y no admite motores de explosión. Se limita a <b>túneles y garajes</b>.<br>Varios ventiladores en la entrada: <b>en V</b> (los dos flujos al centro del hueco), hasta un <b>35 %</b> más de caudal; <b>en serie</b>, solo un <b>5-10 %</b>, no merece la pena.",
  "q":[
   ["¿En qué situaciones se limita el uso de la ventilación por presión negativa?",["Túneles y garajes","Viviendas unifamiliares","Cajas de escalera"],0],
   ["¿Dónde se coloca el ventilador en la ventilación por presión positiva (VPP)?",["En el exterior, en la puerta de acceso","En el interior, junto al foco del incendio","En la salida de gases, como extractor"],0,"n"],
@@ -178,7 +178,7 @@
  "x":"<b>Defensiva</b>: el flujo <b>no atraviesa el foco</b>; se basa en el confinamiento del incendio y limpia pasillos y escaleras. La decide el Mando.<br><b>Ofensiva</b>: el flujo <b>atraviesa el foco</b>; abre una ventana temporal para avanzar rápido. En ILV hace crecer el incendio: hay que coordinarla con agua.",
  "q":[
   ["¿Qué diferencia a la VPP defensiva de la ofensiva?",["En la defensiva el flujo no atraviesa el foco del incendio","En la defensiva se usa extractor","En la ofensiva el incendio está confinado"],0],
-  ["¿Qué ocurre con el flujo en la ventilación defensiva?",["No atraviesa el foco","Atraviesa el foco","Es nulo","Es horizontal"],0,"n"],
+  ["¿Qué ocurre con el flujo en la ventilación defensiva?",["Que no atraviesa el foco","Que atraviesa el foco","Que se anula","Que se invierte"],0,"n"],
   ["¿Quién decide la ventilación defensiva?",["El Mando","El bombero de puerta","El conductor","El jefe de dotación"],0,"n"],
   ["Se observa un incendio en un recinto y colocamos un ventilador para actuar sobre la entrada de gases. Si se quiere conseguir la táctica de ventilación defensiva, ¿cuál de las afirmaciones es la correcta?",["El flujo de gases atraviesa el foco del incendio y no hay aporte adicional de oxígeno al mismo.","El flujo de gases no entra en el recinto del incendio y no hay aporte adicional de oxígeno.","El flujo de gases entra en el recinto, y no hay aporte de calor ni oxígeno."],1,"n","B26-20"]]},
 
@@ -196,7 +196,7 @@
  "ic":"Presurización de un edificio",
  "q":[
   ["¿Frente a qué mecanismo de propagación protege la presurización de recintos?",["La convección","La radiación","La conducción"],0],
-  ["¿Frente a qué protege la presurización de recintos?",["Convección","Radiación","Conducción","Combustión"],0,"n"],
+  ["¿Frente a qué protege la presurización de recintos?",["Frente a la convección","Frente a la radiación","Frente a la conducción","Frente a la combustión"],0,"n"],
   ["Para presurizar la caja de escalera de un edificio conviene:",["Reducir la entrada, suprimir las salidas y acercar el ventilador","Abrir varias salidas y alejar el ventilador","Abrir la puerta del recinto incendiado"],0,"n"],
   ["Presurizar una caja de escalera NO la protege frente a:",["La radiación","La entrada de humo","La convección"],0,"n"]]},
 
@@ -208,7 +208,7 @@
   ["¿Qué ocurre si el ventilador VPP se coloca demasiado cerca de la puerta?",["Se produce un cortocircuito: el aire entra y vuelve a salir","Aumenta mucho la presión interior","El flujo es más laminar"],0],
   ["En caso de duda sobre la distancia del ventilador a la puerta, conviene…",["Colocarlo más alejado","Colocarlo pegado a la puerta","Inclinarlo hacia el suelo"],0],
   ["¿A qué distancia óptima de la puerta se coloca un ventilador de 18-20 pulgadas?",["1,8 a 5 m","0,5 m","10 m","8 m"],0,"n"],
-  ["¿Qué produce un ventilador colocado demasiado cerca del hueco?",["Cortocircuito","Presión","Cavitación","Ruido"],0,"n"],
+  ["¿Qué produce un ventilador colocado demasiado cerca del hueco?",["Un cortocircuito del aire","Más presión en el recinto","Cavitación en la bomba","Un flujo unidireccional"],0,"n"],
   ["Para un ventilador de 18 a 20 pulgadas y una puerta estándar (2 × 0,9 m), la distancia óptima de colocación respecto al hueco de entrada es:",["Entre 1,8 y 5 m","Entre 0,5 y 1 m","Entre 6 y 10 m"],0,"d"]]},
 
 {"t":"Barómetro de entrada y viento",
@@ -242,7 +242,7 @@
  "ic":"Rescate por el exterior (VEIS)",
  "q":[
   ["En el rescate VEIS, ¿qué hace el bombero nada más entrar por la ventana?",["Cierra la puerta del recinto para no crear un flujo de gases hacia la ventana","Abre todas las ventanas para ventilar el recinto","Busca la salida principal de la vivienda"],0],
-  ["En la técnica VEIS, ¿por dónde se accede primero?",["Ventana","Puerta","Cubierta","Escalera"],0,"n"],
+  ["En la técnica VEIS, ¿por dónde se accede primero?",["Por la ventana","Por la puerta","Por la cubierta","Por la escalera"],0,"n"],
   ["En la técnica VEIS, ¿por dónde se sale con la víctima?",["Por la misma ventana por la que se accedió","Por la puerta principal de la vivienda","Por la caja de escalera"],0,"n"],
   ["En la técnica VEIS, ¿para qué se cierra la puerta del recinto al entrar?",["Para no crear un flujo de gases hacia la ventana","Para que la víctima no salga","Para que la dotación localice el foco"],0,"n"],
   ["VEIS es el principal modo de rescate por el exterior en:",["Norteamérica","Francia","España"],0,"n"]]},

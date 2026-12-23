@@ -8,7 +8,7 @@
   ["¿Cómo define la OMS al politraumatizado?",["Herido traumático con al menos una lesión de riesgo vital","Herido con más de tres fracturas","Cualquier víctima de accidente de tráfico"],0],
   ["¿Cuál es la lesión más frecuente en los traumatismos?",["El traumatismo craneoencefálico","El traumatismo abdominal","El traumatismo torácico"],0],
   ["¿De qué grupo de edad son los accidentes la primera causa de muerte?",["Menores de 45 años","Mayores de 65 años","Menores de 5 años"],0],
-  ["Los accidentes son la… causa de muerte global",["4.ª","1.ª","2.ª","8.ª"],0,"n"],
+  ["¿Qué lugar ocupan los accidentes entre las causas de muerte globales?",["El 4.º","El 1.º","El 2.º","El 8.º"],0,"n"],
   ["Los accidentes son la primera causa de muerte en menores de…",["45 años","25 años","65 años","14 años"],0,"n"]]},
 
 {"t":"Distribución trimodal de la mortalidad",
@@ -17,7 +17,7 @@
   ["¿Qué pico de mortalidad es potencialmente evitable con una buena actuación en el lugar?",["El segundo (precoz)","El primero (inmediata)","El tercero (tardía)"],0],
   ["¿Qué porcentaje de las muertes por trauma se produce en el segundo pico?",["55-60 %","15 %","90 %"],0],
   ["¿Qué causa el 80 % de las muertes en las primeras horas tras el trauma?",["La hemorragia","La infección","La hipotermia"],0],
-  ["La hemorragia causa el… de las muertes de las primeras horas",["80 %","30 %","50 %","95 %"],0,"n"],
+  ["¿Qué porcentaje de las muertes de las primeras horas causa la hemorragia?",["80 %","30 %","50 %","95 %"],0,"n"],
   ["¿Qué porcentaje supone el primer pico de mortalidad (inmediata) en la distribución trimodal?",["15 %","50 %","5 %","30 %"],0,"n"],
   ["En la distribución trimodal de la mortalidad del politraumatizado, el segundo pico (muerte precoz):",["Se produce en las primeras horas y es evitable con una actuación rápida","Se produce en minutos y es difícilmente evitable","Se produce días o semanas después por fallo multiorgánico"],0,"d"]]}]},
 
@@ -28,8 +28,8 @@
   ["En un accidente de tráfico, ¿qué es el «tercer impacto»?",["El choque de los órganos internos entre sí","El choque del vehículo contra un objeto","El choque de la víctima contra el vehículo"],0],
   ["¿Qué fractura produce típicamente la torsión?",["En espiral","Por estallido","Transversa"],0],
   ["El cinturón y el airbag son medidas de prevención…",["Secundaria","Primaria","Terciaria"],0],
-  ["¿Qué establece la segunda ley de Newton?",["F = m × a","Acción y reacción","Inercia","Gravitación"],0,"n"],
-  ["En un accidente de tráfico, ¿cuál es el segundo impacto?",["Víctima contra vehículo","Vehículo contra objeto","Órganos entre sí","Vehículo contra vehículo"],0,"n"],
+  ["¿Qué establece la segunda ley de Newton?",["Que F = m × a","Que a toda acción se opone una reacción","Que un cuerpo mantiene su movimiento por inercia","Que las masas se atraen"],0,"n"],
+  ["En un accidente de tráfico, ¿cuál es el segundo impacto?",["El de la víctima contra el vehículo","El del vehículo contra un objeto","El de los órganos entre sí","El de un vehículo contra otro"],0,"n"],
   ["En un accidente de tráfico, el choque de los órganos internos entre sí (golpe y contragolpe) corresponde al:",["Tercer impacto","Segundo impacto","Primer impacto"],0,"d"]]},
 
 {"t":"Tipos de accidente",
@@ -50,24 +50,24 @@
   ["En el control de la escena, ¿qué es la «visión en túnel»?",["Centrarse en lo más llamativo y pasar por alto otros riesgos o víctimas","Atender primero a la víctima más grave","El estrechamiento del campo visual por el humo","Fijarse solo en los vehículos implicados"],0,"n"]]},
 
 {"t":"Estimación inicial de gravedad",
- "x":"En <b>menos de 30 segundos</b>: consciencia, respiración (normal <b>12-16 rpm</b>), pulso (normal <b>60-100 lpm</b>), <b>relleno capilar</b> (menos de <b>3 s</b>) y respuesta neurológica <b>AVDN</b> (Alerta, Verbal, Dolor, No responde).<br>Potencialmente graves: caída de <b>más de 5 m</b>, onda expansiva, atrapamiento o aplastamiento, proyección fuera del vehículo, atropello, accidente a gran velocidad, supervivientes de un accidente con muertos.",
+ "x":"En <b>menos de 30 segundos</b>: consciencia, respiración (normal <b>12-16 rpm</b>), pulso (normal <b>60-100 lpm</b>), <b>relleno capilar</b> (menos de <b>3 s</b>) y respuesta neurológica <b>AVDN</b> (Alerta, Verbal, Dolor, No responde).<br><b>Ojo:</b> en el tema 20 lo normal es 10-20 rpm y menos de 2 s; en el tema 33, 12-20 rpm.<br>Potencialmente graves: caída de <b>más de 5 m</b>, onda expansiva, atrapamiento o aplastamiento, proyección fuera del vehículo, atropello, accidente a gran velocidad, supervivientes de un accidente con muertos.",
  "q":[
-  ["¿Cuánto debe tardar el relleno capilar normal?",["Menos de 3 segundos","Menos de 10 segundos","Más de 5 segundos"],0],
+  ["Según el manual sanitario (tema 32), ¿cuánto debe tardar el relleno capilar normal?",["Menos de 3 segundos","Menos de 5 segundos","Menos de 10 segundos"],0],
   ["¿Qué significa la D de la escala AVDN?",["Responde al dolor","Desorientado","Dormido"],0],
   ["¿A partir de qué altura se considera potencialmente grave una caída?",["Más de 5 m","Más de 2 m","Más de 10 m"],0],
-  ["¿Cuál es la frecuencia respiratoria normal en la estimación inicial de gravedad?",["12-16 rpm","20-30 rpm","5-10 rpm","30-40 rpm"],0,"n"],
-  ["¿Cuál es el pulso normal en la estimación inicial de gravedad?",["60-100 lpm","40-60","100-120","120-140"],0,"n"],
-  ["¿Cuál es el relleno capilar normal?",["Menos de 3 s","5 s","10 s","1 minuto"],0,"n"]]},
+  ["Según el tema 32, ¿cuál es la frecuencia respiratoria normal en la estimación inicial de gravedad?",["12-16 rpm","20-30 rpm","5-10 rpm","30-40 rpm"],0,"n"],
+  ["¿Cuál es el pulso normal en la estimación inicial de gravedad?",["60-100 lpm","40-60 lpm","100-120 lpm","120-140 lpm"],0,"n"],
+  ["Según el tema 32, ¿cuál es el relleno capilar normal?",["Menos de 3 s","Menos de 5 s","Menos de 10 s","Menos de 1 minuto"],0,"n"]]},
 
 {"t":"Valoración primaria ABCDE",
- "x":"<b>A</b> Vía aérea con <b>control cervical</b>: la obstrucción es la causa más frecuente de <b>muerte evitable</b>. Collarín rígido; en el inconsciente, elevación mandibular o cánula.<br><b>B</b> Ventilación: alarma si apnea, <b>taquipnea &gt;22</b>, bradipnea (6-9) o gasping.<br><b>C</b> Circulación y hemorragia: <b>presión directa</b>; pulso 60-100; piel y relleno capilar.<br><b>D</b> Neurológico: AVDN o <b>Glasgow</b> (14-15 leve, <b>9-13 moderado</b>, <b>menos de 9 grave</b>).<br><b>E</b> Exposición: desvestir moviendo lo mínimo, respetando la intimidad.<br>Después, la <b>valoración secundaria</b> de cabeza a pies, que nunca debe retrasar el traslado.",
+ "x":"<b>A</b> Vía aérea con <b>control cervical</b>: la obstrucción es la causa más frecuente de <b>muerte evitable</b>. Collarín rígido; en el inconsciente, elevación mandibular o cánula.<br><b>B</b> Ventilación: alarma si apnea, <b>taquipnea &gt;22</b> (en el tema 33, &gt;20), bradipnea (6-9) o gasping.<br><b>C</b> Circulación y hemorragia: <b>presión directa</b>; pulso 60-100; piel y relleno capilar.<br><b>D</b> Neurológico: AVDN o <b>Glasgow</b> (14-15 leve, <b>9-13 moderado</b>, <b>menos de 9 grave</b>).<br><b>E</b> Exposición: desvestir moviendo lo mínimo, respetando la intimidad.<br>Después, la <b>valoración secundaria</b> de cabeza a pies, que nunca debe retrasar el traslado.",
  "q":[
   ["¿Cuál es la causa más frecuente de muerte evitable en el trauma grave?",["La obstrucción de la vía aérea","El neumotórax","La fractura de fémur"],0],
   ["En la valoración primaria, ¿qué tipo de TCE indica un Glasgow de 11?",["Moderado","Leve","Grave"],0],
   ["¿Qué se hace primero ante una hemorragia externa?",["Presión directa","Un torniquete","Elevar la cabeza"],0],
-  ["¿Qué frecuencia respiratoria es taquipnea en la valoración del trauma?",["Más de 22 rpm","Más de 12 rpm","Más de 40 rpm"],0],
+  ["Según el tema 32, ¿qué frecuencia respiratoria es taquipnea en la valoración del trauma?",["Más de 22 rpm","Más de 12 rpm","Más de 40 rpm"],0],
   ["La causa más frecuente de muerte evitable es la obstrucción de…",["La vía aérea","Una arteria","El colon","El uréter"],0,"n"],
-  ["En la valoración primaria, ¿a partir de qué frecuencia respiratoria se alarma por taquipnea?",["22","12","16","30"],0,"n"],
+  ["Según la valoración primaria del tema 32, ¿a partir de qué frecuencia respiratoria se alarma por taquipnea?",["A partir de 22","A partir de 12","A partir de 16","A partir de 30"],0,"n"],
   ["Para evaluar el estado neurológico del paciente de una manera exhaustiva se puede emplear la Escala de Coma de Glasgow (GCS). ¿Cuándo consideramos que el traumatismo craneoencefálico (TCE) es grave?",["Por encima de 9 estamos ante un TCE grave.","Por debajo de 9 estamos ante un TCE grave.","Por encima de 13 estamos ante un TCE grave."],1,"n","B26-74"]]}]},
 
 {"nv":2,"t":"Inmovilización","c":[
@@ -75,7 +75,7 @@
  "x":"Todo politraumatizado es un <b>posible lesionado medular</b> hasta que se demuestre lo contrario: <b>no agravar el daño</b> y mover <b>en bloque</b> (eje cabeza-cuello-tronco-pelvis-extremidades).<br><b>Antes de movilizar, inmovilizar</b>.<br>Objetivos: estabilizar, evitar lesiones secundarias, reducir dolor y shock, dar reposo y trasladar cómodo.",
  "q":[
   ["¿Qué se hace antes de movilizar a un politraumatizado?",["Inmovilizarlo","Darle de beber","Quitarle el casco siempre"],0],
-  ["¿Qué lesión se sospecha en todo politraumatizado?",["Medular","Renal","Hepático","Craneal solo"],0,"n"],
+  ["¿Qué lesión se sospecha en todo politraumatizado?",["La medular","La renal","La hepática","La ocular"],0,"n"],
   ["¿Qué se debe hacer antes de movilizar a un politraumatizado?",["Inmovilizar","Elevar","Sentar","Girar"],0,"n"],
   ["¿Cómo se mueve a un politraumatizado?",["En bloque, respetando el eje cabeza-cuello-tronco","Girando primero la cabeza y luego el cuerpo","Tirando de los brazos"],0,"n"]]},
 
@@ -120,7 +120,7 @@
   ["¿En qué orden se cierran las cinchas de una férula?",["De distal a proximal","De proximal a distal","Da igual"],0],
   ["¿Qué férulas están en desuso porque se pinchan con facilidad?",["Las hinchables","Las de vacío","Las semirrígidas"],0],
   ["¿Cómo se adapta el colchón de vacío?",["Se adapta al cuerpo al extraer el aire de su interior","Se adapta al cuerpo al inflarse con aire","Se ajusta mediante cinchas, sin cambiar de forma"],0,"n"],
-  ["¿Qué situación tienen hoy las férulas hinchables?",["En desuso","Más usadas","Obligatorias","Para cuello"],0,"n"]]}]},
+  ["¿Qué situación tienen hoy las férulas hinchables?",["Están en desuso","Son las más usadas","Son obligatorias","Se reservan para el cuello"],0,"n"]]}]},
 
 {"nv":2,"t":"Movilización","c":[
 {"t":"Maniobra de Rautek",
@@ -146,8 +146,8 @@
 {"t":"Retirada del casco",
  "x":"Entre <b>dos rescatadores</b>. El 1.º sujeta el cuello (mandíbula y clavícula). El 2.º desabrocha, quita gafas, se pone detrás y saca el casco <b>basculando</b> para salvar la nariz.<br>Después, una almohadilla bajo la cabeza (evita la hiperextensión) y collarín.<br>No se retira si hay un <b>objeto clavado</b> en la cabeza o un <b>solo rescatador</b>.",
  "q":[
-  ["¿Cuándo no se debe retirar el casco a un motorista?",["Si tiene un objeto clavado en la cabeza o hay un solo rescatador","Si el motorista está consciente","Si el casco es integral"],0],
-  ["¿Cuántos rescatadores hacen falta para retirar el casco?",["Dos rescatadores","Uno","Tres","Cuatro"],0,"n"],
+  ["¿Cuándo no se debe retirar el casco a un motorista?",["Si tiene un objeto clavado en la cabeza o hay un solo rescatador","Si el motorista está consciente y se queja de dolor de cuello","Si el casco es integral y el motorista respira con normalidad"],0],
+  ["¿Cuántos rescatadores hacen falta para retirar el casco?",["Dos","Uno","Tres","Cuatro"],0,"n"],
   ["Tras retirar el casco se coloca una almohadilla bajo la cabeza para:",["Evitar la hiperextensión del cuello","Elevar las piernas","Facilitar la salida de sangre por el oído"],0,"n"]]}]},
 
 {"nv":2,"t":"Traumatismo torácico","c":[
@@ -156,16 +156,16 @@
  "q":[
   ["La fractura de las dos primeras costillas se considera grave porque se asocia a…",["Lesiones de la aorta y del árbol traqueobronquial","Lesiones del bazo y del hígado","Neumotórax y hemotórax"],0],
   ["Las fracturas de costillas bajas (7.ª en adelante) pueden producir…",["Lesiones abdominales","Lesiones de aorta","TCE"],0],
-  ["El tórax es la… causa de muerte en el politraumatizado tras el TCE",["2.ª","1.ª","3.ª","4.ª"],0,"n"],
-  ["Las dos primeras costillas se asocian a lesión de…",["Aorta y tráquea","Hígado","Bazo","Riñón"],0,"n"]]},
+  ["¿Qué lugar ocupa el trauma torácico entre las causas de muerte del politraumatizado?",["El 2.º, tras el TCE","El 1.º","El 3.º","El 4.º"],0,"n"],
+  ["Las dos primeras costillas se asocian a lesión de…",["De la aorta y la tráquea","Del hígado","Del bazo","Del riñón"],0,"n"]]},
 
 {"t":"Volet costal y contusión pulmonar",
  "x":"<b>Volet (tórax inestable)</b>: dos o más costillas consecutivas rotas en dos o más puntos; el fragmento suelto se mueve de forma <b>paradójica</b> (hacia dentro al inspirar). Diagnóstico visual.<br><b>Contusión pulmonar</b>: hemorragia del tejido pulmonar junto a las fracturas; puede dar insuficiencia respiratoria. Oxígeno, analgesia y aviso precoz.",
  "q":[
   ["¿Qué es el volet costal?",["Dos o más costillas consecutivas rotas en dos o más puntos","Una sola costilla rota en dos puntos","Una fractura de esternón con hundimiento"],0],
   ["¿Qué movimiento hace el fragmento del volet al inspirar?",["Se hunde hacia dentro, de forma paradójica","Sale hacia fuera, siguiendo al resto del tórax","Permanece inmóvil"],0],
-  ["Volet costal: dos o más costillas consecutivas rotas en…",["Dos o más puntos","Un punto","Tres puntos","Todas"],0,"n"],
-  ["En el volet costal, ¿cómo se mueve el fragmento suelto?",["Paradójicamente","Normal","Hacia fuera siempre","No se mueve"],0,"n"]]},
+  ["¿En cuántos puntos se rompen las costillas en el volet costal?",["En dos o más","En uno solo","En tres exactamente","En ninguno: se separan del esternón"],0,"n"],
+  ["En el volet costal, ¿cómo se mueve el fragmento suelto?",["De forma paradójica","Igual que el resto del tórax","Siempre hacia fuera","De ninguna forma: queda fijo"],0,"n"]]},
 
 {"t":"Neumotórax",
  "x":"Aire en el espacio pleural que colapsa el pulmón. Causa más frecuente: una costilla rota que rasga la pleura.<br><b>Simple</b>: pequeño, sin tratamiento inmediato.<br><b>A tensión</b>: colapso de ese pulmón y compresión del otro; <b>urgencia vital</b>. Shock, enfisema, timpanismo, <b>tráquea desviada al lado contrario</b> e ingurgitación yugular. Drenaje en el <b>2.º espacio intercostal, línea medioclavicular</b>.<br><b>Abierto</b>: comunicación con el exterior. Se cierra con un <b>parche con válvula</b>.",
@@ -185,7 +185,7 @@
   ["¿Qué distingue el hemotórax del neumotórax a tensión a la percusión?",["La matidez","El timpanismo","Nada"],0],
   ["¿Qué se hace ante un cuchillo clavado en el tórax?",["Se deja clavado y se fija con compresas","Se retira con cuidado","Se gira para ver la profundidad"],0],
   ["¿Dónde se drena el hemotórax?",["En el 5.º espacio intercostal, línea media axilar","En el 2.º espacio intercostal, línea medioclavicular","En el 7.º espacio intercostal, línea posterior"],0,"n"],
-  ["El drenaje de un hemotórax se hace en el… espacio intercostal, línea media axilar",["5.º","2.º","8.º","10.º"],0,"n"]]}]},
+  ["¿En qué espacio intercostal de la línea media axilar se drena un hemotórax?",["En el 5.º","En el 2.º","En el 8.º","En el 10.º"],0,"n"]]}]},
 
 {"nv":2,"t":"Traumatismo abdominal","c":[
 {"t":"Epidemiología y órganos",
@@ -214,7 +214,7 @@
   ["¿Puede la estabilización espinal retrasar una maniobra que salva la vida?",["No, nunca","Sí, siempre va primero","Solo en niños"],0],
   ["En la lesión medular, ¿sobre qué lesión se puede actuar para evitar que empeore?",["La secundaria, que depende del tiempo","La primaria, producida en el momento del impacto","Sobre ninguna de las dos"],0],
   ["¿Qué produce la carga axial en la columna?",["Estallido del cuerpo vertebral","Aplastamiento anterior","Luxación","Torsión"],0,"n"],
-  ["¿Cómo es la lesión medular secundaria?",["Es evitable con tiempo","No es evitable","Ocurre en el impacto","Es leve"],0,"n"]]},
+  ["¿Cómo es la lesión medular secundaria?",["Evitable si se actúa a tiempo","Inevitable","Instantánea, en el impacto","Siempre leve"],0,"n"]]},
 
 {"t":"Cuándo inmovilizar y autoextracción",
  "x":"Inmovilizar si hay: dolor en la línea media espinal, alteración de la consciencia o intoxicación, signos neurológicos (hormigueo, parálisis, <b>priapismo</b>), deformidad o <b>lesiones distractoras</b>.<br>Se puede prescindir si: consciencia normal, sin dolor ni deformidad, sin lesiones distractoras, sin tóxicos y sin signos neurológicos. Los penetrantes sin signos neurológicos no se inmovilizan.<br><b>Shock medular</b>: piel caliente y seca, pulso lento y tensión baja.<br>Fijar primero el <b>torso</b> y después la cabeza, cintas en <b>X</b>.<br><b>Autoextracción</b>: si cumple esos cinco criterios y es seguro, puede salir por sí mismo hasta la camilla.",
@@ -247,7 +247,7 @@
   ["¿Cómo se inmoviliza una luxación?",["En la posición en que se encuentra","Reduciéndola primero","Con tracción"],0],
   ["¿Qué es un esguince de grado III?",["Una rotura completa del ligamento","Una distensión del ligamento","Una rotura parcial del ligamento"],0],
   ["¿Qué debe abarcar la férula al inmovilizar una fractura?",["Las articulaciones proximal y distal a la fractura","Solo el foco de la fractura","El miembro completo y el tronco"],0],
-  ["¿Qué se pierde en una luxación?",["Superficies articulares","Dos huesos rotos","Músculos","Piel"],0,"n"]]},
+  ["¿Qué se pierde en una luxación?",["El contacto entre las superficies articulares","La continuidad del hueso","La continuidad del ligamento","La sensibilidad de la piel"],0,"n"]]},
 
 {"t":"Fractura de pelvis",
  "x":"En el <b>10-20 %</b> de los grandes traumatizados. Puede causar un <b>shock hemorrágico</b> mortal; el sangrado suele ser <b>venoso</b> (arterial en el 10-20 %).<br>Es una <b>urgencia médica</b>: movilización mínima y siempre en bloque. En el inconsciente con sospecha, inmovilizar sistemáticamente.<br>Estabilizar con <b>sábana</b>, <b>cinturón pélvico</b> (TPOD) o colchón de vacío. Existen torniquetes abdominales y dispositivos de compresión inguinal.",
@@ -276,7 +276,7 @@
   ["¿Cuánto volumen puede perder una embarazada antes de mostrar signos de hipovolemia?",["Hasta un 35 %","Un 5 %","Un 70 %"],0],
   ["¿A la altura del ombligo está el útero hacia la semana…?",["20","12","38"],0],
   ["En la embarazada de más de 20 semanas tumbada boca arriba, el útero comprime la cava y el gasto cardiaco baja hasta un…",["40 %","10 %","80 %","5 %"],0,"n"],
-  ["¿En qué lado se coloca a la embarazada traumatizada?",["Izquierdo","Derecho","Prono","Supino"],0,"n"]]},
+  ["¿En qué lado se coloca a la embarazada traumatizada?",["Sobre el lado izquierdo","Sobre el lado derecho","Boca abajo","Boca arriba"],0,"n"]]},
 
 {"t":"El niño traumatizado",
  "x":"No es un adulto pequeño: los órganos se lesionan con poca señal externa. Pierden calor fácilmente: <b>abrigarlos</b>.<br>Primero, la <b>hemorragia exanguinante</b>. Occipucio grande: almohadilla de <b>2-3 cm</b> bajo los hombros. No se recomiendan Guedel ni nasofaríngeas. <b>Oxígeno a todos</b>.<br>FR en menores de 4 años: <b>2-3 veces</b> la del adulto. La tensión baja es un signo tardío (ya han perdido un <b>30 %</b>). Relleno capilar &gt;<b>2 s</b> = grave.<br>Alto riesgo: atropello, caída de <b>más del doble de su altura</b>, manillar contra el abdomen, sin silla, solo con banda pélvica, airbag delantero.",
@@ -294,7 +294,7 @@
   ["¿Cuánto tiempo es viable un segmento amputado refrigerado?",["Hasta 18 horas","Hasta 2 horas","Hasta 72 horas"],0],
   ["¿Cómo se conserva el segmento amputado?",["En una bolsa estanca dentro de agua con hielo, sin contacto directo con el hielo","Directamente sobre el hielo, sin bolsa, para que se enfríe antes","En una bolsa abierta con alcohol o antiséptico, a temperatura ambiente"],0],
   ["Para conservar un segmento amputado, la bolsa estanca se mete en agua con hielo en una proporción de…",["2/3 de hielo y 1/3 de agua","1/3 de hielo y 2/3 de agua","Solo hielo"],0],
-  ["¿Qué se hace primero en las amputaciones?",["Controlar la hemorragia","Limpiar el segmento","Aplicar hielo","Torniquete"],0,"n"],
+  ["¿Qué se hace primero en las amputaciones?",["Controlar la hemorragia","Limpiar el segmento amputado","Meter en hielo el segmento amputado","Buscar el segmento amputado"],0,"n"],
   ["Un segmento amputado es viable:",["4-6 horas a temperatura ambiente y hasta 18 horas refrigerado","1-2 horas a temperatura ambiente y hasta 6 horas refrigerado","12 horas a temperatura ambiente y hasta 48 horas refrigerado"],0,"n"]]},
 
 {"t":"Lesiones por explosión (blast)",
@@ -304,7 +304,7 @@
   ["¿Qué órganos daña la onda expansiva directamente?",["Los que contienen aire: pulmones, oído e intestino","Los huesos largos y la columna","La piel y el tejido muscular"],0],
   ["Las lesiones al ser lanzada la víctima contra un objeto son…",["Terciarias","Primarias","Secundarias"],0],
   ["¿Qué órganos daña sobre todo la onda expansiva de una explosión?",["Los que contienen aire (pulmones, oído, intestino)","Los más irrigados (bazo, hígado)","Los que contienen agua (riñones, vejiga)","Los huesos largos"],0,"n"],
-  ["¿Qué producen las lesiones secundarias por explosión?",["Fragmentos y metralla","La onda","Los quemados","El pánico"],0,"n"]]},
+  ["¿Qué producen las lesiones secundarias por explosión?",["Los fragmentos y la metralla","La onda expansiva","El calor de la explosión","El choque del cuerpo contra una pared"],0,"n"]]},
 
 {"t":"Aplastamiento y síndrome compartimental",
  "x":"Por atrapamientos largos, derrumbes, electricidad o aglomeraciones. Más de <b>4 h</b> puede ser muy grave; <b>8-10 h</b>, gangrena isquémica.<br>Idealmente, el equipo sanitario administra fluidos <b>antes de liberar</b>. Sin sanitarios: vía aérea, oxígeno, apoyo y <b>descompresión progresiva</b>.<br>Miembro a la altura del corazón. Las <b>5 P</b>: dolor (pain), ausencia de pulso, parálisis, palidez y parestesias. Evitar férulas neumáticas.",
@@ -321,7 +321,7 @@
   ["¿Qué vendaje se usa en la cabeza o en un muñón?",["El recurrente","El circular","La espiga"],0],
   ["¿Por dónde se empieza un vendaje de un miembro?",["Por la zona distal","Por la zona proximal","Por el centro"],0],
   ["¿Qué vendaje se usa típicamente en las articulaciones como la rodilla?",["En ocho","Espiral","Recurrente"],0],
-  ["¿Por qué zona se empiezan los vendajes?",["Distal","Proximal","Central","Posterior"],0,"n"],
+  ["¿Por qué zona se empiezan los vendajes?",["Por la distal","Por la proximal","Por la central","Por la posterior"],0,"n"],
   ["¿Para qué sirve el vendaje circular?",["Para empezar y acabar otros vendajes","Para cubrir 2/3 de la vuelta anterior","Para vendar articulaciones","Para vendar la cabeza y los muñones"],0,"n"]]},
 
 {"t":"Heridas",
@@ -340,7 +340,7 @@
   ["¿Cuánto tiempo puede estar un torniquete sin aflojar según las últimas investigaciones?",["Dos horas","15 minutos","Seis horas"],0],
   ["¿Qué es la otorragia?",["Sangrado por el oído","Sangrado por la nariz","Vómito de sangre"],0],
   ["Una herida sangra de forma continua, con sangre de color rojo oscuro. La hemorragia es:",["Venosa","Arterial","Capilar","Interna"],0,"n"],
-  ["¿Qué es la hematemesis?",["Sangre en el vómito","En la nariz","En el oído","En la orina"],0,"n"],
+  ["¿Qué es la hematemesis?",["El vómito con sangre","El sangrado por la nariz","El sangrado por el oído","La sangre en la orina"],0,"n"],
   ["¿Qué es la epistaxis?",["Sangrado por la nariz","Sangrado por el oído","Sangre en el vómito","Sangrado rectal"],0,"n"]]}]},
 
 {"nv":3,"t":"Quemaduras, CO y electricidad","c":[
@@ -351,10 +351,10 @@
   ["¿Qué superficie corresponde a la palma de la mano del paciente?",["1 %","5 %","9 %"],0],
   ["¿Qué quemaduras no duelen?",["Las de tercer grado","Las de segundo grado superficial","Las de primer grado"],0],
   ["¿Qué son más graves, las quemaduras por álcalis o por ácidos?",["Por álcalis","Por ácidos","Iguales"],0],
-  ["Según la regla de los nueves, ¿qué porcentaje corresponde a la cabeza y el cuello?",["9","18","1","4,5"],0,"f"],
-  ["En la regla de los nueves, ¿qué porcentaje corresponde al tronco anterior?",["18","9","27","36"],0,"n"],
+  ["Según la regla de los nueves, ¿qué porcentaje corresponde a la cabeza y el cuello?",["El 9 %","El 18 %","El 1 %","El 4,5 %"],0,"f"],
+  ["En la regla de los nueves, ¿qué porcentaje corresponde al tronco anterior?",["El 18 %","El 9 %","El 27 %","El 36 %"],0,"n"],
   ["Según la regla de los nueves de Wallace:",["Cada pierna corresponde al 18 %","Cada brazo corresponde al 18 %","Las dos son correctas"],0,"n"],
-  ["En la regla de los nueves, ¿qué porcentaje corresponde a los genitales?",["1","9","2","0,5"],0,"n"],
+  ["En la regla de los nueves, ¿qué porcentaje corresponde a los genitales?",["El 1 %","El 9 %","El 2 %","El 0,5 %"],0,"n"],
   ["¿Qué características tiene una quemadura de 2.º grado superficial?",["Ampollas, muy dolorosas, que curan en 10-15 días","Escara pálida que deja cicatriz","Blanca y acartonada, que no duele"],0,"n"],
   ["Según el tema 32: Atención al paciente politraumatizado, ¿qué tipo de quemadura es aquella que cura en 10 - 15 días?",["Primer grado","Segundo grado superficial","Segundo grado profundo"],1,"n","E26-68"],
   ["Dentro de las quemaduras, ¿cuál de ellas se caracteriza por provocar un enrojecimiento de la zona afectada (eritema)?",["Quemadura de primer grado (epidérmica)","Quemadura de segundo grado (dérmica superficial)","Quemadura de tercer grado (subdérmica)"],0,"n","E21-35"]]},
@@ -366,16 +366,16 @@
   ["¿Cuánto tiempo se irriga una quemadura química?",["20-30 minutos","2 minutos","2 horas"],0],
   ["Ante una quemadura química por un producto en polvo, ¿qué se hace primero?",["Se cepilla","Se moja","Se cubre"],0],
   ["Para apagar la ropa en llamas de un quemado se usa una manta, pero sin…",["Hacerle rodar","Agua","Presión","Cubrir"],0,"n"],
-  ["Se da oxígeno a alto flujo sobre todo en…",["Recintos cerrados","Abiertos","Casas","Calles"],0,"n"]]},
+  ["Se da oxígeno a alto flujo sobre todo en…",["Recintos cerrados","Espacios abiertos","Quemaduras solares","Quemaduras por líquidos"],0,"n"]]},
 
 {"t":"Monóxido de carbono",
- "x":"Inodoro, insípido y no irritante: el «<b>asesino silencioso</b>». Más ligero que el aire. Principal causa de <b>muerte precoz en incendios</b>.<br>Afinidad por la hemoglobina <b>240 veces</b> mayor que el O₂; la carboxihemoglobina es unas <b>200 veces</b> más difícil de separar.<br>Síntomas: cefalea, mareo, náuseas, confusión… piel <b>color cereza</b>, coma.<br>Tratamiento: sacarlo y <b>oxígeno al 100 %</b>, la única forma de desplazar el CO.",
+ "x":"Inodoro, insípido y no irritante: el «<b>asesino silencioso</b>». Más ligero que el aire. Principal causa de <b>muerte precoz en incendios</b>.<br>Afinidad por la hemoglobina <b>240 veces</b> mayor que el O₂ (en el tema 9, 260); la carboxihemoglobina es unas <b>200 veces</b> más difícil de separar.<br>Síntomas: cefalea, mareo, náuseas, confusión… piel <b>color cereza</b>, coma.<br>Tratamiento: sacarlo y <b>oxígeno al 100 %</b>, la única forma de desplazar el CO.",
  "q":[
-  ["¿Cuántas veces más afinidad por la hemoglobina tiene el CO que el oxígeno?",["240","20","2.000"],0],
+  ["Según el manual sanitario (tema 32), ¿cuántas veces más afinidad por la hemoglobina tiene el CO que el oxígeno?",["240","200","120"],0],
   ["¿De qué color puede verse la piel en la intoxicación por CO?",["Rojo cereza","Azul","Amarilla"],0],
   ["¿Por qué se llama «asesino silencioso» al monóxido de carbono?",["Porque es inodoro, insípido y no irrita","Porque es más pesado que el aire","Porque solo actúa durante el sueño"],0,"n"],
   ["¿Cuál es el tratamiento de la intoxicación por CO?",["Sacar a la víctima y administrar oxígeno al 100 %","Administrar oxígeno al 21 % y reposo","Provocar el vómito y dar líquidos"],0,"n"],
-  ["¿De qué es la principal causa de muerte precoz el monóxido de carbono?",["Incendios","Accidentes de tráfico","Caídas","Explosiones"],0,"n"]]},
+  ["¿De qué es la principal causa de muerte precoz el monóxido de carbono?",["De los incendios","De los accidentes de tráfico","De las caídas","De los ahogamientos"],0,"n"]]},
 
 {"t":"Electrocución y fulguración",
  "x":"Gravedad según el <b>trayecto</b>: mano-mano por el tórax, <b>60 %</b> de mortalidad (FV frecuente); mano-pie, 20 %. También duración, voltaje, tipo (<b>alterna</b> peor) y resistencia (nervios y sangre conducen bien).<br>Complicaciones: asfixia por tetanización, FV, parada, quemaduras profundas.<br>Seguridad primero: en alta tensión, no acercarse (arco); en baja, separar con material aislante. En un coche, que no salga: es el lugar más seguro.<br><b>RCP prolongada</b> (el corazón puede tardar más de 1,5 h en recuperar contractilidad). La víctima de un <b>rayo</b> se puede tocar sin peligro.",
@@ -385,12 +385,12 @@
   ["¿Se puede tocar sin peligro a la víctima de un rayo?",["Sí","No, nunca","Solo con guantes"],0],
   ["¿Qué mortalidad tiene la corriente eléctrica con trayecto mano-mano?",["60 %","20 %","5 %","100 %"],0,"n"],
   ["¿Qué mortalidad tiene la corriente eléctrica con trayecto mano-pie?",["20 %","60 %","10 %","80 %"],0,"n"],
-  ["¿Qué tipo de corriente es más peligrosa?",["Alterna","Continua","Estática","Inducida"],0,"n"],
-  ["En una electrocución, el trayecto de la corriente con mayor mortalidad (en torno al 60 %) es:",["Mano-mano, atravesando el tórax","Mano-pie","Pie-pie"],0,"d"]]}]},
+  ["¿Qué tipo de corriente es más peligrosa?",["La alterna","La continua","La estática","La galvánica"],0,"n"],
+  ["En una electrocución, el trayecto de la corriente con mayor mortalidad (en torno al 60 %) es:",["Mano-mano, atravesando el tórax","Mano-pie, atravesando el abdomen","Pie-pie, sin pasar por el tórax"],0,"d"]]}]},
 
 {"nv":3,"t":"Frío y calor","c":[
 {"t":"Hipotermia y congelaciones",
- "x":"<b>Hipotermia</b>: temperatura corporal por debajo de <b>34 ºC</b>; confusión, habla lenta, bradicardia, arritmias, coma. Sacar del frío, quitar la ropa húmeda, abrigar (cabeza y cuello), oxígeno; si está consciente, bebidas dulces calientes; <b>sin alcohol ni tabaco</b>.<br><b>Congelación</b> (manos, pies, nariz, orejas): 1.er grado palidez; 2.º rojo-morado y ampollas; 3.er grado negra, sin dolor. <b>No frotar</b>, no romper ampollas, elevar la zona.",
+ "x":"<b>Hipotermia</b>: temperatura corporal por debajo de <b>34 ºC</b>; confusión, habla lenta, bradicardia, arritmias, coma. Sacar del frío, quitar la ropa húmeda, abrigar (cabeza y cuello), oxígeno; si está consciente, bebidas dulces calientes; <b>sin alcohol ni tabaco</b>.<br><b>Congelación</b> (manos, pies, nariz, orejas): 1.er grado palidez; 2.º <b>superficial</b> rojo-morado, tensión y edema; 2.º <b>profundo</b>, <b>ampollas</b> y movimientos torpes; 3.er grado negra, sin dolor. <b>No frotar</b>, no romper ampollas, elevar la zona.",
  "q":[
   ["¿Se frotan las zonas congeladas?",["No","Sí, para calentarlas","Solo con nieve"],0],
   ["¿Qué se da a beber a un hipotérmico consciente?",["Bebidas dulces y calientes, sin alcohol","Una bebida alcohólica caliente para que entre en calor","Agua fría en pequeños sorbos"],0],
@@ -401,8 +401,8 @@
  "x":"Suele darse con temperaturas de más de <b>32 ºC</b> y mínimas que no bajan de <b>27 ºC</b>; afecta sobre todo a ancianos.<br>El <b>golpe de calor</b> es la forma más grave: fallo de la termorregulación, temperatura alta <b>sin sudor (anhidrosis)</b>, confusión, delirio, convulsiones, coma.<br>Actuación: sacar del calor a la sombra, ABC, <b>enfriamiento externo</b> y, si está consciente, bebidas isotónicas.",
  "q":[
   ["¿Qué caracteriza al golpe de calor?",["Temperatura alta sin sudoración","Sudoración abundante y temperatura normal","Temblores y piel fría"],0],
-  ["Golpe de calor: temperaturas de más de… y mínimas que no bajan de 27 ºC",["32 ºC","25 ºC","40 ºC","30 ºC"],0,"n"],
-  ["¿Qué característica tiene el golpe de calor además de la temperatura alta?",["Sin sudor (anhidrosis)","Sudor profuso","Frío","Palidez"],0,"n"]]}]},
+  ["¿Con qué temperaturas suele darse el golpe de calor, si las mínimas no bajan de 27 ºC?",["Con más de 32 ºC","Con más de 25 ºC","Con más de 40 ºC","Con más de 30 ºC"],0,"n"],
+  ["¿Qué característica tiene el golpe de calor además de la temperatura alta?",["Falta de sudor (anhidrosis)","Sudor profuso","Piel fría","Palidez"],0,"n"]]}]},
 
 {"nv":2,"t":"Ampliación: clasificación de las heridas","c":[
 {"t":"Heridas según su profundidad y forma",

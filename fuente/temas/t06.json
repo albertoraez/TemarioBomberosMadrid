@@ -41,7 +41,7 @@
   ["¿En cuántos días debe subsanarse la falta de acreditación de la representación?",["Diez días","Cinco días","Quince días"],0],
   ["¿Para qué actos se presume la representación?",["Para los actos y gestiones de mero trámite","Para interponer recursos","Para renunciar a derechos"],0],
   ["¿Qué es el apoderamiento apud acta?",["El otorgado mediante comparecencia personal o electrónica en la correspondiente sede electrónica u oficina","El otorgado ante notario mediante escritura pública de poder general","El otorgado mediante documento privado con firma legitimada"],0],
-  ["Según el art. 5 de la Ley 39/2015, ¿para qué hay que acreditar la representación?",["Interponer recursos, desistir y renunciar","Actos de mero trámite","Consultar un expediente","Pedir cita previa"],0,"n"],
+  ["Según el art. 5 de la Ley 39/2015, ¿para qué hay que acreditar la representación?",["Para interponer recursos, desistir y renunciar","Para los actos de mero trámite","Para consultar un expediente","Para pedir cita previa"],0,"n"],
   ["Según el art. 5 de la Ley 39/2015, ¿qué ocurre con la representación para actos de mero trámite?",["Se presume","Debe acreditarse","No existe","Exige poder notarial"],0,"n"]]}]},
 
 {"nv":1,"t":"Derechos y relaciones con la Administración (arts. 13, 14, 16, 21 y 24)","c":[
@@ -52,7 +52,7 @@
   ["¿Cómo deben ser tratados los ciudadanos por las autoridades y empleados públicos?",["Con respeto y deferencia","Con neutralidad","Con reserva"],0],
   ["¿A través de qué punto pueden comunicarse electrónicamente con la Administración?",["El Punto de Acceso General electrónico","La sede de cada ministerio","El registro civil"],0],
   ["Entre los derechos de las personas del art. 13 de la Ley 39/2015 figura comunicarse con las Administraciones a través del…",["Punto de Acceso General electrónico","Registro civil","Servicio postal exclusivo","Portal del Estado únicamente"],0,"n"],
-  ["Según el art. 13 de la Ley 39/2015, ¿cómo tienen derecho a ser tratados los ciudadanos?",["Respeto y deferencia","Prioridad","Reserva","Distancia"],0,"n"],
+  ["Según el art. 13 de la Ley 39/2015, ¿cómo tienen derecho a ser tratados los ciudadanos?",["Con respeto y deferencia","Con prioridad","Con reserva","Con distancia"],0,"n"],
   ["Según el artículo 13 de la Ley 39/2015, ¿cuál de los siguientes NO es un derecho de las personas en sus relaciones con las Administraciones Públicas?",["Elegir el órgano que resolverá su procedimiento","Comunicarse con las Administraciones a través de un Punto de Acceso General electrónico","Ser asistidos en el uso de medios electrónicos"],0,"d"]]},
 
 {"t":"Art. 14: relación electrónica",
@@ -71,7 +71,7 @@
   ["¿Cómo se anotan los asientos del registro?",["Respetando el orden temporal de recepción o salida de los documentos","Por orden alfabético del interesado y fecha de presentación","Por orden de importancia del asunto, según el órgano destinatario"],0],
   ["¿Dónde se publican las disposiciones de creación de los registros electrónicos?",["En el diario oficial correspondiente","En el tablón de la sede","No se publican"],0],
   ["¿Qué se emite automáticamente al registrar?",["Un recibo con copia autenticada del documento, fecha y hora de presentación y número de entrada","Un duplicado en papel del documento sellado por la oficina de registro","Una comunicación posterior al interesado con el órgano que tramitará el procedimiento"],0],
-  ["Según el art. 16 de la Ley 39/2015, ¿de qué registro dispone cada Administración?",["Registro Electrónico General","Registro civil","Archivo notarial","Registro mercantil"],0,"n"],
+  ["Según el art. 16 de la Ley 39/2015, ¿de qué registro dispone cada Administración?",["De un Registro Electrónico General","De un registro civil","De un archivo notarial","De un registro mercantil"],0,"n"],
   ["Las disposiciones de creación de registros se publican en…",["El diario oficial","El tablón","La web del registro","El boletín interno"],0,"n"]]},
 
 {"t":"Art. 16: lugares de presentación (4 a 8)",
@@ -79,7 +79,7 @@
  "q":[
   ["¿Qué se hace con los documentos presentados de forma presencial?",["Se digitalizan por la oficina de asistencia en materia de registros y se devuelven los originales al interesado","Se archivan en papel en la oficina de registro durante cinco años","Se remiten en papel al órgano destinatario, que los digitaliza"],0],
   ["Según el art. 16.4 de la Ley 39/2015, los documentos que los interesados dirijan a las Administraciones podrán presentarse:",["Las dos son correctas","En las oficinas de Correos, en la forma establecida reglamentariamente","En las representaciones diplomáticas u oficinas consulares de España en el extranjero"],0],
-  ["Según el art. 16 de la Ley 39/2015, ¿en qué oficinas se pueden presentar documentos, además de los registros?",["Correos","Notarías","Colegios profesionales","Bancos"],0,"n"],
+  ["Según el art. 16 de la Ley 39/2015, ¿en qué oficinas se pueden presentar documentos, además de los registros?",["En las de Correos","En las notarías","En los colegios profesionales","En los bancos"],0,"n"],
   ["Según el art. 16 de la Ley 39/2015, los documentos dirigidos a la Administración también pueden presentarse en las representaciones diplomáticas u oficinas consulares de…",["España en el extranjero","La UE","Naciones Unidas","Cualquier país"],0,"n"]]},
 
 {"t":"Art. 21: obligación de resolver",
@@ -89,9 +89,9 @@
   ["¿Cuál es el plazo máximo general para resolver, salvo ley o Derecho de la UE?",["Seis meses","Tres meses","Un año"],0],
   ["¿Desde cuándo se cuenta el plazo en un procedimiento iniciado a solicitud?",["Desde la fecha en que la solicitud haya tenido entrada en el registro electrónico del órgano competente para su tramitación","Desde la fecha en que la solicitud se presentó en cualquier registro de las Administraciones","Desde la fecha en que el interesado subsane los defectos de la solicitud"],0],
   ["Según el art. 21.4 de la Ley 39/2015, las Administraciones informarán a los interesados del plazo máximo para resolver y de los efectos del silencio dentro de:",["Los diez días siguientes a la recepción de la solicitud en el registro del órgano competente","Los quince días siguientes a la recepción de la solicitud en el registro del órgano competente","Los cinco días siguientes a la presentación de la solicitud en cualquier registro"],0],
-  ["Según el art. 21 de la Ley 39/2015, ¿qué está obligada a hacer la Administración?",["Expresa y notificarla","Tácita","Verbal","Parcial"],0,"f"],
+  ["Según el art. 21 de la Ley 39/2015, ¿qué está obligada a hacer la Administración?",["A dictar resolución expresa y notificarla","A resolver de forma tácita","A resolver de forma verbal","A contestar solo si se reclama"],0,"f"],
   ["El plazo máximo para resolver no puede exceder de…",["Seis meses, salvo que una norma con rango de ley establezca uno mayor o así venga previsto en el Derecho de la UE","Tres meses, salvo que una norma con rango de ley establezca uno mayor","Seis meses, salvo que un reglamento establezca uno mayor"],0,"n"],
-  ["Según el art. 21 de la Ley 39/2015, ¿en qué caso no existe obligación de resolver expresamente?",["La terminación por pacto o convenio","Los procedimientos sancionadores","Los recursos","Los de oficio"],0,"d"]]},
+  ["Según el art. 21 de la Ley 39/2015, ¿en qué caso no existe obligación de resolver expresamente?",["Cuando termina por pacto o convenio","En los procedimientos sancionadores","En los recursos","En los iniciados de oficio"],0,"d"]]},
 
 {"t":"Art. 24: silencio en procedimientos a solicitud",
  "x":"Regla general: vencido el plazo sin resolución expresa, <b>silencio positivo</b> (estimatorio), salvo norma con rango de ley o de Derecho de la UE.<br><b>Silencio negativo</b> en: <b>derecho de petición</b> (art. 29 CE); procedimientos que transfieran facultades sobre <b>dominio o servicio público</b>; actividades que puedan <b>dañar el medio ambiente</b>; <b>responsabilidad patrimonial</b>; impugnación de actos y disposiciones y <b>revisión de oficio</b> a solicitud (salvo alzada contra silencio negativo).<br>La estimación por silencio es <b>acto finalizador</b>; la desestimación solo permite recurrir. Resolución expresa tardía: tras silencio positivo, solo si es <b>confirmatoria</b>; tras silencio negativo, sin vinculación. Certificado de silencio: <b>15 días</b>.",
@@ -101,9 +101,9 @@
   ["Tras silencio positivo, la resolución expresa posterior solo puede ser…",["Confirmatoria","Revocatoria","Libre"],0],
   ["Según el art. 24 de la Ley 39/2015, el certificado acreditativo del silencio producido se expedirá de oficio por el órgano competente para resolver en el plazo de:",["Quince días desde que expire el plazo máximo para resolver","Diez días desde que expire el plazo máximo para resolver","Un mes desde que lo solicite el interesado"],0],
   ["La regla general del silencio en procedimientos a solicitud es…",["Positivo","Negativo","Inexistente","Desestimatorio"],0,"f"],
-  ["Según el art. 24 de la Ley 39/2015, ¿en qué procedimiento a solicitud del interesado el silencio es negativo?",["Derecho de petición del art. 29 CE","Licencias de apertura","Autorizaciones sencillas","Certificados"],0,"n"],
-  ["Según el art. 24 de la Ley 39/2015, ¿en qué procedimientos se aplica el silencio negativo?",["Puedan dañar el medio ambiente","Sean de trámite","Afecten a menores","Sean de oficio"],0,"n"],
-  ["El silencio positivo no puede aplicarse cuando una norma con rango de…",["Ley o del Derecho de la Unión Europea o de Derecho internacional aplicable en España establezca lo contrario","Reglamento estatal o autonómico establezca lo contrario","Ordenanza municipal establezca lo contrario"],0,"d"]]}]},
+  ["Según el art. 24 de la Ley 39/2015, ¿en qué procedimiento a solicitud del interesado el silencio es negativo?",["En el derecho de petición del art. 29 CE","En las licencias de apertura","En las autorizaciones sencillas","En los certificados"],0,"n"],
+  ["Según el art. 24 de la Ley 39/2015, ¿en qué procedimientos se aplica el silencio negativo?",["En los que puedan dañar el medio ambiente","En los de mero trámite","En los que afecten a menores","En los que tengan varios interesados"],0,"n"],
+  ["El silencio positivo no puede aplicarse cuando una norma con rango de…",["Ley o del Derecho de la Unión Europea o internacional aplicable establezca lo contrario","Reglamento, estatal o de la comunidad autónoma correspondiente, establezca lo contrario","Ordenanza municipal aprobada por el Pleno del Ayuntamiento establezca lo contrario"],0,"d"]]}]},
 
 {"nv":1,"t":"Derechos del interesado e iniciación (arts. 53 a 57)","c":[
 {"t":"Art. 53: derechos del interesado",
@@ -148,7 +148,7 @@
  "q":[
   ["¿Cuántas formas de iniciación de oficio recoge el art. 58?",["Cuatro","Tres","Dos"],0],
   ["¿Qué se entiende por propia iniciativa?",["La actuación derivada del conocimiento directo o indirecto de las circunstancias por el órgano competente para iniciar","La actuación derivada de una orden del órgano superior jerárquico del competente","La actuación derivada de la petición razonada de otro órgano sin competencia"],0],
-  ["Según los arts. 58 y 59 de la Ley 39/2015, ¿cómo se produce la iniciación de oficio?",["Acuerdo del órgano competente","Resolución judicial","Instancia del interesado","Decreto del Alcalde únicamente"],0,"n"],
+  ["Según los arts. 58 y 59 de la Ley 39/2015, ¿cómo se produce la iniciación de oficio?",["Por acuerdo del órgano competente","Por resolución judicial","A instancia del interesado","Solo por decreto del Alcalde"],0,"n"],
   ["¿Cuál NO es forma de iniciación de oficio?",["Solicitud del interesado","Propia iniciativa","Orden superior","Denuncia"],0,"n"]]},
 
 {"t":"Art. 60 y 61: orden superior y petición razonada",
@@ -175,7 +175,7 @@
   ["¿Cuándo son obligatorios los modelos de solicitud?",["Cuando la Administración los establezca expresamente para un procedimiento concreto","En todos los procedimientos iniciados a solicitud del interesado","Cuando el interesado sea una persona jurídica"],0],
   ["¿Pueden varias personas presentar una única solicitud?",["Sí, cuando las pretensiones tengan un contenido y fundamento idéntico o sustancialmente similar","Sí, cuando las personas tengan el mismo domicilio a efectos de notificaciones","No, cada interesado debe presentar su propia solicitud"],0],
   ["¿Qué debe contener la solicitud respecto a las notificaciones?",["El medio electrónico o, en su defecto, el lugar físico en que desea que se practique la notificación","Una dirección de correo electrónico y un número de teléfono móvil","El domicilio fiscal del interesado, en todo caso"],0],
-  ["Según el art. 66 de la Ley 39/2015, ¿qué debe indicar la solicitud de iniciación?",["Medio o lugar para notificaciones","El presupuesto","Las alegaciones finales","El nombre del instructor"],0,"n"],
+  ["Según el art. 66 de la Ley 39/2015, ¿qué debe indicar la solicitud de iniciación?",["El medio o lugar para las notificaciones","El presupuesto del órgano","Las alegaciones finales","El nombre del instructor"],0,"n"],
   ["Según el art. 66 de la Ley 39/2015, junto con el órgano al que se dirige, ¿qué debe contener la solicitud?",["Su correspondiente código de identificación","Su dirección postal completa","El nombre del titular del órgano"],0,"n"],
   ["Según el artículo 66 de la Ley 39/2015, cuando las pretensiones de una pluralidad de personas tengan un contenido idéntico o sustancialmente similar:",["Podrán ser formuladas en una única solicitud, salvo que las normas reguladoras de los procedimientos específicos dispongan otra cosa","Deberán presentarse siempre en solicitudes separadas, salvo que todos los interesados tengan el mismo representante","Solo podrán formularse en una única solicitud si lo autoriza de forma expresa el órgano competente para resolver"],0,"d"]]}]},
 
@@ -205,7 +205,7 @@
   ["¿Cómo se impulsa el procedimiento?",["De oficio, a través de medios electrónicos","A instancia del interesado","Por el órgano superior"],0],
   ["¿Qué principio justifica acordar en un solo acto los trámites que admiten impulso simultáneo?",["El de simplificación administrativa","El de celeridad","El de economía procesal"],0],
   ["¿Cuándo se admite la actuación de un interesado declarado decaído?",["Si se produce antes o dentro del día en que se notifique la resolución en la que se tenga por transcurrido el plazo","Si se produce dentro de los diez días siguientes a la notificación de la resolución","Si se produce antes de que finalice el plazo, sin excepciones"],0],
-  ["Según los arts. 71 a 73 de la Ley 39/2015, ¿por qué orden se despachan los procedimientos?",["Incoación","Importancia","Cuantía","Antigüedad del interesado"],0,"n"],
+  ["Según los arts. 71 a 73 de la Ley 39/2015, ¿por qué orden se despachan los procedimientos?",["Por orden de incoación","Por orden de importancia","Por orden de cuantía","Por antigüedad del interesado"],0,"n"],
   ["Según los arts. 71 a 73 de la Ley 39/2015, ¿cómo se acuerdan los trámites que admiten impulso simultáneo?",["En un solo acto","Sucesivamente","Cuando se pida","A elección del interesado"],0,"n"],
   ["Según el artículo 71 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el procedimiento, sometido al principio de celeridad, se impulsará de oficio en todos sus trámites y a través de medios electrónicos, respetando los principios de:",["Transparencia y publicidad.","Eficacia y economía.","Jerarquía y descentralización."],0,"n","B26-14"]]},
 
@@ -233,7 +233,7 @@
   ["Según el art. 76 de la Ley 39/2015, ¿qué pueden alegar los interesados en todo momento del procedimiento?",["Los defectos de tramitación","Nuevas pretensiones","La recusación"],0],
   ["Las alegaciones pueden aducirse en cualquier momento anterior al…",["Trámite de audiencia","Recurso","Inicio","Informe jurídico"],0,"n"],
   ["Según el art. 76 de la Ley 39/2015, ¿qué pueden alegar los interesados en todo momento?",["Defectos de tramitación","La prescripción de la sanción","Intereses ajenos","Delitos"],0,"n"],
-  ["Conforme al artículo 76 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los interesados podrán aducir alegaciones y aportar documentos u otros elementos de juicio…",["En cualquier momento del procedimiento anterior al trámite de audiencia","En cualquier momento del procedimiento anterior a la propuesta de resolución","En cualquier momento del procedimiento anterior a la notificación de la resolución VICEALCALDÍA, PORTAVOZ, SEGURIDAD Y TRIBUNAL DE SELECCIÓN DE LAS PRUEBAS SELECTIVAS CONVOCADAS PARA PROVEER PLAZAS DE PERSONAL FUNCIONARIO/A DE CARRERA DE LA CATEGORÍA DE BOMBERO/A CONDUCTOR/A ESPECIALISTA DEL CUERPO BOMBERO/A CONDUCTOR/A ESPECIALISTA ABRIR SOLAMENTE CUANDO SE LE INDIQUE 11 JULIO DE 2025 No abra este cuestionario hasta que se le indique. Para hacerlo introduzca la mano en el cuadernillo y con un movimiento ascendente rasgue el lomo derecho (ver figura esquina inferior derecha). Las preguntas de este cuestionario deben ser contestadas en la «Hoja de Examen». Compruebe siempre que el número de respuesta que señale en la «Hoja de Examen» es el que corresponde al número de pregunta del cuestionario. Si observa alguna anomalía en la impresión del cuestionario solicite su sustitución. En el cuadernillo encontrará 90 preguntas y 5 de reserva. En todas habrá tres alternativas de respuesta y solo una será correcta. Por favor, marque en la hoja de respuestas la alternativa de cada pregunta que considere correcta como se indica en el reverso de la hoja de respuestas. Dispone de 95 minutos para completar la prueba. Intente completar el mayor número de preguntas en el tiempo dado. Si considera que la pregunta es difícil, no se pare y pase a la siguiente pregunta. Cada pregunta contestada correctamente se valorará en positivo; la pregunta no contestada, en la que figuren las tres letras en blanco, o con más de una opción de respuesta, no tendrá valoración; y la pregunta con contestación errónea se penalizará con el equivalente a 1/3 del valor de la respuesta correcta. En cada pregunta existe una y solo una respuesta correcta. Este cuestionario puede utilizarse en su totalidad como borrador. No se permite el uso de calculadora, libros ni documentación alguna, móvil o ningún otro elemento electrónico. En la «Hoja de Examen» no deberá anotar ninguna marca o señal distinta de las necesarias para contestar el ejercicio. RA TU ER AP SOBRE LA FORMA DE CONTESTAR EN LA «HOJA DE EXAMEN» LEA MUY ATENTAMENTE LAS INSTRUCCIONES QUE FIGURAN AL DORSO DE LA MISMA."],0,"n","E26-95"]]},
+  ["Conforme al artículo 76 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los interesados podrán aducir alegaciones y aportar documentos u otros elementos de juicio…",["En cualquier momento del procedimiento anterior al trámite de audiencia","En cualquier momento del procedimiento anterior a la propuesta de resolución","En cualquier momento del procedimiento anterior a la notificación de la resolución"],0,"n","E26-95"]]},
 
 {"t":"Art. 77: medios y período de prueba",
  "x":"Los hechos se pueden acreditar por <b>cualquier medio de prueba admisible en Derecho</b> (valoración según la Ley de Enjuiciamiento Civil). Si la Administración no tiene por ciertos los hechos o lo exige la naturaleza del procedimiento, el instructor abre un <b>período de prueba</b> de <b>10 a 30 días</b>; a petición de los interesados, un período <b>extraordinario</b> de hasta <b>10 días</b>.<br>Solo puede rechazar pruebas <b>manifiestamente improcedentes o innecesarias</b>, con resolución motivada. En sancionadores, los <b>hechos probados en sentencias penales firmes vinculan</b>. Los documentos de <b>funcionarios con condición de autoridad</b> hacen prueba de los hechos salvo que se acredite lo contrario. Los informes de órganos o entidades públicas tienen carácter <b>preceptivo</b>.",
@@ -242,7 +242,7 @@
   ["¿Duración máxima del período extraordinario de prueba?",["Diez días","Treinta días","Cinco días"],0],
   ["¿Cuándo puede rechazar el instructor una prueba?",["Cuando sean manifiestamente improcedentes o innecesarias, mediante resolución motivada","Cuando no las haya solicitado el órgano competente para resolver","Cuando el interesado no haya adelantado los gastos de su práctica"],0],
   ["¿Qué fuerza tienen los documentos de funcionarios con condición de autoridad?",["Hacen prueba de los hechos que consten en ellos, salvo que se acredite lo contrario","Hacen prueba plena de los hechos, sin que se admita prueba en contrario","Solo hacen prueba si los ratifica otro funcionario"],0],
-  ["Según el art. 77 de la Ley 39/2015, ¿cuánto dura el período de prueba?",["10 a 30 días","5 a 10 días","15 a 45 días","1 a 5 días"],0,"f"],
+  ["Según el art. 77 de la Ley 39/2015, ¿cuánto dura el período de prueba?",["Entre 10 y 30 días","Entre 5 y 10 días","Entre 15 y 45 días","Entre 1 y 5 días"],0,"f"],
   ["Según el art. 77 de la Ley 39/2015, ¿conforme a qué norma se valora la prueba?",["La Ley de Enjuiciamiento Civil","El Código Penal","La Ley Orgánica del Poder Judicial","La Ley de Contratos"],0,"n"]]},
 
 {"t":"Art. 77.3 bis y 78: discriminación y práctica de la prueba",
@@ -279,7 +279,7 @@
   ["¿Otorga la condición de interesado comparecer en la información pública?",["No, por sí misma","Sí","Solo si presenta alegaciones"],0],
   ["Según el art. 83 de la Ley 39/2015, ¿impide recurrir la resolución no haber comparecido en el trámite de información pública?",["No","Sí","Solo el recurso de alzada"],0],
   ["El período de información pública no puede ser inferior a…",["20 días","10 días","15 días","30 días"],0,"n"],
-  ["Según el art. 83 de la Ley 39/2015, ¿dónde se anuncia la información pública?",["El diario oficial","El periódico local","El tablón del Pleno","La radio"],0,"n"]]},
+  ["Según el art. 83 de la Ley 39/2015, ¿dónde se anuncia la información pública?",["En el diario oficial","En un periódico local","En el tablón del Pleno","En la radio"],0,"n"]]},
 
 {"t":"Art. 84: terminación",
  "x":"Ponen fin al procedimiento: la <b>resolución</b>, el <b>desistimiento</b>, la <b>renuncia al derecho</b> en que se funde la solicitud (si no está prohibida) y la <b>declaración de caducidad</b>. También la <b>imposibilidad material de continuarlo por causas sobrevenidas</b>, con resolución motivada.",
@@ -333,7 +333,7 @@
   ["¿En qué supuesto archiva el instructor sin propuesta de resolución?",["Cuando los hechos no resulten acreditados o la infracción haya prescrito","Cuando el interesado lo pida","Cuando haya reconocimiento de responsabilidad"],0],
   ["¿Qué debe hacerse con la propuesta de resolución en un procedimiento sancionador?",["Notificarla a los interesados, poniéndoles de manifiesto el procedimiento y concediéndoles plazo para alegar","Elevarla directamente al órgano competente para resolver, sin notificarla","Publicarla en el diario oficial correspondiente para conocimiento de terceros"],0],
   ["Según el art. 89 de la Ley 39/2015, la propuesta de resolución en los procedimientos sancionadores fijará de forma motivada:",["Los hechos probados, su calificación jurídica, la infracción, la persona responsable y la sanción propuesta","Los hechos probados y la sanción propuesta, sin necesidad de calificación jurídica","Los hechos denunciados, la identidad del denunciante y las alegaciones presentadas"],0],
-  ["Según el art. 89 de la Ley 39/2015, ¿cuándo archiva el instructor sin formular propuesta de resolución?",["Los hechos no resultan acreditados","Hay recurso","El responsable pide archivo","Se agota el plazo"],0,"n"],
+  ["Según el art. 89 de la Ley 39/2015, ¿cuándo archiva el instructor sin formular propuesta de resolución?",["Cuando los hechos no resultan acreditados","Cuando hay un recurso","Cuando el responsable pide el archivo","Cuando el responsable es reincidente"],0,"n"],
   ["Según el art. 89 de la Ley 39/2015, ¿cuál es causa para que el instructor de un procedimiento sancionador archive sin propuesta de resolución?",["La prescripción de la infracción","La falta de dinero","La edad del infractor","La reincidencia"],0,"n"]]}]},
 
 {"nv":1,"t":"Desistimiento, renuncia y caducidad (arts. 93 a 95)","c":[
@@ -343,7 +343,7 @@
   ["¿Cuánto tienen los terceros personados para pedir la continuación tras un desistimiento?",["Diez días","Cinco días","Quince días"],0],
   ["¿Cómo desiste la Administración en un procedimiento iniciado de oficio?",["Motivadamente, en los supuestos y con los requisitos previstos en las Leyes","Libremente, sin necesidad de motivación","Solo con la conformidad de todos los interesados"],0],
   ["Si el escrito lo firmaron varios interesados, el desistimiento afecta…",["Solo a aquellos que lo hubiesen formulado","A todos los interesados que hayan firmado el escrito","Al primer firmante y a su representante"],0],
-  ["Según los arts. 93 y 94 de la Ley 39/2015, ¿qué puede hacer la Administración en los procedimientos iniciados de oficio?",["Desistir motivadamente","Renunciar a derechos","Caducar libremente","Archivar sin motivación"],0,"n"],
+  ["Según los arts. 93 y 94 de la Ley 39/2015, ¿qué puede hacer la Administración en los procedimientos iniciados de oficio?",["Desistir de forma motivada","Renunciar a derechos ajenos","Archivarlos sin motivación","Declararlos caducados cuando quiera"],0,"n"],
   ["Si hay varios interesados, el desistimiento o renuncia afecta…",["Solo a quien lo formule","A todos","A los mayoritarios","Al primero"],0,"n"]]},
 
 {"t":"Art. 95: caducidad",
@@ -390,8 +390,8 @@
   ["¿Cuándo procede la ejecución subsidiaria?",["Cuando se trate de actos que, por no ser personalísimos, puedan ser realizados por sujeto distinto del obligado","Cuando se trate de actos personalísimos en los que el obligado se niegue a hacer o a soportar algo","Cuando se trate de obligaciones de pago de una cantidad líquida que el obligado no haya satisfecho"],0],
   ["¿A costa de quién se realiza la ejecución subsidiaria?",["Del obligado","De la Administración","Del tercero que la realiza"],0],
   ["¿Qué rango debe tener la norma que establezca una obligación pecuniaria?",["Legal","Reglamentario","Ordenanza"],0],
-  ["Según los arts. 101 y 102 de la Ley 39/2015, ¿para qué tipo de actos es la ejecución subsidiaria?",["No personalísimos","Personalísimos","Penales","Solo pecuniarios"],0,"n"],
-  ["Según los arts. 101 y 102 de la Ley 39/2015, ¿quién asume los costes de la ejecución subsidiaria?",["Los asume el obligado","Los asume la Administración","Se reparten","Se perdonan"],0,"n"]]},
+  ["Según los arts. 101 y 102 de la Ley 39/2015, ¿para qué tipo de actos es la ejecución subsidiaria?",["Para los no personalísimos","Para los personalísimos","Para los de naturaleza penal","Solo para los pecuniarios"],0,"n"],
+  ["Según los arts. 101 y 102 de la Ley 39/2015, ¿quién asume los costes de la ejecución subsidiaria?",["El obligado","La Administración","A medias, el obligado y la Administración","Nadie: se perdonan"],0,"n"]]},
 
 {"t":"Art. 103 a 105: multa coercitiva, compulsión y acciones posesorias",
  "x":"<b>Multa coercitiva (103)</b>: solo si lo autorizan las <b>leyes</b>, reiterada por lapsos suficientes para cumplir. Procede en actos <b>personalísimos</b> sin compulsión directa, actos en que la compulsión no se estime conveniente y actos que el obligado pueda encargar a otro. Es <b>independiente y compatible</b> con las sanciones.<br><b>Compulsión sobre las personas (104)</b>: para obligaciones personalísimas de <b>no hacer o soportar</b>, solo si la ley lo autoriza, respetando la <b>dignidad</b> y los derechos constitucionales. En obligaciones personalísimas de hacer, si no se realiza, el obligado resarce daños y perjuicios.<br><b>Art. 105</b>: no se admiten <b>acciones posesorias</b> contra actuaciones administrativas realizadas en materia de su competencia y según el procedimiento.",
@@ -399,8 +399,8 @@
   ["¿Es compatible la multa coercitiva con las sanciones?",["Sí, es independiente y compatible","No, son excluyentes","Solo con las leves"],0],
   ["¿Cuándo puede ejecutarse por compulsión directa sobre las personas?",["Cuando la ley expresamente lo autorice, y dentro siempre del respeto debido a su dignidad y a los derechos de la Constitución","Cuando lo acuerde motivadamente el órgano que dictó el acto, sin necesidad de ley","En cualquier caso de incumplimiento, previa multa coercitiva"],0],
   ["¿Qué no se admite contra las actuaciones administrativas realizadas en materia de su competencia?",["Las acciones posesorias","Los recursos de alzada","Las reclamaciones"],0],
-  ["Según los arts. 103 a 105 de la Ley 39/2015, ¿cuándo procede la multa coercitiva?",["La autorizan las leyes","Lo decide el Alcalde","Lo pide el vecino","Hay sentencia"],0,"n"],
-  ["Según los arts. 103 a 105 de la Ley 39/2015, ¿cómo es la multa coercitiva respecto de las sanciones?",["Independiente y compatible con las sanciones","Incompatible con sanciones","Sustitutiva de sanción","Una sanción"],0,"n"]]}]},
+  ["Según los arts. 103 a 105 de la Ley 39/2015, ¿cuándo procede la multa coercitiva?",["Cuando la autorizan las leyes","Cuando lo decide el Alcalde","Cuando la pide un vecino","Cuando hay sentencia penal"],0,"n"],
+  ["Según los arts. 103 a 105 de la Ley 39/2015, ¿cómo es la multa coercitiva respecto de las sanciones?",["Es independiente de ellas y compatible","Es incompatible con ellas","Las sustituye","Es una sanción más"],0,"n"]]}]},
 
 {"nv":2,"t":"Ampliación: ejecución forzosa","c":[
 {"t":"Finalidad de la multa coercitiva",

@@ -11,7 +11,7 @@
   ["Según el art. 1 CE, ¿en quién reside la soberanía nacional?",["El pueblo español","Las Cortes Generales","El Rey","El Gobierno"],0,"f"],
   ["Según el art. 1 CE, ¿cuál es la forma política del Estado español?",["La Monarquía parlamentaria","La República parlamentaria","La Monarquía absoluta","La República federal"],0,"f"],
   ["¿Cuál NO es un valor superior del ordenamiento según el art. 1.1 CE?",["La solidaridad","La libertad","La igualdad","El pluralismo político"],0,"n"],
-  ["Según el art. 1 CE, ¿cómo se constituye España?",["Social y democrático de Derecho","Democrático y federal","Social y autonómico","Liberal y de Derecho"],0,"n"],
+  ["Según el art. 1 CE, ¿cómo se constituye España?",["En un Estado social y democrático de Derecho","En un Estado democrático y federal","En un Estado social y autonómico","En un Estado liberal y de Derecho"],0,"n"],
   ["De los siguientes, ¿cuál es un valor superior del art. 1.1 CE y no un principio del art. 9.3?",["La justicia","La seguridad jurídica","La publicidad de las normas","La interdicción de la arbitrariedad"],0,"d"],
   ["Según el artículo 1.1 de la Constitución Española, ¿qué valores superiores propugna España dentro de su ordenamiento jurídico como Estado social y democrático de Derecho?",["El mérito, la capacidad, la transparencia y la publicidad","La libertad de asociación, la propiedad privada y la herencia","La libertad, la justicia, la igualdad y el pluralismo político"],2,"n","E26-1"]]},
 
@@ -73,7 +73,7 @@
   ["¿Qué procedimiento regula la inmediata puesta a disposición judicial de una persona detenida ilegalmente?",["Habeas corpus","Recurso de amparo","Habeas data"],0],
   ["Según el art. 17.3 CE, toda persona detenida:",["No puede ser obligada a declarar","Debe ser informada de sus derechos y de las razones de su detención en un plazo máximo de 24 horas","Las dos son correctas"],0,"f"],
   ["Según el art. 17.1 CE, toda persona tiene derecho a:",["La libertad y a la seguridad","La libertad y a la intimidad","La seguridad y a la tutela judicial efectiva"],0,"n"],
-  ["Según el art. 17.3 CE, ¿qué derecho tiene un detenido?",["No puede ser obligado a declarar","Debe declarar ante el juez","Puede ser interrogado sin abogado","Debe ser informado en 24 horas"],0,"n"],
+  ["Según el art. 17.3 CE, ¿a qué tiene derecho toda persona detenida?",["A no declarar","A elegir al juez que le tome declaración","A quedar libre a las 24 horas","A ser interrogada en su domicilio"],0,"n"],
   ["Según el art. 17.2 CE, la detención preventiva no podrá durar más del tiempo estrictamente necesario y, en todo caso, en el plazo máximo de:",["72 horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial","48 horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial","72 horas, prorrogables otras 48 por resolución motivada de la autoridad judicial"],0,"d"],
   ["Según el art. 17.3 CE, ¿qué asistencia tiene derecho a recibir el detenido?",["La de un abogado","La de un procurador en exclusiva","La de un graduado social","La de un agente de la autoridad designado por el juez"],0,"n"]]},
 
@@ -142,7 +142,7 @@
   ["Según el art. 137 CE, ¿en qué se organiza territorialmente el Estado?",["Municipios, provincias y Comunidades Autónomas","Municipios, comarcas y regiones","Provincias, islas y nacionalidades"],0],
   ["Según el art. 137 CE:",["El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan","Solo los municipios gozan de autonomía para la gestión de sus respectivos intereses","Las dos son correctas"],0,"f"],
   ["El art. 137 CE otorga autonomía a las entidades territoriales para…",["La gestión de sus respectivos intereses","La potestad legislativa","La soberanía fiscal","La política exterior"],0,"n"],
-  ["Según el art. 137 CE, ¿qué gozan todas las entidades territoriales en que se organiza el Estado?",["Autonomía para la gestión de sus respectivos intereses","Competencia exclusiva en materia de defensa nacional","Potestad tributaria ilimitada","Soberanía legislativa frente al Estado"],0,"n"],
+  ["Según el art. 137 CE, ¿de qué gozan todas las entidades territoriales en que se organiza el Estado?",["De autonomía para la gestión de sus respectivos intereses","De competencia exclusiva en materia de defensa nacional","De potestad tributaria ilimitada","De soberanía legislativa frente al Estado"],0,"n"],
   ["Según el art. 137 CE, ¿cuál de estas entidades NO aparece como parte de la organización territorial del Estado?",["Las comarcas","Las provincias","Los municipios"],0,"n"]]},
 
 {"t":"Art. 138: solidaridad",
@@ -168,9 +168,9 @@
  "x":"La Constitución garantiza la <b>autonomía de los municipios</b>, con <b>personalidad jurídica plena</b>. Gobierno y administración: <b>Ayuntamientos</b> (Alcaldes y Concejales).<br>Concejales: sufragio universal, igual, libre, directo y secreto. Alcaldes: elegidos <b>por los Concejales o por los vecinos</b>. La ley regulará el <b>concejo abierto</b>.",
  "q":[
   ["Según el art. 140 CE, ¿quién elige a los Alcaldes?",["Los Concejales o los vecinos","Solo los vecinos por sufragio directo","El Pleno de la Diputación"],0],
-  ["Según el art. 140 CE, ¿de qué entidades garantiza la Constitución la autonomía?",["Municipios","Barrios","Distritos","Comarcas"],0,"f"],
-  ["Según el art. 140 CE, ¿cómo son elegidos los Concejales?",["Universal, igual, libre, directo y secreto","Universal, indirecto y secreto","Censitario","Universal, libre y público"],0,"n"],
-  ["Según el art. 140 CE, ¿por quién son elegidos los Alcaldes?",["Los Concejales o por los vecinos","El Gobierno","La Diputación","El Pleno de la Comunidad"],0,"n"],
+  ["Según el art. 140 CE, ¿de qué entidades garantiza la Constitución la autonomía?",["De los municipios","De los barrios","De los distritos","De las comarcas"],0,"f"],
+  ["Según el art. 140 CE, ¿cómo son elegidos los Concejales?",["Por sufragio universal, igual, libre, directo y secreto","Por sufragio universal, indirecto y secreto","Por sufragio censitario","Por sufragio universal, libre y público"],0,"n"],
+  ["Según el art. 140 CE, ¿por quién son elegidos los Alcaldes?",["Por los Concejales o por los vecinos","Por el Gobierno","Por la Diputación","Por la Asamblea de la Comunidad"],0,"n"],
   ["Según el art. 140 CE, ¿quién regulará el régimen de concejo abierto?",["La ley","El Reglamento municipal","El Estatuto","El Gobierno de la Comunidad"],0,"d"],
   ["Según el art. 140 CE, ¿qué personalidad tienen los municipios?",["Personalidad jurídica plena","Personalidad jurídica limitada a la gestión tributaria","Personalidad pública sin autonomía administrativa","Carecen de personalidad jurídica propia"],0,"n"]]},
 
@@ -178,7 +178,7 @@
  "x":"Entidad local con <b>personalidad jurídica propia</b>, agrupación de municipios y división territorial para las actividades del Estado. Alterar sus límites requiere <b>ley orgánica</b> de las Cortes.<br>Gobierno: <b>Diputaciones</b> u otras corporaciones representativas. En los archipiélagos, <b>Cabildos o Consejos</b>.",
  "q":[
   ["¿Qué norma se requiere para alterar los límites provinciales?",["Ley orgánica aprobada por las Cortes Generales","Ley de la Comunidad Autónoma","Real Decreto del Gobierno"],0],
-  ["Según el art. 141 CE, ¿qué es la provincia?",["Personalidad jurídica propia","Potestad legislativa","Soberanía","Autonomía política plena"],0,"n"],
+  ["Según el art. 141 CE, ¿qué tiene la provincia como entidad local?",["Personalidad jurídica propia","Potestad legislativa","Soberanía","Autonomía política plena"],0,"n"],
   ["Según el art. 141 CE, ¿qué se requiere para alterar los límites provinciales?",["Ley orgánica de las Cortes Generales","Ley ordinaria","Decreto del Gobierno","Acuerdo de las Diputaciones"],0,"n"],
   ["En los archipiélagos, las islas tienen su administración propia en forma de…",["Cabildos o Consejos","Mancomunidades","Diputaciones","Cortes insulares"],0,"d"],
   ["Según el art. 141 CE, ¿qué corporaciones pueden gobernar la provincia?",["Las Diputaciones u otras corporaciones representativas","Los Cabildos y Consejos insulares exclusivamente","Las Juntas de Distrito","Las Mancomunidades de municipios"],0,"n"]]},
@@ -188,7 +188,7 @@
  "q":[
   ["¿De qué se nutren fundamentalmente las Haciendas locales?",["De tributos propios y de participación en los del Estado y de las Comunidades Autónomas","De subvenciones del Estado y de participación en los tributos de las Comunidades Autónomas","De tributos cedidos por el Estado y de transferencias de las Diputaciones provinciales"],0],
   ["Según el art. 142 de la Constitución, ¿qué deben tener las Haciendas locales?",["Medios suficientes para el desempeño de sus funciones","Autonomía total de endeudamiento","Una única fuente de ingresos"],0],
-  ["Según el art. 142 CE, ¿de qué se nutren fundamentalmente las Haciendas locales?",["Tributos propios y participación en los del Estado y CCAA","Subvenciones europeas","Tasas estatales","Transferencias exclusivas del Estado"],0,"n"],
+  ["Según el art. 142 CE, ¿de qué se nutren fundamentalmente las Haciendas locales?",["De tributos propios y de la participación en los del Estado y las Comunidades Autónomas","De subvenciones europeas y del Estado","De las tasas estatales","De transferencias del Estado, exclusivamente"],0,"n"],
   ["El art. 142 CE, sobre las Haciendas locales, dice que las funciones para las que deben tener medios suficientes las atribuye a las Corporaciones:",["La ley","El Gobierno de la Nación, por real decreto","Cada Comunidad Autónoma, por convenio"],0,"n"]]},
 
 {"t":"Art. 143: acceso a la autonomía",
@@ -217,7 +217,7 @@
   ["Según el art. 9 del Estatuto de Autonomía, ¿qué potestad ejerce la Asamblea de Madrid?",["Legislativa","Reglamentaria","Judicial","Ejecutiva"],0,"n"],
   ["Según el art. 9 del Estatuto de Autonomía, ¿a quién representa la Asamblea de Madrid?",["Al pueblo de Madrid","Al Gobierno","A los municipios","Al Estado"],0,"n"],
   ["Entre las funciones de la Asamblea de Madrid NO figura…",["Ejercer la función ejecutiva","Aprobar y controlar el Presupuesto","Impulsar y controlar la acción del Gobierno","Ejercer la potestad legislativa"],0,"d"],
-  ["Según el art. 9 del Estatuto de Madrid, ¿qué función aprueba y controla la Asamblea?",["El Presupuesto de la Comunidad","Los presupuestos de los ayuntamientos de la región","Los convenios con el Estado","La aprobación de los reglamentos del Gobierno central"],0,"n"]]},
+  ["Según el art. 9 del Estatuto de Madrid, ¿qué aprueba y controla la Asamblea?",["El Presupuesto de la Comunidad","Los presupuestos de los ayuntamientos de la región","Los convenios entre ministerios","Los reglamentos del Gobierno central"],0,"n"]]},
 
 {"t":"Art. 22: el Gobierno",
  "x":"Órgano <b>colegiado</b> que dirige la política de la Comunidad, con funciones <b>ejecutivas y administrativas</b> y la <b>potestad reglamentaria</b> en materias no reservadas a la Asamblea.<br>Lo componen el <b>Presidente, Vicepresidentes</b> (en su caso) y <b>Consejeros</b>, nombrados y cesados por el Presidente. <b>No hace falta ser Diputado</b> para ser Vicepresidente o Consejero.",

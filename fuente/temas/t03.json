@@ -24,7 +24,7 @@
  "q":[
   ["Según el art. 57 TRLRHL, los ayuntamientos podrán establecer y exigir tasas por:",["Las dos son correctas","La prestación de servicios o la realización de actividades de su competencia","La utilización privativa o el aprovechamiento especial del dominio público municipal"],0],
   ["¿Es obligatorio establecer tasas municipales?",["No, \"podrán establecer y exigir\"","Sí, siempre","Solo en municipios grandes"],0],
-  ["Según el art. 57 TRLHL, ¿por qué pueden establecer tasas los ayuntamientos?",["Servicios de su competencia y uso privativo del dominio público","Solo aprovechamiento comunal","Servicios del Estado","Servicios exclusivamente voluntarios"],0,"n"]]},
+  ["Según el art. 57 TRLHL, ¿por qué pueden establecer tasas los ayuntamientos?",["Por servicios de su competencia y por el uso privativo del dominio público","Solo por aprovechamientos comunales","Por servicios del Estado","Solo por servicios voluntarios"],0,"n"]]},
 
 {"t":"Art. 58: contribuciones especiales municipales",
  "x":"Los ayuntamientos pueden establecer y exigir <b>contribuciones especiales</b> por la <b>realización de obras</b> o por el <b>establecimiento o ampliación de servicios municipales</b>.",
@@ -50,7 +50,7 @@
  "x":"Las tasas se exigen por: A) la <b>utilización privativa o el aprovechamiento especial del dominio público local</b>; B) la prestación de un servicio o actividad administrativa de competencia local que beneficie de modo particular al sujeto pasivo, cuando: a) <b>no sea de solicitud o recepción voluntaria</b>, o b) <b>no lo preste el sector privado</b>.",
  "q":[
   ["Según el art. 20 TRLRHL, la prestación de un servicio de competencia local que beneficie de modo particular al sujeto pasivo da lugar a tasa cuando:",["No sea de solicitud o recepción voluntaria o no se preste por el sector privado","Sea de solicitud voluntaria y también se preste por el sector privado","Lo preste la entidad local mediante gestión indirecta, sea cual sea su demanda"],0],
-  ["Según el art. 20 TRLHL, ¿cuándo se puede exigir una tasa por un servicio?",["No es de solicitud o recepción voluntaria o no lo presta el sector privado","Es voluntario y lo presta el sector privado","Es gratuito","Es de competencia estatal"],0,"n"],
+  ["Según el art. 20 TRLHL, ¿cuándo se puede exigir una tasa por un servicio?",["Cuando su solicitud o recepción no sea voluntaria o no lo preste el sector privado","Cuando sea voluntario y lo preste también el sector privado","Cuando el servicio sea gratuito para todos","Cuando sea de competencia estatal"],0,"n"],
   ["El hecho imponible de la tasa por prestación de servicios exige que el servicio…",["Beneficie de modo particular al sujeto pasivo","Beneficie a toda la población","Sea de competencia autonómica","Se preste siempre gratis"],0,"d"],
   ["La utilización privativa o el aprovechamiento especial del dominio público local da lugar a:",["Una tasa","Una contribución especial","Un precio público, siempre"],0,"n"]]},
 
@@ -93,7 +93,7 @@
  "x":"Son obras y servicios locales los que realizan las entidades locales: a) dentro de sus <b>competencias</b> (salvo los que ejecutan como dueñas de sus <b>bienes patrimoniales</b>); b) los <b>atribuidos o delegados</b> por otras entidades; c) los que realizan otras entidades con aportaciones económicas de la entidad local.",
  "q":[
   ["¿Qué obras de una entidad local NO tienen la consideración de obras locales a efectos de contribuciones especiales?",["Las que ejecuta a título de dueña de sus bienes patrimoniales","Las delegadas por la Comunidad Autónoma","Las realizadas dentro de sus competencias"],0],
-  ["Según el art. 29 TRLHL, ¿qué obras no se consideran obras locales?",["Como dueñas de sus bienes patrimoniales","Dentro de sus competencias","Por delegación","Con aportaciones de la entidad local"],0,"d"],
+  ["Según el art. 29 TRLHL, ¿qué obras no se consideran obras locales?",["Las que la entidad ejecuta como dueña de sus bienes patrimoniales","Las que realiza dentro de sus competencias","Las que hace por delegación de otra entidad","Las de otras entidades con aportación económica de la local"],0,"d"],
   ["Una entidad local aporta dinero para una obra que ejecuta otra entidad pública. Según el art. 29 TRLRHL, esa obra:",["Tiene la consideración de obra local","No puede dar lugar a contribuciones especiales","Solo es local si la ejecuta la propia entidad"],0,"n"]]},
 
 {"t":"Art. 30: sujetos pasivos",
@@ -119,7 +119,7 @@
  "q":[
   ["¿Puede exigirse precio público por la protección civil?",["No, está entre los servicios del art. 21","Sí","Solo en municipios grandes"],0],
   ["El art. 42 TRLRHL prohíbe cobrar precios públicos por ciertos servicios. ¿A qué artículo remite para enumerarlos?",["Al art. 21","Al art. 20","Al art. 44"],0],
-  ["Según el art. 42 TRLHL, ¿por qué servicio no pueden exigirse precios públicos?",["Protección civil","Cursos deportivos","Entradas a museos","Visitas culturales"],0,"n"]]},
+  ["Según el art. 42 TRLHL, ¿por qué servicio no pueden exigirse precios públicos?",["Por el de protección civil","Por el de cursos deportivos","Por el de entradas a museos","Por el de visitas culturales"],0,"n"]]},
 
 {"t":"Art. 43: obligados al pago de precios públicos",
  "x":"Están obligados al pago de los precios públicos quienes <b>se beneficien de los servicios o actividades</b> por los que deban satisfacerse.",

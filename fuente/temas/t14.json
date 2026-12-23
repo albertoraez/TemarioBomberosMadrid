@@ -7,7 +7,7 @@
  "q":[
   ["¿Qué sistema impide que el trabajador acceda a una zona con riesgo de caída?",["Retención","Sujeción","Anticaídas"],0],
   ["¿Cuál es la función de un sistema anticaídas?",["Detener la caída limitando la fuerza de choque","Impedir la caída libre","Posicionar al trabajador en suspensión"],0],
-  ["¿Qué impide el sistema de retención?",["Impide entrar en la zona con riesgo de caída","Detiene caídas","Absorbe energía","Se usa solo en suspensión"],0,"n"],
+  ["¿Qué impide el sistema de retención?",["Entrar en la zona con riesgo de caída","Que se detenga una caída","Que el usuario se apoye en tensión","Trabajar en suspensión"],0,"n"],
   ["¿Qué hace el sistema de sujeción?",["Sujeta al usuario para que se posicione en apoyo o en suspensión, pero no detiene caídas","Detiene la caída limitando la fuerza de choque","Impide que el trabajador entre en la zona con riesgo de caída"],0,"n"]]},
 
 {"t":"Altura libre",
@@ -23,8 +23,8 @@
  "x":"Anclajes rigurosos: en rescate y tirolinas, <b>duplicar o triplicar</b> los anclajes.<br>Montajes <b>simples y ordenados</b>, verificados antes de usar.<br><b>Autoaseguramiento independiente</b> siempre que sea posible.<br>Plan de evacuación. Los EPI son para <b>una persona</b>; dos solo excepcionalmente (descenso acompañado, camilla).<br>Según la normativa, a partir de <b>2 m</b> desde los pies hay que prever protección.",
  "q":[
   ["¿A partir de qué altura desde los pies del trabajador debe preverse protección contra caídas?",["2 metros","3 metros","1,5 metros"],0],
-  ["En rescate y tirolinas, ¿qué conviene hacer con los anclajes?",["Duplicar o triplicar los anclajes","Usar un solo anclaje","Anclar al vehículo","Ahorrar material"],0,"n"],
-  ["¿Para cuántas personas está diseñado un EPI?",["Una persona","Dos personas","Un equipo","Cualquiera"],0,"n"]]},
+  ["En rescate y tirolinas, ¿qué conviene hacer con los anclajes?",["Duplicarlos o triplicarlos","Usar uno solo","Hacerlos en el vehículo","Dejarlos sin revisar"],0,"n"],
+  ["¿Para cuántas personas está diseñado un EPI?",["Para una","Para dos","Para todo el equipo","Para las que permita el fabricante"],0,"n"]]},
 
 {"t":"La cadena de seguridad",
  "x":"Conjunto de elementos que <b>absorben la energía</b> de una caída para lograr una detención amortiguada: arnés, nudo de encordamiento, cuerda, mosquetones y cintas de los seguros, anclajes y el asegurador con su arnés.<br>Intervienen tres factores: el <b>peso</b> del bombero, el <b>factor de caída</b> y el <b>tipo de cuerda</b> y freno.",
@@ -57,15 +57,15 @@
  "x":"<b>Simple</b> (9,4–11 mm): se usa un solo cabo; <b>nunca atarse a dos cabos</b>.<br><b>Doble</b> (8–9 mm): se encuerda con los dos cabos pero se pasan por los seguros <b>de forma alterna</b>.<br><b>Gemelas</b> (8–9 mm): se usan como una sola; los dos cabos se pasan <b>a la vez</b>.<br>Por debajo de 8 mm se llaman <b>cordinos</b>.",
  "q":[
   ["¿Cómo se pasan por los seguros las cuerdas de uso en doble?",["De forma alterna","Las dos a la vez","Solo una de ellas"],0],
-  ["¿Cómo se caracteriza una cuerda simple?",["9,4-11 mm, se usa un solo cabo","8-9 mm, doble","Gemelas","Por debajo de 8 mm"],0,"n"],
-  ["¿Cómo se usan las cuerdas gemelas?",["Los dos cabos se pasan a la vez","Los dos cabos alternos","Un solo cabo","Se atan a dos puntos"],0,"n"]]},
+  ["¿Cómo se caracteriza una cuerda simple?",["Mide 9,4-11 mm y se usa un solo cabo","Mide 8-9 mm y sus cabos se pasan alternos","Mide 8-9 mm y sus dos cabos van a la vez","Mide menos de 8 mm y se usa como cordino"],0,"n"],
+  ["¿Cómo se usan las cuerdas gemelas?",["Pasando los dos cabos a la vez","Pasando los dos cabos de forma alterna","Pasando un solo cabo","Atando cada cabo a un punto"],0,"n"]]},
 
 {"t":"Revisión y mantenimiento",
  "x":"Revisar cortes, daños en la camisa y discontinuidad del alma (<b>prueba del bucle</b>). Ante cualquier anomalía, <b>desechar</b>.<br>Cambiarla tras un choque o caída importante.<br>Antes del primer uso, <b>sumergirla en agua</b>: encoge en torno a un <b>2 %</b>.",
  "q":[
   ["¿Por qué se sumerge en agua una cuerda nueva antes de marcar su longitud?",["Porque tiende a encoger en torno a un 2 %","Para eliminar el apresto","Para aumentar su elasticidad"],0],
   ["Antes del primer uso, la cuerda sumergida encoge en torno a un…",["2 %","10 %","20 %","0,2 %"],0,"n"],
-  ["¿Con qué prueba se detecta la discontinuidad del alma de una cuerda?",["La prueba del bucle","El peso","El agua","El calor"],0,"n"]]}]},
+  ["¿Con qué prueba se detecta la discontinuidad del alma de una cuerda?",["Con la prueba del bucle","Pesándola","Sumergiéndola en agua","Calentándola"],0,"n"]]}]},
 
 {"nv":2,"t":"Física de la caída","c":[
 {"t":"Energía y fuerza de choque",
@@ -100,7 +100,7 @@
  "q":[
   ["¿Qué dispositivo de freno da un aseguramiento estático?",["El GRIGRI","El ocho","El nudo dinámico"],0],
   ["¿Qué hace el aseguramiento estático?",["Bloquea la cuerda (GRIGRI, I'D)","Deja deslizar la cuerda","Usa un ocho","Usa nudo dinámico"],0,"n"],
-  ["¿En qué transforma la energía el aseguramiento dinámico?",["Calor por fricción","Sonido","Electricidad","Presión"],0,"n"],
+  ["¿En qué transforma la energía el aseguramiento dinámico?",["En calor por fricción","En sonido","En electricidad","En presión"],0,"n"],
   ["En el ámbito del rescate en altura, ¿cuál de los siguientes dispositivos y nudos ofrece una fuerza máxima de frenado mayor?",["Ocho","Nudo dinámico","Placas"],2,"n","E26-25"]]}]},
 
 {"nv":2,"t":"Doble cuerda y anclajes","c":[
@@ -108,7 +108,7 @@
  "x":"En rescate se emplean <b>al menos dos cuerdas</b> (no confundir con la cuerda \"de uso en doble\"):<br><b>Cuerda de tracción</b>: semiestática <b>tipo A</b>, de <b>10–11 mm</b>, para las maniobras.<br><b>Cuerda de vida o seguro</b>: normalmente <b>dinámica</b>, en un <b>SAS independiente</b>; nos sostiene si falla la de tracción.",
  "q":[
   ["En el concepto de doble cuerda, ¿qué cuerda se usa para realizar las maniobras?",["La cuerda de tracción, semiestática de tipo A","La cuerda de vida, dinámica","Una cuerda de uso en doble"],0],
-  ["En el sistema de doble cuerda, ¿cómo es la cuerda de tracción?",["A, de 10-11 mm","B","Dinámica","Gemela"],0,"n"],
+  ["En el sistema de doble cuerda, ¿cómo es la cuerda de tracción?",["De tipo A, de 10-11 mm","De tipo B","Dinámica","Gemela"],0,"n"],
   ["En el sistema de doble cuerda, ¿cómo suele ser la cuerda de vida o seguro?",["Dinámica, instalada en un SAS independiente","Semiestática tipo A, en el mismo SAS que la de tracción","Semiestática tipo B, en el mismo SAS que la de tracción"],0,"n"]]},
 
 {"t":"El SAS",
@@ -117,7 +117,7 @@
   ["¿Cuántos anclajes como mínimo debe tener un SAS?",["Dos, aunque lo ideal son tres","Uno de garantía total","Cuatro"],0],
   ["Si se ancla a una farola, ¿dónde conviene hacerlo?",["Lo más cerca posible de la base","En la parte más alta","A media altura"],0],
   ["¿Cuántos anclajes como mínimo tiene un SAS?",["Dos","Uno","Tres","Cuatro"],0,"n"],
-  ["¿Qué anclaje es mejor, un árbol vivo o uno muerto?",["Un árbol vivo que uno muerto","Un coche","Un perfil de ventana","Una farola alta"],0,"n"]]},
+  ["¿Cuál de estos anclajes es mejor?",["Un árbol vivo","Un árbol muerto","Un perfil de ventana","La parte alta de una farola"],0,"n"]]},
 
 {"t":"SAS en línea y triángulo de fuerzas",
  "x":"<b>En línea</b>: para anclajes muy distanciados o de resistencia desigual; la carga va al anclaje principal.<br><b>Triángulo de fuerzas</b>: reparte la carga de forma <b>multidireccional</b> entre los anclajes. El ángulo <b>no debe superar 60º</b> para no sobrecargarlos.",
@@ -157,14 +157,14 @@
   ["Según el temario, el ocho por chicote:",["Se encordará a perneras y cintura, no al anillo central, y pierde un 20-30 % de resistencia","Se encordará al anillo central del arnés y pierde un 35-40 % de resistencia","Es el nudo adecuado para unir cuerdas de distinto diámetro"],0,"n"],
   ["¿Qué porcentaje de resistencia pierde el nudo ocho por chicote?",["20-30 %","5 %","50 %","1 %"],0,"n"],
   ["¿Qué cuerdas puede unir el pescador doble?",["Cuerdas incluso de distinto diámetro","Solo cuerdas del mismo diámetro","Solo cintas planas"],0,"d"],
-  ["¿Qué cuerdas une el ocho enfrentado?",["Del mismo diámetro","De distinto","Cintas","Cordinos"],0,"d"]]},
+  ["¿Qué cuerdas une el ocho enfrentado?",["Las del mismo diámetro","Las de distinto diámetro","Las cintas planas","Los cordinos con cintas"],0,"d"]]},
 
 {"t":"Amarre",
  "x":"<b>Ocho por seno</b>: el más usado en todas las maniobras.<br><b>Nudo de nueve</b>: grandes cargas; pierde solo un 17–25 %.<br><b>Nudo sin tensión</b>: 4–5 vueltas sobre anclaje cilíndrico; <b>no pierde resistencia</b>; cabeceras de tirolinas.<br><b>Ballestrinque</b>: rápido y regulable; desliza desde unos <b>450 kg</b>.<br><b>Ocho doble seno</b>: une dos anclajes a la vez (SAS).",
  "q":[
   ["¿Qué nudo de amarre no supone pérdida de resistencia de la cuerda?",["El nudo sin tensión","El ballestrinque","El ocho por seno"],0],
   ["¿A partir de qué carga aproximada desliza el ballestrinque?",["450 kg","150 kg","1.000 kg"],0],
-  ["¿Cuál es el nudo de amarre más usado?",["Ocho por seno","Nueve","Ballestrinque","Nudo sin tensión"],0,"n"],
+  ["¿Cuál es el nudo de amarre más usado?",["El ocho por seno","El de nueve","El ballestrinque","El nudo sin tensión"],0,"n"],
   ["¿Qué porcentaje de resistencia pierde el nudo de nueve?",["17-25 %","50 %","5 %","80 %"],0,"n"]]},
 
 {"t":"Autoblocantes, tensores y especiales",
@@ -172,7 +172,7 @@
  "q":[
   ["¿Qué nudo da nombre a los mosquetones HMS?",["El nudo dinámico","El ballestrinque","El nudo de mula"],0],
   ["¿Qué autoblocante tiene más capacidad de bloqueo pero es difícil de desbloquear tras la carga?",["Prusik","Machard","Pasabloc"],0],
-  ["¿Qué característica tiene el nudo Machard?",["Bidireccional","Unidireccional","Un tensor","Un ocho"],0,"n"],
+  ["¿Qué característica tiene el nudo Machard?",["Que es bidireccional","Que es unidireccional","Que es un tensor","Que une dos cuerdas"],0,"n"],
   ["¿Qué autoblocante bloquea más pero cuesta más desbloquear?",["El Prusik","El Machard","El ocho","El ballestrinque"],0,"n"]]}]},
 
 {"nv":3,"t":"Polipastos","c":[
@@ -192,7 +192,7 @@
  "ic":"Polipasto",
  "q":[
   ["¿Qué ventaja mecánica tiene un polipasto 3:1 montado sobre otro 3:1?",["9:1","6:1","3:1"],0],
-  ["En los polipastos compuestos, ¿qué ocurre con las ventajas mecánicas?",["Multiplican","Suman","Restan","Dividen"],0,"n"],
+  ["En los polipastos compuestos, ¿qué ocurre con las ventajas mecánicas?",["Que se multiplican","Que se suman","Que se restan","Que se dividen"],0,"n"],
   ["En un polipasto simple, la ventaja mecánica se calcula:",["Contando las cuerdas paralelas que soportan la carga","Multiplicando las ventajas de cada polea","Dividiendo la carga entre el número de anclajes"],0,"n"]]},
 
 {"t":"Descensos e izados",
@@ -216,7 +216,7 @@
   ["¿A partir de cuántos minutos de suspensión inerte empiezan los síntomas del síndrome del arnés?",["Unos 10 minutos","Unos 30 minutos","Unos 60 minutos"],0],
   ["¿En qué situación aparece el síndrome del arnés?",["En la suspensión inerte de una víctima inconsciente colgada del arnés","En caídas con factor de caída superior a 2","Al utilizar cuerdas semiestáticas en lugar de dinámicas"],0],
   ["En el síndrome del arnés el arnés actúa como…",["Un torniquete","Un amortiguador","Una cuerda","Un freno"],0,"n"],
-  ["¿Qué órganos pueden colapsar en el síndrome del arnés?",["Riñones y corazón","Pulmones","Cerebro","Hígado"],0,"n"]]},
+  ["¿Qué órganos pueden colapsar en el síndrome del arnés?",["Los riñones y el corazón","Los pulmones","El cerebro","El hígado"],0,"n"]]},
 
 {"t":"Línea de vida horizontal",
  "x":"Una <b>línea de vida horizontal provisional</b> se monta tensando una cuerda entre dos anclajes; el tránsito se hace con un dispositivo de enganche que se desliza por ella. La <b>fija</b> es una instalación permanente de cable de acero, de uso repetido, y se revisa periódicamente.",

@@ -50,8 +50,8 @@
  "q":[
   ["¿Qué arritmia tiene como único tratamiento eficaz la desfibrilación?",["La fibrilación ventricular","La fibrilación auricular","La extrasístole"],0],
   ["¿Qué complicación típica produce la fibrilación auricular?",["Embolias por trombos","Hipertermia","Hemorragia digestiva"],0],
-  ["¿A qué frecuencia late la aurícula en la fibrilación auricular?",["400/min","200/min","100/min","60/min"],0,"n"],
-  ["¿A cuántos latidos por minuto late el flutter auricular?",["200/min","400/min","100/min","150/min"],0,"n"],
+  ["¿A qué frecuencia late la aurícula en la fibrilación auricular?",["A unos 400 latidos/min","A unos 200 latidos/min","A unos 100 latidos/min","A unos 60 latidos/min"],0,"n"],
+  ["¿A cuántos latidos por minuto late el flutter auricular?",["A unos 200","A unos 400","A unos 100","A unos 60"],0,"n"],
   ["La FA forma trombos que causan embolias, sobre todo…",["Cerebrales","Pulmonares","Renales","Hepáticas"],0,"n"]]},
 
 {"t":"Insuficiencia cardiaca y edema agudo de pulmón",
@@ -98,8 +98,8 @@
   ["¿Cuál es el tipo de shock más frecuente?",["El hipovolémico","El cardiogénico","El anafiláctico"],0],
   ["¿Qué shock cursa con bradicardia y piel caliente?",["El neurogénico","El hipovolémico","El cardiogénico"],0],
   ["¿Qué tipo de shock es el shock anafiláctico?",["Distributivo","Hipovolémico","Cardiogénico"],0],
-  ["¿Por qué se produce el shock hipovolémico?",["Pérdida de fluido","Fallo de bomba","Alteración del tono","Obstrucción"],0,"n"],
-  ["¿Por qué se produce el shock cardiogénico?",["Fallo de bomba","Hemorragia","Sepsis","Embolia"],0,"n"],
+  ["¿Por qué se produce el shock hipovolémico?",["Por pérdida de líquido o sangre","Por fallo de la bomba (corazón)","Por alteración del tono vascular","Por una obstrucción"],0,"n"],
+  ["¿Por qué se produce el shock cardiogénico?",["Por fallo de la bomba (corazón)","Por una hemorragia","Por una sepsis","Por una embolia"],0,"n"],
   ["¿Qué se entiende por hipoperfusión?",["El aumento del flujo sanguíneo generalizado en nuestro organismo.","Una parada cardiorrespiratoria.","La disminución del flujo sanguíneo generalizada en nuestro organismo (shock)."],2,"n","B26-71"]]},
 
 {"t":"Shock hipovolémico: fases y actuación",
@@ -108,12 +108,12 @@
   ["¿A partir de qué pérdida de sangre aparecen la hipotensión y la bajada de consciencia?",["Más de 1.500 ml","Más de 500 ml","Más de 3.000 ml"],0],
   ["¿Es la hipotensión un signo precoz de shock?",["No, es un signo tardío y de mal pronóstico","Sí, es el primer signo que aparece","Solo en los niños"],0],
   ["¿Por qué hay que abrigar al paciente en shock?",["Porque la hipotermia agrava el shock","Para que no vea las heridas","Para subir la tensión con calor"],0],
-  ["¿Qué ocurre con una pérdida de sangre menor de 750 ml?",["Sin síntomas","Taquicardia","Hipotensión","Coma"],0,"n"],
+  ["¿Qué ocurre con una pérdida de sangre menor de 750 ml?",["No da síntomas","Da taquicardia y ansiedad","Da hipotensión","Lleva al coma"],0,"n"],
   ["En el shock hipovolémico con pérdida mayor de 1.500 ml, ¿qué frecuencia respiratoria aparece?",["> 30","> 20","> 15","> 40"],0,"n"]]}]},
 
 {"nv":2,"t":"Urgencias respiratorias","c":[
 {"t":"Aparato respiratorio y valoración",
- "x":"Vía aérea superior: fosas nasales, boca, faringe, <b>laringe</b> (cuerdas vocales, glotis, epiglotis). Inferior: tráquea, bronquios (el <b>derecho es más ancho</b>), bronquiolos y <b>alvéolos</b> (unidad funcional).<br>Respiración: ventilación, difusión y perfusión.<br>Eupnea <b>12-20 rpm</b>; taquipnea &gt;20 (significativa &gt;30); bradipnea &lt;12. SatO₂ normal <b>95-100 %</b>.<br><b>Cianosis central</b> (labios y lengua, hipoxemia) o <b>periférica</b> (dedos, por frío o mala circulación).",
+ "x":"Vía aérea superior: fosas nasales, boca, faringe, <b>laringe</b> (cuerdas vocales, glotis, epiglotis). Inferior: tráquea, bronquios (el <b>derecho es más ancho</b>), bronquiolos y <b>alvéolos</b> (unidad funcional).<br>Respiración: ventilación, difusión y perfusión.<br>Eupnea <b>12-20 rpm</b>; taquipnea &gt;20 (significativa &gt;30); bradipnea &lt;12. (En el tema 20, normal 10-20; en el 32, 12-16.) SatO₂ normal <b>95-100 %</b>.<br><b>Cianosis central</b> (labios y lengua, hipoxemia) o <b>periférica</b> (dedos, por frío o mala circulación).",
  "i":"img/t33_cianosis.webp",
  "ic":"Cianosis central (labios) y periférica (dedos)",
  "q":[
@@ -122,7 +122,7 @@
   ["¿Dónde se ve la cianosis central?",["En labios y lengua","En los dedos de los pies","En las orejas solo"],0],
   ["La cianosis periférica, visible en los dedos, se debe a:",["Frío o mala circulación","Hipoxemia, siempre","Exceso de oxígeno en sangre","Hipertensión arterial"],0,"n"],
   ["¿Cuál de estas partes pertenece a la vía aérea superior?",["La laringe","La tráquea","Los bronquios","Los alvéolos"],0,"n"],
-  ["Una frecuencia respiratoria de 10 respiraciones por minuto en un adulto se denomina:",["Bradipnea","Eupnea","Taquipnea"],0,"d"]]},
+  ["Según el tema 33 (eupnea de 12 a 20), una frecuencia de 10 respiraciones por minuto en un adulto se denomina:",["Bradipnea","Eupnea","Taquipnea"],0,"d"]]},
 
 {"t":"Trabajo respiratorio",
  "x":"Signos: taquipnea, <b>musculatura accesoria</b>, aleteo nasal, respiración por la boca, <b>tiraje</b> (hundimiento entre costillas y sobre clavículas), <b>respiración paradójica</b> (fatiga del diafragma).<br><b>Estridor</b>: ruido áspero por obstrucción de la vía alta (cuerpo extraño, edema de laringe); grave.<br>Disnea grave si se asocia a baja consciencia, no poder hablar o hipoperfusión.",
@@ -131,8 +131,8 @@
  "q":[
   ["¿Qué es el tiraje?",["El hundimiento de la piel entre las costillas y sobre las clavículas al inspirar","El ruido áspero que se oye al espirar cuando se estrechan los bronquios","El movimiento rápido de las aletas de la nariz en cada respiración"],0],
   ["¿Qué indica el estridor?",["Una obstrucción de la vía aérea alta, como un cuerpo extraño o edema de laringe","Una acumulación de líquido en los alvéolos, como en un edema de pulmón","Una entrada de aire en la cavidad pleural, como en un neumotórax a tensión"],0],
-  ["¿Dónde se produce el hundimiento en el tiraje?",["Clavículas","Esternón","Abdomen","Ombligo"],0,"n"],
-  ["El estridor es un ruido áspero por obstrucción de…",["Vía aérea superior","Bronquios","Alvéolos","Pleura"],0,"n"]]},
+  ["¿Dónde se produce el hundimiento en el tiraje?",["Entre las costillas y sobre las clavículas","En el esternón, al espirar","En el abdomen, al inspirar","En el ombligo"],0,"n"],
+  ["El estridor es un ruido áspero por obstrucción de…",["La vía aérea superior","Los bronquios","Los alvéolos","La pleura"],0,"n"]]},
 
 {"t":"Insuficiencia respiratoria aguda",
  "x":"Signo principal: <b>hipoxemia</b> (SatO₂ &lt;<b>90 %</b>), a veces <b>hipercapnia</b> (CO₂ alto: piel caliente y roja, somnolencia) y disnea.<br>Causas: fallo ventilatorio (SNC, asma, EPOC) o de difusión (edema pulmonar), o aire pobre en O₂ (altitud &gt;3.000 m).<br>Actuación: ABCDE; si SatO₂ &lt;90 %, <b>oxígeno urgente</b>; <b>sentado o semisentado</b>.",
@@ -148,8 +148,8 @@
   ["¿Quién debe administrar oxígeno a un paciente con EPOC?",["Solo personal facultativo","Cualquier bombero","Nadie, está prohibido"],0],
   ["¿Qué puede aparecer en una crisis de asma grave?",["Ausencia de ruidos respiratorios","Bradicardia por sí sola","Fiebre alta"],0],
   ["¿Cuál es la causa principal de la EPOC?",["El tabaquismo","El asma infantil","La altitud"],0],
-  ["¿Qué aparece en el asma grave?",["Silencio respiratorio","Tos fuerte","Sibilancias fuertes","Fiebre"],0,"n"],
-  ["¿Cómo se coloca al paciente con crisis asmática o EPOC?",["Sentado","Tumbado","Prono","Lateral"],0,"n"]]}]},
+  ["¿Qué aparece en el asma grave?",["Un silencio respiratorio","Una tos fuerte","Unas sibilancias fuertes","Fiebre alta"],0,"n"],
+  ["¿Cómo se coloca al paciente con crisis asmática o EPOC?",["Sentado","Tumbado boca arriba","Tumbado boca abajo","De lado"],0,"n"]]}]},
 
 {"nv":2,"t":"Urgencias neurológicas y psiquiátricas","c":[
 {"t":"Nivel de consciencia y focalidad",
@@ -185,7 +185,7 @@
   ["¿Cuál es la tríada del síndrome meníngeo?",["Cefalea, fiebre y rigidez de nuca","Tos, fiebre y diarrea","Dolor torácico, disnea y sudor"],0],
   ["¿Cuándo aparece el delirium tremens tras dejar el alcohol?",["A partir de las 72 horas","A las 2 horas","A la semana"],0],
   ["¿Qué es lo primero ante un paciente agitado?",["Garantizar la seguridad","Sujetarlo","Darle agua"],0],
-  ["Además de cefalea y fiebre, ¿qué incluye el síndrome meníngeo?",["Rigidez de nuca","Diarrea","Cianosis","Sudor frío"],0,"n"],
+  ["Además de cefalea y fiebre, ¿qué incluye el síndrome meníngeo?",["Rigidez de nuca","Diarrea","Cianosis","Hipotermia"],0,"n"],
   ["¿Qué mortalidad tiene el delirium tremens sin tratamiento?",["20 %","5 %","50 %","1 %"],0,"n"]]},
 
 {"t":"Intoxicaciones",
@@ -211,8 +211,8 @@
   ["¿Por debajo de qué semana de gestación se considera prematuro?",["37","40","32"],0],
   ["¿Hacia dónde se desplaza el útero para evitar la compresión aortocava?",["Hacia la izquierda","Hacia la derecha","Hacia arriba"],0],
   ["¿Por debajo de qué peso se considera prematuro o de bajo peso a un recién nacido?",["2.500 g","3.500 g","1.000 g"],0],
-  ["¿Qué eleva el útero grande en el embarazo?",["Diafragma","Corazón","Hígado","Riñón"],0,"n"],
-  ["¿Qué compresión se produce si la embarazada se tumba en decúbito supino?",["Aortocava","Cardiaca","Pulmonar","Hepática"],0,"n"]]},
+  ["¿Qué eleva el útero grande en el embarazo?",["El diafragma","El corazón","El hígado","El riñón"],0,"n"],
+  ["¿Qué compresión se produce si la embarazada se tumba en decúbito supino?",["La de la aorta y la cava","La del corazón","La del pulmón","La del hígado"],0,"n"]]},
 
 {"t":"El parto y sus periodos",
  "x":"Inicio: al menos <b>2 contracciones cada 10 min</b>.<br><b>Dilatación</b>: de 2 a <b>10 cm</b>; 10-12 h en primíparas, 6-8 en multíparas; tapón mucoso.<br><b>Expulsivo</b>: hasta la salida del feto; unos <b>50 min</b> en primíparas y 20 en multíparas.<br><b>Alumbramiento</b>: salida de la placenta.<br><b>Parto inminente</b>: abombamiento del periné, <b>coronación</b>, contracciones cada <b>2-3 min</b> de 60-90 s, ganas imperiosas de empujar.",
@@ -220,9 +220,9 @@
   ["¿Cuáles son los tres periodos del parto?",["Dilatación, expulsivo y alumbramiento","Contracción, dilatación y expulsión","Rotura, dilatación y nacimiento"],0],
   ["¿Hasta cuántos centímetros llega la dilatación completa?",["10 cm","5 cm","15 cm"],0],
   ["¿Qué fase del parto es el alumbramiento?",["La salida de la placenta","La salida del bebé","La rotura de la bolsa"],0],
-  ["¿Cuántas contracciones cada 10 minutos marcan el inicio del parto?",["10 min","30 min","1 h","5 min"],0,"n"],
-  ["¿Cuánto mide la dilatación en el parto?",["2 a 10 cm","0 a 5 cm","5 a 15 cm","1 a 3 cm"],0,"n"],
-  ["¿Cuánto dura la dilatación en primíparas?",["10-12 h","6-8 h","1 h","24 h"],0,"n"]]},
+  ["¿Cuántas contracciones cada 10 minutos marcan el inicio del parto?",["Al menos 2","Al menos 5","Al menos 1","Al menos 8"],0,"n"],
+  ["¿Entre qué medidas va la dilatación en el parto?",["De 2 a 10 cm","De 0 a 5 cm","De 5 a 15 cm","De 1 a 3 cm"],0,"n"],
+  ["¿Cuánto dura la dilatación en las primíparas?",["10-12 h","6-8 h","1-2 h","20-24 h"],0,"n"]]},
 
 {"t":"Urgencias del embarazo",
  "x":"<b>Rotura prematura de membranas</b> y <b>parto prematuro</b> (&lt;37 semanas): traslado.<br><b>Preeclampsia</b>: hipertensión del embarazo; <b>eclampsia</b>: convulsiones; mortalidad perinatal del 15-30 %. Decúbito lateral izquierdo y traslado.<br><b>Placenta previa</b>: toda hemorragia del 3.er trimestre lo es hasta que se demuestre lo contrario; sangrado brusco <b>sin dolor</b>. <b>Nunca explorar</b> la vagina.<br><b>Desprendimiento de placenta</b>: muerte fetal en el 15 %; shock y coagulación intravascular diseminada.",
@@ -252,7 +252,7 @@
   ["¿Cuál es la principal causa de la hemorragia posparto?",["La atonía uterina","El desgarro vaginal","La coagulación"],0],
   ["APGAR se hace al minuto 1 y a los…",["5 minutos","10 minutos","3 minutos","30 min"],0,"n"],
   ["¿Qué significa un APGAR de 8 a 10?",["Buen estado","Depresión moderada","Depresión intensa","Muerte"],0,"n"],
-  ["¿Qué significa un APGAR de 0 a 2?",["Depresión intensa","Buen estado","Moderada","Leve"],0,"n"]]}]},
+  ["¿Qué significa un APGAR de 0 a 2?",["Depresión intensa","Buen estado","Depresión moderada","Depresión leve"],0,"n"]]}]},
 
 {"nv":3,"t":"Hoja de registro","c":[
 {"t":"Registro y transmisión",
@@ -273,7 +273,7 @@
   ["¿Qué maniobras se permiten durante el triaje START?",["Abrir la vía aérea y taponar hemorragias","La RCP completa y la desfibrilación","Inmovilizar fracturas y colocar collarín"],0],
   ["En el START, una víctima que no camina, respira normal, tiene pulso radial y obedece órdenes es…",["Amarilla","Roja","Verde"],0],
   ["En el triaje START, ¿qué significa la T final?",["Treatment","Transport","Time","Test"],0,"f"],
-  ["La regla Ca-R-P-M: ¿Camina? ¿Respira? ¿Pulso radial? ¿…?",["Mental","Moribundo","Móvil","Muscular"],0,"n"],
+  ["En la regla Ca-R-P-M del triaje, ¿qué valora la M?",["El estado mental","La movilidad de los brazos","El tono muscular","La medicación que toma"],0,"n"],
   ["Las únicas maniobras permitidas en START son abrir la vía aérea y…",["Taponar hemorragias","Dar oxígeno","Vendar","Inmovilizar"],0,"n"]]},
 
 {"t":"Triaje SHORT",
@@ -284,7 +284,7 @@
   ["¿De dónde es el modelo de triaje SHORT?",["De España (País Vasco)","De Estados Unidos","De Australia"],0],
   ["¿Qué significa la T de SHORT?",["Taponar hemorragias","Trasladar","Tórax"],0],
   ["En el SHORT, una víctima que no camina pero habla y obedece órdenes es…",["Amarilla","Roja","Verde"],0],
-  ["¿De qué país es el modelo de triaje SHORT?",["Español (País Vasco)","Francés","Australiano","Americano"],0,"n"],
+  ["¿De qué país es el modelo de triaje SHORT?",["De España (País Vasco)","De Francia","De Australia","De Estados Unidos"],0,"n"],
   ["En el triaje SHORT, una víctima que no camina pero habla sin dificultad y obedece órdenes sencillas se clasifica como:",["Amarilla","Roja","Verde"],0,"n"]]},
 
 {"t":"Triaje Care Flight y SIEVE",
@@ -295,7 +295,7 @@
   ["¿Qué modelo de triaje no tiene en cuenta la frecuencia respiratoria?",["Care Flight","START","SIEVE"],0],
   ["¿Qué modelo no valora el estado mental?",["SIEVE","START","SHORT"],0],
   ["En el SIEVE, un pulso de más de… lpm clasifica como rojo",["120","100","140"],0],
-  ["¿De qué país es el triaje Care Flight?",["Australia","Reino Unido","EE.UU.","Francia"],0,"n"],
+  ["¿De qué país es el triaje Care Flight?",["De Australia","Del Reino Unido","De Estados Unidos","De Francia"],0,"n"],
   ["¿Qué parámetro no cuenta en el triaje Care Flight?",["Frecuencia respiratoria","Consciencia","Marcha","Pulso radial"],0,"n"]]}]},
 
 {"nv":2,"t":"Ampliación: colores del triaje","c":[

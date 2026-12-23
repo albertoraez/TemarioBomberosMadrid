@@ -7,8 +7,8 @@
  "q":[
   ["¿Qué real decreto aprueba la ITC MIE-AEM-4 de grúas móviles autopropulsadas?",["RD 837/2003","RD 485/1997","RD 1215/1997"],0],
   ["¿Qué NTP sustituye la NTP 1077?",["La NTP 208","La NTP 868","La NTP 955"],0],
-  ["¿Qué NTP sustituye la NTP 1077 (2016) sobre grúas móviles?",["208","1005","837","1215"],0,"d"],
-  ["¿Qué real decreto aprobó la ITC MIE-AEM-4 de grúas móviles autopropulsadas?",["837/2003","1215/1997","1644/2008","773/1997"],0,"d"],
+  ["¿Qué NTP sustituye la NTP 1077 (2016) sobre grúas móviles?",["La NTP 208","La NTP 1005","La NTP 837","La NTP 1215"],0,"d"],
+  ["¿Qué real decreto aprobó la ITC MIE-AEM-4 de grúas móviles autopropulsadas?",["El RD 837/2003","El RD 1215/1997","El RD 1644/2008","El RD 773/1997"],0,"d"],
   ["La ITC MIE-AEM-4 complementa la NTP 1077 y pertenece al Reglamento de…",["Aparatos de elevación y manutención","Equipos a presión","Instalaciones petrolíferas","Seguridad contra incendios"],0,"d"]]},
 
 {"t":"Partes",
@@ -88,7 +88,7 @@
   ["¿Qué distancia mínima debe mantener una grúa a una línea eléctrica de hasta 110 kV?",["3 m","1 m","5 m"],0],
   ["Ante un contacto de la pluma con una línea en tensión, el gruista debe…",["Permanecer en la cabina","Bajar enseguida","Tocar el suelo con una mano"],0],
   ["Según el temario, se debe pedir el corte de la línea eléctrica si la distancia de trabajo es o puede ser menor de:",["5 m","3 m","1 m"],0],
-  ["¿A qué profundidad mínima se clava la pica de cobre de toma de tierra de una grúa?",["3 m como mínimo","1 m","5 m","10 m"],0,"d"],
+  ["¿A qué profundidad mínima se clava la pica de cobre de toma de tierra de una grúa?",["A 3 m","A 1 m","A 5 m","A 10 m"],0,"d"],
   ["Al trabajar con una grúa cerca de una línea eléctrica, hay que pedir el corte de la corriente si la distancia es o puede ser menor de…",["5 m","3 m","1 m","10 m"],0,"d"],
   ["Según la UNE 58151-1, ¿qué distancia se mantiene a líneas eléctricas de hasta 1 kV?",["1 m","3 m","5 m","0,5 m"],0,"d"],
   ["Según la UNE 58151-1, la distancia mínima a una línea eléctrica de hasta 1 kV es:",["1 m","3 m","5 m"],0,"d"],
@@ -116,7 +116,7 @@
   ["¿Qué norma prohíbe con carácter general elevar personas con grúa móvil?",["RD 1215/1997","RD 485/1997","RD 837/2003"],0],
   ["¿Quién autoriza el procedimiento excepcional de elevar personas?",["El coordinador de seguridad","El propio gruista","El cliente que solicita el servicio"],0],
   ["Elevar personas con grúa móvil lo regula el RD…",["1215/1997","837/2003","773/1997","1644/2008"],0,"d"],
-  ["Según el temario, elevar personas con una grúa móvil autopropulsada:",["Solo se admite excepcionalmente, cuando sea técnicamente imposible usar equipos para personas o los riesgos del entorno sean mayores","Está permitido si se usa una cesta homologada, sin más requisitos","Está prohibido en todo caso, sin excepciones"],0,"d"],
+  ["Según el temario, elevar personas con una grúa móvil autopropulsada:",["Solo se admite excepcionalmente, si no se pueden usar equipos para personas o el riesgo sería mayor","Está permitido siempre que se use una cesta homologada y el operador tenga el carné de la grúa","Está prohibido en todo caso, sin excepciones, aunque se use una cesta y haya un plan de trabajo"],0,"d"],
   ["Según el RD 1215/1997, la elevación de personas con una grúa móvil:",["No está permitida, salvo con carácter excepcional y, entre otros requisitos, con autorización del coordinador de seguridad","Está permitida siempre que se use una cesta homologada y la persona elevada lleve arnés, sin más requisitos ni autorizaciones","Está prohibida en todo caso, incluso con carácter excepcional y aunque la autorice el coordinador de seguridad"],0,"d"]]}]},
 
 {"nv":3,"t":"Señales gestuales (RD 485/1997)","c":[

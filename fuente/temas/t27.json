@@ -16,8 +16,8 @@
  "q":[
   ["Un conjunto que casi es una máquina pero no puede realizar por sí solo una aplicación determinada es una…",["Cuasi máquina","Equipo intercambiable","Componente de seguridad"],0],
   ["Según el RD 1644/2008, ¿cómo debe ser el accionamiento para considerar algo una «máquina»?",["Distinto de la fuerza humana o animal aplicada directamente","Eléctrico o hidráulico, en todo caso","Manual, siempre que tenga al menos una parte móvil"],0],
-  ["¿A qué se refiere el RD 1644/2008?",["Máquinas","Equipos de trabajo","EPI","Ascensores"],0,"d"],
-  ["Según el RD 1644/2008, ¿qué tiene al menos una parte de una máquina?",["Móvil","Fija","Eléctrica","Hidráulica"],0,"d"]]},
+  ["¿A qué se refiere el RD 1644/2008?",["A las máquinas","A los equipos de trabajo","A los EPI","A los ascensores"],0,"d"],
+  ["Según el RD 1644/2008, ¿qué tiene al menos una parte de una máquina?",["Que es móvil","Que es fija","Que es eléctrica","Que es hidráulica"],0,"d"]]},
 
 {"t":"Eslinga, grillete y gancho C",
  "x":"<b>Eslinga</b>: pieza resistente y flexible (<b>cadena, cable de acero o cinta textil</b>) para colgar la carga del gancho del equipo de elevación.<br><b>Eslinga no reutilizable</b> («de un solo uso»): amarra la carga al vehículo en <b>un solo transporte</b>; después no puede volver a usarse.<br><b>Grillete</b>: <b>cuerpo + pasador</b> fácilmente separables.<br><b>Gancho C</b>: en forma de «C», para cargas <b>huecas</b> (bobinas, tubos).",
@@ -25,7 +25,7 @@
   ["¿Para qué se usa el gancho C?",["Para elevar cargas huecas como bobinas o tubos","Para elevar cargas paletizadas","Para elevar botellas de gases comprimidos"],0],
   ["¿De qué partes se compone un grillete?",["Cuerpo y pasador","Gaza y ramal","Alma y cordón"],0],
   ["¿Cómo es una eslinga, además de resistente?",["Flexible","Rígida","Frágil","Elástica"],0,"d"],
-  ["Además de cadena y cable de acero, ¿de qué puede ser una eslinga?",["Cinta textil","Cuerda de escalada","Alambre simple","Fleje"],0,"d"]]}]},
+  ["Además de cadena y cable de acero, ¿de qué puede ser una eslinga?",["De cinta textil","De cuerda de escalada","De alambre simple","De fleje"],0,"d"]]}]},
 
 {"nv":2,"t":"Eslingas textiles","c":[
 {"t":"Qué son y tipos",
@@ -35,7 +35,7 @@
   ["¿Qué eslingas conviene usar para cargas irregulares?",["De varios ramales (2, 3 o 4)","De un solo ramal","De un solo uso"],0],
   ["¿Qué evita el aplastamiento de las gazas de una eslinga textil?",["Usar terminales metálicos","Lavarlas con disolvente","Cruzar las eslingas"],0],
   ["¿Qué tipos de eslingas de cinta existen según su construcción?",["Planas y redondas","Solo planas","De acero","De cable"],0,"d"],
-  ["Además de poliéster y poliamida, ¿de qué material se fabrican las eslingas textiles?",["Polipropileno","Algodón","Nailon","Lino"],0,"d"]]},
+  ["Además de poliéster y poliamida, ¿de qué material se fabrican las eslingas textiles?",["Polipropileno","Algodón","Cáñamo","Lino"],0,"d"]]},
 
 {"t":"Color de la etiqueta según el material",
  "x":"<b>Poliéster: azul</b>, funde a 260 ºC, resistencia a ácidos <b>alta</b>.<br><b>Poliamida: verde</b>, 255 ºC, resistencia a ácidos <b>baja</b>.<br><b>Polipropileno: marrón</b>, <b>160 ºC</b>, resistencia a ácidos alta.<br>Alargamiento: poliéster ~<b>11 %</b>, polipropileno ~<b>20 %</b>, y la <b>poliamida</b> todavía más (la más elástica).",
@@ -80,7 +80,7 @@
   ["¿Cómo se llama el eje central sobre el que se enrollan los cordones de un cable?",["Alma","Gaza","Ramal"],0],
   ["Para que una eslinga de cable resista mejor flexiones y vibraciones conviene…",["Mayor número de alambres","Menor número de alambres","Acero de alta resistencia específica"],0],
   ["En una eslinga de cable el alma es el…",["Eje central","Alambre","Cordón","Terminal"],0,"d"],
-  ["¿Qué es el alambre en una eslinga de cable?",["Componente básico","Eje","Terminal","Gancho"],0,"d"],
+  ["¿Qué es el alambre en una eslinga de cable?",["El componente básico, con el que se forman los cordones","El eje central sobre el que se arrollan los cordones","El terminal que cierra el ojal","El gancho del extremo"],0,"d"],
   ["En una eslinga de cable, ¿qué es un cordón?",["Un conjunto de alambres arrollados sobre un eje","El gancho del extremo de la eslinga","La polea por la que pasa el cable","El grillete que une los ramales"],0,"d"]]},
 
 {"t":"Eslingas de cadena",
@@ -92,7 +92,7 @@
   ["¿Cómo se mide la longitud de una eslinga de cadena?",["Entre apoyos, del eslabón maestro al terminal","Solo los eslabones, sin terminales","Por el número de eslabones"],0],
   ["¿Qué elemento actúa como unión principal en una eslinga de cadena?",["El eslabón maestro","El grillete","La gaza"],0],
   ["En una eslinga de cadena:",["La carga del eslabón maestro es igual a la capacidad de la eslinga","Cuanto más abierto es el ángulo, menos carga soporta cada ramal","Las dos son correctas"],0,"d"],
-  ["¿Por qué eslabón se unen los ramales de una eslinga de cadena?",["Maestro","Central","Doble","Principal"],0,"d"],
+  ["¿Por qué eslabón se unen los ramales de una eslinga de cadena?",["Por el maestro","Por el central","Por el doble","Por el de seguridad"],0,"d"],
   ["En una eslinga de cadena de varios ramales, al abrir más el ángulo:",["Aumenta la carga en cada ramal","Disminuye la carga en cada ramal","La carga en cada ramal no cambia"],0,"n"]]}]},
 
 {"nv":2,"t":"Grilletes","c":[
@@ -103,9 +103,9 @@
  "q":[
   ["¿Qué tipo de grillete es apto para unir varias eslingas?",["El de lira (omega)","El recto (tipo D)","Cualquiera"],0],
   ["¿Qué pasador lleva un grillete de seguridad?",["De bulón con tuerca y pasador de aletas","Roscado directamente en el cuerpo","Soldado al cuerpo"],0],
-  ["¿De qué tipo de acero son los grilletes?",["Forjado","Fundido","Laminado","Inoxidable siempre"],0,"d"],
-  ["Según su forma, ¿qué tipos de grillete existen?",["De lira (omega)","Cuadrado","Plano","Doble"],0,"d"],
-  ["Según el pasador, ¿qué tipos de grillete existen además del roscado?",["Bulón con tuerca","Remachado","Soldado","Elástico"],0,"d"],
+  ["¿De qué tipo de acero son los grilletes?",["De acero forjado","De acero fundido","De acero laminado","De acero inoxidable, siempre"],0,"d"],
+  ["¿Cuál de estos es un tipo de grillete según su forma?",["El de lira (omega)","El cuadrado","El plano","El doble"],0,"d"],
+  ["Según el pasador, ¿qué tipos de grillete existen además del roscado?",["El de bulón con tuerca","El remachado","El soldado","El elástico"],0,"d"],
   ["¿Qué tipo de grillete se recomienda para unir varios ramales de eslingas?",["Recto","De lira","De pasador tipo W"],1,"n","E26-58"]]},
 
 {"t":"Marcado y certificado",
@@ -116,7 +116,7 @@
   ["¿Qué letras acompañan a la carga máxima en el cuerpo del grillete?",["WLL","CMU-T","SWR"],0],
   ["¿Qué norma deben cumplir los grilletes?",["EN 13889","EN 1492","EN 1891"],0],
   ["¿A partir de qué temperatura no se deben usar grilletes sin consultar al fabricante?",["200 ºC","100 ºC","400 ºC"],0],
-  ["¿Qué significa WLL?",["Carga máxima de trabajo","Longitud","Peso en vacío","Límite de rotura"],0,"d"],
+  ["¿Qué significa WLL?",["La carga máxima de trabajo","La longitud máxima","El peso en vacío","La carga de rotura"],0,"d"],
   ["En el marcado de un grillete con pasador de 13 mm o más, deben verse bien la clase y…",["Símbolo del fabricante","Fecha","Lote","Color"],0,"d"]]}]},
 
 {"nv":3,"t":"Buenas prácticas","c":[
@@ -128,7 +128,7 @@
   ["¿Con qué velocidad de viento no se debe trabajar con accesorios de elevación (salvo que el fabricante lo permita)?",["Más de 50 km/h","Más de 30 km/h","Más de 80 km/h"],0],
   ["Si el terreno no es suficientemente resistente, bajo los estabilizadores se colocan…",["Calzos que reparten la carga","Eslingas textiles","Nada, se recogen"],0],
   ["¿Qué se usa para apoyar la grúa si el terreno es blando?",["Calzos o placas de reparto bajo los estabilizadores","Más contrapeso en la superestructura","Neumáticos con menos presión"],0,"d"],
-  ["Además de desniveles y rellenos, ¿cerca de qué no se colocan los apoyos de la grúa?",["Canalizaciones","Árboles","Edificios","Vallas"],0,"d"]]},
+  ["Además de desniveles y rellenos, ¿cerca de qué no se colocan los apoyos de la grúa?",["De las canalizaciones","De los árboles","De los edificios","De las vallas"],0,"d"]]},
 
 {"t":"Líneas eléctricas",
  "x":"Norma general: no acercarse ni acercar el equipo a menos de <b>5 m</b> de los conductores.<br>En contacto: <b>quedarse en la cabina</b> y maniobrar para separarse; que nadie toque los neumáticos.<br>Si hay que abandonar el vehículo (incendio): salir por el lado contrario a los cables, <b>saltar sin tocar a la vez vehículo y suelo</b> y alejarse con <b>pasos cortos o saltos con los pies juntos</b>.",
@@ -144,7 +144,7 @@
  "q":[
   ["¿Qué no se debe hacer en las primeras operaciones con un accesorio de elevación?",["Someterlo a su carga máxima de utilización","Revisarlo visualmente antes de usarlo","Usarlo con guantes de resistencia mecánica"],0],
   ["¿Por qué no se debe levantar una carga anclada al terreno?",["Puede volcar el equipo","Se rompe la eslinga textil siempre","Está prohibido por el Código Penal"],0],
-  ["¿A qué tipo de cargas nunca se debe aplicar elevación?",["Ancladas al terreno","De más de 1 t","Voluminosas","Con eslingas textiles"],0,"d"],
+  ["¿A qué tipo de cargas nunca se debe aplicar elevación?",["A las ancladas al terreno","A las de más de 1 t","A las voluminosas","A las sujetas con eslingas textiles"],0,"d"],
   ["Las cargas pequeñas o a granel se llevan en…",["Bateas o contenedores","Ganchos","Cuerdas","Cables"],0,"d"]]},
 
 {"t":"Izado de cargas",
@@ -155,7 +155,7 @@
   ["¿Qué sistema se usa para eslingar piezas redondas?",["El sistema de doble vuelta","Un solo ramal directo al gancho","Una eslinga de un solo uso"],0],
   ["¿Dónde deben estar los puntos de prensión de una carga?",["Por encima del centro de gravedad de la carga","Por debajo del centro de gravedad","A la altura del suelo"],0],
   ["¿Cómo se calcula el peso estimado de una carga a partir de su volumen?",["Multiplicando el volumen por la densidad del material","Multiplicando el volumen por la presión","Dividiendo el volumen por su longitud","Multiplicando el volumen por su altura"],0,"d"],
-  ["¿Hacia dónde se coloca el cierre de los ganchos?",["El exterior","El interior","Arriba","Abajo"],0,"d"],
+  ["¿Hacia dónde se coloca el cierre de los ganchos?",["Hacia el exterior","Hacia el interior","Hacia arriba","Hacia abajo"],0,"d"],
   ["Al peso de la carga se suma el del…",["Accesorio (viga, electroimán)","Operador","Gancho de la grúa solo","Terreno"],0,"d"]]}]},
 
 {"nv":3,"t":"Normas de uso de eslingas, grilletes y ganchos","c":[
@@ -174,7 +174,7 @@
  "q":[
   ["Si hay holguras en la zona del pasador del grillete, se colocan…",["Arandelas separadoras","Cinta aislante","Un pasador más pequeño"],0],
   ["¿Cómo debe recibir la carga el cuerpo del grillete?",["A lo largo del eje de su línea central, sin cargas laterales","Lateralmente, para repartir mejor el esfuerzo","Inclinado unos 45º respecto a la carga"],0],
-  ["¿Qué hay que hacer si el pasador de un grillete está doblado o mal alineado?",["Sustituir el grillete","Enderezar","Engrasar","Lijar"],0,"d"],
+  ["¿Qué hay que hacer si el pasador de un grillete está doblado o mal alineado?",["Sustituir el grillete","Enderezar el pasador","Engrasar el pasador","Lijar el pasador"],0,"d"],
   ["Si el pasador de un grillete está doblado o mal alineado:",["Se sustituye el grillete","Se endereza el pasador en frío","Se cambia el pasador por otro similar"],0,"d"]]},
 
 {"t":"Uso de ganchos",
@@ -183,7 +183,7 @@
   ["¿Cuándo no se debe usar un gancho?",["Si la apertura de la boca supera el 10 % de su medida nominal","Si es de acero forjado sin pestillo","Si se usa con eslingas textiles"],0],
   ["¿Se puede balancear la carga para alcanzar una zona a la que no llega el gancho?",["No, está prohibido","Sí, con cuidado","Solo con cargas ligeras"],0],
   ["Se retira un gancho si la apertura supera el… de su medida nominal",["10 %","5 %","20 %","1 %"],0,"d"],
-  ["¿Cerca de qué parte del gancho no se debe cargar?",["Pico","Cuerpo","Ojal","Seguro"],0,"d"]]}]},
+  ["¿Cerca de qué parte del gancho no se debe cargar?",["Cerca del pico","Cerca del cuerpo","Cerca del ojal","Cerca del seguro"],0,"d"]]}]},
 
 {"nv":2,"t":"Riesgos y EPI","c":[
 {"t":"Compra y ángulo máximo",
@@ -199,7 +199,7 @@
  "x":"1 <b>Sobrecarga</b>. 2 Falta de <b>mantenimiento</b> preventivo. 3 Falta de <b>formación</b>. 4 Condiciones <b>ambientales</b> adversas. 5 Equipos <b>no aprobados</b> o defectuosos. 6 Deficiencias en la <b>sujeción</b> de la carga. 7 Falta de <b>supervisión</b> y coordinación.",
  "q":[
   ["¿Cuál de estos es un factor de riesgo de los útiles de elevación?",["Falta de supervisión y coordinación","Uso de ropa de alta visibilidad","Uso de grilletes de lira"],0],
-  ["¿Cuál es el primer factor de riesgo en la elevación de cargas?",["Sobrecarga","Falta de formación","Falta de mantenimiento","Falta de supervisión"],0,"d"],
+  ["¿Cuál es el primer factor de riesgo en la elevación de cargas?",["La sobrecarga","La falta de formación","La falta de mantenimiento","La falta de supervisión"],0,"d"],
   ["¿Cuál de estos es uno de los factores de riesgo de los útiles de elevación de cargas?",["Las deficiencias en la sujeción de la carga","El uso de eslingas con etiqueta de color","La elevación con eslingas de cuatro ramales"],0,"d"]]},
 
 {"t":"EPI en la elevación",
@@ -207,7 +207,7 @@
  "q":[
   ["¿Quién debe llevar casco en una operación de elevación?",["Tanto el operador como el ayudante","Solo el ayudante que acompaña la carga","Solo quien dirige la maniobra"],0],
   ["La ropa de alta visibilidad es obligatoria sobre todo para…",["El ayudante y quien dirige la maniobra","El conductor del camión","El jefe","Los curiosos"],0,"d"],
-  ["¿Cuándo hay que cambiar el casco en la elevación?",["Un impacto fuerte","Un mes","Un día","La lluvia"],0,"d"]]}]},
+  ["¿Cuándo hay que cambiar el casco en la elevación?",["Después de un impacto fuerte","Después de un mes de uso","Al final de cada jornada","Después de mojarse"],0,"d"]]}]},
 
 {"nv":2,"t":"Ampliación: eslingas de varios ramales","c":[
 {"t":"Eslingas de 3 y 4 ramales",

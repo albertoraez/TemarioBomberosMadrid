@@ -18,7 +18,7 @@
   ["¿Quién puede ordenar el envío de bomberos de Madrid a una catástrofe fuera del municipio?",["El Alcalde de Madrid","El Jefe de Guardia","El Concejal de Hacienda"],0],
   ["Fuera de Madrid, las dotaciones actúan bajo la dirección inmediata de…",["Sus mandos naturales","La Guardia Civil","El alcalde del lugar"],0],
   ["¿Está obligado el Servicio a actuar en una empresa con medios propios contra incendios?",["No, salvo que el siniestro supere esos medios o haya riesgo de propagación o alarma","Sí, en todo caso","Nunca, la empresa debe actuar con sus propios medios"],0],
-  ["Según el art. 2 del Reglamento del Cuerpo, ¿dónde actúa el Cuerpo de Bomberos?",["Término municipal","Área metropolitana","Provincia","Comunidad"],0,"n"],
+  ["Según el art. 2 del Reglamento del Cuerpo, ¿dónde actúa el Cuerpo de Bomberos?",["En el término municipal de Madrid","En toda el área metropolitana","En toda la provincia","En toda la Comunidad de Madrid"],0,"n"],
   ["Las salidas fuera de Madrid se hacen a petición urgente…",["Sin formalidad","Con orden escrita del Pleno","Con acuerdo previo del Pleno","Solo con convenio firmado"],0,"n"]]},
 
 {"t":"Arts. 3 y 4. Funciones y dependencia",
@@ -37,7 +37,7 @@
   ["¿Qué categoría pertenece a la Escala Técnica?",["Oficial","Suboficial","Sargento"],0],
   ["Según el art. 7 del Reglamento del Cuerpo, ¿qué categoría pertenece a la escala Técnica o de Mando?",["El Jefe de Sección (Subinspector)","El Suboficial","El Sargento"],0,"n"],
   ["Según los arts. 5 a 7 del Reglamento del Cuerpo, ¿cuántas escalas hay?",["Dos: Técnica y Operativa","Tres","Una","Cuatro"],0,"n"],
-  ["Según los arts. 5 a 7 del Reglamento del Cuerpo, ¿de qué subescala son funcionarios de carrera sus miembros?",["Servicios Especiales","Administración General","Policía Local","Protección Civil"],0,"n"]]},
+  ["Según los arts. 5 a 7 del Reglamento del Cuerpo, ¿de qué subescala son funcionarios de carrera sus miembros?",["De la de Servicios Especiales","De la de Administración General","De la de Policía Local","De la de Protección Civil"],0,"n"]]},
 
 {"t":"Art. 8. Ingreso",
  "x":"Por <b>mérito y capacidad</b>: convocatoria pública, pruebas teórico-prácticas y <b>curso en la Escuela</b>.<br><b>Escala Técnica</b>: entrada por <b>Oficial</b>, máximo <b>35 años</b> (salvo los que vienen de la Operativa), titulación universitaria técnica.<br><b>Escala Operativa</b>: entrada por <b>Bombero o Bombero conductor</b>, por oposición y curso. Mayor de edad; máximo <b>30 años</b> los Bomberos y <b>35</b> los conductores; Graduado Escolar; acreditar un oficio útil (albañil, carpintero, cerrajero, electricista, fontanero, pocero… y <b>conductor mecánico</b> para su categoría).",
@@ -45,8 +45,8 @@
   ["Según el Reglamento, ¿qué edad máxima se exigía para ingresar como Bombero conductor?",["35 años","30 años","40 años"],0],
   ["¿Por qué categoría se ingresa en la Escala Técnica?",["Oficial","Suboficial","Jefe de Sección"],0],
   ["¿Qué oficio debe acreditar el Bombero conductor?",["Conductor mecánico","Cerrajero","Pocero"],0],
-  ["La Escala Técnica entra por Oficial, máximo… años",["35","30","40","28"],0,"n"],
-  ["Según el art. 8 del Reglamento del Cuerpo, ¿cómo es el ingreso en el Cuerpo?",["Mérito y capacidad","Libre designación","Sorteo","Antigüedad"],0,"n"]]},
+  ["¿Cuál es la edad máxima para ingresar en la Escala Técnica (como Oficial)?",["35 años","30 años","40 años","28 años"],0,"n"],
+  ["Según el art. 8 del Reglamento del Cuerpo, ¿cómo es el ingreso en el Cuerpo?",["Por mérito y capacidad","Por libre designación","Por sorteo","Por antigüedad"],0,"n"]]},
 
 {"t":"Arts. 10, 12 y 14. Baja, ascensos y Escuela",
  "x":"<b>Art. 10</b>: se evita la baja por edad o condiciones físicas pasando al <b>apoyo técnico</b>; voluntariamente o por prescripción médica desde los <b>50 años</b>.<br><b>Art. 12</b>: ascensos por <b>promoción interna</b> (concurso-oposición + curso) desde las <b>dos categorías inmediatas inferiores</b>, sin sanciones. Antigüedad: Bombero→Cabo <b>6</b> años; Bombero→Sargento <b>10</b>; Cabo→Sargento <b>4</b>; Cabo→Suboficial 6; Sargento→Suboficial <b>2</b>; Sargento→Oficial 4; Suboficial→Oficial 2.<br><b>Art. 14</b>: la <b>Escuela</b> organiza cursos de ingreso, ascenso y reciclaje, enseña también <b>mando y obediencia</b> y expide diplomas.",
@@ -55,9 +55,9 @@
   ["Según el Reglamento del Cuerpo, ¿qué antigüedad necesita un Bombero para ascender directamente a Sargento?",["10 años","6 años","8 años"],0],
   ["¿Desde qué edad puede un bombero pasar al apoyo técnico por prescripción médica o voluntariamente (art. 10)?",["50 años","45 años","60 años"],0],
   ["¿Desde cuántas categorías inferiores se puede optar a un ascenso?",["Desde las dos inmediatas inferiores","Solo desde la inmediata","Desde cualquiera"],0],
-  ["Según los arts. 10, 12 y 14 del Reglamento del Cuerpo, ¿cómo se evita la baja por edad?",["Apoyo técnico","Retiro","Servicio auxiliar","Segunda actividad policial"],0,"n"],
+  ["Según los arts. 10, 12 y 14 del Reglamento del Cuerpo, ¿cómo se evita la baja por edad?",["Pasando al apoyo técnico","Pasando a la segunda actividad policial","Pidiendo una excedencia","Pasando a un servicio auxiliar externo"],0,"n"],
   ["Según el art. 12 del Reglamento del Cuerpo, ¿qué antigüedad necesita un Cabo para ascender a Sargento?",["4 años","6 años","2 años"],0,"n"],
-  ["Según los arts. 10, 12 y 14 del Reglamento del Cuerpo, ¿cómo son los ascensos por promoción interna?",["Concurso-oposición más curso","Libre designación","Antigüedad","Sorteo"],0,"n"]]}]},
+  ["Según los arts. 10, 12 y 14 del Reglamento del Cuerpo, ¿cómo son los ascensos por promoción interna?",["Por concurso-oposición más curso","Por libre designación","Por antigüedad","Por sorteo"],0,"n"]]}]},
 
 {"nv":1,"t":"Funciones de la escala operativa","c":[
 {"t":"Arts. 19 a 22. Suboficial, Sargento, Cabo y Bombero",
@@ -79,7 +79,7 @@
  "x":"El <b>apoyo técnico</b> tiene el horario del Acuerdo-Convenio.<br>Todos deben: cuidar el material y dar novedades, proponer mejoras, cumplir y hacer cumplir el Reglamento, obedecer las órdenes, hacer <b>inspecciones</b> de edificios si se les ordena, colaborar en trabajos especiales, acudir a siniestros <b>fuera de turno</b> si lo ordena el Jefe del Departamento (compensado), hacer <b>gimnasia y maniobras</b> en la jornada y mantenimiento del Parque.",
  "q":[
   ["¿Quién puede ordenar acudir a un siniestro fuera del turno de trabajo?",["El Jefe del Departamento","Cualquier ciudadano","El Cabo"],0],
-  ["Según los arts. 25 y 26 del Reglamento del Cuerpo, además de cuidar el material, ¿qué deben dar todos?",["Novedades","Órdenes","Informes anuales","Multas"],0,"n"],
+  ["Según los arts. 25 y 26 del Reglamento del Cuerpo, además de cuidar el material, ¿qué deben dar todos?",["Novedades","Órdenes","Charlas","Multas"],0,"n"],
   ["Según el Reglamento, acudir a un siniestro fuera del turno por orden del Jefe del Departamento:",["Es obligatorio y se compensa","Es voluntario en todo caso","Es obligatorio, sin compensación"],0,"n"]]}]},
 
 {"nv":2,"t":"Mando, órdenes y partes","c":[
@@ -89,7 +89,7 @@
   ["Si una autoridad ajena al Cuerpo da una orden a un bombero, este…",["Le explica cortésmente que no puede obedecer y a qué mando debe dirigirse","La cumple de inmediato si es una autoridad","La ignora sin dar explicaciones"],0],
   ["Entre dos mandos de igual categoría, ¿quién prevalece en primer lugar?",["El que está de guardia o de servicio","El de más edad","El de más antigüedad en el Cuerpo"],0],
   ["¿Hasta cuándo permanece al mando quien está al frente de las dotaciones?",["Hasta que le releve formalmente el Jefe de Guardia","Hasta que llegue la Policía Municipal","Hasta el final de su turno de guardia"],0],
-  ["Según los arts. 27 a 32 del Reglamento del Cuerpo, ¿cómo se cumplen las órdenes?",["Sin dilación","Tras debate","Con consulta previa siempre","A elección"],0,"n"],
+  ["Según los arts. 27 a 32 del Reglamento del Cuerpo, ¿cómo se cumplen las órdenes?",["Sin dilación","Después de debatirlas","Siempre tras consultarlas","Cuando se comparten"],0,"n"],
   ["Según los arts. 27 a 32 del Reglamento del Cuerpo, ¿quién se considera también mando?",["Quien ejerce el mando accidentalmente","Solo el más antiguo de la dotación","Quien tenga título universitario","Quien sea designado por sorteo"],0,"n"]]},
 
 {"t":"Arts. 33 a 39. Las órdenes",
@@ -108,7 +108,7 @@
   ["¿A quién se dirige una comunicación oficial?",["A la autoridad o mando correspondiente, no a la persona","A la persona que ocupa el cargo","Al Jefe de Guardia siempre"],0],
   ["Según el Reglamento del Cuerpo, ¿cuántos asuntos debe tratar cada comunicación oficial?",["Uno solo","Todos los pendientes","Como máximo tres"],0],
   ["Según los arts. 40 a 48 del Reglamento del Cuerpo, ¿qué partes se hacen por escrito?",["Los de siniestro y los que puedan dar lugar a actuaciones disciplinarias","Todos los partes, sin excepción, incluidos los que no tienen consecuencias","Solo los partes de relevo y los de altas y bajas del personal del Parque"],0,"n"],
-  ["Según los arts. 40 a 48 del Reglamento del Cuerpo, ¿cómo son los partes extraordinarios?",["Urgentes, directamente al superior","Sin urgencia por conducto regular","Escritos","Anuales"],0,"n"],
+  ["Según los arts. 40 a 48 del Reglamento del Cuerpo, ¿cómo son los partes extraordinarios?",["Urgentes, y van directamente al superior que decide","Sin urgencia, y van por conducto regular","Anuales, y van al Director","Verbales, y no quedan registrados"],0,"n"],
   ["Según el Reglamento del Cuerpo de Bomberos, los partes que puedan dar lugar a actuaciones disciplinarias:",["Se darán por escrito","Pueden darse verbalmente","Se dirigen siempre directamente al Director de Servicios"],0,"d"]]},
 
 {"t":"Arts. 49 a 53. Partes en el Parque",
@@ -127,22 +127,22 @@
  "q":[
   ["¿Qué uniformes contempla el Reglamento?",["De trabajo o Parque, de ataque a fuego y, opcionalmente, de gala o paseo","De intervención y de calle, únicamente","De invierno y de verano, sin otras clases"],0],
   ["Según el art. 55 del Reglamento del Cuerpo, el uso del uniforme:",["Es obligatorio de servicio; fuera de servicio solo con autorización","Es voluntario de servicio y obligatorio fuera de él","Es obligatorio siempre, también fuera de servicio"],0,"n"],
-  ["Según los arts. 54 a 58 del Reglamento del Cuerpo, ¿de qué hay revista diaria?",["Aseo y uniformidad","Material","Vehículos","Asistencia"],0,"n"]]},
+  ["Según los arts. 54 a 58 del Reglamento del Cuerpo, ¿de qué hay revista diaria?",["De aseo y uniformidad","De taquillas","De nóminas","De vacaciones"],0,"n"]]},
 
 {"t":"Arts. 59 a 66. La guardia y el relevo",
  "x":"Servicio de guardia <b>permanente</b> por turnos.<br>Cada Parque o grupo lo dirige un <b>Jefe de Zona</b> (jefe del Parque). Para todo Madrid hay un <b>Jefe de Guardia</b>, un <b>Oficial titulado</b>, que organiza y dirige los siniestros.<br>El mando de la guardia del Parque hace el relevo y su parte, reparte misiones, dirige las <b>maniobras diarias</b>, acude a <b>todas las salidas</b> y controla el material.<br>Relevo: el saliente pasa lista y revisa; el entrante informa y ordena hacerse cargo. Luego se revisa todo el material y se da de baja lo averiado.",
  "q":[
   ["¿Quién es el responsable máximo de la guardia en todo Madrid?",["El Jefe de Guardia, un Oficial titulado","El Jefe de Zona","El Suboficial más antiguo"],0],
   ["¿Quién dirige cada Parque o grupo de Parques?",["El Jefe de Zona","El Jefe de Guardia","El Cabo"],0],
-  ["Según los arts. 59 a 66 del Reglamento del Cuerpo, ¿quién dirige cada Parque?",["Jefe de Zona","Jefe de Guardia","Inspector Jefe","Cabo"],0,"n"],
-  ["Según los arts. 59 a 66 del Reglamento del Cuerpo, ¿quién está al frente de la guardia para todo Madrid?",["Guardia, Oficial titulado","Zona","Distrito","Sección"],0,"n"],
+  ["Según los arts. 59 a 66 del Reglamento del Cuerpo, ¿quién dirige cada Parque?",["Un Jefe de Zona","Un Jefe de Guardia","Un Inspector Jefe","Un Cabo"],0,"n"],
+  ["Según los arts. 59 a 66 del Reglamento del Cuerpo, ¿quién está al frente de la guardia para todo Madrid?",["El Jefe de Guardia, un Oficial titulado","El Jefe de Zona más antiguo","El Jefe de Distrito","El Jefe de Sección"],0,"n"],
   ["Según el Reglamento, en el relevo de la guardia, ¿quién pasa lista y revisa antes de entregar?",["El turno saliente","El turno entrante","El Jefe de Zona"],0,"n"]]},
 
 {"t":"Arts. 67 a 71. Los Parques",
  "x":"Todos deben estar <b>listos para salir</b> en cualquier momento y uniformados.<br>Se evitan conductas que dañen la disciplina.<br>Nadie se ausenta <b>sin autorización</b>: asuntos menores, el mando del Parque; personales de duración imprevisible, el <b>Jefe de Guardia</b> (en urgencia, el mando del Parque y después se le comunica).<br>Personas ajenas: con autorización expresa de la <b>Dirección</b>.",
  "q":[
   ["¿Quién autoriza ausentarse del Parque por un asunto personal de duración imprevisible?",["El Jefe de Guardia","El Cabo","Nadie, está prohibido"],0],
-  ["Según los arts. 67 a 71 del Reglamento del Cuerpo, ¿qué necesita quien se ausenta del Parque?",["Autorización","Aviso a un compañero","Parte","Relevo"],0,"n"],
+  ["Según los arts. 67 a 71 del Reglamento del Cuerpo, ¿qué necesita quien se ausenta del Parque?",["Autorización","Avisar a un compañero","Dejar una nota en el parte","Esperar al relevo siguiente"],0,"n"],
   ["Según los arts. 67 a 71 del Reglamento del Cuerpo, para que personas ajenas accedan al Parque se necesita:",["Autorización expresa de la Dirección","Autorización verbal del jefe del Parque","Que las acompañe un bombero"],0,"n"],
   ["¿Quién autoriza la ausencia del Parque para un asunto menor?",["El mando del Parque","El Jefe de Guardia","La Dirección"],0,"n"]]}]},
 
@@ -154,7 +154,7 @@
   ["¿Cuántos años de servicio se reconocen con una distinción especial?",["25","20","30"],0],
   ["¿Quién asume la defensa de un bombero por actos en el ejercicio de su cargo?",["El Ayuntamiento, si no es parte contraria","El propio bombero siempre","El sindicato"],0],
   ["Según los arts. 72 a 77 del Reglamento del Cuerpo, además de administrativa y civil, ¿qué responsabilidad puede haber?",["Penal","Moral","Política","Patrimonial"],0,"n"],
-  ["Según los arts. 72 a 77 del Reglamento del Cuerpo, ¿por qué actos asume el Ayuntamiento la defensa?",["En el ejercicio del cargo","Privados","Fuera de servicio","Dolosos"],0,"n"],
+  ["Según los arts. 72 a 77 del Reglamento del Cuerpo, ¿por qué actos asume el Ayuntamiento la defensa?",["Por los realizados en el ejercicio del cargo","Por los de su vida privada","Por los realizados fuera de servicio","Por los dolosos"],0,"n"],
   ["¿A qué tipo de responsabilidad están sujetos los miembros del Cuerpo de Bomberos por sus actos u omisiones en el ejercicio de su cargo o que afecten a su condición de funcionarios?",["Civil y penal.","Administrativa, civil y penal.","Responsabilidad corporativa."],1,"n","B26-72"]]}]},
 
 {"nv":1,"t":"Atención a los siniestros","c":[
@@ -164,7 +164,7 @@
   ["¿Tienen los bomberos de servicio la consideración de agentes de la autoridad?",["Sí, de la autoridad municipal","No, en ningún caso","Solo los mandos de la escala Técnica"],0],
   ["¿Cómo se regresa al Parque tras un servicio?",["Con señales luminosas, salvo orden expresa","Con luminosas y acústicas","Sin ninguna señal"],0],
   ["Al llegar al siniestro, ¿qué se comunica por radio?",["La llegada y una primera evaluación provisional","Solo la hora de llegada","Nada hasta terminar el servicio"],0],
-  ["Según los arts. 78 a 80 del Reglamento del Cuerpo, de servicio, ¿de qué autoridad son agentes los bomberos?",["Municipal","Estatal","Autonómica","Judicial"],0,"n"],
+  ["Según los arts. 78 a 80 del Reglamento del Cuerpo, de servicio, ¿de qué autoridad son agentes los bomberos?",["De la municipal","De la estatal","De la autonómica","De la judicial"],0,"n"],
   ["Según el Reglamento del Cuerpo, los bomberos fuera de servicio también son agentes de la autoridad si intervienen y se identifican con…",["El carné municipal","El DNI","La placa","El uniforme"],0,"n"]]},
 
 {"t":"Arts. 81 y 82. Policía y cordones",
@@ -173,7 +173,7 @@
   ["¿Quién puede ordenar el corte de suministro de gas en un siniestro?",["El jefe de la dotación","La compañía, nunca los bomberos","El vecino afectado"],0],
   ["¿Dónde se sitúan los servicios sanitarios en un siniestro?",["En el cordón externo","En el cordón interno","Fuera de ambos"],0],
   ["¿Quién mantiene el cordón de seguridad?",["La Policía Municipal, siguiendo las instrucciones de los bomberos","Los propios bomberos de la dotación","Los servicios sanitarios"],0],
-  ["Según los arts. 81 y 82 del Reglamento del Cuerpo, ¿a quién se avisa al salir a un siniestro?",["Policía Municipal","Policía Nacional","Guardia Civil","Protección Civil"],0,"n"],
+  ["Según los arts. 81 y 82 del Reglamento del Cuerpo, ¿a quién se avisa al salir a un siniestro?",["A la Policía Municipal","A la Policía Nacional","A la Guardia Civil","A Protección Civil"],0,"n"],
   ["Según el art. 82 del Reglamento del Cuerpo, en el cordón interno:",["Solo están los bomberos y colaboradores, y mandan solo los mandos de Bomberos","Están los servicios sanitarios y auxiliares, y manda el responsable de cada servicio","Entran los medios de comunicación autorizados, y manda la Policía Municipal"],0,"n"]]},
 
 {"t":"Arts. 83 a 86. Colaboración, retirada e información",
@@ -181,8 +181,8 @@
  "q":[
   ["¿Quién puede dar información sobre un servicio?",["El Alcalde, el Concejal, las autoridades municipales, el Director de Servicios o los funcionarios autorizados","Cualquier bombero que haya intervenido en el siniestro, si se lo piden los medios de comunicación","El jefe de la dotación que haya llegado primero, en todo caso, y el mando de la guardia del Parque"],0],
   ["¿Qué trabajos se hacen antes de retirarse del siniestro?",["Solo consolidaciones urgentes y provisionales","La reconstrucción completa","Ninguno"],0],
-  ["Según los arts. 83 a 86 del Reglamento del Cuerpo, ¿qué consolidaciones se hacen antes de retirarse?",["Urgentes y provisionales","Definitivas","Totales","Completas"],0,"n"],
-  ["Según el Reglamento, ¿cuándo recoge el jefe de dotación las novedades de personal y material?",["Al terminar, antes de subir a los coches","Al llegar al Parque","A la mañana siguiente"],0,"n"]]},
+  ["Según los arts. 83 a 86 del Reglamento del Cuerpo, ¿qué consolidaciones se hacen antes de retirarse?",["Las urgentes y provisionales","Las definitivas","Todas las del edificio","Ninguna"],0,"n"],
+  ["Según el Reglamento, ¿cuándo recoge el jefe de dotación las novedades de personal y material?",["Al terminar, antes de subir a los coches","Al llegar al Parque, después de repostar","A la mañana siguiente, en el relevo"],0,"n"]]},
 
 {"t":"Anexo. Apoyo técnico al siniestro",
  "x":"Personal con incapacidad física parcial para la atención directa, <b>sin pérdida de retribuciones</b>; no hace atención directa salvo excepción.<br>Por edad: <b>Bomberos a los 55</b>, <b>conductores a los 60</b> y <b>mandos a los 60</b>.<br>Por enfermedad o accidente: informe del <b>Tribunal Médico</b>. Voluntario: con al menos <b>8 años</b> de servicio e informe positivo. Provisional por necesidades: máximo <b>2 años</b>.<br>Quien entra voluntario no vuelve a atención directa salvo excepción. No puede negarse a un cambio de horario.",
@@ -190,7 +190,7 @@
   ["¿A qué edad pasa un Bombero conductor al apoyo técnico?",["A los 60 años","A los 55 años","A los 50 años"],0],
   ["¿A qué edad pasa un Bombero al apoyo técnico al siniestro?",["A los 55 años","A los 60 años","A los 65 años"],0],
   ["¿Qué antigüedad mínima se exige para pedir voluntariamente el apoyo técnico?",["8 años","5 años","15 años"],0],
-  ["Por edad pasan al apoyo técnico los bomberos a los…",["55","60","50","65"],0,"n"],
+  ["¿A qué edad pasan al apoyo técnico al siniestro los bomberos?",["55","60","50","65"],0,"n"],
   ["¿A qué edad pasan al apoyo técnico al siniestro los conductores?",["60","55","50","65"],0,"n"],
   ["Según el anexo del Reglamento, ¿a qué edad pasan los Bomberos al apoyo técnico al siniestro?",["55 años","60 años","50 años"],0,"n"]]}]},
 
@@ -201,8 +201,8 @@
   ["¿Qué es el «riesgo» según la Ley 17/2015?",["La posibilidad de que una amenaza llegue a afectar a colectividades de personas o a bienes","El potencial de ocasionar daño en determinadas situaciones","La exposición a un peligro inminente o latente"],0],
   ["La característica que hace a una colectividad susceptible de ser afectada es la…",["Vulnerabilidad","Amenaza","Catástrofe"],0],
   ["Según el art. 2 de la Ley 17/2015, la vulnerabilidad es:",["La característica de una colectividad que la hace susceptible de sufrir daños","La posibilidad de que una amenaza afecte a personas o bienes","La situación de riesgo colectivo sobrevenida por un evento"],0],
-  ["Según los arts. 1 y 2 de la Ley del Sistema Nacional de Protección Civil, ¿qué tipo de servicio es la protección civil?",["Público","Privado","Voluntario","Militar"],0,"n"],
-  ["Según los arts. 1 y 2 de la Ley de Protección Civil, ¿qué es el peligro?",["Potencial de ocasionar daño","Grado de daño","Susceptibilidad","Riesgo"],0,"n"],
+  ["Según los arts. 1 y 2 de la Ley del Sistema Nacional de Protección Civil, ¿qué tipo de servicio es la protección civil?",["Un servicio público","Un servicio privado","Un servicio voluntario","Un servicio militar"],0,"n"],
+  ["Según los arts. 1 y 2 de la Ley de Protección Civil, ¿qué es el peligro?",["El potencial de ocasionar daño","El grado de daño sufrido","La susceptibilidad de un colectivo","La probabilidad de que algo no ocurra"],0,"n"],
   ["Según el título I de la ley 17/2015, la definición de emergencia de protección civil es:",["Situación de riesgo colectivo sobrevenida por un evento que pone en peligro inminente a personas o bienes y exige una gestión rápida por parte de los poderes públicos para atenderlas y mitigar los daños y tratar de evitar que se convierta en una catástrofe","Una situación o acontecimiento que altera o interrumpe sustancialmente el funcionamiento de una comunidad o sociedad por ocasionar gran cantidad de víctimas, daños e impactos materiales, cuya atención supera los medios disponibles de la propia comunidad","Situación en la que personas y bienes preservados por la protección civil están expuestos en mayor o menor medida a un peligro inminente o latente"],0,"n","E26-72"],
   ["Según la Ley 17/2015, del Sistema Nacional de Protección Civil, ¿cuál de las siguientes definiciones se corresponde con el concepto de riesgo?",["Potencial de ocasionar daño en determinadas situaciones a colectivos de personas o bienes que deben ser preservados por la protección civil.","Es la posibilidad de que una amenaza llegue a afectar a colectivos de personas o a bienes.","Situación en la que personas y bienes preservados por la protección civil están expuestos en mayor o menor medida a un peligro inminente o latente."],1,"n","B26-76"]]},
 
@@ -212,12 +212,12 @@
   ["¿Cada cuánto se revisa como mínimo la Estrategia del Sistema Nacional de Protección Civil?",["Cada 4 años","Cada año","Cada 10 años"],0],
   ["¿Quién aprueba la Estrategia Nacional de Protección Civil?",["El Consejo de Seguridad Nacional, a propuesta del Ministro del Interior","Las Cortes Generales, a propuesta del Gobierno","El Consejo Nacional de Protección Civil"],0],
   ["Según la Ley del Sistema Nacional de Protección Civil, ¿cuál de estas es una actuación del Sistema?",["Prever los riesgos colectivos","Recaudar tasas","Juzgar a los responsables"],0],
-  ["Según los arts. 3 y 4 de la Ley de Protección Civil, ¿qué principio figura entre los del Sistema?",["Subsidiariedad","Jerarquía","Competencia","Libre empresa"],0,"n"]]},
+  ["Según los arts. 3 y 4 de la Ley de Protección Civil, ¿qué principio figura entre los del Sistema?",["El de subsidiariedad","El de jerarquía militar","El de competencia","El de libre empresa"],0,"n"]]},
 
 {"t":"Arts. 5 a 7. Derechos",
  "x":"<b>Protección</b> en caso de catástrofe para todos los residentes, equivalente donde se resida (art. 139.1 CE). Identificar rápido a las víctimas e informar a las familias; atención específica a las <b>personas con discapacidad</b>.<br><b>Información</b> sobre riesgos y conductas, tanto en emergencia como de forma <b>preventiva</b>.<br><b>Participación</b> en normas y planes, también mediante el <b>voluntariado</b>.",
  "q":[
-  ["Según la Ley del Sistema Nacional de Protección Civil, ¿cuándo hay derecho a ser informado sobre los riesgos?",["Tanto en situaciones de emergencia como de forma preventiva","Solo durante la emergencia","Solo si se solicita por escrito"],0],
+  ["Según la Ley del Sistema Nacional de Protección Civil, ¿cuándo hay derecho a ser informado sobre los riesgos?",["Tanto en situaciones de emergencia como de forma preventiva","Solo durante la emergencia y mientras dure la alerta","Solo si se solicita por escrito a la autoridad competente"],0],
   ["La protección es equivalente donde se resida según el art. 139.1 de…",["La Constitución","El Estatuto","El Código Civil","La LBRL"],0,"n"],
   ["Según la Ley 17/2015, los ciudadanos pueden participar en la protección civil:",["En la elaboración de normas y planes, y mediante el voluntariado","Solo mediante el voluntariado","Únicamente en situaciones de emergencia"],0,"n"]]},
 
@@ -228,6 +228,6 @@
   ["Según la Ley del Sistema Nacional de Protección Civil, ¿a partir de qué edad se está obligado a las prestaciones personales en una emergencia?",["Mayoría de edad","16 años","Cualquier edad"],0],
   ["Según el art. 7 bis de la Ley 17/2015:",["Las requisas de bienes dan derecho a indemnización","Los medios de comunicación cobran por difundir las informaciones de emergencia","Las dos son correctas"],0],
   ["Según los arts. 7 bis y 7 ter de la Ley de Protección Civil, ¿qué ocurre si se requisa un bien en una emergencia?",["Su titular tiene derecho a indemnización","No hay indemnización","Se devuelve en 24 horas siempre"],0],
-  ["Según la Ley del Sistema Nacional de Protección Civil, en una emergencia el mayor de edad hace las prestaciones personales exigidas…",["Sin indemnización","Con indemnización","Voluntarias","Remuneradas"],0,"n"],
+  ["Según la Ley del Sistema Nacional de Protección Civil, en una emergencia el mayor de edad hace las prestaciones personales exigidas…",["Sin indemnización","Con indemnización","Solo si quiere","Con un sueldo"],0,"n"],
   ["Según los arts. 7 bis y 7 ter de la Ley de Protección Civil, ¿se indemnizan los bienes requisados?",["Sí se indemnizan","No se indemnizan","Se devuelven siempre","Se donan"],0,"n"],
   ["Según el artículo 7 bis de la Ley 17/2015, de 9 de Julio, del Sistema Nacional de Protección Civil, ¿quiénes tienen el deber de colaborar personal o materialmente en la protección civil en caso de requerimiento de la autoridad competente?",["Los ciudadanos y las personas jurídicas","Todos los ciudadanos mayores de edad","Los poderes públicos y las personas que de forma voluntaria así lo decidan"],0,"n","E26-73"]]}]}]}
