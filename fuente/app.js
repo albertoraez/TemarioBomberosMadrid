@@ -348,7 +348,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-rep]'))openRepo
 function renderItem(){
   const it=SES.Q[SES.i];const stage=$('#st-stage'),panel=$('#st-panel');
   const done=SES.i,tot=SES.Q.length;$('#st-bar i').style.width=(100*done/tot)+'%';$('#st-left').textContent=(tot-done)+'';
-  SES.ans=null;
+  SES.ans=null;panel.classList.remove('largas');{const m=panel.parentElement.querySelector('.mas');if(m)m.remove()}
   if(!it){endStudy();return}
   const c=it.card,t=TM[c.tema];
   if(it.k==='mq'){REPCUR=null;
@@ -416,11 +416,15 @@ function renderItem(){
     panel.innerHTML=Qi.opts.map((o,i)=>`<button class="opt" data-i="${i}"><span class="k">${'ABC'[i]}</span><span>${esc(o)}</span></button>`).join('')+(it.pre?'':`<button class="idk" type="button">No lo sé</button>`)+`<p class="hint keys">Teclas 1, 2, 3 o A, B, C${it.pre?'':'; 0 para «No lo sé»'}</p>`;
     $$('#st-panel .opt').forEach(b=>b.onclick=()=>answer(+b.dataset.i===Qi.corr,b));
     {const k=$('#st-panel .idk');if(k)k.onclick=()=>answer(false,k,true)}
+    largas('#st-panel',Qi.opts);
   }
 }
+// Con opciones muy largas: letra más compacta y, si aun así no caben, un aviso de que hay más abajo
+function largas(id,opts){const p=$(id),c=p.parentElement;p.classList.toggle('largas',opts.join('').length>330);c.scrollTop=0;const v=c.querySelector('.mas');if(v)v.remove();
+  if(c.scrollHeight>c.clientHeight+24){const m=document.createElement('div');m.className='mas';m.textContent='Hay más opciones abajo';c.appendChild(m);c.onscroll=()=>{if(c.scrollTop+c.clientHeight>c.scrollHeight-40){m.remove();c.onscroll=null}}}}
 function answer(ok,btn,idk,val){
   if(SES.ans!==null)return;const it=SES.Q[SES.i],Qi=it.Qi,c=it.card,r=SES.st[c.id];SES.ans=ok;if(!idk)SND(ok?'ok':'ko');
-  const panel=$('#st-panel');
+  const panel=$('#st-panel');{const m=panel.parentElement.querySelector('.mas');if(m)m.remove()}
   const k=panel.querySelector('.idk');if(k){k.disabled=true;if(idk)k.classList.add('on');else k.remove()}
   const tc=it.form==='tc';
   if(it.form==='fc'||tc){$$('#st-panel .opt').forEach(b=>b.classList.add(b===btn?(ok?'good':'wrong'):'dim'))}
@@ -443,7 +447,7 @@ function answer(ok,btn,idk,val){
     save();
     if(r.left<=0)SES.pf=c.id; // se cierra al pasar a la siguiente, por si marcas "Lo he dudado"
     const fb=ok?`<div class="fb ok">${pick(['¡Bien!','¡Correcto!','¡Eso es!','¡Perfecto!','¡Muy bien!'])}${vfFalse?' Lo correcto es: '+esc(right):''}</div>`
-      :`<div class="fb bad">${idk?'Sin problema. ':''}${it.form==='fc'?'Te la vuelvo a preguntar en un momento.':tc?'Léela otra vez: te pregunto por ella en un momento.':'Correcta: '+esc(right)}</div>`;
+      :`<div class="fb bad">${idk?'Sin problema. ':''}${it.form==='fc'?'Te la vuelvo a preguntar en un momento.':tc?'Léela otra vez: te pregunto por ella en un momento.':right.length>170?'No es esa. La correcta está en verde, abajo.':'Correcta: '+esc(right)}</div>`;
     const key=ok||tc?'':keySentence(c,right);
     const nh=r.left<=0?nextHint(c.id,r):'';
     fbBox.innerHTML=fb+(tc?'':exTag(Qi.q))+(nh?`<p class="next-r" id="next-r">${nh}</p>`:'')+(tc?'':key?`<div class="key-s">${key}</div><details class="more-card"><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`:`<details class="more-card"${ok?'':' open'}><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`);
@@ -765,7 +769,7 @@ function renderTQ(){
   $$('#tr-panel .opt').forEach(b=>b.onclick=()=>{if(locked)return;const v=+b.dataset.i;if(it.a0==null)it.a0=v;if(it.a===it.corr&&v!==it.corr)it.chg=1;it.a=v;
     if(TR.mode==='now'){SND(it.a===it.corr?'ok':'ko');renderTQ()}else if(TR.sim){if(!it.cf)it.cf='s';renderTQ()}else{renderTQ();setTimeout(()=>{if(TR&&TR.i<N-1&&TR.items[TR.i]===it){TR.i++;renderTQ()}},220)}});
   $$('#tr-panel [data-cf]').forEach(b=>b.onclick=()=>{it.cf=b.dataset.cf;if(TR.i<N-1){TR.i++}renderTQ()});
-  causeBind($('#tr-stage'));
+  causeBind($('#tr-stage'));{const y=$('#tr-panel').parentElement.scrollTop,mismo=renderTQ.it===it;largas('#tr-panel',it.opts);if(mismo)$('#tr-panel').parentElement.scrollTop=y;renderTQ.it=it}
   const bl=$('#tq-blank');if(bl){bl.disabled=locked;bl.onclick=()=>{it.a=null;it.cf=null;if(TR.i<N-1){TR.i++}renderTQ()}}
   const nx=$('#tq-next');if(nx)nx.onclick=()=>{TR.i++;renderTQ()};
   const pv=$('#tq-prev');if(pv)pv.onclick=()=>{TR.i--;renderTQ()};
