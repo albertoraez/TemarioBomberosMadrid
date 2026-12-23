@@ -10,7 +10,7 @@
   ["El Real Decreto Legislativo 2/2004 es el texto refundido de la Ley reguladora de…",["Las Haciendas Locales","El Régimen Local","La Contratación","El Empleo Público"],0,"f"],
   ["Según el art. 2 TRLRHL, son tributos propios de las entidades locales:",["Las tasas, las contribuciones especiales y los impuestos","Las tasas, los precios públicos y los impuestos","Las tasas, las multas y las contribuciones especiales"],0,"n"],
   ["¿Cuál NO es recurso de las entidades locales?",["Las cotizaciones sociales","Las multas y sanciones","Las operaciones de crédito","Las subvenciones"],0,"n"],
-  ["Según el art. 2 TRLRHL, los recargos que pueden exigir las entidades locales se establecen sobre impuestos:",["De las Comunidades Autónomas o de otras entidades locales","Del Estado o de las Comunidades Autónomas","Del Estado o de otras entidades locales"],0,"d"]]},
+  ["Según el art. 2 TRLRHL, los recargos que pueden exigir las entidades locales se establecen sobre impuestos:",["De las Comunidades Autónomas o de otras entidades locales","Del Estado o de los organismos públicos dependientes de él","Del Estado o de otras entidades locales"],0,"d"]]},
 
 {"t":"Art. 56: recursos de los municipios",
  "x":"La hacienda de los municipios la constituyen los <b>recursos enumerados en el art. 2</b> de la ley, con las especialidades del Título II.",
@@ -24,7 +24,7 @@
  "q":[
   ["Según el art. 57 TRLRHL, los ayuntamientos podrán establecer y exigir tasas por:",["Las dos son correctas","La prestación de servicios o la realización de actividades de su competencia","La utilización privativa o el aprovechamiento especial del dominio público municipal"],0],
   ["¿Es obligatorio establecer tasas municipales?",["No, \"podrán establecer y exigir\"","Sí, siempre","Solo en municipios grandes"],0],
-  ["Según el art. 57 TRLHL, ¿por qué pueden establecer tasas los ayuntamientos?",["Por servicios de su competencia y por el uso privativo del dominio público","Solo por aprovechamientos comunales","Por servicios del Estado","Solo por servicios voluntarios"],0,"n"]]},
+  ["Según el art. 57 TRLHL, ¿por qué pueden establecer tasas los ayuntamientos?",["Por servicios de su competencia y por el uso privativo del dominio público","Solo por aprovechamientos comunales","Por servicios que presten el Estado o la Comunidad Autónoma en el término municipal","Solo por servicios voluntarios"],0,"n"]]},
 
 {"t":"Art. 58: contribuciones especiales municipales",
  "x":"Los ayuntamientos pueden establecer y exigir <b>contribuciones especiales</b> por la <b>realización de obras</b> o por el <b>establecimiento o ampliación de servicios municipales</b>.",
@@ -41,7 +41,7 @@
   ["¿Cuál de estos impuestos es obligatorio para los ayuntamientos?",["IBI","ICIO","IIVTNU","Impuesto turístico"],0,"f"],
   ["¿Cuáles son los impuestos municipales de carácter obligatorio según el art. 59 TRLHL?",["IBI, IAE e IVTM","IBI, ICIO e IVTM","IAE, ICIO y plusvalía","IVTM, ICIO y IAE"],0,"n"],
   ["Según el art. 59 TRLHL, ¿qué tipo de impuesto municipal es el ICIO?",["Potestativo","Obligatorio","Estatal","Autonómico"],0,"n"],
-  ["Según el art. 59 TRLHL, ¿qué es la «plusvalía» municipal?",["El Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana","El Impuesto sobre Construcciones, Instalaciones y Obras","El Impuesto sobre Bienes Inmuebles de naturaleza urbana"],0,"d"],
+  ["Según el art. 59 TRLHL, ¿qué es la «plusvalía» municipal?",["El Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana","El Impuesto sobre Construcciones, Instalaciones y Obras hechas en terrenos urbanos","El Impuesto sobre Bienes Inmuebles de naturaleza urbana"],0,"d"],
   ["El Impuesto sobre Construcciones, Instalaciones y Obras (ICIO):",["Es obligatorio.","Es potestativo.","Es una contribución especial."],1,"n","B26-3"],
   ["Según el artículo 59 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el Texto Refundido de la Ley Reguladora de las Haciendas Locales, ¿qué impuestos exigirán los ayuntamientos, de acuerdo con esta ley y las disposiciones que la desarrollan?",["Impuesto sobre Bienes Inmuebles, Impuesto sobre Construcciones, Instalaciones y Obras e Impuesto sobre Vehículos de Tracción Mecánica.","Impuesto sobre Bienes Inmuebles, Impuesto sobre Actividades Económicas e Impuesto sobre Vehículos de Tracción Mecánica.","Impuesto sobre Bienes Inmuebles, Impuesto sobre Actividades Económicas e Impuesto sobre Construcciones, Instalaciones y Obras."],1,"n","B26-8"]]}]},
 
@@ -50,8 +50,8 @@
  "x":"Las tasas se exigen por: A) la <b>utilización privativa o el aprovechamiento especial del dominio público local</b>; B) la prestación de un servicio o actividad administrativa de competencia local que beneficie de modo particular al sujeto pasivo, cuando: a) <b>no sea de solicitud o recepción voluntaria</b>, o b) <b>no lo preste el sector privado</b>.",
  "q":[
   ["Según el art. 20 TRLRHL, la prestación de un servicio de competencia local que beneficie de modo particular al sujeto pasivo da lugar a tasa cuando:",["No sea de solicitud o recepción voluntaria o no se preste por el sector privado","Sea de solicitud voluntaria y también se preste por el sector privado","Lo preste la entidad local mediante gestión indirecta, sea cual sea su demanda"],0],
-  ["Según el art. 20 TRLHL, ¿cuándo se puede exigir una tasa por un servicio?",["Cuando su solicitud o recepción no sea voluntaria o no lo preste el sector privado","Cuando sea voluntario y lo preste también el sector privado","Cuando el servicio sea gratuito para todos","Cuando sea de competencia estatal"],0,"n"],
-  ["El hecho imponible de la tasa por prestación de servicios exige que el servicio…",["Beneficie de modo particular al sujeto pasivo","Beneficie a toda la población","Sea de competencia autonómica","Se preste siempre gratis"],0,"d"],
+  ["Según el art. 20 TRLHL, ¿cuándo se puede exigir una tasa por un servicio?",["Cuando su solicitud o recepción no sea voluntaria o no lo preste el sector privado","Cuando su solicitud sea voluntaria y lo preste también el sector privado","Cuando el servicio sea gratuito para todos","Cuando sea de competencia estatal"],0,"n"],
+  ["El hecho imponible de la tasa por prestación de servicios exige que el servicio…",["Beneficie de modo particular al sujeto pasivo","Beneficie por igual a toda la población","Sea de competencia autonómica","Se preste siempre gratis"],0,"d"],
   ["La utilización privativa o el aprovechamiento especial del dominio público local da lugar a:",["Una tasa","Una contribución especial","Un precio público, siempre"],0,"n"]]},
 
 {"t":"Art. 20.4.k: servicios de bomberos",
@@ -69,7 +69,7 @@
   ["¿Cuál de estos servicios está exento de tasa según el art. 21 TRLRHL?",["Alumbrado de vías públicas","Otorgamiento de licencias urbanísticas","Retirada de vehículos"],0],
   ["Según el art. 21 TRLRHL, ¿por cuál de estos servicios SÍ puede exigirse tasa?",["Prevención y extinción de incendios","Limpieza de la vía pública","Vigilancia pública en general"],0,"f"],
   ["Según el art. 21 TRLRHL, las entidades locales no podrán exigir tasas por:",["Abastecimiento de aguas en fuentes públicas y alumbrado de vías públicas","Protección civil y recogida domiciliaria de basuras","Las dos son correctas"],0,"n"],
-  ["Según el art. 21 TRLHL, ¿qué otro servicio figura entre los que no pueden tener tasa?",["La enseñanza en los niveles de educación obligatoria","La recogida domiciliaria de basuras","El servicio de cementerios municipales"],0,"n"],
+  ["Según el art. 21 TRLHL, ¿qué otro servicio figura entre los que no pueden tener tasa?",["La enseñanza en los niveles de educación obligatoria","La recogida y el tratamiento de los residuos domésticos","El servicio de cementerios municipales"],0,"n"],
   ["¿Cuál de estos servicios NO está en el art. 21 (sin tasa)?",["Prevención y extinción de incendios","Vigilancia pública en general","Limpieza de la vía pública","Abastecimiento en fuentes públicas"],0,"d"]]},
 
 {"t":"Art. 23: sujetos pasivos de tasas",
@@ -92,17 +92,17 @@
 {"t":"Art. 29: obras y servicios locales",
  "x":"Son obras y servicios locales los que realizan las entidades locales: a) dentro de sus <b>competencias</b> (salvo los que ejecutan como dueñas de sus <b>bienes patrimoniales</b>); b) los <b>atribuidos o delegados</b> por otras entidades; c) los que realizan otras entidades con aportaciones económicas de la entidad local.",
  "q":[
-  ["¿Qué obras de una entidad local NO tienen la consideración de obras locales a efectos de contribuciones especiales?",["Las que ejecuta a título de dueña de sus bienes patrimoniales","Las delegadas por la Comunidad Autónoma","Las realizadas dentro de sus competencias"],0],
+  ["¿Qué obras de una entidad local NO tienen la consideración de obras locales a efectos de contribuciones especiales?",["Las que ejecuta a título de dueña de sus bienes patrimoniales","Las que ejecuta por delegación de la Comunidad Autónoma","Las realizadas dentro de sus competencias"],0],
   ["Según el art. 29 TRLHL, ¿qué obras no se consideran obras locales?",["Las que la entidad ejecuta como dueña de sus bienes patrimoniales","Las que realiza dentro de sus competencias","Las que hace por delegación de otra entidad","Las de otras entidades con aportación económica de la local"],0,"d"],
   ["Una entidad local aporta dinero para una obra que ejecuta otra entidad pública. Según el art. 29 TRLRHL, esa obra:",["Tiene la consideración de obra local","No puede dar lugar a contribuciones especiales","Solo es local si la ejecuta la propia entidad"],0,"n"]]},
 
 {"t":"Art. 30: sujetos pasivos",
  "x":"Los <b>especialmente beneficiados</b>: a) obras sobre inmuebles: sus <b>propietarios</b>; b) por explotaciones empresariales: sus <b>titulares</b>; c) establecimiento o ampliación del <b>servicio de extinción de incendios</b>: además de los propietarios, las <b>compañías de seguros</b> que operen en el ramo en el término municipal; d) <b>galerías subterráneas</b>: las <b>empresas suministradoras</b> que deban usarlas.",
  "q":[
-  ["En las contribuciones especiales por ampliación del servicio de extinción de incendios, ¿quiénes son sujetos pasivos además de los propietarios?",["Las compañías de seguros que desarrollen su actividad en el ramo en el término municipal","Los inquilinos de los inmuebles beneficiados por el servicio","Las empresas suministradoras de agua del término municipal"],0],
+  ["En las contribuciones especiales por ampliación del servicio de extinción de incendios, ¿quiénes son sujetos pasivos además de los propietarios?",["Las compañías de seguros que desarrollen su actividad en el ramo en el término municipal","Los inquilinos y ocupantes de los inmuebles beneficiados por la ampliación del servicio","Las empresas suministradoras de agua del término municipal"],0],
   ["En las contribuciones especiales por construcción de galerías subterráneas, ¿quiénes se consideran especialmente beneficiados?",["Las empresas suministradoras que deban utilizarlas","Los propietarios de los edificios colindantes","Los peatones"],0],
   ["Según el art. 30 TRLHL, ¿quiénes son sujetos pasivos de las contribuciones especiales en obras sobre inmuebles?",["Los propietarios","Los inquilinos","Las aseguradoras","Los constructores"],0,"n"],
-  ["En el establecimiento del servicio de extinción de incendios, además de propietarios, pagan…",["Las compañías de seguros del ramo","Los bomberos","El Estado","Las comunidades de vecinos"],0,"n"],
+  ["En el establecimiento del servicio de extinción de incendios, además de propietarios, pagan…",["Las compañías de seguros del ramo","Los inquilinos de los inmuebles","La Comunidad Autónoma","Las empresas de suministro de agua"],0,"n"],
   ["Según el art. 30 TRLHL, ¿quiénes son sujetos pasivos en las galerías subterráneas?",["Las empresas suministradoras que deban utilizarlas","Los propietarios de los inmuebles colindantes","Los titulares de las explotaciones empresariales del municipio"],0,"d"],
   ["Según el artículo 30 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el Texto Refundido de la Ley Reguladora de las Haciendas Locales, en las contribuciones especiales por el establecimiento o ampliación de los servicios de extinción de incendios, ¿quiénes se consideran personas o figuras jurídicas especialmente beneficiadas?",["Además de los propietarios de los bienes afectados, los propietarios de los bienes colindantes y las compañías de seguros que desarrollen su actividad en el ramo, en el término municipal correspondiente.","Las compañías de seguros que desarrollen su actividad en el ramo, en el término municipal correspondiente.","Además de los propietarios de los bienes afectados, las compañías de seguros que desarrollen su actividad en el ramo, en el término municipal correspondiente."],2,"n","B26-6"]]}]},
 
@@ -110,21 +110,21 @@
 {"t":"Art. 41: concepto",
  "x":"Las entidades locales pueden establecer <b>precios públicos</b> por servicios o actividades de su competencia siempre que <b>no concurra</b> ninguna de las circunstancias del <b>art. 20.1.B)</b>: es decir, cuando el servicio es de <b>solicitud voluntaria</b> y <b>también lo presta el sector privado</b>.",
  "q":[
-  ["¿Cuándo puede una entidad local establecer un precio público en lugar de una tasa?",["Cuando el servicio es de solicitud voluntaria y lo presta también el sector privado","Cuando el servicio es de recepción obligatoria","Cuando se utiliza privativamente el dominio público"],0],
+  ["¿Cuándo puede una entidad local establecer un precio público en lugar de una tasa?",["Cuando el servicio es de solicitud voluntaria y lo presta también el sector privado","Cuando el servicio es de recepción obligatoria y no lo presta el sector privado","Cuando se utiliza privativamente el dominio público"],0],
   ["Según el art. 41 TRLHL, ¿por qué tipo de servicios se cobra un precio público?",["Los de solicitud voluntaria que también presta el sector privado","Los de recepción obligatoria que no presta el sector privado","Los de solicitud voluntaria que no presta el sector privado"],0,"f"],
-  ["Según el artículo 41 del Texto Refundido de la Ley Reguladora de las Haciendas Locales, las entidades locales podrán establecer precios públicos por la prestación de servicios o actividades de su competencia:",["Siempre que no concurra ninguna de las circunstancias especificadas en el artículo 20.1.B)","En todo caso, aunque el servicio sea de solicitud obligatoria","Solo cuando el servicio no lo preste también el sector privado"],0,"d"]]},
+  ["Según el artículo 41 del Texto Refundido de la Ley Reguladora de las Haciendas Locales, las entidades locales podrán establecer precios públicos por la prestación de servicios o actividades de su competencia:",["Siempre que no concurra ninguna de las circunstancias especificadas en el artículo 20.1.B)","En todo caso, aunque el servicio sea de solicitud obligatoria y no lo preste el sector privado","Solo cuando el servicio no lo preste también el sector privado"],0,"d"]]},
 
 {"t":"Art. 42: servicios excluidos de precios públicos",
  "x":"No pueden exigirse precios públicos por los <b>servicios y actividades del art. 21</b>: abastecimiento de aguas en fuentes públicas, alumbrado de vías públicas, vigilancia pública en general, <b>protección civil</b>, limpieza de la vía pública y enseñanza en los niveles obligatorios.",
  "q":[
-  ["¿Puede exigirse precio público por la protección civil?",["No, está entre los servicios del art. 21","Sí","Solo en municipios grandes"],0],
+  ["¿Puede exigirse precio público por la protección civil?",["No, está entre los servicios del art. 21","Sí","Sí, si el municipio supera los 50.000 habitantes"],0],
   ["El art. 42 TRLRHL prohíbe cobrar precios públicos por ciertos servicios. ¿A qué artículo remite para enumerarlos?",["Al art. 21","Al art. 20","Al art. 44"],0],
   ["Según el art. 42 TRLHL, ¿por qué servicio no pueden exigirse precios públicos?",["Por el de protección civil","Por el de cursos deportivos","Por el de entradas a museos","Por el de visitas culturales"],0,"n"]]},
 
 {"t":"Art. 43: obligados al pago de precios públicos",
  "x":"Están obligados al pago de los precios públicos quienes <b>se beneficien de los servicios o actividades</b> por los que deban satisfacerse.",
  "q":[
-  ["¿Quiénes están obligados al pago de los precios públicos?",["Quienes se beneficien de los servicios o actividades","Los propietarios de inmuebles","Todos los vecinos"],0],
+  ["¿Quiénes están obligados al pago de los precios públicos?",["Quienes se beneficien de los servicios o actividades","Quienes sean propietarios de inmuebles en el municipio","Todos los vecinos"],0],
   ["Según el art. 43 TRLHL, ¿quiénes están obligados al pago del precio público?",["Quienes se beneficien del servicio","Los propietarios","Todos los vecinos","Los contribuyentes del IBI"],0,"n"],
   ["De acuerdo con el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, indique quiénes, si procede, están obligados al pago de los precios públicos establecidos por las entidades locales:",["Quienes se beneficien de los servicios o actividades por los que se establecen dichos precios públicos","Toda persona inscrita en el padrón municipal cuyo territorio abarque la entidad local con independencia de si se beneficia o no de los servicios o actividades por los que se establecen dichos precios públicos","Las entidades locales no pueden establecer precios públicos bajo ninguna circunstancia, solo tasas, contribuciones especiales e impuestos"],0,"n","E26-5"],
   ["Un vecino se apunta a un curso municipal por el que se cobra un precio público. ¿Quién está obligado a pagarlo?",["El propio vecino, como beneficiario del servicio","El propietario del local donde se imparte","Todos los vecinos del distrito"],0,"n"],
@@ -135,5 +135,5 @@
  "q":[
   ["¿Qué debe cubrir como mínimo el importe de un precio público?",["El coste del servicio prestado o de la actividad realizada","El valor de mercado del servicio o actividad","La mitad del coste del servicio, salvo acuerdo del Pleno"],0],
   ["El importe del precio público debe cubrir como mínimo…",["El coste del servicio","El 50 % del coste","El coste más un 10 %","El 75 % del coste"],0,"n"],
-  ["Si se fija por debajo del coste por razones sociales o de interés público, debe consignarse en el presupuesto…",["La dotación para cubrir la diferencia","Una tasa compensatoria","Una subvención estatal","Un recargo"],0,"d"],
+  ["Si se fija por debajo del coste por razones sociales o de interés público, debe consignarse en el presupuesto…",["La dotación para cubrir la diferencia","Una tasa compensatoria","Una subvención estatal que la cubra","Un recargo"],0,"d"],
   ["¿Por qué razones puede fijarse un precio público por debajo del coste del servicio?",["Sociales, benéficas, culturales o de interés público","Solo por falta de demanda","Por acuerdo con las empresas competidoras"],0,"n"]]}]}]}

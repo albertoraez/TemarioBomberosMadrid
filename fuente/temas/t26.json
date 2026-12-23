@@ -65,7 +65,7 @@
  "x":"Hay que conocer el peso; si no, estimarlo <b>por exceso</b>: para acero, <b>7,85–8 kg/dm³</b>.<br>Con el peso, comprobar en las <b>tablas de carga</b> el ángulo y el alcance de la pluma.<br>En <b>rescates de vehículos</b> o desmantelamientos, si la carga está aprisionada y el tiro <b>no es vertical</b>, el momento sobre la arista puede superar el máximo admisible.",
  "q":[
   ["¿Qué peso específico se aplica al acero para estimar una carga?",["7,85–8 kg/dm³","2,7 kg/dm³","1 kg/dm³"],0],
-  ["¿Por qué es peligroso tirar de una carga aprisionada con un tiro no vertical?",["Puede superarse el momento máximo admisible sobre la arista de vuelco","Siempre se rompe el gancho de la grúa","No es peligroso si la carga es inferior a la nominal"],0],
+  ["¿Por qué es peligroso tirar de una carga aprisionada con un tiro no vertical?",["Puede superarse el momento máximo admisible sobre la arista de vuelco","Puede romperse el gancho de la grúa por el esfuerzo lateral","No es peligroso si la carga es inferior a la nominal"],0],
   ["Si no se conoce el peso de la carga:",["Se estima por exceso; para el acero, 7,85-8 kg/dm³","Se estima por defecto; para el acero, 2,7 kg/dm³","Se eleva unos centímetros para que la grúa lo indique"],0,"d"],
   ["Si no se conoce el peso de la carga, ¿cómo se estima?",["Por exceso","Por defecto","Con la media","No se levanta nunca"],0,"d"]]},
 
@@ -73,7 +73,7 @@
  "x":"Reparto de carga homogéneo y <b>cantoneras</b> en las aristas vivas.<br>Ángulo entre estrobos: <b>nunca más de 120º</b>, mejor <b>menos de 90º</b>.<br>Desechar el cable si los hilos rotos en un tramo de menos de <b>8 veces su diámetro</b> superan el <b>10 %</b>.<br>Zona señalizada y libre; en vía pública, luces <b>amarillo-auto</b> intermitentes o giratorias. Nadie acompaña la carga; un <b>único señalista</b>.",
  "q":[
   ["¿Qué ángulo máximo pueden formar los estrobos entre sí?",["120º","90º","150º"],0],
-  ["¿Cuándo se desecha un cable de acero?",["Si los hilos rotos en un tramo de menos de 8 veces su diámetro superan el 10 %","Si tiene más de cinco años de uso","Si presenta un solo hilo roto en toda su longitud"],0],
+  ["¿Cuándo se desecha un cable de acero?",["Si los hilos rotos en un tramo de menos de 8 veces su diámetro superan el 10 %","Si tiene más de cinco años de uso","Si presenta un solo hilo roto o una mancha de óxido en toda su longitud"],0],
   ["¿De qué color son las luces del vehículo grúa en vía pública?",["Amarillo-auto","Azul","Rojo"],0],
   ["Según el temario, en el estrobado:",["Se colocan cantoneras en las aristas vivas","Un operario acompaña la carga para guiarla y hay varios señalistas","Las dos son correctas"],0,"d"],
   ["¿Qué ángulo del estrobado es mejor no superar?",["90º","60º","120º","45º"],0,"d"],
@@ -98,7 +98,7 @@
 {"t":"Equipos de protección individual",
  "x":"Durante la maniobra, el personal usa los EPI que indique la evaluación de riesgos. Como mínimo, casco y calzado de seguridad, y guantes para el estrobado de cargas.",
  "q":[
-  ["¿Qué EPI deben usarse, como mínimo, durante la maniobra de una grúa móvil?",["Casco y calzado de seguridad, y guantes para el estrobado","Solo chaleco reflectante","Mascarilla y gafas de soldadura","Únicamente protectores auditivos"],0,"n"],
+  ["¿Qué EPI deben usarse, como mínimo, durante la maniobra de una grúa móvil?",["Casco y calzado de seguridad, y guantes para el estrobado","Chaleco reflectante y botas de agua, sin necesidad de casco","Mascarilla y gafas de soldadura","Únicamente protectores auditivos"],0,"n"],
   ["Al estrobar la carga de una grúa móvil, además de casco y calzado de seguridad, se usarán:",["Guantes","Gafas de soldador","Protectores auditivos, en todo caso"],0,"n"],
   ["¿Qué determina los EPI que debe llevar el personal en una maniobra con grúa móvil?",["La evaluación de riesgos","El fabricante de la carga","El criterio del gruista"],0,"n"]]}]},
 
@@ -134,7 +134,7 @@
  "ic":"Gestos generales",
  "q":[
   ["¿Qué gesto indica «comienzo, atención»?",["Los dos brazos extendidos en horizontal, con las palmas hacia delante","El brazo derecho extendido hacia arriba, con la palma hacia delante","Las dos manos juntas a la altura del pecho"],0],
-  ["Las dos manos juntas a la altura del pecho significan…",["Fin de las operaciones","Alto","Peligro"],0],
+  ["Las dos manos juntas a la altura del pecho significan…",["Fin de las operaciones","Alto: interrupción","Peligro"],0],
   ["El brazo derecho extendido hacia arriba con la palma hacia delante significa…",["Alto, interrupción","Izar","Peligro"],0],
   ["En las señales gestuales, ¿qué indican las dos manos juntas a la altura del pecho?",["Fin de las operaciones","Comienzo o toma de mando","Alto o interrupción"],0,"d"],
   ["En las señales gestuales, ¿cómo se hace el gesto de alto?",["El brazo derecho extendido hacia arriba, con la palma hacia delante","Los dos brazos extendidos hacia arriba, con las palmas hacia delante","El brazo derecho extendido en horizontal, con la palma hacia abajo"],0,"d"]]},

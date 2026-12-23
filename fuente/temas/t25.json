@@ -9,9 +9,9 @@
   ["En la ficha de vehículos, ¿qué color corresponde a los vehículos de salvamento?",["Verde","Rojo","Azul"],0],
   ["¿Qué indica PROP en un vehículo?",["Que es propiedad del Ayuntamiento","Que es de renting","Que es un vehículo de propulsión doble"],0],
   ["En las fichas de vehículos del Cuerpo, ¿qué representa el color rojo?",["Los vehículos de fuego","Los de salvamento","Los de agua","Los especiales"],0,"n"],
-  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color verde?",["Los vehículos de salvamento","Los de fuego","Los de agua","Los de grúa"],0,"n"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color verde?",["Los vehículos de salvamento","Los de fuego","Los de agua","Los vehículos con grúa"],0,"n"],
   ["En las fichas de vehículos del Cuerpo, ¿qué representa el color azul?",["Los vehículos de agua","Los de fuego","Los de salvamento","Los ligeros"],0,"n"],
-  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color morado?",["Los vehículos especiales","Los de grúa","Los ligeros","Los de agua"],0,"d"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color morado?",["Los vehículos especiales","Los vehículos ligeros","Los ligeros","Los de agua"],0,"d"],
   ["En las fichas de vehículos del Cuerpo, ¿qué representa el color amarillo?",["Los vehículos grúa","Los especiales","Los de fuego","Los de agua"],0,"d"],
   ["En las fichas de vehículos del Cuerpo, ¿qué representa el color gris?",["Los ligeros y los autobuses","Los de fuego","Los de salvamento","Los de grúa"],0,"d"],
   ["¿Qué significa RENT en la clasificación de vehículos?",["Renting","Reparación","Rescate","Retén"],0,"d"],
@@ -49,7 +49,7 @@
  "q":[
   ["¿Qué carga máxima admite la cesta de la escala Magirus de 32 m?",["290 kg","450 kg","500 kg"],0],
   ["¿Hasta qué viento puede usarse sin restricciones la Magirus de 32 m?",["12 m/s","7 m/s","22 m/s"],0],
-  ["¿Para qué sirve la función «pozo» de las escalas?",["Mantener la misma proyección horizontal al variar el ángulo de la escala","Bajar la cesta por debajo del nivel del suelo","Achicar agua desde la cesta"],0],
+  ["¿Para qué sirve la función «pozo» de las escalas?",["Mantener la misma proyección horizontal al variar el ángulo de la escala","Bajar la cesta por debajo del nivel del suelo donde está el vehículo","Achicar agua desde la cesta"],0],
   ["¿Cuántos tramos tiene la escala Metz de 27 m?",["4","5","6","3"],0,"n"],
   ["¿Qué carga soporta la cesta de la escala Metz de 27 m?",["450 kg","400 kg","290 kg","500 kg"],0,"n"],
   ["La Riffaud 32 m no se usa con viento de más de…",["12,5 m/s","20 m/s","5 m/s","30 m/s"],0,"n"],
@@ -76,7 +76,7 @@
   ["¿Qué carga admite la cesta del BR70?",["500 kg","290 kg","180 kg"],0],
   ["¿Qué presión máxima admite la columna seca de los brazos?",["16 bar","10 bar","40 bar"],0],
   ["El brazo articulado BR53:",["Tiene 53 m de altura de trabajo y 23,1 m de alcance horizontal","Tiene 70 m de altura de trabajo y 32,5 m de alcance horizontal","Tiene 53 m de altura de trabajo y 32,5 m de alcance horizontal"],0,"n"],
-  ["¿Qué carga soporta la cesta del brazo articulado BR70?",["500 kg (410 con lanza)","450 kg","290 kg","1.000 kg"],0,"n"],
+  ["¿Qué carga soporta la cesta del brazo articulado BR70?",["500 kg (410 con lanza)","450 kg (400 con lanza)","290 kg","1.000 kg"],0,"n"],
   ["¿Cuál es la MMA del brazo articulado BR70?",["40.000 kg","26.000 kg","15.000 kg","36.000 kg"],0,"n"],
   ["El brazo articulado BR70 tiene un alcance horizontal de:",["32,5 m","23,1 m","70 m"],0,"d"]]},
 
@@ -158,8 +158,8 @@
  "q":[
   ["¿Cuántas toneladas eleva la grúa Grove con 10 reenvíos?",["45 t","50 t","35 t"],0],
   ["¿Qué tracción tiene la grúa de 50 t?",["6x6","4x4","8x4"],0],
-  ["¿Qué capacidad tiene la grúa GR35 Luna?",["35 t con 8 reenvíos","50 t","45 t","20 t"],0,"n"],
-  ["La grúa GR50 Grove:",["Eleva 45 t con 10 reenvíos, o 50 t con un implemento adicional","Eleva 50 t con 8 reenvíos, sin implementos","Eleva 35 t con 8 reenvíos"],0,"n"],
+  ["¿Qué capacidad tiene la grúa GR35 Luna?",["35 t con 8 reenvíos","50 t con 10 reenvíos","45 t","20 t"],0,"n"],
+  ["La grúa GR50 Grove:",["Eleva 45 t con 10 reenvíos, o 50 t con un implemento adicional","Eleva 50 t con 8 reenvíos, o 60 t con un implemento adicional","Eleva 35 t con 8 reenvíos"],0,"n"],
   ["¿Cómo se usan las zancas de la grúa GR35?",["Extendidas siempre al máximo","Extendidas a la mitad","Recogidas","Extendidas solo del lado de la carga"],0,"n"],
   ["En la Grúa de 50 toneladas marca Grove, ¿cuál es el peso de la pasteca?",["550 kg","450 kg","500 kg"],2,"n","E26-52"]]},
 

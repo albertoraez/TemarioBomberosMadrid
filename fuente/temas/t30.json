@@ -7,24 +7,24 @@
  "q":[
   ["¿Qué tipo de infracción es la conducción temeraria?",["Muy grave","Grave","Leve"],0],
   ["Según el Reglamento General de Circulación, ¿qué infracción es conducir de forma negligente?",["Grave","Muy grave","Leve"],0],
-  ["Según los arts. 2 y 3 del RGC, ¿cómo está prohibido conducir?",["De forma negligente o temeraria","De forma lenta","En silencio","De noche"],0,"n"]]},
+  ["Según los arts. 2 y 3 del RGC, ¿cómo está prohibido conducir?",["De forma negligente o temeraria","Con sueño o cansancio leve","A una velocidad inferior a la media","De noche en vías secundarias"],0,"n"]]},
 
 {"t":"Art. 5. Obstáculos y servicios de urgencia",
  "x":"Quien cree un obstáculo debe retirarlo cuanto antes y señalizarlo de día y de noche. Los resaltos legales no son obstáculos.<br>Las intervenciones usan solo los <b>recursos idóneos y estrictamente necesarios</b>. La autoridad de tráfico (JCT, autonómica o local) o sus agentes deciden quién permanece en la zona y <b>dónde se sitúan los vehículos de urgencia</b>.<br>Los servicios de urgencia ocupan el <b>mínimo de calzada</b>, sin crear un nuevo peligro.<br>Parar o estacionar en lugar distinto al fijado por los agentes: <b>infracción grave</b>.",
  "q":[
-  ["¿Quién señala dónde deben situarse los vehículos de urgencia en una intervención?",["La autoridad responsable del tráfico o sus agentes","El jefe de la dotación de bomberos","El primer vehículo en llegar"],0],
+  ["¿Quién señala dónde deben situarse los vehículos de urgencia en una intervención?",["La autoridad responsable del tráfico o sus agentes","El jefe de la dotación de bomberos o del SAMUR","El primer vehículo en llegar"],0],
   ["Estacionar un vehículo de urgencia en un lugar distinto al fijado por los agentes es infracción…",["Grave","Leve","Muy grave"],0],
   ["¿Son obstáculos los resaltos en los pasos de peatones que cumplen la regulación?",["No","Sí, siempre","Solo de noche"],0],
-  ["Según el art. 5 del RGC, ¿qué debe hacer quien cree un obstáculo en la vía?",["Retirarlo cuanto antes y señalizarlo de día y de noche mientras tanto","Dejarlo y avisar a la autoridad de tráfico","Cubrirlo con una lona hasta que lo retire la grúa"],0,"n"],
+  ["Según el art. 5 del RGC, ¿qué debe hacer quien cree un obstáculo en la vía?",["Retirarlo cuanto antes y señalizarlo de día y de noche mientras tanto","Avisar a la autoridad de tráfico y dejarlo hasta que lo retire la grúa","Cubrirlo con una lona hasta que lo retire la grúa"],0,"n"],
   ["Según el art. 5 del RGC, ¿se consideran obstáculos los resaltos en los pasos para peatones?",["No, si cumplen la regulación básica","Sí, siempre","Sí, si no están pintados","No, solo si son provisionales"],0,"n"]]}]},
 
 {"nv":2,"t":"RGC: carga y transporte","c":[
 {"t":"Arts. 8 a 10. Transporte de personas",
  "x":"No se puede llevar más personas que plazas autorizadas ni superar la <b>MMA</b>.<br>Exceder en un <b>50 %</b> las plazas (sin contar al conductor; salvo autobuses urbanos e interurbanos) es <b>muy grave</b> según el RGC e implica <b>inmovilización</b>.<br><b>Ojo:</b> la Ley de Tráfico vigente (art. 76, tema 29) la clasifica como <b>grave</b>; el RGC remite a una ley anterior.<br>Prohibido llevar personas fuera del lugar acondicionado (salvo en la caja de los de mercancías, según su normativa). Si llevan a la vez personas y carga, deben tener una <b>protección</b> que impida que la carga dañe a los ocupantes.",
  "q":[
-  ["Según el texto del art. 9 del RGC, ¿qué exceso de ocupación es infracción muy grave?",["Superar en un 50 % las plazas autorizadas","Llevar una persona de más","Superar en un 20 %"],0],
+  ["Según el texto del art. 9 del RGC, ¿qué exceso de ocupación es infracción muy grave?",["Superar en un 50 % las plazas autorizadas","Llevar una persona más de las autorizadas","Superar en un 20 %"],0],
   ["Según el RGC, para calcular si se superan en un 50 % las plazas autorizadas, ¿se cuenta al conductor?",["No","Sí","Solo en autobuses"],0],
-  ["Según los arts. 8 a 10 del RGC, ¿cuántas personas se pueden llevar en un vehículo?",["Tantas como plazas autorizadas","Cinco como máximo","Las que quepan","Dos por fila"],0,"f"],
+  ["Según los arts. 8 a 10 del RGC, ¿cuántas personas se pueden llevar en un vehículo?",["Tantas como plazas autorizadas","Cinco, sea cual sea el vehículo","Las que quepan","Dos por fila"],0,"f"],
   ["Según el texto del art. 9 del RGC, exceder en un 50 % las plazas (sin contar al conductor) es infracción…",["Muy grave, e implica la inmovilización del vehículo","Grave, y no implica la inmovilización del vehículo","Leve, salvo que haya menores en el vehículo"],0,"d"],
   ["Según el artículo 10 del Reglamento General de Circulación (R.D. 1428/2003), respecto al emplazamiento y acondicionamiento de las personas:",["Queda prohibido en todo caso y sin excepción alguna transportar personas en el lugar reservado a la carga en vehículos destinados al transporte de mercancías o cosas","Está prohibido transportar personas en emplazamiento distinto al destinado y acondicionado para ellas en los vehículos. No obstante, lo dispuesto en el apartado anterior, en los vehículos de transporte de mercancías o cosas podrán viajar personas en el lugar reservado a la carga, en las condiciones que se establecen en las disposiciones que regulan la materia","En los vehículos de transporte de mercancías se podrá viajar en la zona de carga siempre que el vehículo no supere la velocidad de 50 km/h"],1,"n","E26-64"]]},
 
@@ -32,7 +32,7 @@
  "x":"Las cargas <b>indivisibles</b> que superen las dimensiones necesitan <b>autorización complementaria</b>.<br>La carga no puede arrastrar, caer o desplazarse, comprometer la estabilidad, producir ruido o polvo evitables ni ocultar luces, placas o señales del conductor.<br>Materias que produzcan polvo o puedan caer: siempre <b>cubiertas</b> total y eficazmente.",
  "q":[
   ["¿Cómo deben ir las materias que producen polvo?",["Cubiertas total y eficazmente","Mojadas","Atadas con eslingas"],0],
-  ["Según los arts. 13 y 14 del RGC, ¿qué necesitan las cargas indivisibles que superan las dimensiones permitidas?",["Autorización complementaria","Nada","Escolta siempre","Seguro especial"],0,"n"],
+  ["Según los arts. 13 y 14 del RGC, ¿qué necesitan las cargas indivisibles que superan las dimensiones permitidas?",["Autorización complementaria","Nada","Escolta de la Guardia Civil","Seguro especial"],0,"n"],
   ["Según el art. 14 del RGC, la carga de un vehículo no puede:",["Ocultar las luces, las placas o las señales manuales del conductor","Ir sujeta con cuerdas o redes, aunque no sobresalga del vehículo","Superar los 100 kg cuando se lleva en un turismo particular"],0,"n"]]},
 
 {"t":"Art. 15. Carga que sobresale",
@@ -51,7 +51,7 @@
  "x":"Libertad de movimientos, campo de visión y atención permanente.<br>Incompatibles en marcha: pantallas con internet, TV, vídeo o DVD. Se permiten <b>GPS</b>, cámaras de maniobra y monitores de acceso de pasajeros.<br>Prohibidos <b>auriculares</b> o cascos de audio y el <b>móvil</b>, salvo <b>manos libres</b> sin auriculares o intercomunicadores homologados en el casco de moto. Exentos los <b>agentes</b> en servicio y las Fuerzas Armadas en convoy.<br>Prohibidos <b>inhibidores</b> y <b>detectores de radar</b>; permitidos los avisadores de posición. Infracciones <b>graves</b> según el RGC.<br><b>Ojo:</b> conducir con un <b>inhibidor</b> instalado es <b>muy grave</b> en el art. 77 de la Ley de Tráfico (tema 29).",
  "q":[
   ["¿Se puede usar un detector de radar?",["No, está prohibido","Sí, si no interfiere","Solo en autopista"],0],
-  ["¿Quién está exento de la prohibición de usar el móvil al conducir?",["Los agentes de la autoridad en el ejercicio de sus funciones","Los bomberos en servicio de urgencia","Los conductores profesionales con manos libres"],0],
+  ["¿Quién está exento de la prohibición de usar el móvil al conducir?",["Los agentes de la autoridad en el ejercicio de sus funciones","Los bomberos en servicio de urgencia, si llevan la sirena","Los conductores profesionales con manos libres"],0],
   ["¿Qué tipo de infracciones son las del art. 18 del RGC (atención a la conducción)?",["Graves","Leves","Muy graves"],0],
   ["Según el art. 18 del RGC, ¿qué dispositivos son compatibles con la conducción en marcha?",["El GPS y las cámaras de maniobra","La televisión","El reproductor de vídeo","Las pantallas con internet"],0,"n"],
   ["Según el art. 18 del RGC, ¿qué está prohibido al conducir?",["Auriculares o cascos conectados a aparatos receptores o reproductores de sonido","El navegador GPS, las cámaras de maniobra y las pantallas del cuadro de mandos","El manos libres integrado en el vehículo, aunque no lleve auriculares"],0,"n"]]},
@@ -62,7 +62,7 @@
   ["¿Cuándo se permiten cortinillas en las ventanillas traseras?",["Si el vehículo tiene dos retrovisores exteriores","Si las cortinillas son homologadas, aunque no haya retrovisores","Solo en vehículos de transporte de viajeros"],0],
   ["Según el art. 19 del RGC, ¿qué requiere llevar cortinillas en las ventanillas traseras?",["Dos retrovisores exteriores","Un solo retrovisor","Ninguno","Cámara trasera"],0,"n"],
   ["Según el art. 19 del RGC, los vidrios tintados en el vehículo:",["Están prohibidos si no están homologados","Están prohibidos en todo caso","Se permiten siempre en el parabrisas"],0,"n"],
-  ["Según el art. 19 del RGC, la superficie acristalada del vehículo debe permitir:",["La visibilidad diáfana del conductor, sin láminas ni adhesivos","Una visibilidad mínima del 50 %","Solo la visibilidad hacia delante"],0,"n"]]}]},
+  ["Según el art. 19 del RGC, la superficie acristalada del vehículo debe permitir:",["La visibilidad diáfana del conductor, sin láminas ni adhesivos","Una visibilidad mínima del 50 %, aunque lleve láminas","Solo la visibilidad hacia delante"],0,"n"]]}]},
 
 {"nv":1,"t":"RGC: alcohol y drogas","c":[
 {"t":"Art. 20. Tasas de alcohol",
@@ -134,15 +134,15 @@
   ["¿Quién autoriza la instalación de los aparatos de luces y señales acústicas especiales?",["La Jefatura Provincial de Tráfico","El Ayuntamiento del domicilio del titular","La estación de ITV"],0],
   ["¿Cuándo tienen prioridad los vehículos de urgencia?",["Cuando circulan en servicio urgente","Siempre que circulen con su personal","Solo en vías urbanas"],0],
   ["Según el art. 67 del RGC, ¿qué tienen los vehículos de urgencia en servicio urgente?",["Prioridad de paso","Obligación de parar","Límite de 50","Escolta obligatoria"],0,"f"],
-  ["Según el art. 67 del RGC, ¿cómo debe ser el uso de la prioridad en intersecciones y semáforos?",["Ponderado, extremando precauciones hasta asegurarse de que no hay riesgo","Libre, ya que tienen prioridad absoluta","Prohibido, deben detenerse en todo caso"],0,"n"],
+  ["Según el art. 67 del RGC, ¿cómo debe ser el uso de la prioridad en intersecciones y semáforos?",["Ponderado, extremando precauciones hasta asegurarse de que no hay riesgo","Libre, ya que tienen prioridad absoluta sobre todos los demás usuarios","Prohibido, deben detenerse en todo caso"],0,"n"],
   ["Respecto a la circulación de vehículos de emergencia en servicio de urgencia indique la respuesta correcta:",["Los servicios de emergencia no pueden superar los límites de velocidad","Los servicios de emergencia pueden superar los límites de velocidad pero están obligados a cumplir la señalización","Los servicios de emergencia pueden superar los límites de velocidad e incumplir la señalización de tráfico"],2,"n","E26-63"]]},
 
 {"t":"Art. 68. Facultades",
  "x":"Pueden dejar de cumplir, bajo su <b>exclusiva responsabilidad</b>, las normas de los <b>títulos II, III y IV</b>, <b>salvo las órdenes y señales de los agentes</b>, que son siempre obligatorias.<br>En <b>autopista o autovía</b>, excepcionalmente: media vuelta, marcha atrás, circular en sentido contrario <b>por el arcén</b> o entrar en la mediana.<br>Son prioritarios: <b>policía, extinción de incendios, protección civil y salvamento, y asistencia sanitaria</b>, avisando con la <b>señal luminosa y la acústica a la vez</b>. Solo la luminosa cuando omitir la acústica no sea peligroso.<br>Infracciones <b>graves</b>.",
  "q":[
-  ["¿Qué normas tiene que cumplir siempre un vehículo prioritario?",["Las órdenes y señales de los agentes","Los límites de velocidad","Los semáforos"],0],
+  ["¿Qué normas tiene que cumplir siempre un vehículo prioritario?",["Las órdenes y señales de los agentes","Los límites de velocidad de cada vía","Los semáforos"],0],
   ["En autopista, ¿por dónde puede circular en sentido contrario un vehículo prioritario?",["Por el arcén","Por el carril izquierdo","Por cualquier carril"],0],
-  ["Según el art. 68 del RGC, los vehículos prioritarios en servicio urgente pueden usar solo la señal luminosa:",["Cuando la omisión de la señal acústica no entrañe peligro","Siempre que circulen de noche","Nunca, deben usar las dos señales a la vez"],0],
+  ["Según el art. 68 del RGC, los vehículos prioritarios en servicio urgente pueden usar solo la señal luminosa:",["Cuando la omisión de la señal acústica no entrañe peligro","Siempre que circulen de noche o dentro de poblado","Nunca, deben usar las dos señales a la vez"],0],
   ["Según el art. 68 del RGC, en autopista o autovía un vehículo prioritario puede, excepcionalmente:",["Las dos son correctas","Hacer media vuelta o marcha atrás","Circular en sentido contrario por el arcén o entrar en la mediana"],0,"n"],
   ["Según el art. 68 del RGC, ¿bajo qué responsabilidad dejan de cumplir las normas los conductores de vehículos prioritarios?",["Bajo su exclusiva responsabilidad","Bajo la responsabilidad del Estado","Bajo la responsabilidad de la aseguradora","Bajo la responsabilidad del jefe de dotación"],0,"n"],
   ["Según el art. 68 del RGC, los vehículos prioritarios en servicio urgente pueden dejar de cumplir las normas de los títulos…",["II, III y IV","I y II","IV y V","Todos"],0,"d"],
@@ -151,16 +151,16 @@
 {"t":"Art. 69. Los demás conductores",
  "x":"En cuanto perciban las señales, facilitan el paso <b>apartándose normalmente a la derecha</b> o deteniéndose si es preciso (o como indica el art. 32).<br><b>Policía detrás</b> con luz <b>roja hacia delante</b> intermitente: detenerse a la <b>derecha</b>, delante del vehículo policial, y <b>quedarse dentro</b> siguiendo sus instrucciones.",
  "q":[
-  ["Al percibir un vehículo prioritario, los demás conductores normalmente…",["Se apartan a la derecha o se detienen si es preciso","Aceleran para dejar hueco","Se detienen en el carril izquierdo"],0],
-  ["Si un coche de policía se coloca detrás con luz roja intermitente hacia delante, el conductor…",["Se detiene a la derecha, delante del vehículo policial, y permanece dentro","Sale del vehículo con la documentación en la mano","Continúa hasta la siguiente salida y se detiene allí"],0],
-  ["Según el art. 69 del RGC, ¿cómo facilitan el paso los demás conductores a un vehículo prioritario?",["Apartándose normalmente a la derecha o deteniéndose si es preciso","Apartándose a la izquierda y acelerando","Manteniendo su trayectoria y velocidad"],0,"n"],
+  ["Al percibir un vehículo prioritario, los demás conductores normalmente…",["Se apartan a la derecha o se detienen si es preciso","Aceleran para dejar hueco o cambian de carril","Se detienen en el carril izquierdo"],0],
+  ["Si un coche de policía se coloca detrás con luz roja intermitente hacia delante, el conductor…",["Se detiene a la derecha, delante del vehículo policial, y permanece dentro","Se detiene a la izquierda, sale del vehículo y espera con la documentación","Continúa hasta la siguiente salida y se detiene allí"],0],
+  ["Según el art. 69 del RGC, ¿cómo facilitan el paso los demás conductores a un vehículo prioritario?",["Apartándose normalmente a la derecha o deteniéndose si es preciso","Apartándose normalmente a la izquierda o acelerando si es preciso","Manteniendo su trayectoria y velocidad"],0,"n"],
   ["Según el artículo 69 del Reglamento general de circulación, cuando un vehículo de policía manifiesta su presencia situándose detrás de cualquier otro vehículo, con intención de que este último se detenga, ¿cómo es la luz que activa hacia adelante de forma intermitente o destellante?",["Azul","Blanca","Roja"],2,"n","E21-90u"]]},
 
 {"t":"Art. 70. No prioritarios en urgencia",
  "x":"Un vehículo <b>no prioritario</b> forzado a un servicio urgente por circunstancias especialmente graves avisa con el <b>claxon intermitente</b> y la <b>luz de emergencia</b>, o agitando un <b>pañuelo</b>.<br>Debe <b>respetar las normas</b>, sobre todo en intersecciones. Los agentes pueden exigir que lo justifique. Infracción <b>grave</b>.",
  "q":[
-  ["¿Cómo avisa un vehículo no prioritario que realiza un servicio de urgencia?",["Con el claxon intermitente y la luz de emergencia, o agitando un pañuelo","Con luces azules intermitentes y sirena","Con las luces de carretera encendidas de forma fija"],0],
-  ["Un vehículo no prioritario obligado a hacer un servicio de urgencia, ¿puede saltarse las normas de circulación?",["No, debe respetarlas, sobre todo en las intersecciones","Sí, como un vehículo prioritario","Solo puede saltarse los semáforos en rojo"],0],
+  ["¿Cómo avisa un vehículo no prioritario que realiza un servicio de urgencia?",["Con el claxon intermitente y la luz de emergencia, o agitando un pañuelo","Con luces azules intermitentes y sirena, o con la bocina fija y las largas","Con las luces de carretera encendidas de forma fija"],0],
+  ["Un vehículo no prioritario obligado a hacer un servicio de urgencia, ¿puede saltarse las normas de circulación?",["No, debe respetarlas, sobre todo en las intersecciones","Sí, puede saltárselas como un vehículo prioritario","Solo puede saltarse los semáforos en rojo"],0],
   ["Según el art. 70 del RGC, circular como no prioritario en servicio de urgencia sin justificar las circunstancias:",["Es una infracción grave","Es una infracción leve","No es infracción si se avisa con el claxon"],0,"n"]]}]},
 
 {"nv":2,"t":"RGC: marcha atrás, parada y señales","c":[
@@ -186,7 +186,7 @@
   ["En pendiente ascendente con caja de cambios manual se deja metida…",["La primera velocidad","La marcha atrás","Punto muerto"],0],
   ["¿Se pueden usar piedras como calzos?",["No","Sí","Solo en pistas forestales"],0],
   ["Un camión en pendiente descendente apoyado en el bordillo debe tener las ruedas directrices giradas…",["Hacia fuera","Hacia el centro de la calzada","Rectas"],0],
-  ["Al dejar el vehículo: motor parado, freno y 1.ª…",["Primera velocidad cuesta arriba y marcha atrás cuesta abajo, o la posición P","Marcha atrás cuesta arriba y primera cuesta abajo","Punto muerto en cualquier pendiente con el freno de mano"],0,"n"],
+  ["Al dejar el vehículo: motor parado, freno y 1.ª…",["Primera velocidad cuesta arriba y marcha atrás cuesta abajo, o la posición P","Marcha atrás cuesta arriba y primera velocidad cuesta abajo, o punto muerto","Punto muerto en cualquier pendiente con el freno de mano"],0,"n"],
   ["Según el art. 92 del RGC, ¿qué condición debe cumplir una autocaravana estacionada?",["Descansar solo sobre los neumáticos, con calzos o cuñas si hace falta","Descansar sobre las patas estabilizadoras, con el toldo recogido","Descansar solo sobre los neumáticos, sin poder usar calzos ni cuñas"],0,"n"]]},
 
 {"t":"Arts. 111, 112, 131 y 132. Advertencias y señales",
@@ -221,7 +221,7 @@
  "x":"La prorroga la <b>Jefatura Provincial de Tráfico</b> tras acreditar las aptitudes psicofísicas.<br>Prorrogar un permiso del <b>grupo 2</b> prorroga también los del <b>grupo 1</b>.<br>Se puede pedir con <b>3 meses</b> de antelación como máximo; la nueva vigencia cuenta desde la caducidad.<br>No se tramita si hay privación judicial, pérdida de vigencia o suspensión hasta que se cumplan.",
  "q":[
   ["¿Con cuánta antelación máxima se puede pedir la prórroga del permiso?",["3 meses","6 meses","1 mes"],0],
-  ["Según los arts. 13 y 14 del Reglamento de Conductores, ¿qué implica prorrogar un permiso del grupo 2?",["La prórroga de los del grupo 1 que tenga","Perder los del grupo 1","Nada respecto a los demás"],0],
+  ["Según los arts. 13 y 14 del Reglamento de Conductores, ¿qué implica prorrogar un permiso del grupo 2?",["La prórroga de los del grupo 1 que tenga","La pérdida de los del grupo 1 que tenga","Nada respecto a los demás"],0],
   ["Según el art. 14 del Reglamento General de Conductores, la prórroga del permiso:",["Se puede pedir con 3 meses de antelación como máximo y la nueva vigencia cuenta desde la caducidad","Se puede pedir con 6 meses de antelación y la nueva vigencia cuenta desde la solicitud","Se puede pedir en cualquier momento y la vigencia cuenta desde la concesión"],0,"n"],
   ["Según los arts. 13 y 14 del Reglamento de Conductores, al prorrogar un permiso del grupo 2, ¿qué otros permisos se prorrogan?",["También los del grupo 1","Ningún otro permiso","Solo el permiso B"],0,"n"]]}]},
 
@@ -238,7 +238,7 @@
 {"t":"Arts. 10, 13 y 15. ITV, enganches y luces",
  "x":"<b>Art. 10</b>: ITV en estaciones autorizadas por <b>industria</b>: seguridad vial, medio ambiente, inscripciones, reformas y certificados de mercancías peligrosas y perecederas.<br><b>Art. 13</b>: el remolque sigue la trayectoria del tractor y lleva un elemento que impide el desacoplamiento. Remolques de <b>hasta 1.500 kg</b> sin freno por rotura: <b>enganche secundario</b> (cadena o cable).<br><b>Art. 15</b>: luces dobles simétricas e iguales; ninguna intermitente salvo las autorizadas. Las <b>antiniebla traseras</b> solo con cruce, carretera o antiniebla delanteras.",
  "q":[
-  ["Los remolques de hasta 1.500 kg sin freno de rotura deben llevar…",["Un enganche secundario, como una cadena o un cable","Un doble freno de estacionamiento","Un segundo eje con freno independiente"],0],
+  ["Los remolques de hasta 1.500 kg sin freno de rotura deben llevar…",["Un enganche secundario, como una cadena o un cable","Un segundo eje con freno de estacionamiento propio","Un segundo eje con freno independiente"],0],
   ["Según el art. 15 del Reglamento General de Vehículos, las luces antiniebla traseras solo pueden encenderse:",["Cuando estén encendidas las de carretera, cruce o antiniebla delanteras","Cuando estén encendidas las de posición, aunque no lo estén las demás","Siempre que llueva, con independencia de las demás luces"],0],
   ["El remolque sigue la trayectoria del tractor y lleva…",["Un elemento de enganche","Un tercer eje","Un motor","Freno propio siempre"],0,"n"]]},
 
@@ -249,7 +249,7 @@
   ["Según el anexo VIII del Reglamento General de Vehículos, ¿qué usa el frenado semicontinuo?",["Dos fuentes de energía independientes","Una sola fuente de energía","La inercia del remolque"],0],
   ["¿Qué frenado actúa si el remolque se separa del tractor?",["El automático","El de socorro","El graduable"],0],
   ["¿Qué función tiene el freno de servicio?",["Detener de forma segura, rápida y eficaz","Mantener inmóvil el vehículo aparcado","Actuar cuando falla el de socorro","Retener el vehículo con el motor"],0,"n"],
-  ["¿Qué función tiene el freno de socorro?",["Detener el vehículo en una distancia razonable si falla el freno de servicio","Mantener el vehículo inmóvil en pendiente sin conductor","Frenar el remolque si se separa del tractor"],0,"n"]]},
+  ["¿Qué función tiene el freno de socorro?",["Detener el vehículo en una distancia razonable si falla el freno de servicio","Mantener el vehículo inmóvil en una pendiente aunque no haya conductor","Frenar el remolque si se separa del tractor"],0,"n"]]},
 
 {"t":"Anexo XI. Señal V-1",
  "x":"Indica <b>policía, extinción de incendios, protección civil y salvamento o asistencia sanitaria en servicio urgente</b>. Puede usarse junto con la señal acústica.<br><b>No requiere autorización</b> administrativa.<br>Luces <b>azules</b> homologadas (Reglamento <b>CEPE/ONU nº 65</b>), en lo más alto de la parte delantera o en el perímetro superior delantero y trasero. Visible en todas direcciones a <b>50 m</b> como mínimo.<br>La policía puede añadir dos luces azules frontales a la altura de las de cruce. Prohibida en vehículos no prioritarios.",

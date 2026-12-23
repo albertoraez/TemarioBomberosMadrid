@@ -15,7 +15,7 @@
   ["¿Qué gas es el principal responsable de la lluvia ácida?",["SO₂","CO₂","CO"],0],
   ["¿Cómo se clasifica el CO₂ entre los gases de escape?",["Contaminante no tóxico","Tóxico","No contaminante"],0],
   ["¿Qué concentración de CO resulta mortal?",["Superior al 0,3 %","Superior al 10 %","Cualquiera inferior al 0,01 %"],0],
-  ["¿Qué tipo de contaminante es el CO₂ en los gases de escape?",["Un contaminante no tóxico, que contribuye al efecto invernadero","Un gas tóxico, mortal por encima del 0,3 %","Un gas no contaminante, como el nitrógeno"],0,"n"],
+  ["¿Qué tipo de contaminante es el CO₂ en los gases de escape?",["Un contaminante no tóxico, que contribuye al efecto invernadero","Un contaminante tóxico, mortal por encima del 0,3 % en volumen","Un gas no contaminante, como el nitrógeno"],0,"n"],
   ["¿Qué porcentaje de los gases de escape son tóxicos?",["1 %","10 %","30 %","50 %"],0,"n"],
   ["De los gases de escape, el principal responsable de la lluvia ácida es:",["El dióxido de azufre (SO₂)","El monóxido de carbono (CO)","El dióxido de carbono (CO₂)"],0,"d"]]},
 
@@ -78,8 +78,8 @@
  "ic":"Sistema de refrigeración",
  "q":[
   ["¿Dónde se sitúa la bomba de refrigeración?",["En un punto bajo del circuito, para estar siempre en carga","En el punto más alto del circuito, junto al vaso de expansión","Dentro del radiador"],0],
-  ["¿Por qué se presuriza el circuito de refrigeración?",["Para aumentar el punto de ebullición","Para enfriar más rápido","Para ahorrar líquido"],0],
-  ["¿Qué partes del motor necesitan más refrigeración?",["La culata y las válvulas","El cárter","La caja","La batería"],0,"n"]]},
+  ["¿Por qué se presuriza el circuito de refrigeración?",["Para aumentar el punto de ebullición","Para que circule más rápido por el radiador","Para ahorrar líquido"],0],
+  ["¿Qué partes del motor necesitan más refrigeración?",["La culata y las válvulas","El cárter y el filtro de aceite","La caja","La batería"],0,"n"]]},
 
 {"t":"Termostato y averías",
  "x":"La temperatura óptima del líquido está entre <b>85 y 100 ºC</b>. El <b>termostato</b> regula hacia los <b>90 ºC</b>: cerrado en frío, se abre al dilatarse su líquido volátil y deja pasar el refrigerante al radiador. Evita que baje de unos 85 ºC.<br>Una <b>correa defectuosa</b> causa sobrecalentamiento y puede descargar la batería (mueve bomba y alternador).<br>Si un indicador marca peligro: <b>parar el motor</b> al instante.<br>El agua sola se congela bajo 0 ºC: se usan <b>anticongelantes</b>.",
@@ -108,7 +108,7 @@
  "q":[
   ["¿Cuánto tiempo seguido como máximo se acciona el motor de arranque?",["20 segundos","5 segundos","1 minuto"],0],
   ["¿A cuántas rpm hace girar el motor de arranque al motor térmico?",["Unas 50","Unas 500","Unas 1.000"],0],
-  ["¿Qué sigue funcionando con el desconectador de baterías accionado?",["El tacógrafo y las luces de estacionamiento y de emergencia","Ningún circuito del vehículo","La radio y la iluminación interior"],0],
+  ["¿Qué sigue funcionando con el desconectador de baterías accionado?",["El tacógrafo y las luces de estacionamiento y de emergencia","Ningún circuito del vehículo","La radio, la iluminación interior y la calefacción"],0],
   ["Si el motor no arranca, ¿cuánto se espera antes de volver a accionar el motor de arranque?",["1 minuto","5 segundos","5 minutos"],0,"n"],
   ["¿Cuánta corriente puede llegar a consumir el motor de arranque?",["Hasta 350 A","Hasta 20 A","Hasta 50 A","Hasta 1.000 A"],0,"n"]]},
 
@@ -116,7 +116,7 @@
  "x":"Movido por el motor con una <b>correa</b>. Al mover un conductor en un campo magnético se genera corriente <b>alterna</b>, que el <b>puente rectificador de diodos</b> convierte en <b>continua</b>. El <b>regulador</b> mantiene estable la tensión.<br>Si se enciende el testigo de carga: avería en alternador, regulador o instalación.",
  "q":[
   ["¿Qué elemento convierte la corriente alterna del alternador en continua?",["El puente rectificador de diodos","El regulador de tensión","El relé o solenoide"],0],
-  ["Si se enciende el testigo de carga del alternador, hay una avería en:",["El alternador, el regulador o la instalación","El motor de arranque o el relé","La batería, exclusivamente"],0,"n"],
+  ["Si se enciende el testigo de carga del alternador, hay una avería en:",["El alternador, el regulador o la instalación","El motor de arranque, el relé o la llave","La batería, exclusivamente"],0,"n"],
   ["¿Qué magnitud mantiene estable el regulador del alternador?",["La tensión","La velocidad","El caudal","La presión"],0,"n"]]},
 
 {"t":"Fusibles, climatización e indicadores",
@@ -146,7 +146,7 @@
 {"t":"Aceites: SAE, API y ACEA",
  "x":"Tres características: <b>viscosidad, detergencia y estabilidad química</b>. SAE de <b>0 a 70</b> (60 muy viscoso, 10 muy fluido); de <b>80 a 120 = valvulinas</b> (cajas de cambio y diferenciales).<br><b>SAE 10W-40</b>: W = invierno; 10 en frío, 40 en caliente (multigrado).<br><b>API</b>: 1.ª letra <b>S gasolina</b>, <b>C diésel</b>; 2.ª letra, exigencia creciente desde la A.<br>Nivel con varilla <b>cada día</b>. Cambio: unos <b>15.000 km</b> minerales y hasta <b>60.000 km</b> sintéticos. Humo <b>blanco azulado</b> = consume aceite. El aceite usado al <b>punto limpio</b>.",
  "q":[
-  ["¿Cuáles son las tres características de un aceite de motor?",["Viscosidad, detergencia y estabilidad química","Densidad, color y olor","Octanaje, cetanaje y viscosidad"],0,"n"],
+  ["¿Cuáles son las tres características de un aceite de motor?",["Viscosidad, detergencia y estabilidad química","Densidad, punto de color y poder calorífico","Octanaje, cetanaje y viscosidad"],0,"n"],
   ["Humo de escape de color blanco azulado indica que el motor:",["Consume aceite","Está frío pero en buen estado","Tiene el filtro de aire obstruido"],0,"n"],
   ["En la clasificación API, ¿qué indica la letra C?",["Motores diésel","Motores de gasolina","Cajas de cambio"],0],
   ["En un aceite SAE 10W-40, el número 40 indica:",["La viscosidad en caliente","La viscosidad en frío","La temperatura mínima de uso"],0,"d"]]},
@@ -155,7 +155,7 @@
  "x":"Elementos: cámaras de agua, manguitos, <b>radiador</b> (enfría el líquido), <b>bomba</b> (en un punto bajo, siempre en carga), <b>ventilador</b>, <b>termostato</b> (regula sobre los <b>90 ºC</b>; temperatura de trabajo 85-100 ºC) y elementos de control.<br><b>Correa</b> destensada o desgastada: <b>sobrecalentamiento del motor</b> (y puede descargar la batería, porque mueve bomba y alternador). Con dos correas en paralelo se cambian las dos.<br><b>Anticongelante</b> con agua destilada: no congela hasta unos <b>−30 ºC</b> y hace hervir por encima de 100 ºC. Nunca llenar del todo el depósito. Termostato atascado abierto: ventilador siempre en marcha.",
  "q":[
   ["¿Qué ocurre si la correa de la bomba de refrigeración está destensada?",["Se sobrecalienta el motor","Se congela el líquido","Se sobrecalienta el alternador"],0],
-  ["¿Dónde se coloca la bomba de refrigeración?",["En un punto bajo del circuito, siempre en carga","En lo más alto del circuito","Dentro del radiador"],0],
+  ["¿Dónde se coloca la bomba de refrigeración?",["En un punto bajo del circuito, siempre en carga","En lo más alto del circuito, junto al vaso","Dentro del radiador"],0],
   ["¿A qué temperatura regula aproximadamente el termostato?",["Sobre los 90 ºC","Sobre los 60 ºC","Sobre los 120 ºC"],0],
   ["¿Qué ocurre si la correa que acciona la bomba de refrigeración está destensada o desgastada?",["El alternador se sobrecalienta","Se produce un sobrecalentamiento del motor","El líquido refrigerante se congela"],1,"n","E26-48"]]},
 
@@ -164,13 +164,13 @@
  "q":[
   ["¿Qué indica el valor 420 A en una batería 12V 150Ah 420A?",["La corriente de descarga en frío","La capacidad de la batería","La tensión máxima de carga"],0],
   ["¿Con qué se rellena el electrolito de la batería?",["Con agua destilada","Con ácido sulfúrico","Con agua del grifo"],0],
-  ["¿Qué circuitos no corta el desconectador de baterías?",["El tacógrafo y las luces de estacionamiento y de emergencia","Ninguno, corta todos los circuitos","Solo el tacógrafo"],0],
+  ["¿Qué circuitos no corta el desconectador de baterías?",["El tacógrafo y las luces de estacionamiento y de emergencia","Ninguno, corta todos los circuitos","La radio, la iluminación interior y la calefacción"],0],
   ["Para puentear una batería descargada, ¿qué bornes se conectan primero?",["Los positivos","Los negativos","Da igual el orden"],0,"n"]]},
 
 {"t":"Alternador, arranque y alumbrado",
  "x":"<b>Alternador</b>: movido por correa; genera alterna que el <b>puente rectificador</b> (diodos de silicio) convierte en <b>continua</b>; el <b>regulador</b> limita la tensión. Testigo encendido: avería en alternador, regulador o instalación.<br><b>Motor de arranque</b>: da unas <b>50 rpm</b>; consume hasta <b>350 A</b>; engrana con la corona del volante (≈20/1); el <b>relé o solenoide</b> conecta a distancia.<br><b>Lámparas</b>: convencionales 40-55 W; <b>halógenas</b> ≈70 W (cuarzo, no tocar con la mano); <b>xenón</b>: más del doble de luz con un tercio de energía. Haz de cruce <b>convergente</b>, de carretera <b>paralelo</b>.<br><b>Fusible</b> fundido: sustituirlo por otro de <b>igual intensidad</b>. <b>Amperímetro</b>: corriente hacia o desde la batería.",
  "q":[
-  ["¿Qué convierte la corriente alterna del alternador en continua?",["El puente rectificador de diodos de silicio","El regulador de tensión","El relé o solenoide"],0],
+  ["¿Qué convierte la corriente alterna del alternador en continua?",["El puente rectificador de diodos de silicio","El regulador electrónico de tensión","El relé o solenoide"],0],
   ["¿Qué haz luminoso tiene la luz de cruce?",["Convergente","Paralelo","Divergente"],0],
   ["¿Cómo se sustituye un fusible fundido?",["Por otro de igual intensidad","Por uno de mayor intensidad","Por un cable"],0],
   ["¿Cuántos amperios puede consumir el motor de arranque?",["Hasta 350 A","Hasta 50 A","Hasta 1.000 A"],0]]}]}]}

@@ -5,8 +5,8 @@
 {"t":"Art. 2: qué es un EPI",
  "x":"Cualquier equipo destinado a ser <b>llevado o sujetado por el trabajador</b> para que le proteja de uno o varios riesgos para su seguridad o salud, y cualquier complemento destinado a ese fin.<br><b>No son EPI</b>: la ropa de trabajo corriente y uniformes no destinados a proteger, los equipos de socorro y salvamento, los EPI de militares y policías, los de transporte por carretera y el material de deporte.",
  "q":[
-  ["¿Cuál de estos NO se considera EPI según el RD 773/1997?",["Los equipos de los servicios de socorro y salvamento","Un casco de protección","Un equipo de respiración autónomo"],0],
-  ["¿Cuál NO es EPI?",["La ropa de trabajo corriente y los uniformes","Un casco","Unos guantes dieléctricos","Un ERA"],0,"n"],
+  ["¿Cuál de estos NO se considera EPI según el RD 773/1997?",["Los equipos de los servicios de socorro y salvamento","Un casco de protección","Un equipo de respiración autónomo de aire comprimido"],0],
+  ["¿Cuál NO es EPI?",["La ropa de trabajo corriente y los uniformes","El casco de obra y las botas de seguridad","Unos guantes dieléctricos","Un ERA"],0,"n"],
   ["Según el RD 773/1997, los complementos o accesorios destinados a que el trabajador se proteja de un riesgo:",["También se consideran EPI","No se consideran EPI","Solo son EPI si los lleva puestos todo el turno"],0,"n"]]},
 
 {"t":"Art. 4: cuándo usarlos",
@@ -27,15 +27,15 @@
  "x":"7: los EPI se usan según las instrucciones del fabricante; son de <b>uso personal</b> (si se comparten, se toman medidas higiénicas).<br>8: el empresario <b>informa y forma</b> a los trabajadores, con sesiones de entrenamiento si es necesario.<br>10: el trabajador debe <b>utilizar y cuidar</b> los EPI, colocarlos en su lugar tras su uso e <b>informar de defectos</b> a su superior.",
  "q":[
   ["¿Qué debe hacer el trabajador si detecta un defecto en su EPI?",["Informar de inmediato a su superior jerárquico","Repararlo por su cuenta","Seguir usándolo hasta la revisión anual"],0],
-  ["Si las circunstancias obligan a que varios trabajadores usen el mismo EPI, se debe:",["Tomar medidas para que no cause problemas de salud o higiene","Prohibir su uso en todo caso","Pedir autorización a la Inspección de Trabajo"],0,"n"],
-  ["Según el art. 8 del RD 773/1997, además de informar sobre los EPI, el empresario debe:",["Garantizar la formación y, si es necesario, sesiones de entrenamiento","Cobrar al trabajador el coste del equipo","Renovar todos los equipos cada año"],0,"n"]]},
+  ["Si las circunstancias obligan a que varios trabajadores usen el mismo EPI, se debe:",["Tomar medidas para que no cause problemas de salud o higiene","Prohibir su uso hasta que haya uno para cada trabajador","Pedir autorización a la Inspección de Trabajo"],0,"n"],
+  ["Según el art. 8 del RD 773/1997, además de informar sobre los EPI, el empresario debe:",["Garantizar la formación y, si es necesario, sesiones de entrenamiento","Cobrar al trabajador la reposición del equipo si lo pierde","Renovar todos los equipos cada año"],0,"n"]]},
 
 {"t":"Categorías de EPI",
  "x":"<b>Categoría I</b>: riesgos mínimos; basta la autocertificación del fabricante.<br><b>Categoría II</b>: riesgos intermedios; examen de tipo.<br><b>Categoría III</b>: riesgos <b>mortales o irreversibles</b>; examen de tipo y además control de la producción.<br>El <b>ERA</b> y la <b>mascarilla</b> autofiltrante son EPI de <b>categoría III</b>.",
  "q":[
   ["¿De qué categoría es un equipo de respiración autónomo?",["Categoría III","Categoría II","Categoría I"],0],
   ["¿Qué riesgos cubre un EPI de categoría I?",["Riesgos mínimos (autocertificación)","Riesgos intermedios (examen de tipo)","Riesgos mortales (control de producción)","Riesgos irreversibles (control de producción)"],0,"n"],
-  ["¿Qué riesgos cubre un EPI de categoría III?",["Riesgos mortales o irreversibles, con examen de tipo y control de la producción","Riesgos intermedios, con examen de tipo","Riesgos mínimos, con autocertificación del fabricante"],0,"n"],
+  ["¿Qué riesgos cubre un EPI de categoría III?",["Riesgos mortales o irreversibles, con examen de tipo y control de la producción","Riesgos intermedios, con examen de tipo pero sin control de la producción","Riesgos mínimos, con autocertificación del fabricante"],0,"n"],
   ["¿Qué requiere un EPI de categoría II para su certificación?",["Un examen de tipo","Un examen de tipo y control de la producción","Una autocertificación del fabricante","Ningún trámite"],0,"d"],
   ["Además del examen de tipo, ¿qué requiere un EPI de categoría III?",["Un control de la producción","Una autocertificación","Un marcado voluntario","Un certificado médico"],0,"d"],
   ["Según el RD 1407/1992 que regula las condiciones de los EPI, ¿cuáles de los siguientes equipos de protección individual debe incluir en los procedimientos de evaluación de conformidad con la declaración de conformidad, marcado CE y examen CE?",["EPI de categoría I y II","EPI de categoría II y III","EPI de categoría III"],1,"n","E21-12"]]}]},
@@ -44,9 +44,9 @@
 {"t":"Objetivo de la protección respiratoria",
  "x":"Los equipos de protección respiratoria buscan <b>disminuir la concentración de contaminantes</b> por debajo de los niveles recomendados. Actúan en la <b>zona de inhalación</b>, por donde los contaminantes pasan rápido al sistema circulatorio.<br>Riesgos atmosféricos: los que causan <b>más accidentes</b> (asfixia, intoxicación, explosión).",
  "q":[
-  ["¿En qué zona actúan los equipos de protección respiratoria?",["En la zona de inhalación del usuario","En la piel","En el aparato digestivo"],0],
-  ["Según el temario, ¿qué riesgos causan más accidentes en espacios confinados?",["Los atmosféricos: asfixia, intoxicación y explosión","Las caídas a distinto nivel","Los golpes con objetos"],0,"n"],
-  ["¿Qué buscan los equipos de protección respiratoria?",["Rebajar la concentración de contaminantes por debajo de los niveles recomendados","Aumentar el oxígeno por encima del 25 %","Eliminar por completo el contaminante del local"],0,"n"]]},
+  ["¿En qué zona actúan los equipos de protección respiratoria?",["En la zona de inhalación del usuario","En la zona de la piel expuesta","En el aparato digestivo"],0],
+  ["Según el temario, ¿qué riesgos causan más accidentes en espacios confinados?",["Los atmosféricos: asfixia, intoxicación y explosión","Los mecánicos: golpes, caídas y atrapamientos","Los golpes con objetos"],0,"n"],
+  ["¿Qué buscan los equipos de protección respiratoria?",["Rebajar la concentración de contaminantes por debajo de los niveles recomendados","Aumentar la concentración de oxígeno por encima de la que tiene el aire normal","Eliminar por completo el contaminante del local"],0,"n"]]},
 
 {"t":"Atmósferas suboxigenadas",
  "x":"El aire tiene un <b>21 %</b> de O₂. Por debajo del <b>19,5 %</b> hay <b>deficiencia de oxígeno</b>; por encima del <b>23,5 %</b>, enriquecimiento.<br>Efectos: 16–12 % respiración y pulso acelerados; 14–10 % mala coordinación y fatiga; 10–6 % náuseas, inconsciencia y muerte; <b>&lt;6 %</b> convulsiones y <b>muerte en pocos minutos</b>.<br>Los filtrantes requieren <b>al menos un 18 %</b> de O₂.",
@@ -60,9 +60,9 @@
 {"t":"Gases tóxicos en espacios confinados",
  "x":"<b>CO</b>: \"asesino silencioso\", incoloro e inodoro; 200 ppm 3 h dolor de cabeza; <b>4.000 ppm</b>: colapso y muerte en minutos.<br><b>H₂S</b>: olor a huevos podridos, pero el olfato se habitúa enseguida; 400–600 ppm media hora: inconsciencia y muerte.<br><b>Cloro</b>: neblinas <b>amarillo verdosas</b>, no inflamable; el edema pulmonar puede aparecer hasta 2 días después.<br><b>NH₃</b> (amoniaco): 5.000–10.000 ppm, muerte.",
  "q":[
-  ["¿Por qué no sirve el olor del sulfuro de hidrógeno como señal de advertencia?",["Porque el olfato se habitúa enseguida y deja de percibirlo","Porque es inodoro e incoloro","Porque su olor es agradable y no alarma"],0],
+  ["¿Por qué no sirve el olor del sulfuro de hidrógeno como señal de advertencia?",["Porque el olfato se habitúa enseguida y deja de percibirlo","Porque es inodoro e incoloro","Porque su olor es agradable y no se asocia a un peligro"],0],
   ["¿Qué gas recibe el nombre de \"asesino silencioso\"?",["El monóxido de carbono","El cloro","El amoniaco"],0],
-  ["¿Qué ocurre a una concentración de 4.000 ppm de CO?",["Colapso y muerte en minutos","Dolor de cabeza","Ninguno","Mareo leve"],0,"n"],
+  ["¿Qué ocurre a una concentración de 4.000 ppm de CO?",["Colapso y muerte en minutos","Dolor de cabeza en tres horas","Ninguno","Mareo leve"],0,"n"],
   ["¿Qué ocurre con el olfato frente al H₂S?",["Se habitúa enseguida","Mejora","Es constante","Se agudiza"],0,"n"],
   ["En un espacio confinado, una concentración de monóxido de carbono de 4.000 ppm produce:",["Colapso y muerte en pocos minutos","Dolor de cabeza tras tres horas","Ningún efecto apreciable a corto plazo"],0,"d"]]}]},
 
@@ -92,7 +92,7 @@
  "x":"<b>AX</b> marrón: orgánicos con ebullición &lt;65 ºC. <b>A</b> marrón: orgánicos &gt;65 ºC. <b>B</b> gris: inorgánicos (cloro, H₂S, HCN). <b>E</b> amarillo: dióxido de azufre, cloruro de hidrógeno. <b>K</b> verde: <b>amoniaco</b>. <b>CO</b>: monóxido. <b>Hg</b>: mercurio (máx. 50 h). <b>NO</b>: gases nitrosos. <b>P</b>: partículas.<br>Clases 1, 2 y 3: más clase = <b>más duración</b>, no más protección.",
  "q":[
   ["¿Qué filtro químico se usa contra el amoniaco?",["K","B","E"],0],
-  ["En los filtros químicos, ¿qué significa una clase superior?",["Mayor duración del filtro, no mayor protección","Mayor protección","Que protege contra más gases"],0],
+  ["En los filtros químicos, ¿qué significa una clase superior?",["Mayor duración del filtro, no mayor protección","Mayor protección, con la misma duración","Que protege contra más gases"],0],
   ["¿Qué protege un filtro químico A de color marrón?",["Gases y vapores orgánicos con punto de ebullición superior a 65 ºC","Gases y vapores orgánicos con punto de ebullición inferior a 65 ºC","Gases y vapores inorgánicos como cloro o H₂S"],0,"n"],
   ["¿Qué protege un filtro químico B de color gris?",["Gases inorgánicos como cloro, H₂S o HCN","Amoniaco y sus derivados","Dióxido de azufre y cloruro de hidrógeno"],0,"n"],
   ["¿De qué protege un filtro químico K, de color verde?",["Del amoniaco","Del monóxido de carbono","Del mercurio","Del dióxido de azufre"],0,"n"],
@@ -124,7 +124,7 @@
  "q":[
   ["¿Qué compuesto usan los equipos autogeneradores de circuito cerrado?",["Peróxido potásico","Cal sodada","Carbón activado"],0],
   ["¿Qué hace un equipo respiratorio de circuito cerrado con el aire exhalado?",["Lo regenera: retira el CO₂ y aporta O₂","Lo expulsa al exterior por la válvula","Lo mezcla con nitrógeno de la botella","Lo condensa y retira el vapor de agua"],0,"n"],
-  ["¿Qué sustancia usan los autogeneradores de circuito cerrado?",["Peróxido potásico (KO₂)","Cal sodada","Carbón","Aire"],0,"n"],
+  ["¿Qué sustancia usan los autogeneradores de circuito cerrado?",["Peróxido potásico (KO₂)","Cal sodada y carbón activo","Carbón","Aire"],0,"n"],
   ["¿Qué autonomía tiene un equipo de circuito cerrado?",["2 a 4 horas","30 min","10 min","8 horas"],0,"n"]]},
 
 {"t":"Circuito abierto",
@@ -237,8 +237,8 @@
  "i":"img/t17-mascarilla.webp",
  "ic":"Mascarilla autofiltrante",
  "q":[
-  ["¿Qué significa el código NR en una mascarilla?",["Que solo debe usarse durante una jornada de trabajo","Que es reutilizable","Que no protege contra partículas"],0],
-  ["¿Durante cuánto tiempo es válida una mascarilla NR?",["Una jornada (máximo 8 h)","Un mes","Un año","Una semana"],0,"n"],
+  ["¿Qué significa el código NR en una mascarilla?",["Que solo debe usarse durante una jornada de trabajo","Que puede limpiarse y reutilizarse varias jornadas","Que no protege contra partículas"],0],
+  ["¿Durante cuánto tiempo es válida una mascarilla NR?",["Una jornada (máximo 8 h)","Una semana (máximo 40 h)","Un año","Una semana"],0,"n"],
   ["¿Por debajo de qué porcentaje de oxígeno no se debe usar una mascarilla?",["18 %","21 %","15 %","12 %"],0,"n"]]}]},
 
 {"nv":3,"t":"Guía técnica INSST: RD 773/1997","c":[
@@ -246,8 +246,8 @@
  "x":"<b>RD 773/1997, de 30 de mayo</b>: utilización por los trabajadores de EPI. Guía técnica del <b>INSST</b> (2022). La comercialización la regula el <b>Reglamento (UE) 2016/425</b>.<br>EPI: equipo <b>llevado o sujetado</b> por el trabajador para protegerle a <b>él mismo</b>, incluidos complementos esenciales (p. ej., <b>filtros</b>). En principio de <b>uso personal</b>.<br><b>No son EPI</b>: la ropa de trabajo corriente y uniformes, los <b>equipos de los servicios de socorro y salvamento</b>, los que protegen a terceros (mascarillas sanitarias para no contagiar) ni los equipos de rescate de terceros.",
  "q":[
   ["¿Qué real decreto regula la utilización de EPI por los trabajadores?",["RD 773/1997","RD 485/1997","RD 1215/1997"],0],
-  ["Según el RD 773/1997, los equipos de los servicios de socorro y salvamento…",["Están excluidos de la definición de EPI","Son EPI de categoría III","Son EPI de categoría I"],0],
-  ["¿Es EPI un filtro intercambiable de una máscara?",["Sí, por ser esencial para su función protectora","No, porque no protege por sí solo","Solo si es de un solo uso"],0],
+  ["Según el RD 773/1997, los equipos de los servicios de socorro y salvamento…",["Están excluidos de la definición de EPI","Son EPI de categoría III por ser de riesgo mortal","Son EPI de categoría I"],0],
+  ["¿Es EPI un filtro intercambiable de una máscara?",["Sí, por ser esencial para su función protectora","No, porque no protege por sí solo de nada","Solo si es de un solo uso"],0],
   ["¿Qué regula el RD 773/1997?",["La utilización por los trabajadores de equipos de protección individual","La comercialización de los equipos de protección individual","La señalización de seguridad y salud en el trabajo"],0,"n"],
   ["¿Qué reglamento regula la comercialización de los EPI?",["(UE) 2016/425","CE 1272/2008","UE 2019/1020","CE 765/2008"],0,"n"],
   ["Según el artículo 7 del Real Decreto 773/1997, sobre la utilización y mantenimiento de los equipos, ¿qué debe determinar primordialmente la duración de la utilización de un EPI?",["La vida útil máxima establecida en la declaración de conformidad CE y el grado de obsolescencia determinado por el fabricante en el folleto informativo.","La gravedad del riesgo, la frecuencia de la exposición al mismo y las prestaciones del propio equipo.","El tiempo de exposición acumulado, el desgaste higiénico verificado por el trabajador y el presupuesto anual destinado a la reposición de material de seguridad."],1,"n","B26-67"],
@@ -256,8 +256,8 @@
 {"t":"Obligaciones del empresario (arts. 3 y 4)",
  "x":"Determinar los puestos que necesitan EPI (con la <b>evaluación de riesgos</b>), elegir los adecuados, <b>proporcionarlos gratuitamente</b> y reponerlos, velar por su uso, asegurar el mantenimiento e informar y formar.<br>El EPI es el <b>último recurso</b>: se usa cuando los riesgos no se pueden evitar o limitar con <b>protección colectiva</b> u organización del trabajo; también como <b>medida transitoria</b> mientras se implantan esas medidas.<br>Se documenta según el <b>art. 23 de la LPRL</b>.",
  "q":[
-  ["¿Quién paga los EPI?",["El empresario, gratuitamente para el trabajador, y debe reponerlos cuando sea necesario","El trabajador, que puede reclamar su coste en la nómina","El servicio de prevención ajeno contratado por la empresa"],0],
-  ["¿Cuándo se usan los EPI como medida transitoria?",["Mientras se implantan las medidas técnicas u organizativas de protección","Cuando no exista evaluación de riesgos del puesto","Solo en situaciones de emergencia declarada"],0],
+  ["¿Quién paga los EPI?",["El empresario, gratuitamente para el trabajador, y debe reponerlos cuando sea necesario","El trabajador, que los compra y puede reclamar su coste en la nómina al mes siguiente","El servicio de prevención ajeno contratado por la empresa"],0],
+  ["¿Cuándo se usan los EPI como medida transitoria?",["Mientras se implantan las medidas técnicas u organizativas de protección","Cuando no existe todavía evaluación de riesgos del puesto de trabajo","Solo en situaciones de emergencia declarada"],0],
   ["Según el RD 773/1997, ¿con qué determina el empresario los puestos que requieren EPI?",["Con la evaluación de riesgos","Con su propio criterio","Con lo que pidan los sindicatos","Con lo que diga el fabricante"],0,"n"]]},
 
 {"t":"Condiciones y elección (arts. 5 y 6)",
@@ -265,7 +265,7 @@
  "q":[
   ["¿Qué es lo primero para elegir un EPI?",["Analizar y evaluar los riesgos que no pueden evitarse o limitarse por otros medios","Comparar las características de los EPI disponibles en el mercado","Definir las características que deben reunir los EPI"],0],
   ["Según el RD 773/1997, ¿qué no deben crear los EPI al proteger?",["Riesgos adicionales","Costes","Residuos","Ruido"],0,"n"],
-  ["Un bombero lleva a la vez casco, máscara y gafas. Según el RD 773/1997, estos equipos deben:",["Ser compatibles entre sí y mantener su eficacia","Ser del mismo fabricante","Llevarse por turnos, nunca a la vez"],0,"n"]]},
+  ["Un bombero lleva a la vez casco, máscara y gafas. Según el RD 773/1997, estos equipos deben:",["Ser compatibles entre sí y mantener su eficacia","Ser del mismo fabricante y tener la misma categoría","Llevarse por turnos, nunca a la vez"],0,"n"]]},
 
 {"t":"Uso, mantenimiento y obligaciones (arts. 7–10)",
  "x":"Uso, almacenamiento, limpieza, desinfección y reparación según el <b>fabricante</b>; solo para los usos previstos.<br>El tiempo de uso depende de: <b>gravedad del riesgo</b>, tiempo o frecuencia de exposición, condiciones del puesto, prestaciones del equipo y riesgos añadidos.<br>Información en términos <b>comprensibles</b> y el folleto informativo a disposición. Señalizar los lugares de uso obligatorio (RD 485/1997).<br><b>Trabajador</b>: utilizar y cuidar el EPI, <b>dejarlo en su lugar</b> tras usarlo e <b>informar de inmediato</b> a su superior de cualquier defecto. Incumplirlo puede conllevar medidas disciplinarias.",
@@ -282,7 +282,7 @@
   ["Ordena de mayor a menor protección de los dedos:",["Calzado de seguridad / de protección / de trabajo","Calzado de protección / de seguridad / de trabajo","Calzado de seguridad / de trabajo / de protección"],0],
   ["¿Qué calzado no garantiza la protección de los dedos?",["El calzado de trabajo","El de protección","El de seguridad"],0],
   ["Según la Guía Técnica del INSHT para la utilización por los trabajadores de EPI, apéndice 4, los EPI para protección de pies y piernas se pueden clasificar según la protección ofrecida frente al impacto y compresión en la zona delantera (dedos). Señale la respuesta correcta según orden en que ofrecen un mayor nivel de protección a menor nivel de protección:",["Calzado de seguridad / calzado de protección / calzado de trabajo","Calzado de seguridad / calzado de trabajo / calzado de protección","Calzado de protección / calzado de seguridad / calzado de trabajo"],0,"n","E26-33"],
-  ["Un calzado adaptado a una plantilla ortopédica:",["Es un EPI, aunque la plantilla sola no lo sea","No es un EPI","Solo es un EPI si es de caucho"],0,"n"]]},
+  ["Un calzado adaptado a una plantilla ortopédica:",["Es un EPI, aunque la plantilla sola no lo sea","No es un EPI, porque la plantilla es sanitaria","Solo es un EPI si es de caucho"],0,"n"]]},
 
 {"t":"Cabeza, ojos, oído, caídas y manos",
  "x":"<b>Cascos</b>: los de protección (seguridad) protegen además frente a impactos laterales y caída de objetos.<br><b>Ojos</b>: gafas de montura <b>universal</b>, de montura <b>integral</b> y pantallas faciales. Clase óptica <b>1, 2 y 3</b> (la 1 es la mejor; la 3 no para uso prolongado). Integral con ventilación directa: no vale para gases ni polvo fino.<br><b>Oído</b>: tapones, orejeras, orejeras acopladas a casco.<br><b>Caídas</b>: el sistema de conexión limita la fuerza por debajo de <b>6 kN</b>; trabajar con factor de caída 0; anclajes EN 795 (solo los tipos B y E son EPI). Tras detener una caída, el equipo se desecha.<br><b>Manos</b>: todos los guantes cumplen <b>UNE-EN ISO 21420</b>.<br>EPR con amianto: máximo <b>4 horas</b> diarias.",

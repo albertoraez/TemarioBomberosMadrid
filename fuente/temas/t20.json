@@ -22,7 +22,7 @@
  "q":[
   ["Si la víctima pregunta por el estado de un acompañante y no lo sabes, ¿qué debes hacer?",["Decirle que no lo sabes, sin mentir","Decirle que está bien para tranquilizarla","Cambiar de tema sin contestar"],0],
   ["¿Qué se recomienda hacer con los curiosos en un accidente de tráfico?",["Darles alguna tarea sencilla, como buscar mantas","Pedirles siempre que se marchen del lugar","Dejar que miren mientras no molesten"],0],
-  ["Ante una persona francamente alterada en el lugar del accidente, el manual recomienda:",["Distraerla dándole alguna tarea o preguntándole algo irrelevante","Dejarla sola hasta que se calme","Explicarle con detalle el estado de los heridos"],0],
+  ["Ante una persona francamente alterada en el lugar del accidente, el manual recomienda:",["Distraerla dándole alguna tarea o preguntándole algo irrelevante","Dejarla sola hasta que se calme","Explicarle con detalle el estado de los heridos para que lo entienda"],0],
   ["Durante la intervención, si la víctima pregunta algo cuya respuesta desconoce el rescatador, lo adecuado es:",["Reconocer que no lo sabe: mejor un «no sé» que una mentira","Decirle que no ha pasado nada para tranquilizarla","Cambiar de tema sin responder"],0,"d"]]}]},
 
 {"nv":1,"t":"Valoración primaria ABCDE","c":[
@@ -74,7 +74,7 @@
   ["Una víctima que no puede salir por sus lesiones, sin estar atrapada por la estructura, tiene un atrapamiento…",["Físico 1","Mecánico","Físico 2"],0],
   ["Una persona atropellada que queda bajo el vehículo tiene un atrapamiento…",["Físico 2","Físico 1","Mecánico"],0],
   ["¿Qué nivel de atrapamiento se da cuando la deformación del vehículo le atrapa algún miembro a la víctima?",["Físico 2","Físico 1","Mecánico"],0],
-  ["¿Qué significa atrapamiento mecánico de una víctima?",["La víctima no puede salir por motivos estructurales, como puertas bloqueadas","La víctima no puede salir por sus lesiones","La deformación del vehículo le atrapa algún miembro"],0,"n"],
+  ["¿Qué significa atrapamiento mecánico de una víctima?",["La víctima no puede salir por motivos estructurales, como puertas bloqueadas","La víctima no puede salir por sus lesiones","La víctima no puede salir porque la deformación le atrapa un miembro"],0,"n"],
   ["¿Qué significa atrapamiento físico de una víctima?",["Que no puede salir por sus lesiones","Que no puede salir por las puertas bloqueadas","Que el vehículo la aprisiona","Que el airbag no la deja moverse"],0,"n"],
   ["Durante la valoración de una víctima en un accidente de tráfico, se observa que el habitáculo mantiene un espacio de supervivencia suficiente y ninguna parte del vehículo comprime directamente al ocupante. Sin embargo, la víctima presenta una sospecha de lesión medular y los sanitarios desaconsejan cualquier movilización no controlada debido al riesgo de agravamiento. Según la clasificación del Manual DGT-APRAT, ¿cómo debe catalogarse esta situación?",["Atrapamiento mecánico","Atrapamiento físico 1","Atrapamiento físico 2"],1,"n","E26-40"]]},
 
@@ -99,8 +99,8 @@
  "x":"<b>Plan A (salida segura)</b>: máximos huecos interiores y exteriores; extracción con tabla a ángulo 0º. Unos <b>20 min</b>.<br><b>Plan B (salida rápida)</b>: máximo hueco interior y mínimo exterior, con tabla. Unos <b>10 min</b>.<br><b>Plan de Emergencia</b>: salida más rápida <b>sin tabla ni inmovilización</b>. Unos <b>3 min</b>.<br>Prevalece: <b>vida → función → estética</b>.",
  "q":[
   ["¿Cuánto tiempo aproximado requiere el Plan A?",["20 minutos","10 minutos","3 minutos"],0],
-  ["¿Qué plan extrae a la víctima sin tabla espinal?",["El Plan de Emergencia","El Plan B","El Plan A"],0],
-  ["¿Qué caracteriza al Plan B de extracción?",["Máximo hueco interior y mínimo exterior","Máximos huecos exteriores","No usar tabla"],0],
+  ["¿Qué plan extrae a la víctima sin tabla espinal?",["El Plan de Emergencia","El Plan B","El Plan A completo"],0],
+  ["¿Qué caracteriza al Plan B de extracción?",["Máximo hueco interior y mínimo exterior","Máximo hueco exterior y mínimo interior","No usar tabla"],0],
   ["¿Cuánto dura aproximadamente el Plan A de extracción?",["20 min","10 min","3 min","30 min"],0,"n"],
   ["¿Cuánto dura aproximadamente el Plan B de extracción?",["10 min","20 min","3 min","30 min"],0,"n"],
   ["¿Cuánto dura aproximadamente el Plan Emergencia?",["3 min","10 min","20 min","1 min"],0,"n"]]},
@@ -140,7 +140,7 @@
  "i":"img/t20-puente.webp",
  "ic":"Puente holandés",
  "q":[
-  ["En el puente holandés, ¿hacia dónde miran los rescatadores?",["La cintura de la víctima","La cabeza","Los pies"],0],
+  ["En el puente holandés, ¿hacia dónde miran los rescatadores?",["La cintura de la víctima","La cabeza","Los pies de la víctima"],0],
   ["¿Para qué se usa la tracción axilar?",["Para abatir o cortar el respaldo de la víctima","Para girar a la víctima 90º y sacarla por la puerta delantera","Para extraerla por el techo en decúbito supino"],0],
   ["En la tracción axilar, además de los tres rescatadores, ¿quién interviene?",["El de la tabla","El sanitario","El conductor","El mando"],0,"n"],
   ["En la rotación sentado, ¿cuántos grados se gira al paciente?",["90º","180º","45º","30º"],0,"n"],
@@ -150,6 +150,6 @@
 {"t":"Acciones finales tras el rescate",
  "x":"<b>Reconocimiento perimetral</b>: el mando asigna bomberos para descartar víctimas despedidas del vehículo (sobre todo tras vueltas de campana); fijarse en ropa, sillas infantiles… y preguntar a las víctimas si iban solas.<br><b>Recogida de datos</b> para el parte (documentación de víctimas y vehículo), que se comparte con las fuerzas de seguridad; se mantiene la estabilización.<br><b>Limpieza de calzada</b>: si hay <b>fallecidos</b> no se modifica la escena hasta que terminen los agentes y el <b>juez</b>; después, retirar restos, desengrasante y agua a presión.<br><b>Recuperación de material</b> cuanto antes y vuelta a la normalidad en el parque.",
  "q":[
-  ["¿Cuándo se puede limpiar la calzada si hay víctimas mortales?",["Cuando la autoridad judicial haya terminado su labor","Inmediatamente","Nunca la limpian los bomberos"],0],
-  ["¿Para qué sirve el reconocimiento perimetral?",["Para descartar víctimas despedidas del vehículo","Para medir el accidente","Para buscar fugas de combustible"],0],
+  ["¿Cuándo se puede limpiar la calzada si hay víctimas mortales?",["Cuando la autoridad judicial haya terminado su labor","En cuanto se retiran los vehículos de la vía","Nunca la limpian los bomberos"],0],
+  ["¿Para qué sirve el reconocimiento perimetral?",["Para descartar víctimas despedidas del vehículo","Para medir el accidente","Para buscar fugas de combustible en la calzada"],0],
   ["¿Con quién se comparten los datos recogidos para el parte del accidente?",["Con las fuerzas de seguridad","Con las compañías de seguros","Con los medios de comunicación"],0,"n"]]}]}]}

@@ -32,7 +32,7 @@
  "x":"Cinta plana cosida o hilos de alta tenacidad recubiertos por un tejido tubular. De <b>poliéster, poliamida o polipropileno</b>.<br><b>Según su construcción</b>: <b>planas</b> (anchas, reparten el peso) o <b>redondas/circulares</b> (funda tubular con filamentos continuos; más flexibles).<br><b>Según su configuración</b>: <b>un ramal</b> para cargas centradas; <b>2, 3 o 4 ramales</b> para cargas irregulares.<br>Los <b>terminales metálicos</b> evitan el aplastamiento de las gazas. Certificado de conformidad con la norma <b>EN 1492</b>.",
  "q":[
   ["¿Qué norma europea certifica las eslingas textiles?",["EN 1492","EN 13889","EN 131"],0],
-  ["¿Qué eslingas conviene usar para cargas irregulares?",["De varios ramales (2, 3 o 4)","De un solo ramal","De un solo uso"],0],
+  ["¿Qué eslingas conviene usar para cargas irregulares?",["De varios ramales (2, 3 o 4)","De un solo ramal ajustable","De un solo uso"],0],
   ["¿Qué evita el aplastamiento de las gazas de una eslinga textil?",["Usar terminales metálicos","Lavarlas con disolvente","Cruzar las eslingas"],0],
   ["¿Qué tipos de eslingas de cinta existen según su construcción?",["Planas y redondas","Solo planas","De acero","De cable"],0,"d"],
   ["Además de poliéster y poliamida, ¿de qué material se fabrican las eslingas textiles?",["Polipropileno","Algodón","Cáñamo","Lino"],0,"d"]]},
@@ -81,7 +81,7 @@
   ["Para que una eslinga de cable resista mejor flexiones y vibraciones conviene…",["Mayor número de alambres","Menor número de alambres","Acero de alta resistencia específica"],0],
   ["En una eslinga de cable el alma es el…",["Eje central","Alambre","Cordón","Terminal"],0,"d"],
   ["¿Qué es el alambre en una eslinga de cable?",["El componente básico, con el que se forman los cordones","El eje central sobre el que se arrollan los cordones","El terminal que cierra el ojal","El gancho del extremo"],0,"d"],
-  ["En una eslinga de cable, ¿qué es un cordón?",["Un conjunto de alambres arrollados sobre un eje","El gancho del extremo de la eslinga","La polea por la que pasa el cable","El grillete que une los ramales"],0,"d"]]},
+  ["En una eslinga de cable, ¿qué es un cordón?",["Un conjunto de alambres arrollados sobre un eje","El gancho del extremo de la eslinga","La polea por la que pasa el cable","El grillete que une los ramales con la anilla"],0,"d"]]},
 
 {"t":"Eslingas de cadena",
  "x":"Eslabones con accesorios en los extremos, unidos por un <b>eslabón maestro</b>.<br>Uno o varios ramales, o <b>sin fin</b> (circulares, sin extremos).<br><b>Coeficiente de seguridad: 4</b>. La carga del eslabón maestro es igual a la capacidad de la eslinga.<br>La longitud se mide <b>entre apoyos</b>: del eslabón maestro al accesorio terminal.<br>Cuanto más abierto el ángulo, más carga en cada ramal.",
@@ -117,7 +117,7 @@
   ["¿Qué norma deben cumplir los grilletes?",["EN 13889","EN 1492","EN 1891"],0],
   ["¿A partir de qué temperatura no se deben usar grilletes sin consultar al fabricante?",["200 ºC","100 ºC","400 ºC"],0],
   ["¿Qué significa WLL?",["La carga máxima de trabajo","La longitud máxima","El peso en vacío","La carga de rotura"],0,"d"],
-  ["En el marcado de un grillete con pasador de 13 mm o más, deben verse bien la clase y…",["Símbolo del fabricante","Fecha","Lote","Color"],0,"d"]]}]},
+  ["En el marcado de un grillete con pasador de 13 mm o más, deben verse bien la clase y…",["Símbolo del fabricante","Fecha","Número de lote","Color"],0,"d"]]}]},
 
 {"nv":3,"t":"Buenas prácticas","c":[
 {"t":"Estabilidad",
@@ -127,15 +127,15 @@
  "q":[
   ["¿Con qué velocidad de viento no se debe trabajar con accesorios de elevación (salvo que el fabricante lo permita)?",["Más de 50 km/h","Más de 30 km/h","Más de 80 km/h"],0],
   ["Si el terreno no es suficientemente resistente, bajo los estabilizadores se colocan…",["Calzos que reparten la carga","Eslingas textiles","Nada, se recogen"],0],
-  ["¿Qué se usa para apoyar la grúa si el terreno es blando?",["Calzos o placas de reparto bajo los estabilizadores","Más contrapeso en la superestructura","Neumáticos con menos presión"],0,"d"],
+  ["¿Qué se usa para apoyar la grúa si el terreno es blando?",["Calzos o placas de reparto bajo los estabilizadores","Más contrapeso y estabilizadores recogidos a la mitad","Neumáticos con menos presión"],0,"d"],
   ["Además de desniveles y rellenos, ¿cerca de qué no se colocan los apoyos de la grúa?",["De las canalizaciones","De los árboles","De los edificios","De las vallas"],0,"d"]]},
 
 {"t":"Líneas eléctricas",
  "x":"Norma general: no acercarse ni acercar el equipo a menos de <b>5 m</b> de los conductores.<br>En contacto: <b>quedarse en la cabina</b> y maniobrar para separarse; que nadie toque los neumáticos.<br>Si hay que abandonar el vehículo (incendio): salir por el lado contrario a los cables, <b>saltar sin tocar a la vez vehículo y suelo</b> y alejarse con <b>pasos cortos o saltos con los pies juntos</b>.",
  "q":[
   ["¿A qué distancia mínima general hay que mantenerse de una línea de alta tensión?",["5 m","3 m","1 m"],0],
-  ["Si el equipo toca una línea eléctrica y no hay incendio, el operador debe…",["Permanecer en la cabina y maniobrar para separarse","Bajar inmediatamente","Tocar el chasis para descargar"],0],
-  ["Al abandonar el vehículo en contacto con una línea hay que alejarse…",["Con pasos cortos o saltos con los pies juntos","Corriendo con zancadas largas","Arrastrándose"],0],
+  ["Si el equipo toca una línea eléctrica y no hay incendio, el operador debe…",["Permanecer en la cabina y maniobrar para separarse","Bajar de un salto y alejarse corriendo de la grúa","Tocar el chasis para descargar"],0],
+  ["Al abandonar el vehículo en contacto con una línea hay que alejarse…",["Con pasos cortos o saltos con los pies juntos","Con zancadas largas y lo más deprisa posible","Arrastrándose"],0],
   ["Si hay que abandonar un vehículo en contacto con una línea eléctrica, hay que salir:",["Por el lado contrario a los cables, saltando sin tocar a la vez vehículo y suelo","Por el lado de los cables, bajando despacio por la escalerilla","Por cualquier lado, apoyando una mano en el vehículo al bajar"],0,"d"],
   ["¿Qué debe hacer el operador si la grúa entra en contacto con una línea eléctrica?",["Quedarse en la cabina y maniobrar para separarse, sin que nadie toque los neumáticos","Saltar de la grúa de inmediato y alejarse corriendo a grandes zancadas","Bajar y tocar el chasis con guantes para descargar la tensión a tierra"],0,"d"]]},
 
@@ -145,16 +145,16 @@
   ["¿Qué no se debe hacer en las primeras operaciones con un accesorio de elevación?",["Someterlo a su carga máxima de utilización","Revisarlo visualmente antes de usarlo","Usarlo con guantes de resistencia mecánica"],0],
   ["¿Por qué no se debe levantar una carga anclada al terreno?",["Puede volcar el equipo","Se rompe la eslinga textil siempre","Está prohibido por el Código Penal"],0],
   ["¿A qué tipo de cargas nunca se debe aplicar elevación?",["A las ancladas al terreno","A las de más de 1 t","A las voluminosas","A las sujetas con eslingas textiles"],0,"d"],
-  ["Las cargas pequeñas o a granel se llevan en…",["Bateas o contenedores","Ganchos","Cuerdas","Cables"],0,"d"]]},
+  ["Las cargas pequeñas o a granel se llevan en…",["Bateas o contenedores","Ganchos sin pestillo","Cuerdas","Cables"],0,"d"]]},
 
 {"t":"Izado de cargas",
  "x":"Sumar al peso de la carga el del accesorio (viga, electroimán…).<br>Peso estimado = <b>volumen (m³) × densidad (kg/m³)</b>.<br>Cargas simétricas: eslingas <b>iguales</b> (misma CMU y longitud). Ganchos con el <b>cierre hacia el exterior</b>. Proteger las <b>aristas vivas</b>. Piezas redondas: <b>doble vuelta</b>.<br>Puntos de prensión <b>por encima del centro de gravedad</b>. Señales gestuales normalizadas.<br>Eslingas textiles: secarlas y guardarlas ventiladas, sin sol ni soldaduras cerca. Nunca dejar la carga suspendida desatendida.",
  "q":[
-  ["¿Cómo se estima el peso de una carga desconocida?",["Volumen × densidad del material","Área × altura × 2","Longitud × anchura"],0],
+  ["¿Cómo se estima el peso de una carga desconocida?",["Volumen × densidad del material","Área × altura del gancho","Longitud × anchura"],0],
   ["¿Hacia dónde debe quedar el cierre del gancho?",["Hacia el exterior","Hacia la carga","Hacia arriba"],0],
   ["¿Qué sistema se usa para eslingar piezas redondas?",["El sistema de doble vuelta","Un solo ramal directo al gancho","Una eslinga de un solo uso"],0],
-  ["¿Dónde deben estar los puntos de prensión de una carga?",["Por encima del centro de gravedad de la carga","Por debajo del centro de gravedad","A la altura del suelo"],0],
-  ["¿Cómo se calcula el peso estimado de una carga a partir de su volumen?",["Multiplicando el volumen por la densidad del material","Multiplicando el volumen por la presión","Dividiendo el volumen por su longitud","Multiplicando el volumen por su altura"],0,"d"],
+  ["¿Dónde deben estar los puntos de prensión de una carga?",["Por encima del centro de gravedad de la carga","Por debajo del centro de gravedad de la carga","A la altura del suelo"],0],
+  ["¿Cómo se calcula el peso estimado de una carga a partir de su volumen?",["Multiplicando el volumen por la densidad del material","Multiplicando el volumen por la presión","Dividiendo el volumen por su longitud","Multiplicando la superficie de la base por la altura"],0,"d"],
   ["¿Hacia dónde se coloca el cierre de los ganchos?",["Hacia el exterior","Hacia el interior","Hacia arriba","Hacia abajo"],0,"d"],
   ["Al peso de la carga se suma el del…",["Accesorio (viga, electroimán)","Operador","Gancho de la grúa solo","Terreno"],0,"d"]]}]},
 
@@ -165,22 +165,22 @@
   ["Una eslinga de cadena usada en presencia de ácidos debe trabajar al…",["50 % de su carga indicada","75 % de su carga indicada","100 % si se lava luego"],0],
   ["¿Qué corte en una eslinga textil obliga a retirarla?",["Más del 10 % de su anchura","Más del 30 % de su anchura","Solo si la atraviesa"],0],
   ["¿Qué alma hace más flexible una eslinga de cable?",["La textil","La metálica","Ninguna, son iguales"],0],
-  ["En una eslinga de 4 ramales, ¿qué ángulo es el más importante?",["El que forman los ramales opuestos en diagonal","El de dos ramales contiguos","El de cada ramal con el gancho"],0],
+  ["En una eslinga de 4 ramales, ¿qué ángulo es el más importante?",["El que forman los ramales opuestos en diagonal","El que forman dos ramales contiguos","El de cada ramal con el gancho"],0],
   ["Con 3 o 4 ramales, el ángulo que importa es el de…",["Los ramales opuestos en diagonal","Dos ramales contiguos","El primero","El menor"],0,"d"],
-  ["¿Qué indican los ensanchamientos del cable de una eslinga?",["Una posible corrosión interna, por lo que hay que sustituir la eslinga","Que la eslinga está en buen estado y es elástica","Que el cable se ha calentado y debe enfriarse"],0,"d"]]},
+  ["¿Qué indican los ensanchamientos del cable de una eslinga?",["Una posible corrosión interna, por lo que hay que sustituir la eslinga","Que la eslinga está en buen estado y es elástica","Que el cable se ha calentado, por lo que hay que dejarlo enfriar"],0,"d"]]},
 
 {"t":"Uso de grilletes",
  "x":"Revisar grietas o deformaciones en pasador y cuerpo. Pasador doblado o mal alineado: <b>sustituir el grillete</b>.<br>Holguras: <b>arandelas separadoras</b>. Que no trabaje inclinado y que reciba la carga en su <b>eje central</b>, sin cargas laterales.<br>Nunca cambiar el pasador por otro distinto. No calentarlo, galvanizarlo ni recubrirlo sin autorización.<br>Con varios ramales: <b>cuanto más abierto el ángulo, más carga</b> en el grillete.",
  "q":[
   ["Si hay holguras en la zona del pasador del grillete, se colocan…",["Arandelas separadoras","Cinta aislante","Un pasador más pequeño"],0],
-  ["¿Cómo debe recibir la carga el cuerpo del grillete?",["A lo largo del eje de su línea central, sin cargas laterales","Lateralmente, para repartir mejor el esfuerzo","Inclinado unos 45º respecto a la carga"],0],
+  ["¿Cómo debe recibir la carga el cuerpo del grillete?",["A lo largo del eje de su línea central, sin cargas laterales","Lateralmente, para repartir mejor el esfuerzo","Inclinado unos 45º, para repartir el esfuerzo entre sus lados"],0],
   ["¿Qué hay que hacer si el pasador de un grillete está doblado o mal alineado?",["Sustituir el grillete","Enderezar el pasador","Engrasar el pasador","Lijar el pasador"],0,"d"],
   ["Si el pasador de un grillete está doblado o mal alineado:",["Se sustituye el grillete","Se endereza el pasador en frío","Se cambia el pasador por otro similar"],0,"d"]]},
 
 {"t":"Uso de ganchos",
  "x":"Comprobar peso, desgaste y el <b>sistema de retención</b>. Nada de ganchos improvisados.<br>Retirar si la <b>apertura de la boca supera el 10 %</b> de su medida nominal.<br>Ganchos dobles: repartir el peso. No cargar cerca del <b>pico</b>.<br><b>Prohibido balancear</b> la carga para llegar a donde no alcanza el gancho. No apoyar el gancho en el suelo. Sin tratamientos térmicos ni soldaduras.",
  "q":[
-  ["¿Cuándo no se debe usar un gancho?",["Si la apertura de la boca supera el 10 % de su medida nominal","Si es de acero forjado sin pestillo","Si se usa con eslingas textiles"],0],
+  ["¿Cuándo no se debe usar un gancho?",["Si la apertura de la boca supera el 10 % de su medida nominal","Si tiene pestillo de seguridad y es de acero forjado","Si se usa con eslingas textiles"],0],
   ["¿Se puede balancear la carga para alcanzar una zona a la que no llega el gancho?",["No, está prohibido","Sí, con cuidado","Solo con cargas ligeras"],0],
   ["Se retira un gancho si la apertura supera el… de su medida nominal",["10 %","5 %","20 %","1 %"],0,"d"],
   ["¿Cerca de qué parte del gancho no se debe cargar?",["Cerca del pico","Cerca del cuerpo","Cerca del ojal","Cerca del seguro"],0,"d"]]}]},
@@ -192,7 +192,7 @@
   ["Al eslingar una carga, ¿qué ángulo máximo debe formar cada ramal de la eslinga con la vertical?",["60º","45º","90º"],0],
   ["Al eslingar una carga, ¿cuál es el ángulo máximo que pueden formar entre sí los ramales de la eslinga?",["120º","90º","150º"],0],
   ["¿Qué real decreto regula la utilización de los equipos de trabajo?",["RD 1215/1997","RD 1644/2008","RD 773/1997"],0],
-  ["¿Qué regula el RD 1215/1997?",["La utilización de los equipos de trabajo","La comercialización de los equipos de protección individual","Los equipos a presión","Solo la elevación de personas"],0,"d"],
+  ["¿Qué regula el RD 1215/1997?",["La utilización de los equipos de trabajo","La comercialización de los EPI","La comercialización de las máquinas","La elevación de personas, exclusivamente"],0,"d"],
   ["¿Basta con comprar un accesorio con marcado CE?",["No; además del marcado CE hace falta un procedimiento de compra","Sí, el marcado CE garantiza que es adecuado para cualquier uso","Sí, siempre que venga con instrucciones en castellano"],0,"d"]]},
 
 {"t":"Factores de riesgo",
@@ -206,13 +206,13 @@
  "x":"<b>Ropa de alta visibilidad</b>: obligatoria, sobre todo para el ayudante y quien dirige la maniobra.<br><b>Calzado de seguridad</b> contra golpes, cortes y pinchazos.<br><b>Casco</b> para operador y ayudante; cambiarlo tras un impacto fuerte.<br><b>Guantes</b> con resistencia mecánica.",
  "q":[
   ["¿Quién debe llevar casco en una operación de elevación?",["Tanto el operador como el ayudante","Solo el ayudante que acompaña la carga","Solo quien dirige la maniobra"],0],
-  ["La ropa de alta visibilidad es obligatoria sobre todo para…",["El ayudante y quien dirige la maniobra","El conductor del camión","El jefe","Los curiosos"],0,"d"],
+  ["La ropa de alta visibilidad es obligatoria sobre todo para…",["El ayudante y quien dirige la maniobra","El operador que va dentro de la cabina","El responsable de la obra","El conductor del camión"],0,"d"],
   ["¿Cuándo hay que cambiar el casco en la elevación?",["Después de un impacto fuerte","Después de un mes de uso","Al final de cada jornada","Después de mojarse"],0,"d"]]}]},
 
 {"nv":2,"t":"Ampliación: eslingas de varios ramales","c":[
 {"t":"Eslingas de 3 y 4 ramales",
  "x":"Con eslingas de tres o cuatro ramales, el ángulo que importa es el que forman los <b>ramales opuestos en diagonal</b>. Con 4 ramales, la carga de maniobra se calcula como si la sostuvieran <b>3 ramales si la carga es flexible</b> o solo <b>2 si es rígida</b> (en una carga rígida no se reparte entre todos).<br>No cruzar varias eslingas. Eslingas textiles: proteger las gazas (terminales metálicos) y consultar si se usan cerca de 100 ºC. Ensanchamientos en un cable pueden indicar corrosión interna.<br>Según el esquema de estrobado, con 1 eslinga y ángulo β entre 7º y 45º el factor es <b>×1,4</b>: una eslinga <b>gris (4.000 kg)</b> levanta <b>5.600 kg</b>.",
  "q":[
-  ["Con eslingas de 4 ramales, ¿cómo se calcula la carga de maniobra?",["Como si la sostuvieran 3 ramales si la carga es flexible, o solo 2 si es rígida","Siempre con los 4 ramales, porque se reparte por igual","Como si la sostuviera un solo ramal, por seguridad"],0],
-  ["En eslingas de 3 o 4 ramales, ¿qué ángulo es el más importante?",["El que forman los ramales opuestos en diagonal","El de cada ramal con la vertical","El de la carga con el suelo"],0],
+  ["Con eslingas de 4 ramales, ¿cómo se calcula la carga de maniobra?",["Como si la sostuvieran 3 ramales si la carga es flexible, o solo 2 si es rígida","Siempre con los 4 ramales, porque se reparte por igual","Como si la sostuviera un solo ramal, sea la carga flexible o rígida"],0],
+  ["En eslingas de 3 o 4 ramales, ¿qué ángulo es el más importante?",["El que forman los ramales opuestos en diagonal","El que forma cada ramal con la vertical","El de la carga con el suelo"],0],
   ["Al utilizar eslingas de 4 ramales, los manuales de seguridad de los útiles de elevación de cargas indican que la carga de maniobra se calculará como si fuera …",["Sustentada por tres ramales si la carga es flexible o por dos, si es rígida","Sustentada por dos ramales si la carga es flexible o por tres, si es rígida","Sustentada por cuatro ramales si la carga es flexible o por tres, si es rígida"],0,"n","E26-57"]]}]}]}

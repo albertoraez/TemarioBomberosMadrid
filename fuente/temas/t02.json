@@ -15,7 +15,7 @@
  "q":[
   ["¿A cuántas provincias puede pertenecer un municipio?",["A una sola","A dos como máximo","A las que determine la Comunidad Autónoma"],0],
   ["Según el art. 12 LBRL, ¿a cuántas provincias puede pertenecer cada municipio?",["Una sola provincia","Una o varias provincias","La Comunidad Autónoma únicamente","Una comarca"],0,"n"],
-  ["Según el art. 12 LBRL, ¿qué define el término municipal?",["El territorio en el que el ayuntamiento ejerce sus competencias","La población empadronada en el municipio","El conjunto de vecinos con derecho a voto","La superficie de las áreas urbanas consolidadas"],0,"n"],
+  ["Según el art. 12 LBRL, ¿qué define el término municipal?",["El territorio en el que el ayuntamiento ejerce sus competencias","El territorio en el que residen los vecinos inscritos en el Padrón","El conjunto de vecinos con derecho a voto","La superficie de las áreas urbanas consolidadas"],0,"n"],
   ["El término municipal:",["Es el territorio en el que el Ayuntamiento ejerce sus competencias.","Puede cambiar sus límites por acuerdo plenario aprobado por la mayoría absoluta de concejales.","Puede incluir territorios de otras provincias."],0,"n","B26-2"],
   ["Un municipio está en el límite entre dos provincias. Según el art. 12 LBRL:",["Pertenece solo a una de ellas","Puede pertenecer a las dos","Decide cada año a cuál pertenece"],0,"n"],
   ["¿Dónde ejerce el ayuntamiento sus competencias según la LBRL?",["En el término municipal","En toda la comarca","En el casco urbano exclusivamente"],0,"n"]]},
@@ -25,7 +25,7 @@
  "q":[
   ["Si una persona vive en varios municipios, ¿dónde debe empadronarse?",["En el que habite durante más tiempo al año","En el que tenga la vivienda de mayor valor catastral","En el que haya residido durante los últimos cinco años"],0],
   ["¿Cuándo se adquiere la condición de vecino?",["En el momento de la inscripción en el Padrón","Al año de residir en el municipio","Al votar en las elecciones municipales"],0],
-  ["Según el art. 15 LBRL, ¿dónde se empadrona quien vive en varios municipios?",["En el que habite durante más tiempo al año","En el que elija","En el de su domicilio fiscal","En el de su nacimiento"],0,"n"],
+  ["Según el art. 15 LBRL, ¿dónde se empadrona quien vive en varios municipios?",["En el que habite durante más tiempo al año","En el que elija","En el que tenga su domicilio fiscal","En el de su nacimiento"],0,"n"],
   ["Según el art. 15 LBRL:",["Los inscritos en el Padrón municipal son los vecinos del municipio","Toda persona que viva en España debe inscribirse en el Padrón de todos los municipios en que tenga vivienda","Las dos son correctas"],0,"n"]]},
 
 {"t":"Art. 16: el Padrón",
@@ -41,7 +41,7 @@
 {"t":"Art. 18: derechos y deberes",
  "x":"Ser elector y elegible; participar en la gestión municipal; usar los servicios públicos y aprovechamientos comunales; <b>contribuir</b> con prestaciones económicas y personales; ser informado; pedir la <b>consulta popular</b>; exigir los servicios obligatorios; ejercer la <b>iniciativa popular</b>.<br>El empadronamiento de extranjeros <b>no prueba su residencia legal</b>.",
  "q":[
-  ["¿Prueba la inscripción en el padrón la residencia legal de un extranjero en España?",["No, ni le atribuye derechos que no le confiera la legislación","Sí, siempre","Sí, si lleva más de dos años inscrito"],0],
+  ["¿Prueba la inscripción en el padrón la residencia legal de un extranjero en España?",["No, ni le atribuye derechos que no le confiera la legislación","Sí, siempre","Sí, siempre que lleve más de dos años inscrito y sin antecedentes"],0],
   ["¿Cuál es un derecho de los vecinos según el art. 18 LBRL?",["Pedir la consulta popular","Aprobar ordenanzas","Dictar bandos","Nombrar Tenientes de Alcalde"],0,"n"],
   ["Según el art. 18 LBRL, ¿qué prueba el empadronamiento de los extranjeros respecto a su residencia?",["No prueba su residencia legal","Prueba su residencia legal","Concede la nacionalidad","Otorga derecho a voto"],0,"n"],
   ["Según el art. 18 LBRL, ¿qué puede exigir el vecino?",["Los servicios públicos obligatorios","La exención de todas las tasas municipales","La designación directa de Concejales","La concesión de licencias sin tramitación"],0,"n"]]}]},
@@ -61,14 +61,14 @@
  "q":[
   ["¿A partir de qué población existe obligatoriamente la Junta de Gobierno Local?",["Más de 5.000 habitantes","Más de 20.000 habitantes","Más de 50.000 habitantes"],0],
   ["¿Qué órgano existe en todos los municipios según el art. 20 LBRL?",["La Comisión Especial de Cuentas","La Junta de Gobierno Local","La Comisión de Sugerencias y Reclamaciones"],0],
-  ["Según el art. 20 LBRL, ¿qué órganos existen en todos los ayuntamientos?",["Alcalde, Tenientes de Alcalde, Pleno y Comisión Especial de Cuentas","Alcalde y Junta de Gobierno Local","Pleno y Junta de Gobierno","Alcalde, Pleno y Comisión de Sugerencias"],0,"n"],
+  ["Según el art. 20 LBRL, ¿qué órganos existen en todos los ayuntamientos?",["Alcalde, Tenientes de Alcalde, Pleno y Comisión Especial de Cuentas","Alcalde y Junta de Gobierno Local","Pleno y Junta de Gobierno","Alcalde, Junta de Gobierno Local, Pleno y Comisión de Sugerencias"],0,"n"],
   ["La Junta de Gobierno Local es obligatoria en municipios de más de…",["5.000 habitantes","2.000 habitantes","20.000 habitantes","10.000 habitantes"],0,"d"],
   ["La Comisión Especial de Sugerencias y Reclamaciones es propia de los municipios…",["De gran población","De más de 20.000 habitantes","De capitalidad solo","Con Junta de Gobierno"],0,"d"]]},
 
 {"t":"Art. 21: el Alcalde",
  "x":"<b>Presidente de la Corporación</b>. Dirige el gobierno y la administración, representa al ayuntamiento, convoca y preside Pleno y Junta, decide empates con <b>voto de calidad</b>, dicta <b>bandos</b>, jefe superior del personal, <b>jefatura de la Policía Municipal</b>.<br>En <b>catástrofe o grave riesgo</b> adopta personalmente las medidas necesarias, dando cuenta inmediata al Pleno. Nombra a los Tenientes de Alcalde.",
  "q":[
-  ["¿Quién adopta personalmente las medidas necesarias en caso de catástrofe o infortunio público en el municipio?",["El Alcalde, dando cuenta inmediata al Pleno","El Pleno, por mayoría absoluta","La Junta de Gobierno Local"],0],
+  ["¿Quién adopta personalmente las medidas necesarias en caso de catástrofe o infortunio público en el municipio?",["El Alcalde, dando cuenta inmediata al Pleno","El Pleno, convocado con carácter urgente","La Junta de Gobierno Local"],0],
   ["¿Quién ejerce la jefatura de la Policía Municipal según la LBRL?",["El Alcalde","El Concejal de Seguridad","El Pleno"],0],
   ["Según el art. 21 LBRL, ¿de qué órgano es Presidente el Alcalde?",["De la Corporación","De la Diputación","De la Comunidad Autónoma","De la Junta de Distrito"],0,"f"],
   ["Según el art. 21 LBRL, ¿cómo decide el Alcalde los empates?",["Con su voto de calidad","Por sorteo","Con una votación secreta","Con el voto delegado de un Concejal"],0,"n"],
@@ -88,7 +88,7 @@
  "x":"Junta de Gobierno Local: el Alcalde y un número de Concejales <b>no superior al tercio</b> del número legal, nombrados y separados libremente por él. Asiste al Alcalde.<br><b>Tenientes de Alcalde</b>: sustituyen al Alcalde <b>por orden de nombramiento</b> en vacante, ausencia o enfermedad.",
  "q":[
   ["¿Cuántos Concejales como máximo pueden formar parte de la Junta de Gobierno Local además del Alcalde?",["Un número no superior al tercio del número legal de Concejales","Un número no superior a la mitad del número legal de Concejales","Un número no superior a la cuarta parte del número legal de Concejales"],0],
-  ["Según el art. 23 LBRL, ¿qué número de miembros no puede superar la Junta de Gobierno Local?",["El tercio del número legal de Concejales","La mitad de los Concejales","El cuarto de los Concejales","Siete miembros"],0,"n"],
+  ["Según el art. 23 LBRL, ¿qué número de miembros no puede superar la Junta de Gobierno Local?",["El tercio del número legal de Concejales","La mitad del número legal de Concejales","El cuarto de los Concejales","Siete miembros"],0,"n"],
   ["Según el art. 23 LBRL, ¿cómo sustituyen los Tenientes de Alcalde al Alcalde?",["Por orden de nombramiento","Por antigüedad","Por edad","Por sorteo"],0,"n"],
   ["Según el art. 23 LBRL, ¿qué función tiene la Junta de Gobierno Local?",["Asistir al Alcalde en el ejercicio de sus atribuciones","Sustituir al Pleno en el control de los órganos de gobierno","Aprobar en solitario los presupuestos generales","Nombrar a los jueces de paz del municipio"],0,"n"]]}]},
 
@@ -108,7 +108,7 @@
   ["¿Cuál de estos servicios debe prestar todo municipio?",["Cementerio","Biblioteca pública","Protección civil"],0],
   ["¿Qué servicio de los siguientes es obligatorio en todos los municipios?",["Alcantarillado","Parque público","Transporte colectivo urbano"],0],
   ["¿Cuál de los siguientes servicios deben prestar obligatoriamente todos los municipios?",["La recogida de residuos","El transporte urbano","La biblioteca","La extinción de incendios"],0,"n"],
-  ["Según el art. 26 LBRL, ¿qué servicios deben prestar todos los municipios?",["Alumbrado público y cementerio","Parque público","Protección civil","Servicios sociales"],0,"n"],
+  ["Según el art. 26 LBRL, ¿qué servicios deben prestar todos los municipios?",["Alumbrado público y cementerio","Parque público y biblioteca pública","Protección civil","Servicios sociales"],0,"n"],
   ["¿Qué servicio NO aparece entre los que todos los municipios deben prestar obligatoriamente?",["El transporte colectivo urbano de viajeros","El alumbrado público","El cementerio","La pavimentación de las vías públicas"],0,"d"],
   ["En relación con el artículo 26 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local, indique cuál de los siguientes servicios debe prestarse obligatoriamente en todo Municipio con una población inferior a 5.000 habitantes:",["Cementerio","Biblioteca pública","Transporte colectivo urbano de viajeros"],0,"n","E26-3"]]},
 
@@ -152,7 +152,7 @@
  "x":"Ley <b>22/2006, de 4 de julio</b>.<br><b>Deliberante</b> de representación política: el <b>Pleno</b>.<br><b>Ejecutivos</b>: Alcalde, <b>Junta de Gobierno</b>, Tenientes de Alcalde, Concejales con responsabilidades de gobierno y miembros no electos de la Junta de Gobierno.",
  "q":[
   ["Según la Ley 22/2006, ¿cuál es el órgano deliberante de representación política del Ayuntamiento de Madrid?",["El Pleno","La Junta de Gobierno","El Alcalde"],0],
-  ["Según el art. 7 de la Ley 22/2006, ¿qué regula esta ley de capitalidad?",["La capitalidad y régimen especial de Madrid","El Estatuto de Madrid","La Hacienda local","El régimen de gran población"],0,"f"],
+  ["Según el art. 7 de la Ley 22/2006, ¿qué regula esta ley de capitalidad?",["La capitalidad y régimen especial de Madrid","El Estatuto de Autonomía de la región de Madrid","La Hacienda local","El régimen de gran población"],0,"f"],
   ["Según el art. 7 de la Ley 22/2006, ¿cuál de estos NO es un órgano ejecutivo del Ayuntamiento de Madrid?",["El Pleno","La Junta de Gobierno","Los Tenientes de Alcalde"],0,"n"],
   ["Según el art. 7 de la Ley 22/2006, son órganos ejecutivos de dirección política y administrativa:",["El Alcalde, la Junta de Gobierno y los Tenientes de Alcalde","Los Concejales Presidentes de Distrito y el Secretario General del Pleno","Las dos son correctas"],0,"d"]]},
 
@@ -177,8 +177,8 @@
  "q":[
   ["¿En quién puede delegar el Pleno del Ayuntamiento de Madrid sus competencias delegables?",["Solo en sus Comisiones","En el Alcalde","En la Junta de Gobierno"],0],
   ["Según el art. 11 de la ley de capitalidad, ¿en quién puede delegar el Pleno?",["En sus Comisiones","En la Junta de Gobierno","En el Alcalde","En los Distritos"],0,"n"],
-  ["Según el art. 11 de la ley de capitalidad, ¿qué requiere mayoría absoluta del Pleno?",["La aprobación de reglamentos orgánicos","Las ordenanzas fiscales","El presupuesto","Los asuntos ordinarios"],0,"n"],
-  ["Según el art. 11 de la ley de capitalidad, ¿qué acuerdos se adoptan por mayoría simple?",["Los acuerdos del Pleno no sujetos a mayoría absoluta","La alteración del término municipal","La bandera del municipio","La transferencia de funciones"],0,"d"]]}]},
+  ["Según el art. 11 de la ley de capitalidad, ¿qué requiere mayoría absoluta del Pleno?",["La aprobación de reglamentos orgánicos","La aprobación de los presupuestos anuales","El presupuesto","Los asuntos ordinarios"],0,"n"],
+  ["Según el art. 11 de la ley de capitalidad, ¿qué acuerdos se adoptan por mayoría simple?",["Los acuerdos del Pleno no sujetos a mayoría absoluta","Los acuerdos sobre la alteración del término municipal","La bandera del municipio","La transferencia de funciones"],0,"d"]]}]},
 
 {"nv":3,"t":"Ley de Capitalidad: órganos ejecutivos","c":[
 {"t":"Art. 14: el Alcalde",
@@ -197,13 +197,13 @@
   ["Según el art. 14.4 de la ley de capitalidad, ¿qué competencias NO puede delegar el Alcalde?",["Dictar bandos","Ordenar pagos","Contratar","Firmar resoluciones"],0,"n"],
   ["Según el art. 14.4 de la ley de capitalidad, ¿mediante qué tipo de disposición delega el Alcalde?",["Decreto","Bando","Instrucción verbal","Ordenanza"],0,"n"],
   ["El programa político y la estructura de áreas solo son delegables en…",["La Junta de Gobierno","Los Tenientes de Alcalde","El Pleno","Los Concejales"],0,"d"],
-  ["Según el art. 14.4 de la ley de capitalidad, ¿qué es indelegable por el Alcalde?",["Convocar y presidir el Pleno y la Junta de Gobierno","Presidir un Distrito","Presidir un Consejo de Administración","Negociar con el comité de empresa"],0,"d"],
+  ["Según el art. 14.4 de la ley de capitalidad, ¿qué es indelegable por el Alcalde?",["Convocar y presidir el Pleno y la Junta de Gobierno","Convocar y presidir las Juntas Municipales de Distrito","Presidir un Consejo de Administración","Negociar con el comité de empresa"],0,"d"],
   ["¿Cuál de las siguientes atribuciones del Alcalde de Madrid es indelegable según la Ley 22/2006, de Capitalidad y de Régimen Especial de Madrid?",["Dictar bandos","Dirigir la política, el gobierno y la administración municipal","Establecer la organización y estructura de la Administración municipal ejecutiva"],0,"d"]]},
 
 {"t":"Art. 15: Tenientes de Alcalde",
  "x":"El Alcalde puede nombrarlos de entre los miembros de la Junta de Gobierno <b>que sean Concejales</b>. Le sustituyen por <b>orden de nombramiento</b> en vacante, ausencia o enfermedad.",
  "q":[
-  ["¿Entre quiénes nombra el Alcalde de Madrid a los Tenientes de Alcalde?",["Entre los miembros de la Junta de Gobierno que sean Concejales","Entre cualquier miembro de la Junta de Gobierno","Entre los Presidentes de Distrito"],0],
+  ["¿Entre quiénes nombra el Alcalde de Madrid a los Tenientes de Alcalde?",["Entre los miembros de la Junta de Gobierno que sean Concejales","Entre los miembros de la Junta de Gobierno, sean o no Concejales","Entre los Presidentes de Distrito"],0],
   ["Según el art. 15 de la ley de capitalidad, ¿entre quiénes se nombran los Tenientes de Alcalde?",["Los miembros de la Junta de Gobierno que tengan la condición de Concejal","Los Concejales Presidentes de Distrito, sean o no miembros de la Junta","Los miembros de la Junta de Gobierno, tengan o no la condición de Concejal"],0,"n"],
   ["Según el art. 15 de la Ley de Capitalidad, ¿en qué orden sustituyen los Tenientes de Alcalde al Alcalde?",["Por orden de nombramiento","Por orden de edad, de mayor a menor","Por el orden en la lista electoral"],0,"n"],
   ["¿En qué casos sustituyen los Tenientes de Alcalde al Alcalde de Madrid?",["Vacante, ausencia o enfermedad","Solo en caso de vacante","Únicamente cuando lo acuerde el Pleno"],0,"n"]]},
@@ -220,7 +220,7 @@
 {"t":"Art. 17: atribuciones de la Junta",
  "x":"Aprueba los <b>proyectos</b> de ordenanzas y reglamentos y el <b>proyecto de presupuesto</b>; gestión de contratos y patrimonio; organización de la Administración ejecutiva; <b>potestad sancionadora y licencias</b>; personal: RPT, oferta de empleo, bases de convocatorias, separación del servicio y régimen disciplinario.",
  "q":[
-  ["Según la Ley 22/2006, ¿a quién corresponde aprobar el proyecto de presupuesto?",["A la Junta de Gobierno","Al Pleno","Al Alcalde"],0],
+  ["Según la Ley 22/2006, ¿a quién corresponde aprobar el proyecto de presupuesto?",["A la Junta de Gobierno","Al Pleno del Ayuntamiento","Al Alcalde"],0],
   ["Según el art. 17 de la ley de capitalidad, ¿qué aprueba la Junta de Gobierno?",["El proyecto de presupuesto","El presupuesto definitivo","Las ordenanzas definitivas","La bandera"],0,"n"],
   ["Según el art. 17 de la ley de capitalidad, ¿qué atribución corresponde a la Junta de Gobierno?",["La potestad sancionadora y la concesión de licencias","La aprobación de las ordenanzas y los reglamentos","La aprobación definitiva del presupuesto municipal"],0,"n"],
   ["Según el art. 17 de la ley de capitalidad, ¿qué aprueba la Junta de Gobierno en materia de ordenanzas?",["Los proyectos de ordenanzas y reglamentos","Solo las modificaciones de ordenanzas ya aprobadas","Las ordenanzas definitivas sin ningún trámite posterior","Ninguna, es competencia exclusiva del Alcalde"],0,"d"]]},
@@ -247,7 +247,7 @@
 {"t":"Art. 22 (Capitalidad): los Distritos",
  "x":"El <b>Pleno</b> debe crear <b>Distritos</b> como divisiones territoriales propias, con <b>órganos de gestión desconcentrada</b>, para impulsar la <b>participación ciudadana</b> en la gestión de los asuntos municipales, sin perjuicio de la unidad de gobierno y gestión de la ciudad. La <b>Presidencia</b> del Distrito corresponde <b>siempre a un Concejal</b>.",
  "q":[
-  ["¿Quién crea los Distritos?",["El Pleno","La Junta de Gobierno","El Alcalde"],0],
+  ["¿Quién crea los Distritos?",["El Pleno","El Alcalde","La Junta de Gobierno"],0],
   ["¿A quién corresponde la Presidencia del Distrito?",["A un Concejal","A un funcionario","A un vecino elegido"],0],
   ["Según el art. 22 de la ley de capitalidad, ¿a quién corresponde siempre la Presidencia del Distrito?",["A un Concejal","A un funcionario","A un vecino","A un Teniente de Alcalde"],0,"f"],
   ["Según el art. 22 de la ley de capitalidad, ¿para qué se crean los Distritos?",["Impulsar y desarrollar la participación ciudadana en la gestión de los asuntos municipales","Descentralizar el gobierno de la ciudad en órganos con autonomía política","Distribuir la recaudación de los tributos municipales entre los barrios"],0,"n"],

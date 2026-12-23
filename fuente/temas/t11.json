@@ -7,7 +7,7 @@
  "i":"img/t11-fases.webp",
  "ic":"Curva de evolución del incendio",
  "q":[
-  ["¿Cuáles son las tres fases clásicas del desarrollo de un incendio de interior?",["Crecimiento, pleno desarrollo y decaimiento","Inicio, propagación y extinción","Ignición, flashover y backdraft"],0],
+  ["¿Cuáles son las tres fases clásicas del desarrollo de un incendio de interior?",["Crecimiento, pleno desarrollo y decaimiento","Inicio, propagación rápida y extinción","Ignición, flashover y backdraft"],0],
   ["Según el temario, un incendio confinado es:",["Un incendio de interior sin aperturas al exterior","Un incendio de interior limitado por el combustible","Un incendio de exterior rodeado de edificaciones"],0,"n"],
   ["¿Qué es un incendio confinado?",["Un incendio de interior sin aperturas al exterior","Un incendio de interior con ventilación","Un incendio en un patio abierto","Un incendio forestal rodeado"],0,"n"],
   ["¿Qué fase sigue al crecimiento en el desarrollo clásico de un incendio de interior?",["El pleno desarrollo","El decaimiento","La ignición"],0,"n"]]},
@@ -39,7 +39,7 @@
 {"t":"Decaimiento",
  "x":"El recinto pierde temperatura y el incendio decae, bien porque se <b>consume el combustible</b>, bien porque, sin ventilación, la potencia <b>no compensa las pérdidas de calor</b>.",
  "q":[
-  ["¿Por qué decae un incendio de interior?",["Porque se consume el combustible o porque, sin ventilación, la potencia no compensa las pérdidas de calor","Porque el plano neutro desciende hasta el suelo del recinto","Porque aumenta la presión interior por encima de la exterior"],0],
+  ["¿Por qué decae un incendio de interior?",["Porque se consume el combustible o porque, sin ventilación, la potencia no compensa las pérdidas de calor","Porque el plano neutro baja hasta el suelo y los gases dejan de salir por las aperturas del recinto","Porque aumenta la presión interior por encima de la exterior"],0],
   ["¿Cuál es la última de las tres fases clásicas de un incendio de interior?",["El decaimiento","El pleno desarrollo","El flashover"],0,"n"],
   ["En la fase de decaimiento de un incendio de interior, la temperatura del recinto:",["Desciende","Alcanza su máximo","Permanece constante"],0,"n"]]}]},
 
@@ -47,8 +47,8 @@
 {"t":"Incendio limitado por el combustible (ILC)",
  "x":"Su potencia la limitan la cantidad y distribución del combustible, con aire suficiente (NFPA 921).<br>Ejemplos: interiores en fase inicial, con amplia ventilación, con VPP tras el barrido, recintos de gran volumen (naves) y <b>todos los incendios de exterior</b>.<br>Potencia: Q = tasa de combustión × poder calorífico.",
  "q":[
-  ["¿Cuál de estos es típicamente un incendio limitado por el combustible?",["Un incendio en una nave de gran volumen con un foco pequeño","Un incendio confinado en pleno desarrollo","Un incendio infraventilado"],0],
-  ["¿Por qué factor está limitado un incendio limitado por el combustible (ILC)?",["La cantidad y la distribución del combustible, con aire suficiente","El oxígeno disponible en el recinto","El tamaño y la geometría de las aperturas"],0,"n"],
+  ["¿Cuál de estos es típicamente un incendio limitado por el combustible?",["Un incendio en una nave de gran volumen con un foco pequeño","Un incendio confinado, sin aperturas, en un piso pequeño","Un incendio infraventilado"],0],
+  ["¿Por qué factor está limitado un incendio limitado por el combustible (ILC)?",["La cantidad y la distribución del combustible, con aire suficiente","El oxígeno disponible en el recinto, con combustible de sobra","El tamaño y la geometría de las aperturas"],0,"n"],
   ["¿Qué incendios se consideran ILC?",["Todos los incendios de exteriores","Los confinados","Los infraventilados","Los de pleno desarrollo sin ventilación"],0,"n"]]},
 
 {"t":"Incendio limitado por la ventilación (ILV)",
@@ -65,7 +65,7 @@
  "i":"img/t11-ilcilv.webp",
  "ic":"Incendio limitado por combustible y por ventilación",
  "q":[
-  ["¿Qué caracteriza a un ILV frente a un ILC?",["Alta concentración de gases tóxicos y falta de visibilidad","Buena visibilidad y colchón de aire fresco","Combustión completa"],0],
+  ["¿Qué caracteriza a un ILV frente a un ILC?",["Alta concentración de gases tóxicos y falta de visibilidad","Buena visibilidad y aire fresco en la parte baja","Combustión completa"],0],
   ["¿Qué características presenta un incendio limitado por la ventilación (ILV)?",["CO y HCN altos, sin visibilidad","CO y HCN bajos, con buena visibilidad","Aire fresco abajo y buena visibilidad","Combustión completa y poco humo"],0,"n"],
   ["¿Qué características presenta un incendio limitado por el combustible (ILC)?",["Buena visibilidad y combustión completa","Atmósfera no respirable y sin visibilidad","CO alto y foco difícil de localizar","Combustión incompleta y mucho humo"],0,"n"]]}]},
 
@@ -75,14 +75,14 @@
  "i":"img/t11-flashover.webp",
  "ic":"Flashover",
  "q":[
-  ["¿Cuál es un indicador de flashover inminente?",["Lenguas de gases inflamados (rollover) en el colchón","Humo blanco y escaso","Presiones negativas en el interior"],0],
+  ["¿Cuál es un indicador de flashover inminente?",["Lenguas de gases inflamados (rollover) en el colchón","Humo blanco, escaso y sin movimiento aparente","Presiones negativas en el interior"],0],
   ["El flashover es la fase en que las superficies alcanzan…",["Su temperatura de inflamación casi simultáneamente y el incendio se generaliza en el recinto","Su temperatura de autoinflamación de forma progresiva, sin generalizarse el incendio","El punto de ebullición y se produce una explosión por sobrepresión"],0,"n"],
   ["El flashover marca el fin de la fase de…",["Crecimiento","Decaimiento","Pleno desarrollo","Inicio"],0,"n"]]},
 
 {"t":"Cómo evitar el flashover",
  "x":"Limitar el aporte de aire; <b>enfriar</b> el colchón de gases; <b>diluirlo con vapor</b> para sacarlo del rango de inflamabilidad; o <b>barrerlo</b> con ventilación forzada sin turbulencias.",
  "q":[
-  ["¿Cuál de estas acciones ayuda a evitar un flashover con personal en el interior?",["Enfriar el colchón de gases y diluirlo con vapor de agua","Abrir todas las ventanas a la vez","Aplicar chorro sólido contra el techo"],0],
+  ["¿Cuál de estas acciones ayuda a evitar un flashover con personal en el interior?",["Enfriar el colchón de gases y diluirlo con vapor de agua","Abrir todas las ventanas a la vez","Abrir una ventana y aplicar chorro sólido contra el techo"],0],
   ["Para evitar un flashover se puede:",["Las dos son correctas","Limitar el aporte de aire y enfriar el colchón de gases","Diluir el colchón con vapor para sacarlo del rango de inflamabilidad"],0,"n"],
   ["Diluir el colchón de gases con vapor de agua ayuda a evitar el flashover porque:",["Lo saca del rango de inflamabilidad","Aumenta el aporte de oxígeno","Eleva la presión del recinto"],0,"n"]]},
 
@@ -117,7 +117,7 @@
 {"t":"Indicadores de backdraft",
  "x":"Ninguno es inequívoco:<br>• Incendio <b>infraventilado en recinto confinado</b>.<br>• <b>Pulsaciones</b>: el incendio parece \"respirar y exhalar\".<br>• Colchón denso que en el exterior tiene tonos <b>anaranjados y amarillentos</b>.<br>Si es inminente, el personal debe quedar en el <b>exterior en posición defensiva</b>.",
  "q":[
-  ["¿Cuál NO es un indicador de backdraft?",["Colchón de gases que al salir tiene un color blanco brillante","Pulsaciones: el incendio parece respirar","Incendio infraventilado en recinto confinado"],0],
+  ["¿Cuál NO es un indicador de backdraft?",["Colchón de gases que al salir tiene un color blanco brillante","Pulsaciones: el incendio parece respirar","Incendio infraventilado en un recinto muy confinado"],0],
   ["¿Cuál es un indicador de backdraft?",["Pulsaciones: el incendio parece respirar y exhalar","Humo blanco y poco denso saliendo a baja velocidad","Llamas visibles y abundantes en el exterior del recinto"],0,"n"],
   ["¿Qué tonos presenta el colchón de gases en un backdraft?",["Tonos anaranjados y amarillentos en el exterior","Tonos blancos y grisáceos en el exterior","Tonos azulados y violetas en el exterior"],0,"n"],
   ["El desencadenamiento de un backdraft puede ir precedido de unos indicadores, sin que ninguno de ellos pueda tomarse como señal inequívoca de que vaya a producirse. Indica el indicador incorrecto de entre los expuestos:",["Incendio infraventilado en recinto confinado","Pulsaciones en el interior del recinto. El incendio parece respirar","Colchón de gases que al salir al exterior tiene un color blanco brillante"],2,"n","E26-20"]]},
@@ -126,7 +126,7 @@
  "x":"Deflagración por una <b>fuente de ignición</b> en una mezcla de gases de incendio y aire <b>ya dentro de su rango de inflamabilidad</b>. Suele darse en espacios ocultos.<br>Diferencia con el backdraft: el desencadenante <b>no es la ventilación</b>, sino la ignición de una mezcla previa.<br>Indicadores: humo caliente no muy denso fuera de la zona de incendio; mezcla homogénea.",
  "q":[
   ["¿Qué desencadena una explosión de humo, a diferencia del backdraft?",["Una fuente de ignición en una mezcla de gases y aire ya dentro de su rango de inflamabilidad","La apertura repentina de una puerta que aporta aire a un recinto infraventilado","La radiación del colchón de gases sobre las superficies del recinto"],0],
-  ["¿Cuál es un indicador de una posible explosión de humo?",["Humo caliente no muy denso fuera de la zona de incendio, con mezcla homogénea","Pulsaciones del incendio, que parece respirar y exhalar","Colchón denso y muy oscuro con superficies pirolizando"],0,"n"],
+  ["¿Cuál es un indicador de una posible explosión de humo?",["Humo caliente no muy denso fuera de la zona de incendio, con mezcla homogénea","Pulsaciones del incendio, que parece respirar y exhalar por las rendijas","Colchón denso y muy oscuro con superficies pirolizando"],0,"n"],
   ["¿En qué tipo de espacios suele darse una explosión de humo?",["En espacios ocultos","En exteriores","En campo abierto","En garajes abiertos"],0,"n"]]}]},
 
 {"nv":2,"t":"Combustible y recinto","c":[
@@ -151,7 +151,7 @@
  "i":"img/t11-mobiliario.webp",
  "ic":"Mobiliario tradicional frente a moderno",
  "q":[
-  ["¿Cuál es el escenario más probable a la llegada a un incendio de vivienda actual?",["Incendio infraventilado, sin visibilidad y que reacciona bruscamente a la ventilación","Incendio limitado por el combustible con buena visibilidad","Incendio de estructura en madera"],0],
+  ["¿Cuál es el escenario más probable a la llegada a un incendio de vivienda actual?",["Incendio infraventilado, sin visibilidad y que reacciona bruscamente a la ventilación","Incendio limitado por el combustible, con buena visibilidad y aire fresco en la parte baja","Incendio de estructura en madera"],0],
   ["¿Qué características tienen los combustibles sintéticos modernos?",["Más poder calorífico y pirolizan con más facilidad","Menos poder calorífico y pirolizan con más dificultad","El mismo poder calorífico que la madera, pero arden más despacio"],0,"n"],
   ["¿Cómo acaban los incendios confinados en edificios con aislamiento moderno?",["Infraventilados","Con más oxígeno que al principio","Totalmente ventilados","Sin humo"],0,"n"]]},
 
@@ -165,7 +165,7 @@
 {"t":"Superficie, altura y aislamiento",
  "x":"Recintos <b>pequeños</b>: más potencia por m² (10 m² ≈ 440 kW/m²; 25 m² ≈ 224 kW/m²).<br>A <b>menor altura</b> de techo, desarrollo más rápido y ILV antes.<br>Más <b>aislamiento</b>: más temperatura, más velocidad, menos oxígeno. La <b>inercia térmica</b> alarga las fases.",
  "q":[
-  ["¿Qué efecto tiene un techo más bajo en el desarrollo del incendio?",["Desarrollo más rápido y ILV antes","Desarrollo más lento","Más pérdidas de calor"],0],
+  ["¿Qué efecto tiene un techo más bajo en el desarrollo del incendio?",["Desarrollo más rápido y ILV antes","Desarrollo más lento e ILV después","Más pérdidas de calor"],0],
   ["¿Qué efecto tiene la inercia térmica del recinto?",["Alarga las fases del incendio","Acelera el flashover","Aumenta la concentración de oxígeno"],0],
   ["¿Qué ocurre con la potencia por m² en los recintos pequeños?",["Que es mayor","Que es menor","Que es la misma","Que es nula"],0,"n"],
   ["¿Cómo es el desarrollo del incendio cuando el techo es más bajo?",["Más rápido","Más lento","Igual","Nulo"],0,"n"],
@@ -175,8 +175,8 @@
 {"t":"Confinamiento y compartimentación",
  "x":"<b>Confinamiento</b>: grado de ventilación del recinto con el exterior y el resto del edificio. Con puertas cerradas, el incendio no accede al oxígeno del resto y los gases no se extienden.<br><b>Compartimentación</b>: grado de división interior; en un mismo edificio puede haber estancias en distintas fases.",
  "q":[
-  ["¿Qué se entiende por nivel de confinamiento?",["El grado de ventilación del recinto con el exterior y con el resto del edificio","El grado de división interior del edificio en estancias","El nivel de aislamiento térmico de los cerramientos"],0],
-  ["Según el temario, la compartimentación de un edificio:",["Es su grado de división interior, por lo que puede haber estancias en distintas fases del incendio","Es su grado de ventilación con el exterior","Impide en todo caso la propagación del incendio"],0,"n"],
+  ["¿Qué se entiende por nivel de confinamiento?",["El grado de ventilación del recinto con el exterior y con el resto del edificio","El grado de división interior del edificio en estancias más o menos aisladas","El nivel de aislamiento térmico de los cerramientos"],0],
+  ["Según el temario, la compartimentación de un edificio:",["Es su grado de división interior, por lo que puede haber estancias en distintas fases del incendio","Es su grado de ventilación con el exterior, por lo que determina la potencia máxima del incendio","Impide en todo caso la propagación del incendio"],0,"n"],
   ["Con las puertas del recinto cerradas, un incendio de interior:",["No accede al oxígeno del resto del edificio","Extiende antes sus gases al resto del edificio","Pasa siempre a estar limitado por el combustible"],0,"n"]]}]},
 
 {"nv":2,"t":"Riesgos en interior","c":[
@@ -198,7 +198,7 @@
 {"t":"Toxicidad y visibilidad",
  "x":"Los tóxicos tienen efecto <b>sinérgico</b>: juntos son peores que la suma por separado. Importa la <b>dosis</b>: concentración y tiempo.<br>La visibilidad cae con las partículas de la combustión incompleta (paso de ILC a ILV) y depende de la posición del plano neutro.",
  "q":[
-  ["¿Qué significa que los gases tóxicos del incendio tienen efecto sinérgico?",["Que combinados son más tóxicos que la suma de sus efectos por separado","Que combinados se neutralizan parcialmente entre sí","Que solo resultan tóxicos cuando se combinan entre sí"],0],
+  ["¿Qué significa que los gases tóxicos del incendio tienen efecto sinérgico?",["Que combinados son más tóxicos que la suma de sus efectos por separado","Que combinados se neutralizan en parte y resultan menos tóxicos","Que solo resultan tóxicos cuando se combinan entre sí"],0],
   ["¿Qué tipo de efecto tienen los gases tóxicos combinados?",["Sinérgico","Neutro","Antagónico","Inocuo"],0,"n"],
   ["¿Qué dos factores determinan la dosis tóxica: la concentración y…?",["El tiempo de exposición","La temperatura","La altura","El peso"],0,"n"]]},
 
@@ -247,7 +247,7 @@
  "q":[
   ["Según el principio de conservación de la masa aplicado al incendio, lo que es casi igual entre entrada y salida es…",["La masa de gases","El volumen de gases","La velocidad de los gases"],0],
   ["Según la conservación de la masa, ¿qué porcentaje no suele superar el combustible gasificado?",["10 %","30 %","1 %","50 %"],0,"n"],
-  ["En un incendio, los gases que salen necesitan más superficie de apertura que el aire que entra porque:",["Se dilatan con el calor y ocupan más volumen","Su masa es varias veces mayor","Salen siempre a menor velocidad"],0,"n"]]},
+  ["En un incendio, los gases que salen necesitan más superficie de apertura que el aire que entra porque:",["Se dilatan con el calor y ocupan más volumen","Su masa es varias veces mayor que la del aire","Salen siempre a menor velocidad"],0,"n"]]},
 
 {"t":"Flotabilidad y presión",
  "x":"Los gases se mueven por <b>flotabilidad</b> (menos densos por la temperatura) y por <b>diferencias de presión</b> entre interior y exterior.<br>Los fluidos van de mayor a menor presión por el camino más corto.",
@@ -277,7 +277,7 @@
 {"t":"Presiones en el recinto",
  "x":"En una vivienda con incendio ventilado en pleno desarrollo, el diferencial va de <b>−15 Pa</b> abajo a <b>+30 Pa</b> arriba.<br>Un ventilador VPP de 18\"–21\" genera <b>15–30 Pa</b> en un recinto sin incendio.<br>Un incendio confinado en ILV puede tener <b>presión negativa</b> y no mostrar humo: la ausencia de humo no significa ausencia de incendio.",
  "q":[
-  ["¿Qué puede indicar la ausencia de humo exterior en un recinto confinado?",["Un incendio en ILV con presión negativa, preparado para reaccionar a la ventilación","Que el incendio está extinguido o en fase de decaimiento","Un incendio limitado por el combustible con buena ventilación"],0],
+  ["¿Qué puede indicar la ausencia de humo exterior en un recinto confinado?",["Un incendio en ILV con presión negativa, preparado para reaccionar a la ventilación","Un incendio en fase de decaimiento, ya casi extinguido y sin riesgo al abrir","Un incendio limitado por el combustible con buena ventilación"],0],
   ["¿Qué presión genera un ventilador VPP de 18-21 pulgadas?",["15-30 Pa","100 Pa","1 Pa","5 Pa"],0,"n"],
   ["¿Qué presión puede tener un incendio confinado limitado por la ventilación?",["Negativa","Alta siempre","Muy alta","Constante"],0,"n"]]},
 
@@ -286,5 +286,5 @@
  "q":[
   ["¿Qué diferencial de presión aproximado basta para evitar la propagación a un recinto adyacente presurizado?",["5 Pa","50 Pa","500 Pa"],0],
   ["Para evitar que el incendio se propague a un recinto adyacente basta con presurizarlo con un diferencial de unos:",["5 Pa","30 Pa","50 Pa"],0,"n"],
-  ["¿En qué técnica se basa la presurización de un recinto adyacente al incendio?",["El ataque en presión positiva contra la propagación","La ventilación por presión negativa","La antiventilación"],0,"n"],
+  ["¿En qué técnica se basa la presurización de un recinto adyacente al incendio?",["El ataque en presión positiva contra la propagación","La ventilación por presión negativa en la salida","La antiventilación"],0,"n"],
   ["La presurización de un recinto contra la propagación, aunque haya pequeñas aperturas:",["Sigue siendo eficaz con diferenciales muy bajos","Deja de ser eficaz en cuanto se abre una puerta","Solo es eficaz a partir de 500 Pa de diferencia"],0,"n"]]}]}]}

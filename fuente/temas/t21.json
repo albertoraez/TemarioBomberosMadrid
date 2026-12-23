@@ -36,7 +36,7 @@
 {"t":"Riesgos de la batería AV",
  "x":"Corriente de alto voltaje, <b>arco eléctrico</b> al manipular el Plug Service, gases <b>tóxicos y corrosivos</b> en incendio.<br><b>Aceleración térmica</b>: la batería incendiada emite vapores muy inflamables que aumentan la potencia del fuego. El incendio puede durar <b>hasta una hora</b> y es difícil de extinguir por su hermeticidad.",
  "q":[
-  ["¿Qué es la aceleración térmica de una batería AV?",["Emisión de vapores muy inflamables que aviva el fuego","Un sobrecalentamiento sin fuego","La recarga rápida"],0],
+  ["¿Qué es la aceleración térmica de una batería AV?",["Emisión de vapores muy inflamables que aviva el fuego","Un sobrecalentamiento sin fuego que se corta al enfriarla","La recarga rápida"],0],
   ["¿Cuánto puede durar el incendio de una batería AV?",["Hasta una hora","Unos 5 minutos","Varios días"],0],
   ["¿Qué emite una batería de alto voltaje en la aceleración térmica?",["Vapores muy inflamables","Agua","Aire frío","Gases inertes"],0,"n"],
   ["¿Qué elemento puede provocar un arco eléctrico al manipularlo en un vehículo eléctrico?",["El Plug Service","El volante","El motor","El depósito"],0,"n"]]}]},
@@ -61,9 +61,9 @@
  "i":"img/t21-toroidal.webp",
  "ic":"Depósito toroidal de GLP",
  "q":[
-  ["¿Qué forma tiene habitualmente el depósito de GLP de un turismo convertido?",["Toroidal, en el hueco de la rueda de repuesto, o cilíndrica","Esférica, en el techo del vehículo","De composite, bajo los asientos traseros"],0],
+  ["¿Qué forma tiene habitualmente el depósito de GLP de un turismo convertido?",["Toroidal, en el hueco de la rueda de repuesto, o cilíndrica","Esférica, en el techo del vehículo, o cilíndrica bajo el motor","De composite, bajo los asientos traseros"],0],
   ["¿Cómo funciona un vehículo Bi-Fuel?",["Gasolina o gas alternativamente","Gas y diésel mezclados","Solo gas"],0],
-  ["¿Qué es un sistema de combustible Bi-Fuel?",["Un vehículo de gasolina convertido a gas, con conmutador en el salpicadero","Un vehículo que usa una mezcla de gas y diésel a la vez","Un vehículo que funciona solo con gas"],0,"n"],
+  ["¿Qué es un sistema de combustible Bi-Fuel?",["Un vehículo de gasolina convertido a gas, con conmutador en el salpicadero","Un vehículo diésel que quema a la vez una mezcla de gas y gasóleo","Un vehículo que funciona solo con gas"],0,"n"],
   ["¿Qué es un sistema de combustible Dual Fuel?",["El que usa una mezcla de gas y diésel","El que usa gasolina o gas, a elegir","El que solo usa GLP","El que combina electricidad y gas"],0,"n"]]},
 
 {"t":"Seguridad y riesgos del gas",
@@ -81,7 +81,7 @@
  "x":"1º <b>zona segura</b>, 2º <b>vehículo seguro</b> con <b>IRPIA</b>: <b>I</b>dentificación · <b>R</b>econocimiento (daños, explosímetro) · <b>P</b>rohibición (no tocar lo dañado) · <b>I</b>nmovilización (estabilizar y quitar el contacto) · <b>A</b>islamiento.<br>Aislamiento <b>fase rápida</b>: desconectar la <b>batería auxiliar 12/24 V</b> (relés y electroválvulas). <b>Fase lenta</b>: <b>Plug Service</b> y cierre manual de depósitos de gas: neutralización al 100 %.<br>Llaves inteligentes a <b>al menos 5 m</b>. Un VE puede estar encendido aunque no suene.",
  "q":[
   ["¿Qué significa la A de IRPIA?",["Aislamiento","Ataque","Alerta"],0],
-  ["¿Qué se hace en la fase rápida del aislamiento?",["Desconectar la batería auxiliar de 12/24 V","Quitar el Plug Service","Cerrar los depósitos a mano"],0],
+  ["¿Qué se hace en la fase rápida del aislamiento?",["Desconectar la batería auxiliar de 12/24 V","Quitar el Plug Service de alta tensión","Cerrar los depósitos a mano"],0],
   ["Ante un vehículo eléctrico o híbrido accidentado, ¿a qué distancia hay que alejar su llave inteligente?",["Al menos 5 m","1 m","20 m"],0],
   ["En las medidas iniciales IRPIA, ¿qué significa la P?",["Prohibición","Protección","Presión","Prevención"],0,"n"],
   ["En las medidas iniciales IRPIA, ¿qué significa la I inicial?",["Identificación","Inmovilización","Intervención","Información"],0,"n"]]},
@@ -102,7 +102,7 @@
  "x":"<b>Accidente</b>: los apoyos de la estabilización no deben coincidir con componentes de AV o gas; no cortar en esas zonas. Una fuga de electrolito es poco probable (celdas estancas); absorberla con EPI.<br><b>Fuga de gas</b>: perímetro de <b>50 m</b>, sin fuentes de ignición, agua presurizada, explosímetro, priorizar el <b>cierre de depósitos</b>, diluir la nube y ventilar. Riesgo de <b>quemadura por frío</b>.",
  "q":[
   ["¿Qué perímetro se recomienda ante una fuga de gas vehicular?",["50 m","10 m","200 m"],0],
-  ["¿Con qué no deben coincidir los apoyos de estabilización en un vehículo de gas o alto voltaje?",["Con los componentes de alto voltaje o de gas","Con el suelo","Con las ruedas","Con el chasis"],0,"n"],
+  ["¿Con qué no deben coincidir los apoyos de estabilización en un vehículo de gas o alto voltaje?",["Con los componentes de alto voltaje o de gas","Con el suelo","Con las ruedas","Con el chasis ni con los bajos del vehículo"],0,"n"],
   ["En una fuga de gas de un vehículo se debe priorizar:",["El cierre de los depósitos","El corte del pilar A","La retirada inmediata del vehículo con grúa"],0,"n"]]}]},
 
 {"nv":3,"t":"Técnicas de conducción","c":[
@@ -111,7 +111,7 @@
  "i":"img/t21-postura.webp",
  "ic":"Ajuste del asiento",
  "q":[
-  ["¿A qué distancia debe estar el reposacabezas de la cabeza?",["4–6 cm, nunca más de 9","10–15 cm","Pegado"],0],
+  ["¿A qué distancia debe estar el reposacabezas de la cabeza?",["4–6 cm, nunca más de 9","10–15 cm, nunca menos de 8","Pegado"],0],
   ["¿Qué inclinación máxima del asiento evita el efecto submarino?",["25º","45º","10º"],0],
   ["¿Qué distancia mínima debe haber entre volante y conductor por el airbag?",["30 cm","10 cm","50 cm"],0],
   ["En la postura de conducción, con los brazos estirados, ¿dónde debe tocar la muñeca?",["En la parte superior del volante","En el centro del volante","En la parte inferior del volante","En la palanca de cambios"],0,"n"]]},
@@ -131,11 +131,11 @@
  "ic":"Ángulo de ataque",
  "q":[
   ["¿Qué posición de palanca usa la reductora en tracción conectable?",["4L","4H","2H"],0],
-  ["La posición N de la palanca del 4x4 sirve para…",["La toma de fuerza (cabrestante, bomba)","Circular por carretera","Bloquear el diferencial"],0],
+  ["La posición N de la palanca del 4x4 sirve para…",["La toma de fuerza (cabrestante, bomba)","Circular por carretera","Bloquear el diferencial trasero en terreno blando"],0],
   ["El ángulo formado por las líneas desde los neumáticos hasta el centro de los bajos es el…",["Ángulo ventral","Ángulo de ataque","Ángulo de salida"],0],
   ["¿Para qué tipo de conducción se usa la posición 2H en un 4x4?",["Para carretera","Para campo con poca adherencia","Para remolcar en punto muerto","Para pendientes, con reductora"],0,"n"],
   ["¿Para qué tipo de conducción se usa la posición 4H en un 4x4?",["Para campo con poca adherencia","Para carretera seca","Para remolcar en punto muerto","Para autopista"],0,"n"],
-  ["En un vehículo 4x4 conectable, la posición 4L de la palanca corresponde a:",["Tracción a las cuatro ruedas con reductora, para gran dificultad","Tracción a las cuatro ruedas para carretera","Punto muerto para utilizar la toma de fuerza"],0,"d"]]},
+  ["En un vehículo 4x4 conectable, la posición 4L de la palanca corresponde a:",["Tracción a las cuatro ruedas con reductora, para gran dificultad","Tracción a las cuatro ruedas sin reductora, para carretera nevada","Punto muerto para utilizar la toma de fuerza"],0,"d"]]},
 
 {"t":"Arena, barro y nieve",
  "x":"<b>Arena</b>: mejor <b>a primera hora</b> (más compacta). Presión de neumáticos no menos de <b>1,5 bar</b>. Tramos cortos en <b>2ª con reductora</b>; largos en 3ª o 4ª. No acelerar bruscamente si se atasca.<br><b>Barro resbaladizo</b>: reductora, marchas largas, altas revoluciones; seguir las roderas. <b>Barro atrapador</b>: cadenas, reductora, <b>marchas cortas</b>. Se pueden desinflar los neumáticos hasta la mitad.<br><b>Nieve</b>: suavidad, ritmo constante, cadenas y curvas a baja velocidad.",
@@ -158,12 +158,12 @@
  "x":"Antes, reconocer a pie la rampa y lo que hay al otro lado.<br><b>Subida</b>: con decisión, en <b>2.ª con reductora</b>, sin cambiar de marcha ni pisar el embrague, de frente y sin parar. Si se queda a mitad: <b>frenar fuerte hasta calar</b> (sin embrague ni freno de mano), meter <b>marcha atrás</b> sin soltar el freno, arrancar con la llave sin embrague y sin acelerar, soltar el freno y bajar en línea recta dejando que frene el motor.<br><b>Bajada</b>: con decisión, en <b>1.ª o 2.ª con reductora</b>, sin acelerar, evitando inclinaciones laterales.<br><b>Pendiente lateral</b>: lo más peligroso (vuelco); cargar más el lado alto; si cae la trasera, girar hacia abajo; nunca frenar ni contravolantear.",
  "q":[
   ["¿En qué marcha se sube una pendiente fuerte con un todoterreno?",["En 2.ª con reductora","En 1.ª sin reductora","En 4.ª"],0],
-  ["Si el vehículo se queda a mitad de una rampa, ¿qué se hace primero?",["Frenar fuerte hasta calar el motor, sin pisar el embrague ni usar el freno de mano","Pisar el embrague y dejar que el vehículo caiga hacia atrás","Acelerar a fondo para intentar coronar la rampa"],0],
-  ["Circulando con un todoterreno por una pendiente lateral, si la parte trasera comienza a deslizar:",["Se debe girar hacia abajo, sin frenar ni contravolantear","Se debe frenar con fuerza","Se debe girar hacia arriba de la pendiente"],0,"d"]]},
+  ["Si el vehículo se queda a mitad de una rampa, ¿qué se hace primero?",["Frenar fuerte hasta calar el motor, sin pisar el embrague ni usar el freno de mano","Pisar el embrague y dejar que el vehículo caiga hacia atrás, controlándolo con el freno de mano","Acelerar a fondo para intentar coronar la rampa"],0],
+  ["Circulando con un todoterreno por una pendiente lateral, si la parte trasera comienza a deslizar:",["Se debe girar hacia abajo, sin frenar ni contravolantear","Se debe frenar con fuerza","Se debe girar hacia arriba de la pendiente y acelerar"],0,"d"]]},
 
 {"t":"Vadeos, zanjas y crestas",
  "x":"<b>Vadeo</b>: comprobar profundidad, corriente y fondo; al ralentí 1-2 minutos antes de entrar (choque térmico, sobre todo turbodiésel); entrar sin brusquedad, no sobrepasar la ola, <b>no decelerar ni parar</b>. Si entra agua por la admisión y se para, <b>no arrancar</b>. Snorkel: toma de aire elevada.<br><b>Zanjas</b>: siempre <b>tres ruedas en el suelo</b>; si es grande, con decisión en 1.ª o 2.ª con reductora y <b>en diagonal</b>, nunca las dos ruedas de un eje a la vez.<br><b>Crestas</b>: subir con impulso para no quedar empanzado; al rebasar la cresta, <b>soltar el acelerador</b>. Influye la distancia entre ejes.",
  "q":[
-  ["¿Cómo se cruza una zanja grande con un todoterreno?",["En diagonal, con tres ruedas siempre en el suelo","De frente, las dos ruedas a la vez","Marcha atrás"],0],
+  ["¿Cómo se cruza una zanja grande con un todoterreno?",["En diagonal, con tres ruedas siempre en el suelo","De frente, con las dos ruedas delanteras a la vez","Marcha atrás"],0],
   ["Si entra agua por la admisión en un vadeo y el motor se para…",["No se intenta arrancar","Se arranca enseguida","Se acelera"],0],
   ["Antes de meter el todoterreno en un vadeo se recomienda dejar el motor al ralentí 1 o 2 minutos para:",["Evitar un choque térmico","Cargar la batería","Aumentar la presión de los neumáticos"],0,"n"]]}]}]}

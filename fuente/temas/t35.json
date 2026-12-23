@@ -19,7 +19,7 @@
  "x":"<b>BIE</b> en zonas de riesgo especial <b>alto</b> por combustibles sólidos (de <b>45 mm</b>; en vivienda, de 25).<br><b>Ascensor de emergencia</b>: plantas con altura de evacuación de más de <b>28 m</b>.<br><b>Hidrantes</b>: si la altura de evacuación descendente supera <b>28 m</b> o la ascendente <b>6 m</b>, o con densidad de más de 1 persona/5 m² y entre 2.000 y 10.000 m². Uno hasta 10.000 m² y uno más por cada 10.000. Cuentan los de la vía pública a menos de <b>100 m</b> de la fachada accesible.<br><b>Extinción automática</b>: edificios de más de <b>80 m</b> de altura de evacuación; cocinas de más de <b>20 kW</b> (hospitalario o residencial público) o <b>50 kW</b> (otros usos); centros de transformación grandes.",
  "q":[
   ["¿A partir de qué altura de evacuación se exige ascensor de emergencia?",["Más de 28 m","Más de 24 m","Más de 50 m"],0],
-  ["¿En qué edificios se exige extinción automática en general?",["Los de más de 80 m de altura de evacuación","Los de más de 28 m","Todos los de más de 10 plantas"],0],
+  ["¿En qué edificios se exige extinción automática en general?",["Los de más de 80 m de altura de evacuación","Los de más de 28 m de altura de evacuación","Todos los de más de 10 plantas"],0],
   ["¿A qué distancia de la fachada accesible pueden estar los hidrantes públicos que se computan?",["Menos de 100 m","Menos de 50 m","Menos de 200 m"],0],
   ["En una cocina de un restaurante (uso general), ¿desde qué potencia se exige extinción automática?",["Más de 50 kW","Más de 20 kW","Más de 100 kW"],0],
   ["Las BIE en riesgo especial alto por combustibles sólidos son de…",["45 mm","25 mm","70 mm","100 mm"],0,"n"],
@@ -31,7 +31,7 @@
  "q":[
   ["¿A partir de qué altura de evacuación se exige columna seca en un edificio de viviendas?",["Más de 24 m","Más de 15 m","Más de 28 m"],0],
   ["Según el DB-SI, ¿a partir de qué altura de evacuación necesita columna seca un hospital?",["Más de 15 m","Más de 24 m","Más de 9 m"],0],
-  ["¿Cuándo necesita columna seca un aparcamiento?",["Con más de 3 plantas bajo rasante o más de 4 sobre rasante","Siempre, con independencia de las plantas","Con más de 500 m² de superficie construida"],0],
+  ["¿Cuándo necesita columna seca un aparcamiento?",["Con más de 3 plantas bajo rasante o más de 4 sobre rasante","Siempre, con independencia de las plantas","Con más de 500 m² de superficie o más de 25 plazas de coche"],0],
   ["En uso general, ¿a partir de qué altura de evacuación se exige columna seca?",["24 m","28 m","15 m","50 m"],0,"n"],
   ["En uso hospitalario, ¿a partir de qué altura de evacuación se exige columna seca?",["15 m","24 m","28 m","10 m"],0,"n"]]},
 
@@ -103,7 +103,7 @@
   ["¿A qué distancia máxima de cada toma de la columna seca debe poder llegar el camión de bombeo?",["18 m","30 m","10 m"],0],
   ["¿Qué anchura tiene la franja libre de vegetación entre una urbanización y el monte?",["25 m","10 m","50 m"],0],
   ["Si una urbanización forestal tiene un único acceso, debe terminar en un fondo de saco de…",["12,50 m de radio","5 m de radio","25 m de radio"],0],
-  ["Según el DB-SI, en zonas forestales, si la urbanización tiene un único acceso:",["Debe terminar en un fondo de saco circular de 12,50 m de radio","Debe tener un camino perimetral de 25 m","No se permite su construcción"],0,"n"],
+  ["Según el DB-SI, en zonas forestales, si la urbanización tiene un único acceso:",["Debe terminar en un fondo de saco circular de 12,50 m de radio","Debe tener al menos 10 m de anchura libre en todo su trazado","No se permite su construcción"],0,"n"],
   ["Según el DB-SI, en zonas forestales debe haber:",["Un camino perimetral de 5 m","Una franja de 10 m libre de vegetación","Las dos son correctas"],0,"n"]]},
 
 {"t":"Accesibilidad por fachada",
@@ -120,7 +120,7 @@
 {"t":"Generalidades",
  "x":"El incendio afecta a la estructura porque los materiales <b>pierden capacidad mecánica</b> y por <b>acciones indirectas</b> (deformaciones).<br>El DB usa <b>métodos simplificados</b> con la <b>curva normalizada tiempo-temperatura</b>; con ellos no hace falta considerar las acciones indirectas. Basta comprobar el instante de <b>mayor temperatura</b>, al final del incendio.<br>También vale ensayar según el <b>RD 842/2013</b>. No se considera la capacidad portante <b>tras</b> el incendio. Coeficiente parcial de resistencia en incendio γM,fi = <b>1</b>.",
  "q":[
-  ["¿Con qué curva trabajan los métodos simplificados del DB-SI?",["La curva normalizada tiempo-temperatura","La curva de hidrocarburos","Una curva paramétrica"],0],
+  ["¿Con qué curva trabajan los métodos simplificados del DB-SI?",["La curva normalizada tiempo-temperatura","La curva de hidrocarburos en el exterior","Una curva paramétrica"],0],
   ["¿Considera el DB-SI la capacidad portante de la estructura tras el incendio?",["No","Sí","Solo en hospitales"],0],
   ["El DB usa métodos simplificados con la curva normalizada…",["Tiempo-temperatura","Carga-deformación","Presión-volumen","Tiempo-presión"],0,"n"],
   ["Con los métodos simplificados del DB-SI 6, las acciones indirectas del incendio:",["No hace falta considerarlas","Deben calcularse siempre","Solo se consideran en estructuras de madera"],0,"n"]]},
@@ -149,8 +149,8 @@
 {"t":"Altura de evacuación y origen de evacuación",
  "x":"<b>Altura de evacuación</b>: máxima diferencia de cotas entre un origen de evacuación y su salida de edificio (sin contar plantas altas de ocupación nula).<br><b>Origen de evacuación</b>: todo punto ocupable, salvo el interior de viviendas y recintos con densidad ≤1 persona/5 m² y ≤<b>50 m²</b> (habitaciones de hotel, despachos).<br><b>Recorridos alternativos</b>: forman más de <b>45º</b> o están separados por elementos <b>EI 30</b>.<br>No valen los recorridos por <b>escaleras mecánicas</b>. Altura ascendente máxima: en general <b>4 m</b> hasta salida de planta y <b>6 m</b> hasta el exterior.",
  "q":[
-  ["¿Qué es la altura de evacuación?",["La máxima diferencia de cotas entre un origen de evacuación y su salida de edificio","La altura total del edificio desde la rasante","La altura de la última planta habitable sobre el terreno"],0],
-  ["¿Cuándo son alternativos dos recorridos de evacuación?",["Si forman entre sí un ángulo mayor de 45º o están separados por elementos EI 30","Si van en la misma dirección y tienen la misma longitud","Si están en plantas distintas del edificio"],0],
+  ["¿Qué es la altura de evacuación?",["La máxima diferencia de cotas entre un origen de evacuación y su salida de edificio","La altura total del edificio desde la rasante hasta la última planta habitable","La altura de la última planta habitable sobre el terreno"],0],
+  ["¿Cuándo son alternativos dos recorridos de evacuación?",["Si forman entre sí un ángulo mayor de 45º o están separados por elementos EI 30","Si van en la misma dirección, tienen la misma longitud y llegan a salidas distintas","Si están en plantas distintas del edificio"],0],
   ["¿Son válidos los recorridos de evacuación por escaleras mecánicas?",["No","Sí","Solo si están paradas"],0],
   ["Según el anejo de terminología de Documento Básico de Seguridad en caso de Incendio del Código Técnico de Edificación, ¿qué es la Altura de Evacuación?",["Diferencia de cotas entre un origen de evacuación y la salida del edifcio que le corresponda","Máxima diferencia de cotas entre un origen de evacuación y la salida de edificio que le corresponda","Máxima diferencia de cotas entre un origen de evacuación y cualquier salida del edificio a vía pública"],1,"n","E26-75"]]},
 
@@ -159,7 +159,7 @@
  "q":[
   ["¿Qué carga mínima tiene el ascensor de emergencia?",["630 kg","450 kg","1.000 kg"],0],
   ["¿En cuánto tiempo debe hacer el ascensor de emergencia todo su recorrido?",["Menos de 60 s","Menos de 2 minutos","Menos de 30 s"],0],
-  ["¿Cuántos ascensores de emergencia hacen falta?",["Uno por cada 1.000 ocupantes o fracción","Uno por cada 500 ocupantes","Uno por edificio"],0],
+  ["¿Cuántos ascensores de emergencia hacen falta?",["Uno por cada 1.000 ocupantes o fracción","Uno por cada 500 ocupantes o fracción","Uno por edificio"],0],
   ["¿Qué autonomía mínima debe tener la fuente propia de energía del ascensor de emergencia?",["1 hora","30 minutos","2 horas"],0],
   ["Según el DB-SI, el ascensor de emergencia:",["Tiene una carga mínima de 630 kg","Debe hacer su recorrido completo en menos de 120 segundos","Las dos son correctas"],0,"n"],
   ["¿En cuánto tiempo debe hacer el recorrido completo el ascensor de emergencia?",["60 s","30 s","90 s","120 s"],0,"n"],
@@ -183,6 +183,6 @@
   ["¿Son los locales de riesgo especial sectores de incendio?",["No","Sí","Solo los de riesgo alto"],0],
   ["¿Qué carga de fuego máxima tiene un sector de riesgo mínimo en su conjunto?",["40 MJ/m²","100 MJ/m²","500 MJ/m²"],0],
   ["¿Qué dimensiones tiene la plaza de una zona de refugio para silla de ruedas?",["1,20 × 0,80 m","1 × 1 m","1,50 × 1,50 m"],0],
-  ["¿Cuándo se considera un sector «bajo rasante»?",["Cuando la evacuación debe salvar una altura ascendente de 1,5 m o más","Cuando está en cualquier planta de sótano","Cuando no tiene ventilación natural"],0],
+  ["¿Cuándo se considera un sector «bajo rasante»?",["Cuando la evacuación debe salvar una altura ascendente de 1,5 m o más","Cuando está en una planta situada por debajo de la rasante de la calle","Cuando no tiene ventilación natural"],0],
   ["Según el DB-SI, ¿los locales de riesgo especial son sectores de incendio?",["No","Sí, siempre","Sí, si superan 100 m²","Sí, son sectores de riesgo mínimo"],0,"n"],
   ["Según el DB-SI, ¿qué carga de fuego tiene un sector de riesgo mínimo?",["≤ 40 MJ/m²","≤ 400 MJ/m²","≤ 100 MJ/m²","≤ 4 MJ/m²"],0,"n"]]}]}]}

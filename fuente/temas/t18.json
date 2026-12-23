@@ -7,14 +7,14 @@
  "q":[
   ["¿Cuál es la principal causa de muerte en los incendios?",["Los gases tóxicos","Las llamas","El colapso estructural"],0],
   ["Según el temario, el calor de las llamas puede producir:",["Las dos son correctas","Extenuación y deshidratación","Bloqueo respiratorio"],0,"n"],
-  ["Según el temario, los humos y gases calientes de un incendio provocan:",["Quemaduras externas e internas por inhalación y pérdida de visión","Solo molestias oculares leves","Descargas eléctricas por ionización"],0,"n"]]},
+  ["Según el temario, los humos y gases calientes de un incendio provocan:",["Quemaduras externas e internas por inhalación y pérdida de visión","Solo molestias oculares leves y tos mientras dura la exposición","Descargas eléctricas por ionización"],0,"n"]]},
 
 {"t":"La manguera",
  "x":"Conduce el agua a presión desde la bomba. Resiste la presión interior positiva, pero <b>no sirve para aspirar</b> porque, al ser flexible, se colapsa.<br>Partes: <b>manguera</b> (tubo flexible) y <b>racores</b> (piezas metálicas de unión). En España el más extendido es el <b>racor Barcelona</b>.",
  "i":"img/t18-manguera.webp",
  "ic":"Manguera con racores Barcelona",
  "q":[
-  ["¿Por qué una manguera flexible no sirve para aspirar?",["Porque se colapsa con la presión negativa","Porque pierde carga","Porque los racores se sueltan"],0],
+  ["¿Por qué una manguera flexible no sirve para aspirar?",["Porque se colapsa con la presión negativa","Porque pierde mucha carga con el roce","Porque los racores se sueltan"],0],
   ["¿Qué racor es el más extendido en España?",["Barcelona","Storz","Guillemin"],0],
   ["¿Por qué no sirve una manguera para aspirar?",["Porque, al ser flexible, se colapsa con la depresión","Porque no resiste la presión interior positiva","Porque sus racores no son estancos en aspiración"],0,"n"],
   ["¿Qué son los racores de una manguera?",["Las piezas metálicas de unión de sus extremos","Las capas textiles que la refuerzan","El forro interior de caucho","Las fundas de plástico que la protegen"],0,"n"]]},
@@ -69,7 +69,7 @@
  "i":"img/t18-reduccion.webp",
  "ic":"Partes de una reducción",
  "q":[
-  ["¿Por qué las reducciones no sirven para aspiración?",["Los racores Barcelona tienden a soltarse","Pierden demasiada carga","Son de plástico"],0],
+  ["¿Por qué las reducciones no sirven para aspiración?",["Los racores Barcelona tienden a soltarse","Pierden demasiada presión al estrecharse","Son de plástico"],0],
   ["¿Para qué se pueden usar las reducciones de racores?",["Solo para impulsión","Solo para aspiración","Para impulsión y aspiración","Solo para cebar la bomba"],0,"n"],
   ["¿Qué tipos de reducción son habituales?",["25-45, 45-70 y 70-100","15-25 y 25-45","70-100 y 100-150","45-70 solo"],0,"n"]]},
 
@@ -102,7 +102,7 @@
   ["¿Qué posición del selector permite el autolavado de la lanza?",["Flush","Off","Fog"],0],
   ["En la lanza de agua, el cambio de caudal debe hacerse con al menos:",["100 psi","50 psi","200 psi"],0,"n"],
   ["Para cerrar la lanza de agua:",["Se empuja el maneral hacia la salida","Se tira del maneral hacia la entrada","Se gira el búmper en sentido horario"],0,"n"],
-  ["¿Qué normas regulan las lanzas de agua?",["NFPA 1964 y UNE 23400","EN 136","EN 1146","UNE 23026"],0,"n"]]},
+  ["¿Qué normas regulan las lanzas de agua?",["NFPA 1964 y UNE 23400","EN 136 y UNE-EN 137","EN 1146","UNE 23026"],0,"n"]]},
 
 {"t":"Monitor con trípode",
  "x":"Regula caudal y forma de un chorro de <b>gran caudal</b> (algunos más de <b>4.000 lpm</b>). Fijos (techo del camión, hidrantes, cesta de autoescala) o <b>portátiles con trípode</b>, alimentados por mangueras.<br>Para grandes caudales, grandes distancias o cuando la presencia de personal es peligrosa.<br>Cargar lentamente para evitar el <b>golpe de ariete</b>; nunca desatendido sin el pasador de bloqueo; nunca moverlo con flujo; fijar con la <b>cadena de seguridad</b>.",
@@ -122,7 +122,7 @@
   ["¿A qué presión trabaja el acortinador?",["8 bar","4 bar","16 bar"],0],
   ["¿Cuántos litros tiene un galón (GPM)?",["3,8","4,5","1"],0],
   ["¿De qué protege el acortinador?",["De la radiación","Del humo","Del contacto con la llama","De los gases"],0,"n"],
-  ["El acortinador o «pavo real»:",["Crea una pantalla de agua que protege de la radiación, pero no sirve para extinguir","Crea una pantalla de agua para extinguir fuegos de líquidos","Sirve para extinguir pequeños conatos sin altas temperaturas"],0,"n"],
+  ["El acortinador o «pavo real»:",["Crea una pantalla de agua que protege de la radiación, pero no sirve para extinguir","Crea una pantalla de agua que extingue los fuegos de líquidos por enfriamiento","Sirve para extinguir pequeños conatos sin altas temperaturas"],0,"n"],
   ["¿Qué caudal tiene un acortinador con entrada de 70 mm?",["1.200 l/min","1.100 l/min","500 l/min","2.000 l/min"],0,"n"]]}]},
 
 {"nv":2,"t":"Espumas","c":[
@@ -148,7 +148,7 @@
  "i":"img/t18-generador.webp",
  "ic":"Generador de alta expansión",
  "q":[
-  ["¿Qué mueve el ventilador del generador de alta expansión?",["El agua a presión sobre una rueda Pelton","Un motor eléctrico siempre","Aire comprimido"],0],
+  ["¿Qué mueve el ventilador del generador de alta expansión?",["El agua a presión sobre una rueda Pelton","Un motor eléctrico conectado a la bomba","Aire comprimido"],0],
   ["La lanza de espuma de mayor alcance es la de…",["Baja expansión","Media expansión","Alta expansión"],0],
   ["En un recinto a llenar de espuma, la abertura de ventilación debe estar…",["Más alta que el nivel previsto de la espuma","A ras de suelo, junto a la entrada del generador","Por debajo del nivel previsto de la espuma"],0],
   ["La lanza debe tener el mismo caudal nominal que…",["El proporcionador","La bomba","La manguera","El depósito"],0,"n"],
@@ -161,7 +161,7 @@
  "q":[
   ["¿En qué principio se basa el proporcionador?",["Efecto Venturi","Principio de Pascal","Rueda Pelton"],0],
   ["¿Qué caudal tiene un proporcionador Z4?",["400 l/min","200 l/min","800 l/min"],0],
-  ["¿Qué pérdida de carga introduce un hidromezclador?",["Entre el 35 y el 40 %","Un 5 %","Un 70 %"],0],
+  ["¿Qué pérdida de carga introduce un hidromezclador?",["Entre el 35 y el 40 %","Entre el 5 y el 10 %","Un 70 %"],0],
   ["¿Qué capacidad tiene el depósito del Propak?",["10 litros","20 litros","5 litros"],0],
   ["¿Por qué efecto funciona el proporcionador?",["Por el efecto Venturi","Por el principio de Pascal","Por el teorema de Torricelli","Por el golpe de ariete"],0,"n"],
   ["¿Hasta qué porcentaje dosifica el proporcionador?",["6 %","10 %","3 %","1 %"],0,"n"],

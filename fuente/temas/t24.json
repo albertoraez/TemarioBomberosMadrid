@@ -12,7 +12,7 @@
 {"t":"Embrague",
  "x":"Acopla o desacopla el motor del resto de la transmisión, de forma <b>progresiva y elástica</b>. Va entre el <b>volante de inercia</b> y la caja.<br><b>Disco</b> de acero con forros, unido al cubo estriado por <b>muelles helicoidales</b>; su diámetro crece con el esfuerzo. <b>Embrague de diafragma</b>: muelle cónico con cortes radiales.<br>Mando <b>mecánico</b> (cables), <b>hidráulico</b> (menos esfuerzo) o <b>neumático</b> (<b>3,5–4 bar</b>).<br><b>Hidráulico</b> (convertidor): aceite entre bomba y turbina; a muchas rpm resbala apenas un <b>2 %</b>.",
  "q":[
-  ["¿Dónde se sitúa el embrague?",["Entre el volante de inercia y la caja de velocidades","Entre la caja y el diferencial","En las ruedas"],0],
+  ["¿Dónde se sitúa el embrague?",["Entre el volante de inercia y la caja de velocidades","Entre la caja de velocidades y el diferencial","En las ruedas"],0],
   ["¿A qué presión actúa el mando neumático del embrague?",["3,5–4 bar","8–10 bar","1 bar"],0],
   ["¿Entre qué elementos va colocado el embrague?",["Entre el volante de inercia y la caja de cambios","Entre la caja de cambios y el diferencial","Entre el motor y la bomba de agua","Entre el cigüeñal y el árbol de levas"],0,"n"],
   ["¿Cómo acopla el embrague?",["De forma progresiva y elástica","De forma brusca","De forma rígida","De forma instantánea"],0,"n"],
@@ -45,7 +45,7 @@
   ["En el marcado de un neumático «152/146», el índice de carga más alto corresponde al montaje…",["Simple","Gemelo","Delantero en gemelo"],0],
   ["¿Qué indica «1018» en el flanco?",["Semana 10 del año 2018","Carga de 1.018 kg","Modelo 10 de 18 pulgadas"],0],
   ["En el marcado de neumático 295/80 R 22.5, ¿qué indica 295?",["El ancho en mm","El perfil en %","El diámetro en pulgadas","La carga en kg"],0,"n"],
-  ["En el marcado del neumático, ¿qué indica el número 80?",["El perfil: altura entre ancho, en %","El ancho en mm","El diámetro en pulgadas","El índice de carga"],0,"n"],
+  ["En el marcado del neumático, ¿qué indica el número 80?",["El perfil: altura entre ancho, en %","El ancho de la cubierta, en mm","El diámetro en pulgadas","El índice de carga"],0,"n"],
   ["En el marcado del neumático, ¿qué indica la letra R?",["Radial","Rígido","Remolque","Reforzado"],0,"n"],
   ["En el marcado 295/80 R 22.5 152/146 M:",["El índice 146 corresponde al montaje gemelo","El 80 indica el diámetro de la llanta en pulgadas","Las dos son correctas"],0,"d"],
   ["En el marcado de un neumático, ¿qué velocidad máxima indica el índice N?",["140 km/h","130 km/h","120 km/h","110 km/h"],0,"d"],
@@ -64,7 +64,7 @@
 {"t":"Presión de inflado",
  "x":"Los neumáticos deben ir siempre inflados a la presión que recomienda el fabricante según la masa que soportan, por eso suele ser distinta en el eje delantero y en el trasero. Conviene comprobarla con frecuencia y con los neumáticos <b>fríos</b>; el aumento de presión durante la marcha es normal y no debe corregirse. Con presión <b>baja</b> el neumático se calienta y se desgasta más deprisa por los hombros, aumenta el riesgo de reventón, se pierde estabilidad y se consume más combustible. Con presión <b>alta</b> se reduce la superficie de contacto y la adherencia.",
  "q":[
-  ["Si la presión de un neumático es inferior a la normal, ¿qué ocurre?",["Se calienta y se desgasta más, sobre todo por los hombros o bordes","Se reduce el consumo de combustible","Aumenta la estabilidad del vehículo","Mejora la adherencia con el pavimento mojado"],0,"n"],
+  ["Si la presión de un neumático es inferior a la normal, ¿qué ocurre?",["Se calienta y se desgasta más, sobre todo por los hombros o bordes","Se reduce el consumo de combustible","Se calienta menos y se desgasta más por el centro de la banda","Mejora la adherencia con el pavimento mojado"],0,"n"],
   ["El aumento de presión que sufre un neumático durante la marcha:",["Es normal y no debe corregirse","Debe corregirse desinflando hasta la presión recomendada","Indica que el neumático está sobrecargado"],0,"n"],
   ["¿Qué debe hacerse con el aumento de presión que sufre el neumático durante el rodaje?",["No corregirlo, porque es normal","Descargar aire hasta la presión inicial","Reducirlo a la mitad","Revisar la válvula de inmediato"],0,"n"]]}]},
 
@@ -99,7 +99,7 @@
  "q":[
   ["¿A qué presión manda el compresor el aire a los calderines?",["8–10 bar","2–3 bar","20 bar"],0],
   ["¿Cada cuánto se purgan los calderines en invierno?",["Cada día","Cada mes","Cada año"],0],
-  ["En el accionamiento neumático de los frenos, la válvula de protección de cuatro vías:",["Distribuye el aire a los calderines y mantiene los circuitos independientes","Regula la presión del compresor a 8-10 bar","Elimina la humedad del aire comprimido"],0,"n"],
+  ["En el accionamiento neumático de los frenos, la válvula de protección de cuatro vías:",["Distribuye el aire a los calderines y mantiene los circuitos independientes","Regula la presión del compresor a 8-10 bar y seca el aire comprimido","Elimina la humedad del aire comprimido"],0,"n"],
   ["Un vehículo pesado con frenos de accionamiento de neumático dispone de:",["Frenos de tambor, los cuales son frenados mediante pastillas.","Calderines con válvulas de drenaje para retirar el agua acumulada.","Un compresor de aire que genera un máximo de cuatro bares de presión."],1,"n","E21-81"]]},
 
 {"t":"Frenos auxiliares y ABS",
@@ -111,7 +111,7 @@
   ["Con ABS, ¿se debe bombear el pedal de freno?",["No","Sí","Solo en nieve"],0],
   ["El freno eléctrico genera el par de frenado mediante…",["Corrientes de Foucault","Aceite","Aire comprimido"],0],
   ["¿Qué contrapresión crea el freno motor?",["2 a 5 bar","10 a 20 bar","0,5 bar","50 bar"],0,"n"],
-  ["¿Qué lleva el retardador hidráulico?",["Un rotor y un estator con aceite, a la salida de la caja de cambios","Electroimanes que generan corrientes de Foucault","Una mariposa en el escape que crea contrapresión"],0,"n"],
+  ["¿Qué lleva el retardador hidráulico?",["Un rotor y un estator con aceite, a la salida de la caja de cambios","Electroimanes que generan corrientes de Foucault a la salida de la caja","Una mariposa en el escape que crea contrapresión"],0,"n"],
   ["¿Qué corrientes usa el freno eléctrico o ralentizador?",["Las de Foucault","Las de Ohm","Las de Joule","Las de Tesla"],0,"n"]]},
 
 {"t":"Nuevas tecnologías de frenado",
@@ -150,9 +150,9 @@
 {"t":"Dirección: cotas",
  "x":"Orienta las ruedas <b>directrices</b>; camiones con dos ejes delanteros directrices y autobuses de más de <b>12 m</b> con tercer eje trasero directriz. Maniobrabilidad según la <b>batalla</b> (distancia entre ejes).<br><b>Ángulo de salida</b>: el que forma la prolongación del <b>eje del pivote con el eje vertical</b>; reduce el esfuerzo y hace volver las ruedas.<br><b>Ángulo de caída</b> (β, camber): el que forma el <b>eje de simetría de la rueda con el vertical</b>; reduce el empuje lateral sobre los cojinetes.<br><b>Ángulo de avance</b> (γ, caster): pivote respecto al vertical visto en el sentido de marcha; da <b>estabilidad en recta</b> y retorno tras la curva.<br>Cotas: <b>convergencia o divergencia</b> y ángulos de <b>caída, salida y avance</b>. Comprobar la asistida girando el volante unos 15º.",
  "q":[
-  ["¿Qué cotas debe cumplir la geometría de las ruedas directrices?",["La convergencia o divergencia y los ángulos de caída, salida y avance","La convergencia y el ángulo de caída, únicamente","La batalla, la vía y el radio de giro"],0],
-  ["¿Qué es el ángulo de caída?",["El que forma el eje de simetría de la rueda con el eje vertical","El que forma el eje del pivote con el vertical","El de la rueda con la horizontal en curva"],0],
-  ["¿Qué efecto tiene el ángulo de avance?",["Estabilidad direccional en recta y retorno de las ruedas tras el giro","Mejor adherencia de los apoyos en curva","Menor desgaste del dibujo del neumático"],0],
+  ["¿Qué cotas debe cumplir la geometría de las ruedas directrices?",["La convergencia o divergencia y los ángulos de caída, salida y avance","La batalla, la vía, el radio de giro y el ángulo de ataque","La batalla, la vía y el radio de giro"],0],
+  ["¿Qué es el ángulo de caída?",["El que forma el eje de simetría de la rueda con el eje vertical","El que forma el eje del pivote con la horizontal","El de la rueda con la horizontal en curva"],0],
+  ["¿Qué efecto tiene el ángulo de avance?",["Estabilidad direccional en recta y retorno de las ruedas tras el giro","Mejor adherencia en curva y menor desgaste del dibujo","Menor desgaste del dibujo del neumático"],0],
   ["¿Cómo se llama la distancia entre ejes?",["Batalla","Vía","Voladizo"],0],
   ["Dentro de la seguridad activa del vehículo, la correcta alineación del ángulo de avance (caster) y del ángulo de caída (camber) resulta determinante para la estabilidad. ¿qué efecto directo produce un reglaje adecuado de ambos ángulos sobre la conducción?",["El ángulo caster contribuye a la seguridad activa manteniendo la estabilidad direccional en línea recta a altas velocidades, mientras que el camber optimiza la adherencia de los neumáticos durante los apoyos en curva","El ángulo camber asegura el retorno automático de la dirección tras un giro, mientras que el ángulo caster evita el desgaste irregular de los hombros del neumático","El ángulo camber se encarga de mantener la trayectoria en recta sin desviaciones, mientras que el ángulo caster compensa las variaciones de carga en el sistema de amortiguación durante el frenado"],0,"n","E26-60"],
   ["Termina la frase: Para una correcta geometría de las ruedas directrices de un automóvil, es necesario que las cotas de…",["Convergencia o divergencia y los ángulos de caída, salida y avance sean las correctas.","Convergencia o divergencia y los ángulos de deriva, entrada y avance sean los correctos.","Convergencia o divergencia."],0,"n","E21-72"],
@@ -209,7 +209,7 @@
 {"t":"Glosario: alimentación, escape y aerodinámica",
  "x":"<b>Sistema de alimentación</b>: hace llegar aire y carburante, <b>por separado</b>, al interior de los cilindros.<br><b>Inyección directa</b>: el carburante va directamente a la cámara de compresión; el pistón tiene una <b>concavidad semiesférica</b>. <b>Inyección indirecta</b>: se inyecta en una <b>cámara secundaria</b> y pasa a la principal.<br><b>Catalizador</b>: en el tubo de escape, <b>cerca del motor</b>, donde los gases siguen muy calientes.<br><b>Coeficiente aerodinámico</b>: indica lo aerodinámica que es la carrocería; con él y la superficie frontal se calcula la energía para vencer el aire.",
  "q":[
-  ["En la inyección directa, el pistón presenta una concavidad semiesférica que, entre otras cosas:",["Impide que el carburante no quemado se diluya en el aceite de lubricación","Permite inyectar el carburante en una cámara secundaria","Aumenta la cilindrada del cilindro en el P.M.I."],0,"n"],
+  ["En la inyección directa, el pistón presenta una concavidad semiesférica que, entre otras cosas:",["Impide que el carburante no quemado se diluya en el aceite de lubricación","Permite inyectar el carburante en una cámara secundaria antes de quemarlo","Aumenta la cilindrada del cilindro en el P.M.I."],0,"n"],
   ["¿Dónde se instala el catalizador?",["En el tubo de escape, cerca del motor, donde los gases mantienen una temperatura elevada","En el tubo de escape, junto al silencioso final, donde los gases ya se han enfriado","En el colector de admisión, antes de que el aire llegue a los cilindros"],0,"n"],
   ["El sistema de alimentación es el encargado de hacer llegar al interior de los cilindros:",["El aire y el carburante, por separado","La mezcla de aire y carburante ya formada en el carburador","Solo el carburante, ya que el aire entra por el escape"],0,"n"]]},
 
@@ -245,5 +245,5 @@
  "x":"<b>Batería</b>: almacena electricidad.<br><b>Alternador</b>: movido por el motor mediante una <b>correa trapezoidal</b>; transforma movimiento en electricidad para <b>recargar la batería</b> y alimentar los aparatos.<br><b>Relé o solenoide</b>: elemento de <b>conexión a distancia</b>; recibe la orden de la llave de contacto y acciona el motor de arranque.",
  "q":[
   ["El alternador es arrastrado en rotación por el motor de combustión a través de:",["Una correa trapezoidal","Un engranaje del árbol de levas","El volante de inercia"],0,"n"],
-  ["El relé o solenoide del sistema de arranque es:",["Un elemento de conexión a distancia que acciona el motor de arranque al recibir la orden de la llave","El elemento que transforma la corriente alterna del alternador en continua","El elemento que almacena la energía eléctrica para el arranque"],0,"n"],
+  ["El relé o solenoide del sistema de arranque es:",["Un elemento de conexión a distancia que acciona el motor de arranque al recibir la orden de la llave","El elemento que transforma en continua la corriente alterna que produce el alternador","El elemento que almacena la energía eléctrica para el arranque"],0,"n"],
   ["¿Qué elemento transforma movimiento en electricidad para recargar la batería?",["El alternador","El motor de arranque","El relé"],0,"n"]]}]}]}

@@ -15,8 +15,8 @@
 {"t":"Fuego vs. incendio",
  "x":"<b>DRAE</b>: el fuego es calor y luz producidos por la combustión; el <b>incendio</b> es un fuego grande que destruye lo que no debería quemarse.<br><b>ISO 13943</b>: el fuego es una combustión <b>autosoportada, deliberada y controlada</b> en duración y extensión; el incendio es una combustión que se propaga <b>incontroladamente en el tiempo y en el espacio</b>.",
  "q":[
-  ["Según la ISO 13943, ¿qué es un incendio?",["Una combustión que se propaga incontroladamente en el tiempo y en el espacio","Una combustión autosoportada y controlada en su duración","Cualquier combustión con emisión de llamas"],0],
-  ["Según la ISO 13943, el fuego es una combustión…",["Autosoportada, puesta en marcha deliberadamente y controlada","Que destruye lo que no debería quemarse","Sin llama y con emisión de humo"],0],
+  ["Según la ISO 13943, ¿qué es un incendio?",["Una combustión que se propaga incontroladamente en el tiempo y en el espacio","Una combustión autosoportada, puesta en marcha a propósito y controlada","Cualquier combustión con emisión de llamas"],0],
+  ["Según la ISO 13943, el fuego es una combustión…",["Autosoportada, puesta en marcha deliberadamente y controlada","Que se propaga sin control en el tiempo y en el espacio","Sin llama y con emisión de humo"],0],
   ["¿Qué norma define el incendio como una combustión que se propaga incontroladamente en el tiempo y en el espacio?",["ISO 13943","UNE 23026","UNE EN 2","UNE EN 1568"],0,"n"]]},
 
 {"t":"La atmósfera",
@@ -77,7 +77,7 @@
  "q":[
   ["¿Cuál de estos es un agente pasivo de la combustión?",["El nitrógeno del aire","El oxígeno","Los radicales libres"],0],
   ["¿Cuáles de estos son agentes pasivos presentes en la combustión?",["CO₂, vapor de agua, hollín y nitrógeno","Oxígeno, radicales libres y vapor de agua","Hidrógeno, monóxido de carbono y nitrógeno"],0,"n"],
-  ["¿Cómo afectan los agentes pasivos a la combustión?",["Absorben calor sin participar en la reacción","Aceleran la reacción en cadena","Aportan oxígeno a la mezcla"],0,"n"]]},
+  ["¿Cómo afectan los agentes pasivos a la combustión?",["Absorben calor sin participar en la reacción","Aceleran la reacción sin consumirse en ella","Aportan oxígeno a la mezcla"],0,"n"]]},
 
 {"t":"Energía de activación",
  "x":"Es la <b>energía mínima</b> necesaria para iniciar la reacción. La aportan los focos de ignición: llamas, chispas, superficies calientes, brasas.<br>Orígenes: <b>químico, mecánico, eléctrico, térmico, biológico</b> (fermentación) y <b>natural</b> (rayos).",
@@ -103,7 +103,7 @@
 {"t":"La antigua clase E",
  "x":"La clase <b>E (fuegos eléctricos) ya no existe</b> en la normativa: la electricidad no es un combustible.<br>Si se corta la corriente, la clase la define el combustible (normalmente pasa a ser <b>clase A</b>).",
  "q":[
-  ["¿Por qué ya no se reconoce la clase E de fuegos eléctricos?",["Porque la electricidad no es un combustible","Porque se agrupó con la clase D","Porque es la actual clase F"],0],
+  ["¿Por qué ya no se reconoce la clase E de fuegos eléctricos?",["Porque la electricidad no es un combustible","Porque se agrupó con los fuegos de metales","Porque es la actual clase F"],0],
   ["¿Qué ocurre con la antigua clase E de fuegos (eléctricos)?",["Ya no existe en la normativa, porque la electricidad no es un combustible","Sigue vigente para fuegos en equipos con tensión eléctrica","Se ha sustituido por la clase F de fuegos eléctricos"],0,"n"],
   ["Si se corta la corriente, el fuego pasa normalmente a clase…",["A","B","C","D"],0,"n"],
   ["Arde un cuadro eléctrico y no se ha cortado la corriente. ¿Por qué no se dice que sea un fuego de clase E?",["Porque la electricidad es un riesgo, no un combustible","Porque la clase E se reserva para los metales","Porque la clase E solo existe en alta tensión"],0,"n"]]},
@@ -136,11 +136,11 @@
  "ic":"Humo negro",
  "q":[
   ["¿Qué sustancias indica un humo de color amarillo verdoso?",["Cloro","Yodo","Azufre"],0],
-  ["¿Qué suele indicar un humo negro y denso?",["Gran carga térmica, poco oxígeno y derivados del petróleo","Combustión libre con mucho oxígeno","Presencia de yodo"],0],
+  ["¿Qué suele indicar un humo negro y denso?",["Gran carga térmica, poco oxígeno y derivados del petróleo","Combustión libre, con mucho oxígeno y vapor de agua","Presencia de yodo"],0],
   ["¿A qué sustancia se asocia un humo de color violeta?",["Yodo","Cloro","Hidrocarburos"],0],
-  ["¿Qué indica un humo de color negro en un incendio?",["Gran carga térmica y poco oxígeno, como en plásticos, caucho o derivados del petróleo","Combustión con mucho oxígeno, con abundante vapor de agua","Presencia de azufre en el combustible"],0,"n"],
+  ["¿Qué indica un humo de color negro en un incendio?",["Gran carga térmica y poco oxígeno, como en plásticos, caucho o derivados del petróleo","Combustión libre con mucho oxígeno y abundante vapor de agua, como en vegetales","Presencia de azufre en el combustible"],0,"n"],
   ["¿Qué sustancia indica un humo de color amarillo?",["Azufre","Cloro","Yodo","Hidrocarburos"],0,"n"],
-  ["Un humo de color blanco suele indicar:",["Que el fuego arde libremente con mucho oxígeno, con abundante vapor de agua","Gran carga térmica y poco oxígeno, por plásticos o caucho","La presencia de cloro en el combustible"],0,"d"],
+  ["Un humo de color blanco suele indicar:",["Que el fuego arde libremente con mucho oxígeno, con abundante vapor de agua","Que hay gran carga térmica y poco oxígeno, por plásticos o caucho","La presencia de cloro en el combustible"],0,"d"],
   ["Un humo de color azul suele indicar la presencia de:",["Hidrocarburos","Yodo","Azufre"],0,"d"],
   ["¿Qué sustancia indica un humo de color azul?",["Hidrocarburos","Yodo","Cloro","Vegetales"],0,"d"]]},
 
@@ -177,7 +177,7 @@
   ["Según el manual de incendios (tema 9), ¿cuántas veces mayor es la afinidad del CO por la hemoglobina que la del oxígeno?",["260 veces","240 veces","210 veces"],0],
   ["¿Cómo es el monóxido de carbono respecto al aire?",["Más ligero","Más pesado","Igual de denso"],0],
   ["¿Cómo es el monóxido de carbono (CO) respecto al color y a la densidad?",["Incoloro y más ligero que el aire","Incoloro y más pesado que el aire","Amarillento y más pesado que el aire","Verdoso y más ligero que el aire"],0,"f"],
-  ["¿En qué tipo de combustión se forma el monóxido de carbono?",["Incompleta","Completa","Nuclear","Espontánea"],0,"n"],
+  ["¿En qué tipo de combustión se forma el monóxido de carbono?",["En la incompleta","En la completa","En la de los metales","En la latente, únicamente"],0,"n"],
   ["¿Qué compuesto forma el CO al unirse a la hemoglobina?",["Carboxihemoglobina","Metahemoglobina","Oxihemoglobina","Sulfohemoglobina"],0,"n"],
   ["Según el tema 9, la afinidad del CO por la hemoglobina respecto al O₂ es…",["260 veces mayor","60 veces mayor","200 veces mayor","30 veces menor"],0,"d"],
   ["¿Cuál es el rango de inflamabilidad del monóxido de carbono?",["12,5 % a 74 %","4,5 % a 45 %","5 % a 40 %","2 % a 15 %"],0,"d"],
@@ -186,7 +186,7 @@
 {"t":"Dióxido de carbono (CO₂)",
  "x":"Se forma en la combustión completa. Incoloro, inodoro, no inflamable.<br><b>Más pesado que el aire</b> (densidad relativa 1,52). <b>No es tóxico pero sí asfixiante</b>.",
  "q":[
-  ["¿Cómo es el CO₂ en cuanto a toxicidad y densidad?",["No tóxico pero asfixiante, y más pesado que el aire","Tóxico y más ligero que el aire","Inflamable y muy tóxico"],0],
+  ["¿Cómo es el CO₂ en cuanto a toxicidad y densidad?",["No tóxico pero asfixiante, y más pesado que el aire","Tóxico e irritante, y más ligero que el aire","Inflamable y muy tóxico"],0],
   ["¿Cómo es el dióxido de carbono (CO₂)?",["Asfixiante pero no tóxico, y más pesado que el aire","Tóxico y más ligero que el aire","Asfixiante y tóxico, y más ligero que el aire"],0,"n"],
   ["¿Cuál es la densidad relativa del CO₂ respecto al aire?",["1,52","0,97","2,5","0,5"],0,"n"]]},
 
@@ -203,7 +203,7 @@
  "x":"Ácido sulfhídrico o \"gas de alcantarilla\". Olor a <b>huevos podridos</b>; a <b>100 ppm o más paraliza el olfato</b>.<br>Más pesado que el aire. Por toxicidad está justo por debajo del HCN. Inflamable entre 4,5 % y 45 %.",
  "q":[
   ["¿A partir de qué concentración el sulfuro de hidrógeno paraliza el olfato?",["100 ppm","30 ppm","1.000 ppm"],0],
-  ["¿Qué gas huele a huevos podridos?",["Sulfuro de hidrógeno","Amoniaco","Fosgeno"],0],
+  ["¿Qué gas huele a huevos podridos?",["Sulfuro de hidrógeno","Dióxido de azufre","Fosgeno"],0],
   ["¿A qué huele el sulfuro de hidrógeno (H₂S)?",["A huevos podridos","A almendras amargas","A heno recién cortado","A cloro"],0,"n"],
   ["¿Qué efecto tiene el H₂S a concentraciones de 100 ppm o más?",["Paraliza el olfato","Aumenta el olfato","Se vuelve inodoro por su dilución","Pierde toxicidad"],0,"n"],
   ["¿Cuál es el rango de inflamabilidad del sulfuro de hidrógeno (H₂S)?",["4,5 % a 45 %","12,5 % a 74 %","5 % a 40 %","3 % a 15 %"],0,"d"]]},
@@ -212,7 +212,7 @@
  "x":"<b>Fosgeno</b> (COCl₂): por llamas sobre productos clorados como el <b>PVC</b>; en baja concentración huele a <b>heno recién cortado</b>; no es inflamable pero es comburente.<br><b>Dióxido de azufre</b> (SO₂): \"gas amigo\" porque se delata enseguida al irritar.<br><b>Ácido fluorhídrico</b>: ataca el vidrio; es el ácido de laboratorio más temido.<br><b>Cloro</b>: amarillo verdoso, 2,5 veces más pesado que el aire.",
  "q":[
   ["¿Qué gas se produce por el contacto de las llamas con PVC y huele a heno recién cortado en bajas concentraciones?",["Fosgeno","Amoniaco","Acroleína"],0],
-  ["¿Por qué se llama \"gas amigo\" al dióxido de azufre?",["Porque se delata enseguida al ser irritante","Porque no es tóxico","Porque extingue el fuego"],0],
+  ["¿Por qué se llama \"gas amigo\" al dióxido de azufre?",["Porque se delata enseguida al ser irritante","Porque extingue el fuego al desplazar el aire","Porque extingue el fuego"],0],
   ["El fosgeno se forma al arder productos clorados como…",["El PVC","El PET","La lana","El nailon"],0,"n"],
   ["El fosgeno (COCl₂):",["Se produce por la acción de las llamas sobre productos clorados como el PVC","En baja concentración huele a almendras amargas","Las dos son correctas"],0,"n"],
   ["El dióxido de azufre se denomina «gas amigo» porque…",["Se delata enseguida porque irrita","Es inodoro e incoloro pero inofensivo","Neutraliza a otros gases tóxicos del incendio"],0,"d"]]}]},
@@ -238,7 +238,7 @@
   ["¿Cuál es la temperatura de autoinflamación del gasoil?",["330 ºC","285 ºC","287 ºC","280 ºC"],0,"d"],
   ["¿Cuál es la temperatura de autoinflamación del butano?",["287 ºC","285 ºC","280 ºC","330 ºC"],0,"d"],
   ["¿Cuáles son las temperaturas de inflamación y autoinflamación de la madera?",["225 ºC y 280 ºC","60 ºC y 330 ºC","−39 ºC y 285 ºC","−60 ºC y 287 ºC"],0,"d"],
-  ["Señale la opción correcta respecto a la gasolina y el gasóleo:",["La gasolina tiene un punto de inflamación y un punto de autoinflamación más bajos que el gasóleo","El gasóleo tiene un punto de inflamación más bajo que la gasolina","Ambos tienen el mismo punto de autoinflamación"],0,"d"]]},
+  ["Señale la opción correcta respecto a la gasolina y el gasóleo:",["La gasolina tiene un punto de inflamación y un punto de autoinflamación más bajos que el gasóleo","El gasóleo tiene un punto de inflamación y un punto de autoinflamación más bajos que la gasolina","Ambos tienen el mismo punto de autoinflamación"],0,"d"]]},
 
 {"t":"Límites de inflamabilidad",
  "x":"<b>LII</b>: concentración mínima de vapor en aire que puede arder; por debajo falta combustible (mezcla pobre).<br><b>LSI</b>: concentración máxima; por encima falta comburente (mezcla rica).<br>Entre ambos está el <b>rango de inflamabilidad</b>, con el <b>punto ideal de combustión</b> y el <b>punto estequiométrico</b> (velocidad máxima, explosión).",
@@ -247,7 +247,7 @@
  "q":[
   ["Por encima del límite superior de inflamabilidad la mezcla no arde por falta de…",["Comburente","Combustible","Energía de activación"],0],
   ["¿En qué punto del rango de inflamabilidad la velocidad de reacción es máxima?",["Punto estequiométrico","Punto ideal de combustión","Límite inferior de inflamabilidad"],0],
-  ["¿Cómo es una mezcla por debajo del límite inferior de inflamabilidad (LII)?",["Pobre (falta combustible)","Rica","Explosiva","Ideal"],0,"n"],
+  ["¿Cómo es una mezcla por debajo del límite inferior de inflamabilidad (LII)?",["Pobre (falta combustible)","Rica (sobra combustible)","Explosiva","Ideal"],0,"n"],
   ["Por encima del límite superior de inflamabilidad la mezcla no arde porque:",["Es demasiado rica: falta comburente","Es demasiado pobre: falta combustible","No alcanza la energía de activación"],0,"n"]]},
 
 {"t":"Oxígeno mínimo",
@@ -269,8 +269,8 @@
  "x":"<b>Latente</b>: oxidación lenta <b>sin luz</b>; se nota por calor o humo; se propaga en combustibles porosos (carbón, algodón, poliuretano).<br><b>Incandescente</b>: sin llama pero <b>con luz</b> (ascuas).<br><b>Espontánea</b>: se inicia <b>sin aporte de calor externo</b>.",
  "q":[
   ["¿Qué combustión no tiene llama pero sí emite luz visible en forma de ascuas?",["Incandescente","Latente","Espontánea"],0],
-  ["¿Qué caracteriza a la combustión latente?",["No apreciarse luz, revelándose por aumento de temperatura o humo","Desarrollarse íntegramente en fase gaseosa","Iniciarse sin aporte de calor externo"],0],
-  ["¿Cómo es la combustión latente?",["Una oxidación lenta, sin llama ni luz, que se nota por el calor o el humo","Una oxidación rápida con llama visible","Una oxidación sin llama pero con luz, como las brasas","Una oxidación instantánea que provoca una explosión"],0,"n"],
+  ["¿Qué caracteriza a la combustión latente?",["No apreciarse luz, revelándose por aumento de temperatura o humo","Desarrollarse en fase gaseosa, con llama y mucha luz","Iniciarse sin aporte de calor externo"],0],
+  ["¿Cómo es la combustión latente?",["Una oxidación lenta, sin llama ni luz, que se nota por el calor o el humo","Una oxidación rápida con llama visible","Una oxidación sin llama pero con luz, como las brasas de carbón","Una oxidación instantánea que provoca una explosión"],0,"n"],
   ["Si bien ninguna de las dos genera llama, ¿cuál es la principal diferencia entre la combustión incandescente y la combustión latente?",["La incandescente emite luz (brasas) y la latente no","La latente emite luz (brasas) y la incandescente no","La incandescente desprende humo negro y la latente no","La incandescente acaba en explosión y la latente no"],0,"n"],
   ["Se propaga en combustibles porosos como carbón, algodón o poliuretano la combustión…",["Latente","Con llama","De premezcla","Detonación"],0,"d"],
   ["La combustión latente se caracteriza por:",["Una reacción exotérmica de reducción que se produce exclusivamente en fase gaseosa.","Una combustión que se inicia sin aporte de calor externo y se caracteriza por la emisión de chispazos intensos.","Una reacción exotérmica de oxidación lenta en la que no se aprecia luz."],2,"n","B26-18"]]},
@@ -280,7 +280,7 @@
  "q":[
   ["Una combustión cuyo frente avanza a más de 340 m/s es una…",["Detonación","Deflagración","Combustión normal"],0],
   ["¿Qué sobrepresión genera aproximadamente una deflagración?",["Entre 5 y 10 veces la presión inicial","Entre 20 y 40 veces la presión inicial","Entre 2 y 3 veces la presión inicial"],0],
-  ["¿Qué velocidad de propagación caracteriza a una deflagración?",["Más de 1 m/s pero subsónica","Más de 340 m/s","Menos de 1 m/s","Oxidación lenta"],0,"n"],
+  ["¿Qué velocidad de propagación caracteriza a una deflagración?",["Más de 1 m/s pero subsónica","Más de 340 m/s","Menos de 1 m/s, sin llama","Oxidación lenta"],0,"n"],
   ["¿Qué velocidad de propagación caracteriza a una detonación?",["Supersónica, superior a 340 m/s, con onda de choque","Subsónica, entre 1 y 340 m/s, sin onda de choque","Inferior a 1 m/s, con frente de llama visible"],0,"n"],
   ["¿Cuántas veces aumenta la presión en una deflagración?",["5 a 10 veces","2 a 3 veces","50 veces","Despreciable"],0,"d"],
   ["Una combustión cuyo frente avanza a una velocidad superior a 1 m/s pero inferior a la del sonido se denomina:",["Deflagración","Detonación","Combustión normal"],0,"d"]]},
@@ -299,7 +299,7 @@
   ["Un incendio en apilamientos de pacas de paja, con zonas ocultas a la observación, es de foco…",["Vertical","Plano","Alimentado"],0],
   ["Un escape de gas que mantiene el incendio desde una tubería es un foco…",["Alimentado","Plano","Vertical"],0],
   ["¿Qué ejemplo corresponde a un foco plano, en el que predomina el plano horizontal?",["Charcos de líquido","Pacas de paja","Escapes de gas","Apilamientos"],0,"n"],
-  ["¿Cómo se mantiene un foco alimentado?",["Por aporte de combustible desde depósitos o tuberías (p. ej. un escape de gas)","Por el aporte de aire de una ventana abierta","Por la combustión de la estructura del edificio","Por el calor acumulado en el suelo"],0,"n"]]},
+  ["¿Cómo se mantiene un foco alimentado?",["Por aporte de combustible desde depósitos o tuberías (p. ej. un escape de gas)","Por el aporte continuo de aire que entra por una ventana o una puerta abierta","Por la combustión de la estructura del edificio","Por el calor acumulado en el suelo"],0,"n"]]},
 
 {"t":"Por la superficie afectada",
  "x":"Grado I hasta 4 m² (<b>pequeño</b>); II de 4 a 10 m² (<b>mediano</b>); III de 10 a 100 m² (<b>grande</b>); desde 100 m² <b>de envergadura</b>, siempre que la altura de las llamas supere la diagonal media de la superficie. Si no, se considera grande.",
@@ -315,7 +315,7 @@
  "q":[
   ["¿Cómo se llama un pequeño incendio que puede sofocarse rápidamente con extintores estándar?",["Conato","Incendio parcial","Foco plano"],0],
   ["¿Con qué se sofoca un conato de incendio?",["Extintores estándar","Autobomba","Escalas","Equipos de rescate"],0,"n"],
-  ["En el incendio total se intenta evitar que pase a…",["Edificios colindantes","El tejado","El sótano","El garaje"],0,"n"]]},
+  ["En el incendio total se intenta evitar que pase a…",["Edificios colindantes","Plantas superiores","El sótano","El garaje"],0,"n"]]},
 
 {"t":"Evolución: 4 fases",
  "x":"<b>Inicio</b> → <b>Desarrollo</b> (el oxígeno permite combustión completa; en el techo se pueden superar 700 ºC) → <b>Propagación</b> (el calor se transmite por todos los medios; la radiación es relevante) → <b>Extinción</b>.",
@@ -330,7 +330,7 @@
  "q":[
   ["En un fuego exterior, ¿qué fracción aproximada del calor se transmite por radiación?",["Una tercera parte","Dos terceras partes","La mitad"],0],
   ["Los fuegos interiores consumen el oxígeno y crean alta…",["Presión y brasas","Humedad","Radiación","Velocidad"],0,"n"],
-  ["¿Qué caracteriza a los fuegos interiores según el temario?",["No se manifiestan en el exterior y consumen el oxígeno del interior","Se alimentan del aire exterior y se propagan rápido","Ceden al ambiente unos dos tercios del calor"],0,"n"]]}]},
+  ["¿Qué caracteriza a los fuegos interiores según el temario?",["No se manifiestan en el exterior y consumen el oxígeno del interior","Se alimentan del aire exterior y se manifiestan por la fachada","Ceden al ambiente unos dos tercios del calor"],0,"n"]]}]},
 
 {"nv":2,"t":"Transmisión del calor","c":[
 {"t":"Conducción",
@@ -353,7 +353,7 @@
  "x":"Transmisión mediante <b>ondas electromagnéticas</b>; no necesita medio material (calor del sol).<br>Se propaga en línea recta a la velocidad de la luz y en todas direcciones. En la combustión las emisiones son sobre todo <b>infrarrojas</b>.",
  "q":[
   ["La radiación térmica de una combustión ocupa principalmente la región del…",["Infrarrojo","Ultravioleta","Visible"],0],
-  ["¿Mediante qué se transmite el calor por radiación?",["Ondas electromagnéticas, sin necesidad de medio material","El contacto directo entre los cuerpos","El movimiento de un fluido caliente"],0,"n"],
+  ["¿Mediante qué se transmite el calor por radiación?",["Ondas electromagnéticas, sin necesidad de medio material","El contacto directo entre los cuerpos","El movimiento de un fluido caliente, líquido o gaseoso"],0,"n"],
   ["¿Qué tipo de emisiones predominan en la radiación de una combustión?",["Infrarrojas","Ultravioleta","Visibles","Gamma"],0,"n"]]}]},
 
 {"nv":2,"t":"Mecanismos de extinción","c":[
@@ -361,7 +361,7 @@
  "x":"Cada uno ataca un componente del tetraedro:<br><b>Desalimentación</b> → combustible.<br><b>Sofocación</b> → comburente.<br><b>Enfriamiento</b> → calor.<br><b>Inhibición</b> → reacción en cadena.",
  "q":[
   ["¿Qué mecanismo de extinción actúa sobre la reacción en cadena?",["Inhibición","Sofocación","Desalimentación"],0],
-  ["Cerrar la llave de paso de una tubería de gas en llamas es un ejemplo de…",["Desalimentación directa","Sofocación","Inhibición"],0],
+  ["Cerrar la llave de paso de una tubería de gas en llamas es un ejemplo de…",["Desalimentación directa","Sofocación por cierre","Inhibición"],0],
   ["¿Sobre qué elemento actúa la desalimentación?",["Sobre el combustible","Sobre el comburente","Sobre el calor","Sobre la reacción en cadena"],0,"n"],
   ["¿Sobre qué elemento actúa la sofocación?",["Sobre el comburente","Sobre el combustible","Sobre el calor","Sobre la reacción en cadena"],0,"n"],
   ["¿Sobre qué elemento actúa el enfriamiento?",["Sobre el calor","Sobre el combustible","Sobre el comburente","Sobre la reacción en cadena"],0,"n"],
@@ -391,9 +391,9 @@
 {"t":"Inhibición",
  "x":"También llamada <b>acción catalítica negativa</b>: el agente ocupa los <b>radicales libres</b> antes que el oxígeno y rompe la reacción en cadena.<br>Se usan <b>polvo químico seco y halones</b>. Muy eficaz, pero <b>no sirve en fuegos sin llama</b> (brasas).",
  "q":[
-  ["¿Por qué la inhibición no es eficaz en fuegos de brasas?",["Porque en los fuegos sin llama no hay reacción en cadena","Porque el polvo no llega a las brasas","Porque las brasas no tienen oxígeno"],0],
+  ["¿Por qué la inhibición no es eficaz en fuegos de brasas?",["Porque en los fuegos sin llama no hay reacción en cadena","Porque el agente extintor no llega a mojar las brasas","Porque las brasas no tienen oxígeno"],0],
   ["¿Qué otro nombre recibe la inhibición?",["Acción catalítica negativa","Inertización","Desalimentación indirecta"],0],
-  ["¿En qué fuegos no sirve la inhibición?",["En los que no tienen llama (brasas)","En los que tienen llama","En los de líquidos","En los de gases"],0,"n"],
+  ["¿En qué fuegos no sirve la inhibición?",["En los que no tienen llama (brasas)","En los que tienen llama","En los que hay líquidos ardiendo","En los de gases"],0,"n"],
   ["¿Qué agentes extintores actúan por inhibición de la reacción en cadena?",["Polvo químico seco y halones","Agua pulverizada y espuma","CO₂ y nitrógeno"],0,"n"]]}]},
 
 {"nv":3,"t":"El agua como agente","c":[
@@ -424,13 +424,13 @@
   ["¿Entre qué presiones trabajan los sistemas de agua nebulizada?",["4 y 200 bar","1 y 10 bar","200 y 400 bar"],0],
   ["El chorro compacto solo es adecuado para fuegos de clase…",["A","B","C","D"],0,"n"],
   ["¿Cuál es el modo más eficaz de aplicar agua?",["Pulverizada o en neblina","En chorro compacto","En chorro lleno","En cortina"],0,"n"],
-  ["Con chorro compacto participa en la extinción solo un…",["10-20 % del agua","50 %","80 %","95 %"],0,"d"]]},
+  ["Con chorro compacto participa en la extinción solo un…",["10-20 % del agua","50 % del agua","80 %","95 %"],0,"d"]]},
 
 {"t":"Limitaciones del agua",
  "x":"Es <b>conductora</b> de la electricidad. Más densa que muchos líquidos inflamables: se va al fondo y el combustible flota y se extiende.<br>Reacciona con Na o Al. Se congela por debajo de 4 ºC. A unos <b>3.222 ºC</b> se descompone en H₂ y O₂ y puede provocar explosiones.",
  "q":[
-  ["¿Qué ocurre si se echa agua sobre gasolina en un recipiente?",["El agua se va al fondo y la gasolina flota y puede extender el fuego","El agua diluye la gasolina por debajo del LII","La gasolina se disuelve y se apaga"],0],
-  ["¿Con qué sustancias reacciona peligrosamente el agua?",["Con el sodio o el aluminio","Con el hierro","Con el cobre","Con la madera"],0,"n"],
+  ["¿Qué ocurre si se echa agua sobre gasolina en un recipiente?",["El agua se va al fondo y la gasolina flota y puede extender el fuego","El agua diluye la gasolina y baja su concentración por debajo del LII","La gasolina se disuelve y se apaga"],0],
+  ["¿Con qué sustancias reacciona peligrosamente el agua?",["Con el sodio o el aluminio","Con el hierro o el acero","Con el cobre","Con la madera"],0,"n"],
   ["¿Qué le ocurre al agua a unos 3.222 ºC?",["Se descompone en H₂ y O₂","Se solidifica","Es inerte","Hierve de nuevo"],0,"n"]]},
 
 {"t":"Aditivos del agua",
@@ -528,20 +528,20 @@
   ["¿Qué gas limpio está formado por nitrógeno, argón y un 8 % de CO₂?",["IG-541 (Inergen)","IG-55 (Argonite)","IG-01","Halón 1301"],0,"n"],
   ["¿Cuál es la composición del Argonite (IG-55)?",["50 % N₂ y 50 % Ar","100 % Ar","52 % N₂, 40 % Ar, 8 % CO₂","Nitrógeno puro"],0,"n"],
   ["¿Qué es el IG-01?",["Un gas limpio de argón al 100 %","Un gas limpio de nitrógeno al 100 %","Un gas limpio de CO₂ al 100 %","Un gas limpio de helio al 100 %"],0,"n"],
-  ["El agente extintor IG-541 (Inergen) está compuesto por:",["52 % de nitrógeno, 40 % de argón y 8 % de dióxido de carbono","50 % de nitrógeno y 50 % de argón","100 % de argón"],0,"d"]]}]},
+  ["El agente extintor IG-541 (Inergen) está compuesto por:",["52 % de nitrógeno, 40 % de argón y 8 % de dióxido de carbono","50 % de nitrógeno, 42 % de argón y 8 % de helio","100 % de argón"],0,"d"]]}]},
 
 {"nv":1,"t":"Ventajas e inconvenientes de los agentes","c":[
 {"t":"Espumas: ventajas e inconvenientes",
  "x":"Son el agente más eficaz en fuegos de <b>clase B</b> y también actúan en clase A. <b>Inconvenientes</b>: usar más espumógeno del indicado por el fabricante resulta antieconómico y da espumas demasiado espesas, con peor fluidez y menor autonomía; una mezcla muy diluida da una espuma menos eficaz. Los espumógenos de media y alta expansión se mezclan al 1 %–3 %; los de baja y media, entre el 3 % y el 6 %.",
  "q":[
-  ["¿Qué ocurre si la espuma se prepara con más espumógeno del recomendado por el fabricante?",["Resulta antieconómica y la espuma es más espesa, con peor fluidez","Mejora la autonomía de la espuma","Aumenta su eficacia en fuegos de clase D","No tiene ninguna consecuencia"],0,"d"],
+  ["¿Qué ocurre si la espuma se prepara con más espumógeno del recomendado por el fabricante?",["Resulta antieconómica y la espuma es más espesa, con peor fluidez","Mejora la autonomía de la espuma, que además fluye mejor","Aumenta su eficacia en fuegos de clase D","No tiene ninguna consecuencia"],0,"d"],
   ["¿Para qué clase de fuegos es la espuma el agente más eficaz?",["Clase B","Clase D","Clase C"],0,"n"],
   ["¿En qué proporción se suelen mezclar los espumógenos de media y alta expansión?",["Entre el 1 % y el 3 %","Entre el 3 % y el 6 %","Entre el 6 % y el 10 %"],0,"n"]]},
 
 {"t":"Polvos: ventajas e inconvenientes",
  "x":"<b>Ventajas</b>: son dieléctricos, así que pueden usarse con corriente eléctrica si la tensión no supera 1.000 V (baja tensión). <b>Inconvenientes</b>: no son adecuados si hay equipos delicados implicados, y en metales activos que desprenden oxígeno (clase D) se descomponen y reavivan la combustión.",
  "q":[
-  ["¿Hasta qué tensión pueden usarse los polvos extintores en presencia de corriente eléctrica?",["1.000 V (baja tensión)","230 V","400 V","10.000 V"],0,"n"],
+  ["¿Hasta qué tensión pueden usarse los polvos extintores en presencia de corriente eléctrica?",["1.000 V (baja tensión)","230 V","400 V","10.000 V (alta tensión)"],0,"n"],
   ["¿Qué ocurre con los polvos en metales activos que desprenden oxígeno?",["Se descomponen y reavivan la combustión","Extinguen la reacción en cadena sin residuos","Forman una capa aislante que sofoca el fuego","Se licúan y enfrían el metal"],0,"n"],
   ["¿Por qué no se recomiendan los polvos extintores en una sala de servidores?",["Porque no son adecuados si hay equipos delicados","Porque conducen la electricidad","Porque solo sirven para fuegos de clase D"],0,"n"]]},
 
@@ -564,7 +564,7 @@
 {"t":"Fuego de gas: cómo actuar",
  "x":"Gases de clase C: propano, butano, metano, gas natural, <b>gas ciudad</b>, acetileno, hidrógeno.<br>Ante un fuego de gas por fuga: <b>no se extingue hasta estar seguro de poder cortar (interceptar) la fuga</b>. Si se apaga la llama con el gas saliendo, se forma una nube inflamable que puede explotar. Mientras, se deja arder de forma controlada y se <b>enfrían</b> los recipientes y lo expuesto con agua pulverizada.<br>En vehículos a gas en recinto confinado, si salta la válvula de sobrepresión: <b>no extinguir la antorcha</b> y proteger la zona.",
  "q":[
-  ["¿Cómo se afronta correctamente un fuego de gas ciudad o GLP por fuga?",["No se extingue hasta estar seguro de interceptar la fuga","Extinguiendo con polvo de inmediato","Extinguiendo con agua a chorro"],0],
+  ["¿Cómo se afronta correctamente un fuego de gas ciudad o GLP por fuga?",["No se extingue hasta estar seguro de interceptar la fuga","Extinguiendo con polvo de inmediato","Se extingue cuanto antes con polvo y luego se corta"],0],
   ["¿A qué clase de fuego pertenece el gas ciudad?",["C","B","A"],0],
   ["¿Cómo se afrontaría un fuego de gas ciudad o de gas licuado del petróleo de forma correcta?",["Extinguiendo con extintores de polvo","Extinguiendo con agua pulverizada","No se procederá a la extinción hasta no estar seguro de interceptar el conductor o cagar el escape"],2,"n","E21-28"]]},
 
@@ -574,4 +574,4 @@
   ["¿Cómo se llama la energía de un cuerpo debida a su velocidad y a su posición?",["Energía mecánica","Energía cinética","Energía potencial"],0],
   ["¿Qué energía depende de la altura?",["La potencial","La cinética","La térmica"],0],
   ["La energía que tiene un cuerpo debido a su velocidad y a su posición se denomina:",["Energía cinética","Energía potencial","Energía mecánica"],2,"n","E21-21"],
-  ["Si se duplica la velocidad de un cuerpo, su energía cinética:",["Se multiplica por cuatro","Se duplica","No cambia"],0,"n"]]}]}]}
+  ["Si se duplica la velocidad de un cuerpo, su energía cinética:",["Se multiplica por cuatro","Se multiplica por dos","No cambia"],0,"n"]]}]}]}

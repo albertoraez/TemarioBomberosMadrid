@@ -26,7 +26,7 @@
   ["¿Cómo es la fuerza eléctrica entre dos cargas del mismo signo?",["Repulsiva","Atractiva","Nula"],0],
   ["¿Qué ocurre entre cargas eléctricas del mismo signo?",["Se repelen","Se atraen","No interactúan","Se anulan"],0,"n"],
   ["¿Cómo se denomina la fuerza que existe entre dos cuerpos con distinta carga eléctrica y cómo reaccionan entre ellas?",["Entre las cargas eléctricas de dos cuerpos existe una fuerza de campo que es repulsiva para las cargas de signos opuestos y atractiva para las cargas del mismo signo. Esta fuerza se denomina fuerza eléctrica.","Entre las cargas eléctricas de dos cuerpos existe una fuerza eléctrica que es repulsiva para las cargas de signos opuestos y atractiva para las cargas del mismo signo. Esta fuerza se denomina fuerza de campo.","Entre las cargas eléctricas de dos cuerpos existe una fuerza eléctrica que es repulsiva para las cargas del mismo signo y atractiva para las cargas de signos opuestos. Esta fuerza se denomina fuerza de campo."],2,"n","E21-16"],
-  ["Un cuerpo con exceso de electrones, en contacto con otro con menos carga negativa:",["Le cede electrones, buscando el equilibrio","Le quita protones","Mantiene su carga sin cambios"],0,"n"]]},
+  ["Un cuerpo con exceso de electrones, en contacto con otro con menos carga negativa:",["Le cede electrones, buscando el equilibrio","Le quita electrones y aumenta su carga","Mantiene su carga sin cambios"],0,"n"]]},
 
 {"t":"Circuitos en serie y en paralelo",
  "x":"<b>Serie</b>: los receptores van uno tras otro; la <b>intensidad es la misma</b> y la tensión se reparte (divisores de tensión). Si uno se rompe, <b>todo el circuito se abre</b>. Baterías en serie: se suman las tensiones (2 × 12 V = 24 V).<br><b>Paralelo</b>: cada receptor tiene su línea; la <b>tensión es la misma</b> y la intensidad se reparte (divisores de intensidad). Si uno se rompe, el resto sigue.",
@@ -74,7 +74,7 @@
  "ic":"De la generación al consumo",
  "q":[
   ["¿Cómo se llama el conductor superior de menor sección de las líneas de más de 66 kV que hace de pararrayos?",["Hilo de guarda","Embarrado","Neutro"],0],
-  ["¿Qué es un reenganche automático?",["El cierre automático de la línea un tiempo después de su apertura","La conexión a tierra de la línea tras una avería","El corte definitivo del suministro tras una avería"],0],
+  ["¿Qué es un reenganche automático?",["El cierre automático de la línea un tiempo después de su apertura","La apertura automática de la línea un tiempo después de una avería","El corte definitivo del suministro tras una avería"],0],
   ["¿Cuántos aisladores llevan las líneas de más de 66 kV?",["Más de 6","Más de 4","Más de 10","Más de 2"],0,"n"],
   ["¿En cuánto tiempo máximo se realizan los reenganches automáticos en líneas de transporte?",["3 minutos","1 minuto","10 minutos","30 segundos"],0,"n"],
   ["Una línea eléctrica aérea con torres de celosía, hilo de guarda y más de 6 aisladores por cadena corresponde a una tensión:",["Superior a 66 kV","Entre 30 y 66 kV","Entre 1 y 30 kV"],0,"d"]]},
@@ -137,7 +137,7 @@
  "q":[
   ["Tocar la carcasa de un electrodoméstico con un fallo de aislamiento es un contacto…",["Indirecto","Directo","Por arco"],0],
   ["¿Qué es un contacto eléctrico directo?",["Tocar una parte activa","Tocar una masa puesta en tensión","Tocar la toma de tierra","Tocar un cable aislado"],0,"n"],
-  ["¿Qué es un contacto eléctrico indirecto?",["Tocar una masa puesta en tensión por un defecto, como la carcasa de un electrodoméstico","Tocar una parte activa de la instalación, como un cable pelado","Tocar una base de enchufe rota"],0,"n"]]},
+  ["¿Qué es un contacto eléctrico indirecto?",["Tocar una masa puesta en tensión por un defecto, como la carcasa de un electrodoméstico","Tocar una parte activa de la instalación, como un cable pelado o un borne sin proteger","Tocar una base de enchufe rota"],0,"n"]]},
 
 {"t":"Medidas de clase A y B",
  "x":"<b>Clase A</b> (impiden el paso de corriente): separación de circuitos, <b>pequeñas tensiones de seguridad</b>, aislamiento, alfombras aislantes, <b>conexiones equipotenciales</b> (obligatorias en baños).<br><b>Clase B</b> (corte automático): <b>puesta a tierra</b> de las masas e <b>interruptores diferenciales</b>.",
@@ -149,7 +149,7 @@
 {"t":"Las cinco reglas de oro",
  "x":"1. <b>Abrir con corte visible</b> todas las fuentes de tensión.<br>2. <b>Enclavar</b> los aparatos de corte.<br>3. <b>Comprobar la ausencia de tensión</b>.<br>4. <b>Poner a tierra y en cortocircuito</b>.<br>5. <b>Señalizar</b> la zona de trabajo.<br>En alta tensión todas son obligatorias.",
  "q":[
-  ["¿Cuál es la primera de las cinco reglas de oro?",["Abrir con corte visible todas las fuentes de tensión","Comprobar la ausencia de tensión","Poner a tierra y en cortocircuito"],0],
+  ["¿Cuál es la primera de las cinco reglas de oro?",["Abrir con corte visible todas las fuentes de tensión","Comprobar la ausencia de tensión","Poner a tierra y en cortocircuito las fuentes de tensión"],0],
   ["¿Cuál es la segunda de las cinco reglas de oro?",["Enclavar los aparatos de corte","Comprobar la ausencia de tensión","Señalizar la zona de trabajo"],0,"n"],
   ["¿Cuál es la tercera de las cinco reglas de oro?",["Comprobar la ausencia de tensión","Enclavar los aparatos de corte","Poner a tierra y en cortocircuito"],0,"n"],
   ["¿Cuál es la cuarta de las cinco reglas de oro?",["Poner a tierra y en cortocircuito","Comprobar la ausencia de tensión","Señalizar la zona de trabajo"],0,"n"]]},
@@ -176,7 +176,7 @@
   ["¿Cuál es el umbral de seguridad de intensidad para el cuerpo humano?",["30 mA","10 mA","100 mA"],0],
   ["¿Qué valor tiene el \"umbral de no soltar\"?",["10 mA","30 mA","1 mA"],0],
   ["Según el temario, para que se produzca fibrilación ventricular:",["Hace falta al menos 1 segundo de contacto","Solo se produce con tensiones superiores a 10.000 V","Las dos son correctas"],0,"n"],
-  ["Según el temario, el umbral de no soltar se debe a:",["La contracción muscular que impide soltar el conductor, a partir de unos 10 mA","La fibrilación ventricular, a partir de unos 30 mA","Las quemaduras producidas por tensiones altas"],0,"n"],
+  ["Según el temario, el umbral de no soltar se debe a:",["La contracción muscular que impide soltar el conductor, a partir de unos 10 mA","La fibrilación ventricular, que aparece siempre a partir de unos 30 mA","Las quemaduras producidas por tensiones altas"],0,"n"],
   ["¿Cuánto tiempo de contacto hace falta, como mínimo, para que se produzca la fibrilación ventricular?",["1 segundo","0,1 segundos","5 segundos","10 segundos"],0,"n"],
   ["En un accidente eléctrico con corriente alterna (50 Hz), ¿en qué rango aproximado de intensidad se produce el efecto de tetanización?",["Entre 10 A y 30 A, aunque depende del tiempo de exposición.","Entre 10 mA y 30 mA, aunque depende del tiempo de exposición.","A partir de 100 mA."],1,"n","B26-51"]]},
 
@@ -223,8 +223,8 @@
 {"t":"Rescate con presencia eléctrica",
  "x":"El <b>rescate es prioritario</b> sobre la extinción. Medios en AT: pértiga aislante, detector de tensión, pértiga y gancho de rescate, banqueta y alfombrilla, guantes dieléctricos.<br>Maquinista con la máquina en contacto con AT: debe <b>quedarse dentro</b> (<b>jaula de Faraday</b>). Si arde y no hay corte, <b>saltar lejos</b> sin tocarla y alejarse con <b>pasos cortos o saltando con los pies juntos</b>.",
  "q":[
-  ["¿Qué debe hacer el maquinista de una grúa en contacto con una línea de alta tensión si la máquina no arde?",["Permanecer en su interior, protegido por el efecto jaula de Faraday","Bajar inmediatamente caminando","Tocar el suelo con una mano para descargar"],0],
-  ["Si una máquina toca una línea de alta tensión y arde sin que se haya cortado la corriente, ¿cómo debe abandonarla el maquinista?",["Saltando lejos sin tocarla y alejándose con pasos cortos o saltos con los pies juntos","Bajando con cuidado, apoyando primero una mano en la máquina","Corriendo con zancadas largas para alejarse cuanto antes"],0],
+  ["¿Qué debe hacer el maquinista de una grúa en contacto con una línea de alta tensión si la máquina no arde?",["Permanecer en su interior, protegido por el efecto jaula de Faraday","Bajar cuanto antes, sin tocar a la vez la máquina y el suelo","Tocar el suelo con una mano para descargar"],0],
+  ["Si una máquina toca una línea de alta tensión y arde sin que se haya cortado la corriente, ¿cómo debe abandonarla el maquinista?",["Saltando lejos sin tocarla y alejándose con pasos cortos o saltos con los pies juntos","Bajando despacio, apoyando primero una mano en la máquina y después un pie en el suelo","Corriendo con zancadas largas para alejarse cuanto antes"],0],
   ["En un rescate con presencia eléctrica:",["El rescate es prioritario sobre la extinción","La extinción es prioritaria sobre el rescate","Hay que esperar siempre al corte antes del rescate"],0,"n"],
   ["¿Qué debe hacer un maquinista cuyo vehículo está en contacto con alta tensión?",["Quedarse dentro, que actúa como jaula de Faraday","Saltar inmediatamente con los pies separados","Bajar tocando a la vez la máquina y el suelo"],0,"n"]]},
 

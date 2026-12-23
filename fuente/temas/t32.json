@@ -5,7 +5,7 @@
 {"t":"El politraumatizado",
  "x":"OMS: herido traumático con una o más lesiones, de las que <b>al menos una supone riesgo vital</b>.<br>Los accidentes son la <b>4.ª causa</b> de muerte global y la <b>1.ª en menores de 45 años</b>. El trauma causa más de 5 millones de muertes al año.<br>Tráfico: <b>35 %</b> de los fallecidos por trauma. Caídas: <b>40 %</b> de los traumatizados, con pico hacia los 75 años.<br>Lesión más frecuente: <b>TCE (33-47 %)</b>, después tórax, extremidades y abdomen.",
  "q":[
-  ["¿Cómo define la OMS al politraumatizado?",["Herido traumático con al menos una lesión de riesgo vital","Herido con más de tres fracturas","Cualquier víctima de accidente de tráfico"],0],
+  ["¿Cómo define la OMS al politraumatizado?",["Herido traumático con al menos una lesión de riesgo vital","Herido con más de tres fracturas, aunque no haya riesgo vital","Cualquier víctima de accidente de tráfico"],0],
   ["¿Cuál es la lesión más frecuente en los traumatismos?",["El traumatismo craneoencefálico","El traumatismo abdominal","El traumatismo torácico"],0],
   ["¿De qué grupo de edad son los accidentes la primera causa de muerte?",["Menores de 45 años","Mayores de 65 años","Menores de 5 años"],0],
   ["¿Qué lugar ocupan los accidentes entre las causas de muerte globales?",["El 4.º","El 1.º","El 2.º","El 8.º"],0,"n"],
@@ -45,9 +45,9 @@
 {"t":"Control de la escena",
  "x":"Primero, <b>seguridad</b>: no intervenir si no está garantizada y pedir apoyo (más bomberos, policía…).<br>Evitar la «<b>visión en túnel</b>»: centrarse en lo más llamativo y pasar por alto riesgos o víctimas.",
  "q":[
-  ["¿Qué es la «visión en túnel» en una intervención?",["Centrarse en lo más llamativo y no ver otros riesgos o víctimas","Mirar solo por la ventanilla del vehículo","Usar linterna en espacios confinados"],0],
+  ["¿Qué es la «visión en túnel» en una intervención?",["Centrarse en lo más llamativo y no ver otros riesgos o víctimas","Mirar solo hacia delante mientras se conduce al siniestro","Usar linterna en espacios confinados"],0],
   ["Lo primero en el control de la escena es la…",["Seguridad","Rapidez","Extracción","Valoración"],0,"f"],
-  ["En el control de la escena, ¿qué es la «visión en túnel»?",["Centrarse en lo más llamativo y pasar por alto otros riesgos o víctimas","Atender primero a la víctima más grave","El estrechamiento del campo visual por el humo","Fijarse solo en los vehículos implicados"],0,"n"]]},
+  ["En el control de la escena, ¿qué es la «visión en túnel»?",["Centrarse en lo más llamativo y pasar por alto otros riesgos o víctimas","Atender primero a la víctima más grave, aunque haya otras más accesibles","El estrechamiento del campo visual por el humo","Fijarse solo en los vehículos implicados"],0,"n"]]},
 
 {"t":"Estimación inicial de gravedad",
  "x":"En <b>menos de 30 segundos</b>: consciencia, respiración (normal <b>12-16 rpm</b>), pulso (normal <b>60-100 lpm</b>), <b>relleno capilar</b> (menos de <b>3 s</b>) y respuesta neurológica <b>AVDN</b> (Alerta, Verbal, Dolor, No responde).<br><b>Ojo:</b> en el tema 20 lo normal es 10-20 rpm y menos de 2 s; en el tema 33, 12-20 rpm.<br>Potencialmente graves: caída de <b>más de 5 m</b>, onda expansiva, atrapamiento o aplastamiento, proyección fuera del vehículo, atropello, accidente a gran velocidad, supervivientes de un accidente con muertos.",
@@ -105,7 +105,7 @@
  "i":"img/t32_tablero_corto.webp",
  "ic":"Tablero espinal corto",
  "q":[
-  ["¿Para qué está diseñado el inmovilizador de columna tipo KED?",["Para pasar al paciente de sentado a tumbado en una excarcelación","Para el traslado del paciente en la ambulancia","Para inmovilizar solo el cuello del paciente"],0],
+  ["¿Para qué está diseñado el inmovilizador de columna tipo KED?",["Para pasar al paciente de sentado a tumbado en una excarcelación","Para trasladar al paciente tumbado dentro de la ambulancia","Para inmovilizar solo el cuello del paciente"],0],
   ["¿Qué cinchas del KED se abrochan primero?",["Las de los muslos","Las de frente y mentón","Las del pecho"],0],
   ["Colocado al revés, ¿qué permite inmovilizar el KED?",["Una fractura de cadera","Una fractura de clavícula","Un tobillo"],0],
   ["¿Para qué sirve el inmovilizador de columna tipo KED?",["Para pasar al paciente de sentado a tumbado","Para poner de pie al paciente","Para girar al paciente de prono a supino","Para colocar al paciente en posición lateral"],0,"n"],
@@ -128,7 +128,7 @@
  "i":"img/t32_rautek.webp",
  "ic":"Maniobra de Rautek",
  "q":[
-  ["¿Cuándo se usa la maniobra de Rautek?",["Para extraer a una víctima cuando su vida corre peligro inminente","Para colocar el collarín","Para voltear a un paciente boca abajo"],0],
+  ["¿Cuándo se usa la maniobra de Rautek?",["Para extraer a una víctima cuando su vida corre peligro inminente","Para colocar el collarín a una víctima sentada en su asiento","Para voltear a un paciente boca abajo"],0],
   ["En la maniobra de Rautek, ¿qué se comprueba antes de tirar de la víctima?",["Que las piernas no estén atrapadas","Que tenga el casco puesto","Que el motor esté en marcha"],0,"n"],
   ["En la maniobra de Rautek, tras quitar el cinturón y comprobar los pies, los brazos del rescatador se pasan:",["Bajo las axilas de la víctima","Bajo las rodillas de la víctima","Alrededor del cuello de la víctima"],0,"n"]]},
 
@@ -139,7 +139,7 @@
  "q":[
   ["¿Cuántas personas necesita como mínimo la técnica del puente holandés?",["4","2","3"],0],
   ["¿Quién dirige la movilización en bloque?",["El rescatador de la cabeza","El de los pies","El más veterano"],0],
-  ["¿Cuándo se usa la movilización en bandeja?",["Solo hay acceso a la víctima por un lado","Hay acceso por los dos lados","La víctima está sentada"],0],
+  ["¿Cuándo se usa la movilización en bandeja?",["Solo hay acceso a la víctima por un lado","Hay acceso a la víctima por los dos lados","La víctima está sentada"],0],
   ["¿Quién manda en las movilizaciones del paciente?",["El de la cabeza","El de los pies","El jefe","El sanitario"],0,"n"],
   ["En la movilización en bandeja, ¿por cuántos lados se accede a la víctima? (hacen falta al menos 3 personas)",["Por un solo lado","Por los dos lados","Por tres lados","Por la cabeza y los pies"],0,"n"]]},
 
@@ -154,15 +154,15 @@
 {"t":"Fracturas costales y esternal",
  "x":"Tórax: <b>2.ª causa de muerte</b> en el politraumatizado tras el TCE.<br><b>Costillas</b> (la lesión más frecuente): las <b>dos primeras</b> se asocian a lesión de aorta y tráquea (graves); de la <b>3.ª a la 7.ª</b>, a neumotórax y hemotórax; desde la 7.ª, a lesiones abdominales. Tratamiento: <b>analgesia</b> para que respire bien.<br><b>Esternón</b>: típica del conductor contra el volante y del anciano.",
  "q":[
-  ["La fractura de las dos primeras costillas se considera grave porque se asocia a…",["Lesiones de la aorta y del árbol traqueobronquial","Lesiones del bazo y del hígado","Neumotórax y hemotórax"],0],
+  ["La fractura de las dos primeras costillas se considera grave porque se asocia a…",["Lesiones de la aorta y del árbol traqueobronquial","Lesiones del bazo, del hígado y del diafragma","Neumotórax y hemotórax"],0],
   ["Las fracturas de costillas bajas (7.ª en adelante) pueden producir…",["Lesiones abdominales","Lesiones de aorta","TCE"],0],
   ["¿Qué lugar ocupa el trauma torácico entre las causas de muerte del politraumatizado?",["El 2.º, tras el TCE","El 1.º","El 3.º","El 4.º"],0,"n"],
-  ["Las dos primeras costillas se asocian a lesión de…",["De la aorta y la tráquea","Del hígado","Del bazo","Del riñón"],0,"n"]]},
+  ["Las dos primeras costillas se asocian a lesión de…",["De la aorta y la tráquea","Del hígado y del bazo","Del bazo","Del riñón"],0,"n"]]},
 
 {"t":"Volet costal y contusión pulmonar",
  "x":"<b>Volet (tórax inestable)</b>: dos o más costillas consecutivas rotas en dos o más puntos; el fragmento suelto se mueve de forma <b>paradójica</b> (hacia dentro al inspirar). Diagnóstico visual.<br><b>Contusión pulmonar</b>: hemorragia del tejido pulmonar junto a las fracturas; puede dar insuficiencia respiratoria. Oxígeno, analgesia y aviso precoz.",
  "q":[
-  ["¿Qué es el volet costal?",["Dos o más costillas consecutivas rotas en dos o más puntos","Una sola costilla rota en dos puntos","Una fractura de esternón con hundimiento"],0],
+  ["¿Qué es el volet costal?",["Dos o más costillas consecutivas rotas en dos o más puntos","Una sola costilla rota en dos o más puntos distintos","Una fractura de esternón con hundimiento"],0],
   ["¿Qué movimiento hace el fragmento del volet al inspirar?",["Se hunde hacia dentro, de forma paradójica","Sale hacia fuera, siguiendo al resto del tórax","Permanece inmóvil"],0],
   ["¿En cuántos puntos se rompen las costillas en el volet costal?",["En dos o más","En uno solo","En tres exactamente","En ninguno: se separan del esternón"],0,"n"],
   ["En el volet costal, ¿cómo se mueve el fragmento suelto?",["De forma paradójica","Igual que el resto del tórax","Siempre hacia fuera","De ninguna forma: queda fijo"],0,"n"]]},
@@ -201,10 +201,10 @@
  "x":"<b>Cerrados (85 %)</b>: desaceleración (cizallamiento) o compresión contra la pared. Clínica atípica: sospechar por el mecanismo.<br><b>Penetrantes (15 %)</b>: arma blanca, de fuego, asta de toro. Cualquier herida de las mamas a las ingles puede afectar al abdomen.<br>No retirar objetos clavados. <b>Evisceración</b>: no reintroducir; cubrir con paño estéril <b>húmedo</b>. Nada por boca. Traslado <b>semisentado con las piernas flexionadas</b>.",
  "q":[
   ["¿Qué porcentaje de los traumatismos abdominales son cerrados?",["85 %","50 %","15 %"],0],
-  ["¿Qué se hace ante una evisceración?",["Se cubre con un paño estéril húmedo sin reintroducirla","Se reintroducen las vísceras","Se cubre con un vendaje seco y apretado"],0],
+  ["¿Qué se hace ante una evisceración?",["Se cubre con un paño estéril húmedo sin reintroducirla","Se reintroducen las vísceras con un paño estéril","Se cubre con un vendaje seco y apretado"],0],
   ["¿En qué posición se traslada al paciente con trauma abdominal si es posible?",["Semisentado y con las piernas flexionadas","En Trendelenburg, con los pies elevados","En decúbito prono"],0],
-  ["Ante una evisceración:",["No se reintroducen las vísceras y se cubren con un paño estéril húmedo","Se reintroducen con cuidado y se venda el abdomen","Se cubren con un paño seco y se aplica presión"],0,"n"],
-  ["¿Cómo debe considerarse cualquier herida entre las mamas y las ingles?",["Puede afectar al abdomen y debe considerarse así","Es una herida leve si no sangra","Es exclusivamente torácica"],0,"n"]]}]},
+  ["Ante una evisceración:",["No se reintroducen las vísceras y se cubren con un paño estéril húmedo","Se reintroducen las vísceras y se venda el abdomen con un paño seco","Se cubren con un paño seco y se aplica presión"],0,"n"],
+  ["¿Cómo debe considerarse cualquier herida entre las mamas y las ingles?",["Puede afectar al abdomen y debe considerarse así","Es una herida leve si no sangra","Afecta solo al tórax y debe considerarse así"],0,"n"]]}]},
 
 {"nv":2,"t":"Traumatismo raquimedular","c":[
 {"t":"Lesión medular y recomendaciones",
@@ -221,8 +221,8 @@
  "q":[
   ["¿Cómo es el shock medular?",["Piel caliente y seca, pulso lento y tensión baja","Piel fría, pulso rápido y tensión alta","Fiebre y sudoración"],0],
   ["Al fijar al paciente al tablero, ¿qué se asegura primero?",["El torso","La cabeza","Las piernas"],0],
-  ["¿A quién se puede invitar a autoextraerse?",["Al consciente sin dolor ni signos neurológicos, sin tóxicos ni lesiones distractoras","A cualquier herido que pueda moverse por sí mismo","Solo a los niños mayores de 12 años"],0],
-  ["En un traumatizado, ¿dolor en qué zona obliga a inmovilizar la columna?",["En la línea media de la columna","En una extremidad","En el abdomen","En los ojos"],0,"n"],
+  ["¿A quién se puede invitar a autoextraerse?",["Al consciente sin dolor ni signos neurológicos, sin tóxicos ni lesiones distractoras","A cualquier herido que pueda moverse por sí mismo, aunque tenga dolor cervical","Solo a los niños mayores de 12 años"],0],
+  ["En un traumatizado, ¿dolor en qué zona obliga a inmovilizar la columna?",["En la línea media de la columna","En una de las extremidades","En el abdomen","En los ojos"],0,"n"],
   ["¿Cuál es un signo neurológico de lesión medular?",["Priapismo","Fiebre","Tos","Cianosis"],0,"n"]]}]},
 
 {"nv":2,"t":"Traumatismo craneoencefálico","c":[
@@ -244,10 +244,10 @@
  "i":"img/t32_ferulas.webp",
  "ic":"Férulas semirrígidas",
  "q":[
-  ["¿Cómo se inmoviliza una luxación?",["En la posición en que se encuentra","Reduciéndola primero","Con tracción"],0],
+  ["¿Cómo se inmoviliza una luxación?",["En la posición en que se encuentra","En la posición anatómica, reduciéndola","Con tracción"],0],
   ["¿Qué es un esguince de grado III?",["Una rotura completa del ligamento","Una distensión del ligamento","Una rotura parcial del ligamento"],0],
-  ["¿Qué debe abarcar la férula al inmovilizar una fractura?",["Las articulaciones proximal y distal a la fractura","Solo el foco de la fractura","El miembro completo y el tronco"],0],
-  ["¿Qué se pierde en una luxación?",["El contacto entre las superficies articulares","La continuidad del hueso","La continuidad del ligamento","La sensibilidad de la piel"],0,"n"]]},
+  ["¿Qué debe abarcar la férula al inmovilizar una fractura?",["Las articulaciones proximal y distal a la fractura","Solo el foco de la fractura y la articulación más próxima","El miembro completo y el tronco"],0],
+  ["¿Qué se pierde en una luxación?",["El contacto entre las superficies articulares","La continuidad del hueso","La continuidad de los ligamentos de la articulación","La sensibilidad de la piel"],0,"n"]]},
 
 {"t":"Fractura de pelvis",
  "x":"En el <b>10-20 %</b> de los grandes traumatizados. Puede causar un <b>shock hemorrágico</b> mortal; el sangrado suele ser <b>venoso</b> (arterial en el 10-20 %).<br>Es una <b>urgencia médica</b>: movilización mínima y siempre en bloque. En el inconsciente con sospecha, inmovilizar sistemáticamente.<br>Estabilizar con <b>sábana</b>, <b>cinturón pélvico</b> (TPOD) o colchón de vacío. Existen torniquetes abdominales y dispositivos de compresión inguinal.",
@@ -255,7 +255,7 @@
  "ic":"Cinturón pélvico",
  "q":[
   ["¿Cuál es el principal riesgo de la fractura de pelvis?",["El shock hemorrágico","La infección","La parálisis"],0],
-  ["¿Con qué se puede estabilizar la pelvis?",["Con una sábana o un cinturón pélvico","Con un collarín","Con una férula hinchable"],0],
+  ["¿Con qué se puede estabilizar la pelvis?",["Con una sábana o un cinturón pélvico","Con dos férulas hinchables en las piernas","Con una férula hinchable"],0],
   ["La fractura de pelvis aparece en… de los grandes traumatizados",["10-20 %","1 %","50 %","80 %"],0,"n"],
   ["En la fractura de pelvis, ¿cómo suele ser el sangrado?",["Venoso","Arterial","Capilar","Linfático"],0,"n"]]}]},
 
@@ -301,7 +301,7 @@
  "x":"La onda expansiva viaja a la velocidad del sonido o más y daña los órganos con aire: <b>pulmones, oído, intestino</b>.<br><b>Primarias</b>: por la onda (tímpano, pulmón, intestino, ojos).<br><b>Secundarias</b>: fragmentos y metralla.<br><b>Terciarias</b>: la víctima sale despedida (fracturas, aplastamientos).<br><b>Cuaternarias</b>: quemaduras, inhalación y choque emocional.",
  "q":[
   ["En una explosión, ¿de qué tipo son las lesiones por metralla?",["Secundarias","Primarias","Cuaternarias"],0],
-  ["¿Qué órganos daña la onda expansiva directamente?",["Los que contienen aire: pulmones, oído e intestino","Los huesos largos y la columna","La piel y el tejido muscular"],0],
+  ["¿Qué órganos daña la onda expansiva directamente?",["Los que contienen aire: pulmones, oído e intestino","Los macizos: hígado, bazo y riñones","La piel y el tejido muscular"],0],
   ["Las lesiones al ser lanzada la víctima contra un objeto son…",["Terciarias","Primarias","Secundarias"],0],
   ["¿Qué órganos daña sobre todo la onda expansiva de una explosión?",["Los que contienen aire (pulmones, oído, intestino)","Los más irrigados (bazo, hígado)","Los que contienen agua (riñones, vejiga)","Los huesos largos"],0,"n"],
   ["¿Qué producen las lesiones secundarias por explosión?",["Los fragmentos y la metralla","La onda expansiva","El calor de la explosión","El choque del cuerpo contra una pared"],0,"n"]]},
@@ -309,7 +309,7 @@
 {"t":"Aplastamiento y síndrome compartimental",
  "x":"Por atrapamientos largos, derrumbes, electricidad o aglomeraciones. Más de <b>4 h</b> puede ser muy grave; <b>8-10 h</b>, gangrena isquémica.<br>Idealmente, el equipo sanitario administra fluidos <b>antes de liberar</b>. Sin sanitarios: vía aérea, oxígeno, apoyo y <b>descompresión progresiva</b>.<br>Miembro a la altura del corazón. Las <b>5 P</b>: dolor (pain), ausencia de pulso, parálisis, palidez y parestesias. Evitar férulas neumáticas.",
  "q":[
-  ["¿Cuáles son las 5 P del síndrome compartimental?",["Dolor, ausencia de pulso, parálisis, palidez y parestesias","Presión, pulso, pupilas, piel y postura","Palidez, pérdida, parada, pulso y peso"],0],
+  ["¿Cuáles son las 5 P del síndrome compartimental?",["Dolor, ausencia de pulso, parálisis, palidez y parestesias","Presión, ausencia de pupilas, piel fría, postura y parálisis","Palidez, pérdida, parada, pulso y peso"],0],
   ["En el síndrome por aplastamiento, ¿a qué altura se mantiene el miembro afectado?",["A la altura del corazón","Por encima del corazón","Por debajo del corazón"],0],
   ["Un atrapamiento con aplastamiento de más de… puede ser muy grave",["4 h","30 min","1 h","12 h"],0,"n"],
   ["¿A las cuántas horas aparece la gangrena isquémica en el aplastamiento?",["8-10 h","1-2 h","30 min","24 h"],0,"n"]]}]},
@@ -335,8 +335,8 @@
 {"t":"Hemorragias",
  "x":"<b>Arterial</b>: rojo vivo, a chorros con el pulso. <b>Venosa</b>: rojo oscuro, continua. <b>Capilar</b>.<br>Exteriorizadas: epistaxis (nariz), otorragia (oído), hematemesis (vómito), rectorragia, metrorragia.<br>Shock: pálido, frío, sudoroso, taquicárdico, pulso débil y relleno &gt;3 s.<br>Actuación: guantes, <b>compresión directa</b> y vendaje compresivo; si no basta, más compresas <b>sin quitar las primeras</b>; elevar si no hay fractura. <b>Torniquete</b> solo en amputaciones no controlables o aplastamientos; anotar la <b>hora</b>; hasta <b>2 horas</b> sin aflojar.",
  "q":[
-  ["¿Cómo es la hemorragia arterial?",["Rojo vivo y a chorros con el pulso","Rojo oscuro y continua","En sábana"],0],
-  ["Si el primer vendaje de una hemorragia se empapa, ¿qué se hace?",["Se ponen más compresas encima sin quitar las primeras","Se retira y se coloca uno nuevo limpio","Se coloca siempre un torniquete"],0],
+  ["¿Cómo es la hemorragia arterial?",["Rojo vivo y a chorros con el pulso","Rojo oscuro y de forma continua","En sábana"],0],
+  ["Si el primer vendaje de una hemorragia se empapa, ¿qué se hace?",["Se ponen más compresas encima sin quitar las primeras","Se retira con cuidado y se coloca uno nuevo limpio","Se coloca siempre un torniquete"],0],
   ["¿Cuánto tiempo puede estar un torniquete sin aflojar según las últimas investigaciones?",["Dos horas","15 minutos","Seis horas"],0],
   ["¿Qué es la otorragia?",["Sangrado por el oído","Sangrado por la nariz","Vómito de sangre"],0],
   ["Una herida sangra de forma continua, con sangre de color rojo oscuro. La hemorragia es:",["Venosa","Arterial","Capilar","Interna"],0,"n"],
@@ -355,7 +355,7 @@
   ["En la regla de los nueves, ¿qué porcentaje corresponde al tronco anterior?",["El 18 %","El 9 %","El 27 %","El 36 %"],0,"n"],
   ["Según la regla de los nueves de Wallace:",["Cada pierna corresponde al 18 %","Cada brazo corresponde al 18 %","Las dos son correctas"],0,"n"],
   ["En la regla de los nueves, ¿qué porcentaje corresponde a los genitales?",["El 1 %","El 9 %","El 2 %","El 0,5 %"],0,"n"],
-  ["¿Qué características tiene una quemadura de 2.º grado superficial?",["Ampollas, muy dolorosas, que curan en 10-15 días","Escara pálida que deja cicatriz","Blanca y acartonada, que no duele"],0,"n"],
+  ["¿Qué características tiene una quemadura de 2.º grado superficial?",["Ampollas, muy dolorosas, que curan en 10-15 días","Escara pálida, sin dolor, que deja cicatriz al curar","Blanca y acartonada, que no duele"],0,"n"],
   ["Según el tema 32: Atención al paciente politraumatizado, ¿qué tipo de quemadura es aquella que cura en 10 - 15 días?",["Primer grado","Segundo grado superficial","Segundo grado profundo"],1,"n","E26-68"],
   ["Dentro de las quemaduras, ¿cuál de ellas se caracteriza por provocar un enrojecimiento de la zona afectada (eritema)?",["Quemadura de primer grado (epidérmica)","Quemadura de segundo grado (dérmica superficial)","Quemadura de tercer grado (subdérmica)"],0,"n","E21-35"]]},
 
@@ -374,7 +374,7 @@
   ["Según el manual sanitario (tema 32), ¿cuántas veces más afinidad por la hemoglobina tiene el CO que el oxígeno?",["240","200","120"],0],
   ["¿De qué color puede verse la piel en la intoxicación por CO?",["Rojo cereza","Azul","Amarilla"],0],
   ["¿Por qué se llama «asesino silencioso» al monóxido de carbono?",["Porque es inodoro, insípido y no irrita","Porque es más pesado que el aire","Porque solo actúa durante el sueño"],0,"n"],
-  ["¿Cuál es el tratamiento de la intoxicación por CO?",["Sacar a la víctima y administrar oxígeno al 100 %","Administrar oxígeno al 21 % y reposo","Provocar el vómito y dar líquidos"],0,"n"],
+  ["¿Cuál es el tratamiento de la intoxicación por CO?",["Sacar a la víctima y administrar oxígeno al 100 %","Mantener a la víctima en reposo y administrar oxígeno al 21 %","Provocar el vómito y dar líquidos"],0,"n"],
   ["¿De qué es la principal causa de muerte precoz el monóxido de carbono?",["De los incendios","De los accidentes de tráfico","De las caídas","De los ahogamientos"],0,"n"]]},
 
 {"t":"Electrocución y fulguración",
@@ -402,7 +402,7 @@
  "q":[
   ["¿Qué caracteriza al golpe de calor?",["Temperatura alta sin sudoración","Sudoración abundante y temperatura normal","Temblores y piel fría"],0],
   ["¿Con qué temperaturas suele darse el golpe de calor, si las mínimas no bajan de 27 ºC?",["Con más de 32 ºC","Con más de 25 ºC","Con más de 40 ºC","Con más de 30 ºC"],0,"n"],
-  ["¿Qué característica tiene el golpe de calor además de la temperatura alta?",["Falta de sudor (anhidrosis)","Sudor profuso","Piel fría","Palidez"],0,"n"]]}]},
+  ["¿Qué característica tiene el golpe de calor además de la temperatura alta?",["Falta de sudor (anhidrosis)","Sudor frío y muy abundante","Piel fría","Palidez"],0,"n"]]}]},
 
 {"nv":2,"t":"Ampliación: clasificación de las heridas","c":[
 {"t":"Heridas según su profundidad y forma",

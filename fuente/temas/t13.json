@@ -70,7 +70,7 @@
 {"t":"Morfología",
  "x":"<b>Circular</b>: terreno plano, combustible homogéneo y <b>sin viento</b>.<br><b>Elíptica</b>: viento de dirección predominante, combustible homogéneo, terreno plano o pendiente regular.<br><b>Irregular</b>: viento variable, combustible heterogéneo y/o pendientes irregulares (la más común).",
  "q":[
-  ["¿En qué condiciones se produce un incendio de progresión circular?",["Terreno plano, combustible homogéneo y sin viento","Viento de dirección predominante","Pendientes irregulares"],0],
+  ["¿En qué condiciones se produce un incendio de progresión circular?",["Terreno plano, combustible homogéneo y sin viento","Terreno plano y viento de dirección predominante","Pendientes irregulares"],0],
   ["¿Qué condiciones producen una morfología circular del incendio forestal?",["La falta de viento","El viento fuerte y constante","La pendiente pronunciada","El viento variable"],0,"n"],
   ["¿Qué viento produce una morfología elíptica del incendio?",["El de dirección predominante","El de dirección variable","El viento nulo","El descendente"],0,"n"],
   ["¿Cuál es la morfología más común de un incendio forestal?",["Irregular","Circular","Elíptica"],0,"n"]]},
@@ -87,7 +87,7 @@
  "q":[
   ["¿A quién corresponde la competencia de prevención y extinción de incendios forestales en su territorio?",["A las comunidades autónomas","Al Estado","A los ayuntamientos"],0],
   ["La prevención y extinción de incendios forestales fue transferida a…",["Las comunidades autónomas","Los ayuntamientos","Las diputaciones","El Estado"],0,"n"],
-  ["Según la Ley de Montes, tras un incendio forestal:",["Hay obligación de restaurar el terreno y se prohíbe cambiar el uso forestal","El propietario puede cambiar el uso si restaura una parte","El terreno pasa a ser de titularidad autonómica"],0,"n"],
+  ["Según la Ley de Montes, tras un incendio forestal:",["Hay obligación de restaurar el terreno y se prohíbe cambiar el uso forestal","El propietario puede cambiar el uso forestal si restaura una parte del terreno","El terreno pasa a ser de titularidad autonómica"],0,"n"],
   ["Según la Ley de Montes, ¿cómo se organiza el mando en la extinción de un incendio forestal?",["Mando único, con un director técnico de la extinción","Mando compartido entre todas las administraciones","Mando militar en todos los casos"],0,"n"]]}]},
 
 {"nv":2,"t":"Transmisión del calor","c":[
@@ -116,7 +116,7 @@
  "x":"Proyección de pavesas que crea focos secundarios: el \"<b>salto de fuego</b>\". Más frecuente en <b>pinos con fuego de copas</b>, hasta <b>medio kilómetro</b>, en horas centrales, con 20–35 ºC, humedad del 20–50 % y viento <b>entre moderado y vivo (16–39 km/h)</b>.<br>Las más peligrosas: <b>piñas de pino carrasco</b> y <b>corteza de eucalipto</b>.",
  "q":[
   ["¿Con qué tipo de viento suelen darse las proyecciones de partículas en ignición en pinares con fuego de copas?",["Entre moderado y vivo","Viento fuerte o muy fuerte","Viento suave"],0],
-  ["¿Cuáles son las proyecciones más peligrosas según el manual?",["Las piñas de pino carrasco y la corteza del eucalipto","Las hojas de encina","Las pinochas de pino silvestre"],0],
+  ["¿Cuáles son las proyecciones más peligrosas según el manual?",["Las piñas de pino carrasco y la corteza del eucalipto","Las hojas de encina y las acículas de pino silvestre","Las pinochas de pino silvestre"],0],
   ["¿Qué produce el «salto de fuego»?",["La proyección de pavesas","La conducción por el suelo","La radiación de las llamas","La inversión térmica"],0,"n"],
   ["¿Qué distancia pueden alcanzar las partículas en ignición proyectadas?",["Medio kilómetro","10 metros","5 km","50 metros"],0,"n"],
   ["En el caso de un incendio de vegetación, la emisión de partículas en ignición se da con mas frecuencia en masas de pinos con fuegos en las copas, ¿con qué tipo de viento se suele dar este tipo de proyecciones?",["Entre moderado y vivo","Viento fuerte o vivo","Viento suave"],0,"n","E26-24"]]}]},
@@ -143,7 +143,7 @@
  "x":"<b>Solana</b>: más temperatura, vegetación más seca y menos combustible.<br><b>Umbría</b>: menos temperatura, vegetación más húmeda.<br>A mayor <b>altitud</b>, menos vegetación y menos combustible.<br>Barrancos estrechos con mucha pendiente propagan muy rápido.",
  "q":[
   ["¿Qué caracteriza a las laderas de solana?",["Mayor temperatura y vegetación más seca","Menor temperatura y más humedad","Más cantidad de combustible"],0],
-  ["¿Qué características tiene la solana?",["Más temperatura, vegetación más seca y menos combustible","Menos temperatura y vegetación más húmeda","Más humedad y más combustible"],0,"n"],
+  ["¿Qué características tiene la solana?",["Más temperatura, vegetación más seca y menos combustible","Menos temperatura, vegetación más húmeda y más combustible","Más humedad y más combustible"],0,"n"],
   ["¿Qué ocurre con la vegetación a mayor altitud?",["Menos vegetación y menos combustible","Más vegetación y más combustible","Vegetación más seca y más combustible"],0,"n"],
   ["Comparada con la solana, la umbría tiene:",["Menos temperatura y vegetación más húmeda","Más temperatura y vegetación más seca","La misma humedad y menos vegetación"],0,"n"]]}]},
 
@@ -169,7 +169,7 @@
  "i":"img/t13-vientos.webp",
  "ic":"Vientos de ladera y valle",
  "q":[
-  ["¿Cuándo soplan los vientos de ladera ascendentes?",["De día, desde las 8:00 h hasta la puesta del sol","De noche, de las 18:00 a las 5:00 h","Solo al amanecer y al atardecer"],0],
+  ["¿Cuándo soplan los vientos de ladera ascendentes?",["De día, desde las 8:00 h hasta la puesta del sol","De noche, desde la puesta del sol hasta las 5:00 h","Solo al amanecer y al atardecer"],0],
   ["Los vientos descendentes de ladera:",["Soplan de noche, de 1 a 10 km/h, y son laminares","Soplan de día, de 6 a 13 km/h, con turbulencias","Soplan de noche, de 6 a 13 km/h, con turbulencias"],0,"n"],
   ["¿Cómo son los vientos descendentes de ladera por la noche?",["Laminares","Turbulentos","Más fuertes","Cálidos"],0,"n"],
   ["Los vientos de valle son vientos secundarios caracterizados por:",["Por el día son ascendentes y por la noche descendentes.","Por el día descendentes y por la noche ascendentes.","Descendentes de día y descendentes de noche."],0,"n","B26-22"]]},
@@ -180,7 +180,7 @@
  "ic":"Torbellino de fuego",
  "q":[
   ["¿Cómo se denomina el viento tipo foehn en la Comunidad Valenciana y Murcia?",["Poniente","Levante","Cierzo"],0],
-  ["¿Qué es el foehn?",["Un viento muy cálido, seco e intenso que baja de zonas altas","Un viento frío y húmedo que sube desde el mar","Un viento ascendente de ladera durante el día"],0,"n"],
+  ["¿Qué es el foehn?",["Un viento muy cálido, seco e intenso que baja de zonas altas","Un viento frío y húmedo que sube desde el mar a las cumbres","Un viento ascendente de ladera durante el día"],0,"n"],
   ["Según el temario, los vientos tipo foehn:",["No suelen durar más de 3 días","Se han medido hasta 145 km/h con un 80 % de humedad","Las dos son correctas"],0,"n"]]},
 
 {"t":"Inversión térmica",
@@ -195,7 +195,7 @@
  "x":"<b>Tormenta ígnea</b>: el incendio crea su propio sistema de viento (efecto chimenea). <b>Pirocúmulo</b>: nube de fuego. <b>Reventón</b>: corriente descendente de la columna que se abre en abanico.<br>Condiciones de riesgo: <b>+30 ºC</b>, humedad <b>&lt;35 %</b>, viento <b>≥30 km/h</b>. Dos = <b>grave</b>; tres = <b>extremo</b>; tres + pendiente = extremo a nivel máximo.",
  "q":[
   ["Con temperatura de más de 30 ºC, humedad inferior al 35 % y viento de más de 30 km/h, el riesgo es…",["Extremo","Grave","Moderado"],0],
-  ["¿Qué es un pirocúmulo?",["Una nube de fuego que crea el propio incendio","Un viento descendente de ladera","Un remolino de aire caliente","Una pavesa de gran tamaño"],0,"n"],
+  ["¿Qué es un pirocúmulo?",["Una nube de fuego que crea el propio incendio","Un viento descendente de ladera","Un remolino de aire caliente junto a la cola","Una pavesa de gran tamaño"],0,"n"],
   ["¿Qué es el reventón en un incendio forestal?",["Una corriente descendente de la columna","Una corriente ascendente de la columna","Un remolino horizontal","Un viento lateral constante"],0,"n"]]}]},
 
 {"nv":3,"t":"Combustibles forestales","c":[
@@ -207,7 +207,7 @@
   ["¿Qué diámetro tiene un combustible forestal fino?",["0 a 5 mm","5 a 25 mm","25 a 75 mm"],0],
   ["¿Qué diámetro tiene el combustible forestal fino?",["0-5 mm","5-25 mm","25-75 mm","Más de 75 mm"],0,"n"],
   ["¿Qué diámetro tiene el combustible forestal mediano?",["25-75 mm","0-5 mm","5-25 mm","Más de 75 mm"],0,"n"],
-  ["¿Por qué arde antes la hojarasca que un tronco?",["Porque pierde antes la humedad, al ser más pequeña","Porque tiene más poder calorífico","Porque contiene más agua"],0,"n"]]},
+  ["¿Por qué arde antes la hojarasca que un tronco?",["Porque pierde antes la humedad, al ser más pequeña","Porque tiene más poder calorífico, al ser más densa","Porque contiene más agua"],0,"n"]]},
 
 {"t":"Tiempo de retardo",
  "x":"Tiempo que tarda un combustible <b>muerto</b> en equilibrar su humedad con el ambiente.<br><b>1 hora</b>: &lt;6 mm (hierbas, pinocha). <b>10 horas</b>: 6 mm–2,5 cm. <b>100 horas</b>: 2,5–7,5 cm. <b>1.000 horas</b>: 7,5–20 cm (cepas, troncos).",
@@ -230,7 +230,7 @@
 {"t":"Cantidad y continuidad",
  "x":"Pastos y arbustos: <b>1–10 t/ha</b>; matorrales: <b>10–40 t/ha</b>.<br>Cantidad <b>total</b>, <b>disponible</b> (la que arde de verdad) y <b>restante</b>.<br><b>Continuidad horizontal</b>: dirección y velocidad. <b>Vertical</b>: posibilidad de pasar de superficie a copas.",
  "q":[
-  ["¿Qué influye en que un incendio de superficie pase a ser de copas?",["La continuidad vertical del combustible","La continuidad horizontal","La cantidad restante"],0],
+  ["¿Qué influye en que un incendio de superficie pase a ser de copas?",["La continuidad vertical del combustible","La continuidad horizontal de los pastos","La cantidad restante"],0],
   ["¿Qué cantidad de combustible por hectárea tienen los pastos y arbustos?",["1-10 t/ha","10-40 t/ha","50 t/ha","100 t/ha"],0,"n"],
   ["¿Qué cantidad de combustible por hectárea tienen los matorrales?",["10-40 t/ha","1-10 t/ha","40-100 t/ha","1 t/ha"],0,"n"]]},
 
@@ -250,8 +250,8 @@
  "q":[
   ["Un campo de cereal sin cosechar con pasto de 1 m de altura corresponde al modelo…",["3","1","8"],0],
   ["¿Qué modelo corresponde a bosques cerrados con hojarasca compacta y fuegos superficiales lentos?",["Modelo 8","Modelo 4","Modelo 12"],0],
-  ["¿Qué combustible describe el modelo 3 de Rothermel?",["Pasto de 1 m, cereal sin cosechar","Matorral denso de 2 m","Hojarasca compacta","Pasto fino"],0,"n"],
-  ["¿Qué combustible describe el modelo 4 de Rothermel?",["Matorral denso de unos 2 m, con fuego rápido por las copas del matorral","Pasto de 1 m, como el cereal sin cosechar","Hojarasca compacta con fuegos lentos"],0,"n"]]},
+  ["¿Qué combustible describe el modelo 3 de Rothermel?",["Pasto de 1 m, cereal sin cosechar","Matorral denso de unos 2 m de alto","Hojarasca compacta","Pasto fino"],0,"n"],
+  ["¿Qué combustible describe el modelo 4 de Rothermel?",["Matorral denso de unos 2 m, con fuego rápido por las copas del matorral","Pasto de 1 m de alto, como el cereal sin cosechar, con fuego muy rápido","Hojarasca compacta con fuegos lentos"],0,"n"]]},
 
 {"t":"Inflamabilidad de especies",
  "x":"Elvira y Hernando (1989):<br><b>Muy inflamables casi todo el año</b>: brezo, eucalipto, pino carrasco, encina, romero, tomillo.<br><b>Muy inflamables en verano</b>: jara pringosa, albaida, espliego, esparto, pino piñonero, alcornoque…<br><b>Medianamente inflamables</b>: madroño, enebro, coscoja, quejigo.",
@@ -280,24 +280,24 @@
  "q":[
   ["Una nube de polen que parece humo se clasifica como humo…",["Falso","Ilegítimo","Legítimo"],0],
   ["El humo de una quema agrícola autorizada se clasifica, según su origen, como:",["Legítimo","Ilegítimo","Falso"],0,"n"],
-  ["¿De qué informa el volumen de la columna de humo?",["De la cantidad, el tipo y el área de combustible que arde","De la velocidad del viento en la base","Del origen legal o ilegal del incendio"],0,"n"]]},
+  ["¿De qué informa el volumen de la columna de humo?",["De la cantidad, el tipo y el área de combustible que arde","De la velocidad y la dirección del viento en la base","Del origen legal o ilegal del incendio"],0,"n"]]},
 
 {"t":"Humo: color",
  "x":"<b>Blanco</b>: pastizales, poca intensidad, combustible húmedo.<br><b>Blanco azulado</b>: pastos secos.<br><b>Gris café</b>: matorrales ralos.<br><b>Gris-negro</b>: matorral denso, eucalipto, pinar, encinar; <b>alta intensidad</b>.<br><b>Amarillo</b>: coníferas como el pino insigne.",
  "i":"img/t13-humocolor.webp",
  "ic":"Color del humo según el combustible",
  "q":[
-  ["¿Qué indica un humo gris-negro en un incendio forestal?",["Matorral denso, eucalipto o pinar y fuego de alta intensidad","Pastizal húmedo y poca intensidad","Bosque de coníferas como el pino insigne"],0],
+  ["¿Qué indica un humo gris-negro en un incendio forestal?",["Matorral denso, eucalipto o pinar y fuego de alta intensidad","Pastizal fino y algo húmedo, y fuego de poca intensidad","Bosque de coníferas como el pino insigne"],0],
   ["¿Qué indica una columna de humo blanco en un incendio forestal?",["Pastizales, poca intensidad o combustible húmedo","Matorral denso o arbolado, alta intensidad","Coníferas como el pino insigne"],0,"n"],
   ["¿Qué indica una columna de humo gris-negro en un incendio forestal?",["Matorral denso, eucalipto, pinar o encinar, con alta intensidad","Pastos secos o rastrojo, con una intensidad baja del fuego","Restos húmedos en combustión latente, casi sin llama"],0,"n"],
-  ["Una columna de humo amarilla en un incendio forestal suele indicar que arden:",["Coníferas como el pino insigne","Pastos secos","Matorrales ralos"],0,"n"]]},
+  ["Una columna de humo amarilla en un incendio forestal suele indicar que arden:",["Coníferas como el pino insigne","Pastos secos de verano","Matorrales ralos"],0,"n"]]},
 
 {"t":"Humo: ángulo",
  "x":"<b>Vertical (80–90º)</b>: poco viento, propagación lenta.<br><b>Diagonal (40–50º)</b>: vientos de unos 20–30 nudos; foco peligroso.<br><b>Tumbada (~20º)</b>: fuertes vientos en la base, posible estabilidad atmosférica.",
  "i":"img/t13-humoangulo.webp",
  "ic":"Ángulo de la columna de humo",
  "q":[
-  ["Una columna de humo con un ángulo de 40–50º indica…",["Vientos de unos 20–30 nudos y un foco peligroso","Poco viento y propagación lenta","Ausencia de viento"],0],
+  ["Una columna de humo con un ángulo de 40–50º indica…",["Vientos de unos 20–30 nudos y un foco peligroso","Vientos de menos de 5 nudos y un foco poco peligroso","Ausencia de viento"],0],
   ["¿Qué indica una columna de humo vertical (80-90º)?",["Poco viento y propagación lenta","Vientos de unos 20-30 nudos y foco peligroso","Fuertes vientos en la base"],0,"n"],
   ["¿Qué indica una columna de humo diagonal (40-50º)?",["Vientos de unos 20-30 nudos y un foco peligroso","Poco viento y propagación lenta","Fuertes vientos y posible estabilidad atmosférica"],0,"n"],
   ["En un incendio forestal se observa una columna de humo con una inclinación diagonal de unos 45º. Esto indica:",["Vientos de unos 20 a 30 nudos y un foco peligroso","Poco viento y propagación lenta","Fuertes vientos en la base y posible estabilidad atmosférica"],0,"d"],

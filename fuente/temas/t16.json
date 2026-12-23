@@ -13,7 +13,7 @@
   ["¿Qué materias comprende la clase 2 de mercancías peligrosas?",["Gases","Explosivos","Líquidos inflamables","Radiactivas"],0,"n"],
   ["¿Qué materias comprende la clase 3 de mercancías peligrosas?",["Líquidos inflamables","Gases","Sólidos inflamables","Comburentes"],0,"n"],
   ["¿Qué materias comprende la clase 5.1 de mercancías peligrosas?",["Comburentes","Peróxidos orgánicos","Tóxicas","Corrosivas"],0,"n"],
-  ["¿Qué materias comprende la clase 4.3 de mercancías peligrosas?",["Las que desprenden gases inflamables con el agua","Las de inflamación espontánea","Los sólidos inflamables","Las comburentes"],0,"d"],
+  ["¿Qué materias comprende la clase 4.3 de mercancías peligrosas?",["Las que desprenden gases inflamables con el agua","Las que se inflaman espontáneamente en el aire","Los sólidos inflamables","Las comburentes"],0,"d"],
   ["¿Qué materias comprende la clase 6.2 de mercancías peligrosas?",["Infecciosas","Tóxicas","Radiactivas","Peróxidos"],0,"d"],
   ["¿Qué materias comprende la clase 4.2 de mercancías peligrosas?",["Las de inflamación espontánea","Los sólidos inflamables","Los gases","Las corrosivas"],0,"d"]]},
 
@@ -44,7 +44,7 @@
  "q":[
   ["Un NIP precedido de X indica que la materia…",["Reacciona peligrosamente con el agua","Es un explosivo de la división 1.1","Es radiactiva y requiere blindaje"],0],
   ["¿Qué significa la cifra 0 en un NIP?",["Que no hay peligro secundario","Peligro máximo","Materia radiactiva"],0],
-  ["¿Qué indica el número de peligro (NIP) 33?",["Líquido muy inflamable","Gas tóxico","Corrosivo"],0],
+  ["¿Qué indica el número de peligro (NIP) 33?",["Líquido muy inflamable","Gas inflamable y tóxico","Corrosivo"],0],
   ["En el código NIP, la primera cifra 3 indica…",["Líquido inflamable","Gas","Comburente","Corrosivo"],0,"n"],
   ["En el código NIP, ¿qué indica la primera cifra 8?",["Corrosivo","Tóxico","Radiactivo","Comburente"],0,"n"],
   ["En el código NIP, ¿qué significa repetir la cifra 3 (33)?",["Muy inflamable","Poco inflamable","Líquido tóxico","Gas inflamable"],0,"n"],
@@ -144,12 +144,12 @@
   ["¿Qué situación requiere mayor caudal de alivio?",["Incendio externo","Efectos ambientales","Fallo de instrumentación"],0],
   ["Si se respeta el grado de llenado, la dilatación del líquido por el calor ambiental…",["No llega a producir rotura","Siempre provoca rotura","Provoca una BLEVE"],0],
   ["La causa de sobrepresión que exige mayor caudal de alivio es…",["El incendio externo","El sol","Fallos de válvulas","Fallos de instrumentación"],0,"n"],
-  ["La explosión de un recipiente a presión se produce cuando:",["Los sistemas de alivio fallan o no compensan el aumento de presión","Se supera cualquier temperatura ambiente","Se abre la válvula de seguridad"],0,"n"]]},
+  ["La explosión de un recipiente a presión se produce cuando:",["Los sistemas de alivio fallan o no compensan el aumento de presión","Los sistemas de alivio se abren antes de tiempo y baja la presión","Se abre la válvula de seguridad"],0,"n"]]},
 
 {"t":"Consecuencias",
  "x":"Toda explosión genera una <b>onda de presión</b> y a menudo <b>proyección de fragmentos</b>. La fuga puede producir <b>bola de fuego</b>, explosión de nube de vapor, <b>incendio flash</b> o <b>nube tóxica</b>. El alcance depende de la energía interna del fluido.",
  "q":[
-  ["Toda explosión de un recipiente genera:",["Una onda de presión y, a menudo, proyección de fragmentos","Una bola de fuego y una nube tóxica","Un incendio flash y una nube de vapor"],0],
+  ["Toda explosión de un recipiente genera:",["Una onda de presión y, a menudo, proyección de fragmentos","Una bola de fuego y, a menudo, una nube de gases tóxicos","Un incendio flash y una nube de vapor"],0],
   ["¿Qué genera toda explosión?",["Una onda de presión","Una nube tóxica","Un incendio flash","Una bola de fuego"],0,"n"],
   ["¿De qué depende el alcance de una explosión física?",["La energía interna del fluido contenido","El material del que está hecho el recipiente","La temperatura ambiente en el momento de la rotura"],0,"n"],
   ["¿Cuál de estas es una posible consecuencia de la fuga de un recipiente a presión?",["Una nube tóxica","Un cortocircuito","Un golpe de ariete"],0,"n"]]}]},
@@ -172,14 +172,14 @@
   ["Según la UNE-EN 1089-3, ¿de qué color es la ojiva de una botella de oxígeno?",["Blanco","Negro","Azul"],0],
   ["La única información concreta del gas de una botella está en…",["La etiqueta","El color del cuerpo","El color de la ojiva"],0],
   ["En las botellas de gas, ¿dónde se indica el riesgo?",["En la ojiva","En el cuerpo","En la base","En el grifo"],0,"n"],
-  ["Según la UNE-EN 1089-3, el cuerpo de una botella de gas:",["Es de color libre, salvo en gases medicinales, y no informa del riesgo","Indica el riesgo principal del gas que contiene","Indica la presión de llenado del gas"],0,"n"]]}]},
+  ["Según la UNE-EN 1089-3, el cuerpo de una botella de gas:",["Es de color libre, salvo en gases medicinales, y no informa del riesgo","Es del color que indica el riesgo principal del gas que contiene","Indica la presión de llenado del gas"],0,"n"]]}]},
 
 {"nv":1,"t":"Materia, estados y cambios de estado","c":[
 {"t":"Átomo, isótopos y estados",
  "x":"<b>Átomo</b>: núcleo (protones +, neutrones sin carga) y corteza (electrones −, unas 2.000 veces más ligeros). <b>Número atómico Z</b> = protones. <b>Isótopos</b>: mismo Z, distinto número de neutrones (protio, deuterio, tritio); con exceso o defecto de neutrones son inestables y emiten radiación.<br>Condiciones de referencia: <b>20 ºC y 1 atm</b>.<br>· <b>Sólido</b>: volumen y forma constantes; fuerzas de atracción.<br>· <b>Líquido</b>: volumen constante, forma variable; atracción.<br>· <b>Gas</b>: volumen y forma variables; <b>repulsión</b>.",
  "q":[
   ["¿Qué indica el número atómico Z?",["El número de protones","El número de neutrones","La suma de protones y neutrones"],0],
-  ["¿Qué son los isótopos?",["Átomos con el mismo número de protones y distinto de neutrones","Átomos con distinto número de protones","Moléculas de un solo elemento"],0],
+  ["¿Qué son los isótopos?",["Átomos con el mismo número de protones y distinto de neutrones","Átomos con distinto número de protones y el mismo de neutrones","Moléculas de un solo elemento"],0],
   ["¿Qué fuerzas predominan en un gas?",["De repulsión","De atracción","Ninguna"],0]]},
 
 {"t":"Cambios de estado",
@@ -188,7 +188,7 @@
   ["Un gas pasa a líquido porque se le aumenta la presión. ¿Cómo se llama ese cambio de estado?",["Licuación","Condensación","Sublimación regresiva"],0,"n"],
   ["¿Cómo se llama el paso directo de sólido a gas?",["Sublimación","Fusión","Vaporización"],0],
   ["¿Dónde se produce la evaporación?",["En la superficie del líquido y a cualquier temperatura","En todo el volumen y en el punto de ebullición","Solo en sólidos"],0],
-  ["Al descargar un extintor de CO₂, ¿qué cambio de estado hace el gas al formar nieve?",["Sublimación regresiva","Fusión","Licuación"],0],
+  ["Al descargar un extintor de CO₂, ¿qué cambio de estado hace el gas al formar nieve?",["Sublimación regresiva","Fusión progresiva","Licuación"],0],
   ["¿Qué diferencia hay entre condensación y licuación?",["La condensación es el paso de estado gaseoso a estado líquido producido por la disminución de la temperatura, mientras que la licuación es el paso de estado gaseoso a líquido producido por aumento de la presión","La condensación es el paso de estado gaseoso a estado líquido producido por la disminución de la temperatura, mientras que la licuación es el paso de estado gaseoso a líquido producido por disminución de la presión","La condensación es el paso de estado gaseoso a estado líquido producido por el aumento de la temperatura, mientras que la licuación es el paso de estado gaseoso a líquido producido por disminución de la presión"],0,"n","E26-30"],
   ["En relación con la evaporación y la ebullición, ¿cuál de estas afirmaciones es correcta?",["La evaporación solo se produce en el punto de ebullición.","La ebullición afecta únicamente a la superficie del líquido.","La evaporación puede producirse a cualquier temperatura."],2,"n","B26-50"]]},
 
@@ -203,7 +203,7 @@
 {"t":"Propiedades químicas: pH e inflamabilidad",
  "x":"<b>pH</b> de 0 a 14; 7 neutro. <b>Ácidos</b> por debajo de 7 (fuertes 0-3: clorhídrico, sulfúrico, perclórico; débiles 5-7). <b>Bases</b> por encima de 7 (fuertes 12-14, débiles 8-11: amoniaco). Las bases dañan más los tejidos humanos.<br><b>LII/LSI</b>: butano 1,8-8,4 %; gasolina 1,4-7,6 %; hidrógeno 4,1-75,6 %.<br><b>Combustible vs. inflamable</b> (ITC de almacenamiento): <b>combustible</b> si su punto de inflamación es <b>igual o superior a 38 ºC</b>; <b>inflamable</b> si es <b>inferior a 38 ºC</b>.<br><b>Energía mínima de ignición</b>: butano 0,25 mJ; gas natural 0,28 mJ; hidrógeno 0,017 mJ. Evitar cargas electrostáticas.",
  "q":[
-  ["¿Cuándo se considera inflamable un líquido según la instrucción de almacenamiento?",["Si su punto de inflamación es inferior a 38 ºC","Si es igual o superior a 38 ºC","Si supera 60 ºC"],0],
+  ["¿Cuándo se considera inflamable un líquido según la instrucción de almacenamiento?",["Si su punto de inflamación es inferior a 38 ºC","Si su punto de inflamación es igual o superior a 38 ºC","Si supera 60 ºC"],0],
   ["¿Qué pH tiene un ácido fuerte?",["Entre 0 y 3","Entre 7 y 9","Entre 12 y 14"],0],
   ["¿Cuál tiene la energía mínima de ignición más baja?",["El hidrógeno","El butano","El gas natural"],0]]},
 
@@ -229,7 +229,7 @@
  "q":[
   ["¿Qué significa TLV/STEL?",["Exposición de no más de 15 minutos, no más de 4 veces al día y con 60 minutos entre exposiciones","Concentración que no debe superarse en ningún instante de la jornada, ni siquiera un momento","Concentración media a la que se puede estar expuesto 8 horas al día y 40 a la semana"],0],
   ["¿Qué es el TLV/C?",["La concentración que no debe sobrepasarse en ningún instante sin equipo de protección","La concentración media ponderada para 8 horas diarias y 40 semanales","La concentración que permite exposiciones de no más de 15 minutos"],0],
-  ["¿Qué significa IDLH (IPVS)?",["Inmediatamente peligroso para la vida o la salud","Límite de exposición diaria","Dosis efectiva"],0],
+  ["¿Qué significa IDLH (IPVS)?",["Inmediatamente peligroso para la vida o la salud","Límite máximo de exposición diaria sin protección","Dosis efectiva"],0],
   ["En el ámbito de la toxicología y la Prevención de Riesgos Laborales, ¿qué significa TLV/STEL?",["Aquella concentración que no debería ser sobrepasada en ningún instante, si no se utiliza un equipo de protección personal","Límites de concentración que permite realizar trabajos con una duración no superior a 15 minutos ni repetirse más de cuatro veces al día. Y en los que debe haber por lo menos un período de 60 minutos entre exposiciones sucesivas","Concentración promedio ponderada en el tiempo, calculada para una jornada laboral estándar de 8 horas diarias y 40 horas semanales, a la que casi todos los trabajadores pueden estar expuestos repetidamente sin sufrir daños a la salud"],1,"n","E26-29"]]}]},
 
 {"nv":2,"t":"Clases ADR, recipientes y números de peligro","c":[
@@ -244,7 +244,7 @@
 {"t":"Números de peligro particulares",
  "x":"Cifras del NIP: 2 gas · 3 líquido inflamable · 4 sólido inflamable · 5 comburente · 6 tóxico o infeccioso · 7 radiactivo · 8 corrosivo · 9 reacción violenta. Cifra doble = peligro intensificado; 0 = sin más; <b>X</b> = reacciona peligrosamente con el agua.<br>Particulares: <b>22</b> gas licuado refrigerado asfixiante · <b>333</b> líquido pirofórico · <b>44</b> sólido inflamable fundido en caliente · <b>539</b> peróxido orgánico inflamable · <b>606</b> materia infecciosa · <b>623</b> tóxica líquida que reacciona con el agua desprendiendo gases inflamables · <b>642</b> tóxica <b>sólida</b> que reacciona con el agua desprendiendo gases inflamables · <b>823 / 842</b> corrosiva líquida / sólida que reacciona con el agua · <b>90</b> peligrosa para el medio ambiente · <b>99</b> diversas en caliente.",
  "q":[
-  ["¿Qué significa el número de peligro 642?",["Materia tóxica sólida que reacciona con el agua desprendiendo gases inflamables","Materia tóxica líquida que reacciona con el agua","Materia infecciosa"],0],
+  ["¿Qué significa el número de peligro 642?",["Materia tóxica sólida que reacciona con el agua desprendiendo gases inflamables","Materia tóxica líquida que reacciona con el agua desprendiendo oxígeno","Materia infecciosa"],0],
   ["¿Qué significa el número de peligro 606?",["Materia infecciosa","Materia tóxica","Materia corrosiva"],0],
   ["En el número de identificación de peligro, el 0 indica:",["Que no hay más peligros que el de la primera cifra","Que la materia reacciona peligrosamente con el agua","Que la materia es radiactiva"],0],
   ["Según el reglamento ADR de transportes de mercancías peligrosas por carretera, ¿qué significa el número de identificación de peligro 642 marcado en el panel naranja?",["Materia tóxica sólida, que reacciona con el agua desprendiendo gases inflamables","Materia tóxica líquida, que reacciona con el agua desprendiendo gases inflamables","Materia infecciosa"],0,"n","E26-92"]]},
@@ -260,7 +260,7 @@
 {"t":"Código de cisterna: letras 2 a 4",
  "x":"Ejemplo L4BN (ácido sulfúrico), P22DH (cloro).<br>1.ª letra: <b>L</b> líquidos, <b>S</b> sólidos, <b>C</b> comprimidos, <b>P</b> licuados o disueltos, <b>R</b> licuados refrigerados.<br>2.ª: presión de cálculo (número en bar; <b>G</b> atmosférica para líquidos).<br>3.ª: aberturas. <b>A</b> en el fondo con 2 cierres; <b>B</b> en el fondo con 3 cierres; <b>C</b> por arriba, abajo solo orificios de limpieza; <b>D</b> por arriba, ninguna abertura bajo el nivel del líquido (cloro y muy tóxicos).<br>4.ª: <b>V</b> con dispositivo de aireación, <b>F</b> con válvula de seguridad, <b>N</b> no hermética, <b>H</b> hermética.",
  "q":[
-  ["En un código de cisterna, ¿qué indica la letra D en tercera posición?",["Llenado y vaciado por la parte superior, sin aberturas por debajo del nivel del líquido","Aberturas en el fondo con tres cierres en serie","Aberturas en el fondo con dos cierres en serie"],0],
+  ["En un código de cisterna, ¿qué indica la letra D en tercera posición?",["Llenado y vaciado por la parte superior, sin aberturas por debajo del nivel del líquido","Llenado o vaciado por el fondo, con tres cierres en serie e independientes entre sí","Aberturas en el fondo con dos cierres en serie"],0],
   ["En el código de una cisterna de mercancías peligrosas, ¿qué indica la letra H en cuarta posición?",["Cisterna cerrada herméticamente","Cisterna con válvula de seguridad","Cisterna de hidrocarburos"],0],
   ["En un código de cisterna, ¿qué indica la segunda posición?",["La presión de cálculo","El tipo de aberturas","La clase de materia transportada"],0,"n"]]},
 
@@ -283,7 +283,7 @@
 {"t":"Definición y etiqueta de los RTP",
  "x":"La <b>Ley 20/1986</b> define los residuos tóxicos y peligrosos como los materiales que, resultado de un proceso de producción o consumo, su productor destina al abandono y que contienen sustancias en cantidades o concentraciones que representan un riesgo para la salud o el medio ambiente. Llevan una <b>etiqueta</b> de al menos 10 × 10 cm con: el código de identificación del residuo, el nombre, dirección y teléfono del titular, la fecha de envasado y la naturaleza de los riesgos (<b>E</b> explosivo, <b>O</b> comburente, <b>F</b> inflamable, <b>T</b> tóxico, <b>Sn</b> nocivo, <b>Si</b> irritante, <b>C</b> corrosivo).",
  "q":[
-  ["Según la Ley 20/1986, ¿qué define a un residuo tóxico y peligroso?",["Contener sustancias en cantidades o concentraciones que representen un riesgo para la salud o el medio ambiente y que su productor destine al abandono","Contener sustancias tóxicas en cualquier concentración, aunque el productor los destine a su reutilización","Haber sido clasificados como mercancía peligrosa para su transporte por carretera"],0,"n"],
+  ["Según la Ley 20/1986, ¿qué define a un residuo tóxico y peligroso?",["Contener sustancias en cantidades o concentraciones que representen un riesgo para la salud o el medio ambiente y que su productor destine al abandono","Contener sustancias tóxicas en cualquier concentración, siempre que el productor las destine a su reutilización o reciclaje","Haber sido clasificados como mercancía peligrosa para su transporte por carretera"],0,"n"],
   ["¿Qué dimensiones mínimas tiene la etiqueta de un residuo tóxico y peligroso?",["10 × 10 cm","5 × 5 cm","20 × 15 cm","15 × 15 cm"],0,"n"],
   ["¿Qué letra de la etiqueta de un residuo peligroso indica que es comburente?",["La O","La C","La F","La T"],0,"n"]]}]},
 
@@ -292,5 +292,5 @@
  "x":"Es un método de control a considerar cuando el riesgo de extinguir supera al daño que causa el incendio. Ejemplo: es preferible dejar arder una fuga de <b>gas natural</b> ya inflamada y no extinguirla si no se está seguro de poder <b>cortar la fuga</b>. También cuando la extinción produciría grandes cantidades de agua contaminada.",
  "q":[
   ["¿Cuándo es preferible dejar arder una fuga de gas inflamada?",["Cuando no se está seguro de poder cortar la fuga","Siempre que la fuga sea de gas natural","Cuando el incendio afecta solo a la tubería de gas"],0],
-  ["¿En qué caso puede ser preferible no extinguir un incendio con mercancías peligrosas?",["Cuando el agua de extinción quedaría muy contaminada en gran cantidad","Cuando el incendio está en un recipiente cerrado","Siempre que haya materias de la clase 3"],0,"n"],
-  ["Dejar arder es un método de control que se valora cuando:",["El riesgo de extinguir supera al daño que causa el incendio","No hay agua disponible en la zona","La fuga puede cortarse con seguridad"],0,"n"]]}]}]}
+  ["¿En qué caso puede ser preferible no extinguir un incendio con mercancías peligrosas?",["Cuando el agua de extinción quedaría muy contaminada en gran cantidad","Cuando el incendio está en un recipiente cerrado y sin válvula","Siempre que haya materias de la clase 3"],0,"n"],
+  ["Dejar arder es un método de control que se valora cuando:",["El riesgo de extinguir supera al daño que causa el incendio","No hay agua disponible en la zona","La fuga puede cortarse con seguridad y rapidez"],0,"n"]]}]}]}

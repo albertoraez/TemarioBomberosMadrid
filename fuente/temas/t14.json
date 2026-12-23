@@ -8,7 +8,7 @@
   ["¿Qué sistema impide que el trabajador acceda a una zona con riesgo de caída?",["Retención","Sujeción","Anticaídas"],0],
   ["¿Cuál es la función de un sistema anticaídas?",["Detener la caída limitando la fuerza de choque","Impedir la caída libre","Posicionar al trabajador en suspensión"],0],
   ["¿Qué impide el sistema de retención?",["Entrar en la zona con riesgo de caída","Que se detenga una caída","Que el usuario se apoye en tensión","Trabajar en suspensión"],0,"n"],
-  ["¿Qué hace el sistema de sujeción?",["Sujeta al usuario para que se posicione en apoyo o en suspensión, pero no detiene caídas","Detiene la caída limitando la fuerza de choque","Impide que el trabajador entre en la zona con riesgo de caída"],0,"n"]]},
+  ["¿Qué hace el sistema de sujeción?",["Sujeta al usuario para que se posicione en apoyo o en suspensión, pero no detiene caídas","Detiene la caída del usuario limitando la fuerza de choque que recibe su cuerpo","Impide que el trabajador entre en la zona con riesgo de caída"],0,"n"]]},
 
 {"t":"Altura libre",
  "x":"Altura mínima de seguridad que debe haber <b>por debajo</b> de un anticaídas para que el usuario no choque contra un obstáculo.<br>Suma: distancia de parada o longitud del amarre, desgarro del absorbedor, altura media del usuario, margen de seguridad y alargamiento de la cuerda.",
@@ -63,7 +63,7 @@
 {"t":"Revisión y mantenimiento",
  "x":"Revisar cortes, daños en la camisa y discontinuidad del alma (<b>prueba del bucle</b>). Ante cualquier anomalía, <b>desechar</b>.<br>Cambiarla tras un choque o caída importante.<br>Antes del primer uso, <b>sumergirla en agua</b>: encoge en torno a un <b>2 %</b>.",
  "q":[
-  ["¿Por qué se sumerge en agua una cuerda nueva antes de marcar su longitud?",["Porque tiende a encoger en torno a un 2 %","Para eliminar el apresto","Para aumentar su elasticidad"],0],
+  ["¿Por qué se sumerge en agua una cuerda nueva antes de marcar su longitud?",["Porque tiende a encoger en torno a un 2 %","Para eliminar el apresto y ganar elasticidad","Para aumentar su elasticidad"],0],
   ["Antes del primer uso, la cuerda sumergida encoge en torno a un…",["2 %","10 %","20 %","0,2 %"],0,"n"],
   ["¿Con qué prueba se detecta la discontinuidad del alma de una cuerda?",["Con la prueba del bucle","Pesándola","Sumergiéndola en agua","Calentándola"],0,"n"]]}]},
 
@@ -81,7 +81,7 @@
  "i":"img/t14-factor.webp",
  "ic":"Factor de caída",
  "q":[
-  ["¿Cómo se calcula el factor de caída?",["Dividiendo la altura de la caída entre la longitud de cuerda que la detiene","Multiplicando la altura por el peso","Dividiendo la longitud de cuerda entre la altura"],0],
+  ["¿Cómo se calcula el factor de caída?",["Dividiendo la altura de la caída entre la longitud de cuerda que la detiene","Multiplicando la altura por el peso","Multiplicando la altura de la caída por la longitud de la cuerda"],0],
   ["¿Cuál es el factor de caída de una caída de 10 m con 5 m de cuerda?",["2","0,5","5"],0],
   ["Una caída de 10 m retenida por solo 1 m de cabo en una línea de vida de cable tiene un factor de caída:",["10, con riesgo de muerte","0,1, sin riesgo apreciable","2, el máximo posible"],0,"n"],
   ["Según el temario, el factor de caída disminuye:",["Al disponer de más cuerda para detener la caída","Al aumentar la altura de caída manteniendo la misma longitud de cuerda","Las dos son correctas"],0,"n"],
@@ -107,8 +107,8 @@
 {"t":"Concepto de doble cuerda",
  "x":"En rescate se emplean <b>al menos dos cuerdas</b> (no confundir con la cuerda \"de uso en doble\"):<br><b>Cuerda de tracción</b>: semiestática <b>tipo A</b>, de <b>10–11 mm</b>, para las maniobras.<br><b>Cuerda de vida o seguro</b>: normalmente <b>dinámica</b>, en un <b>SAS independiente</b>; nos sostiene si falla la de tracción.",
  "q":[
-  ["En el concepto de doble cuerda, ¿qué cuerda se usa para realizar las maniobras?",["La cuerda de tracción, semiestática de tipo A","La cuerda de vida, dinámica","Una cuerda de uso en doble"],0],
-  ["En el sistema de doble cuerda, ¿cómo es la cuerda de tracción?",["De tipo A, de 10-11 mm","De tipo B","Dinámica","Gemela"],0,"n"],
+  ["En el concepto de doble cuerda, ¿qué cuerda se usa para realizar las maniobras?",["La cuerda de tracción, semiestática de tipo A","La cuerda de vida, dinámica de uso simple","Una cuerda de uso en doble"],0],
+  ["En el sistema de doble cuerda, ¿cómo es la cuerda de tracción?",["De tipo A, de 10-11 mm","De tipo B, de 8-9 mm","Dinámica","Gemela"],0,"n"],
   ["En el sistema de doble cuerda, ¿cómo suele ser la cuerda de vida o seguro?",["Dinámica, instalada en un SAS independiente","Semiestática tipo A, en el mismo SAS que la de tracción","Semiestática tipo B, en el mismo SAS que la de tracción"],0,"n"]]},
 
 {"t":"El SAS",
@@ -125,7 +125,7 @@
  "ic":"Reparto de fuerzas según el ángulo",
  "q":[
   ["¿Qué ángulo no conviene superar en un triángulo de fuerzas?",["60º","90º","120º"],0],
-  ["En un SAS, el montaje en línea se utiliza:",["Con anclajes muy distanciados o de resistencia desigual, llevando la carga al anclaje principal","Para repartir la carga de forma multidireccional entre los anclajes","Cuando el ángulo entre anclajes supera los 60º"],0,"n"],
+  ["En un SAS, el montaje en línea se utiliza:",["Con anclajes muy distanciados o de resistencia desigual, llevando la carga al anclaje principal","Con anclajes próximos y de igual resistencia, para repartir la carga de forma multidireccional","Cuando el ángulo entre anclajes supera los 60º"],0,"n"],
   ["¿Qué ventaja tiene el triángulo de fuerzas en un SAS?",["Reparte la carga entre los anclajes en varias direcciones","Concentra la carga en el anclaje más resistente","Permite ángulos de hasta 120º sin sobrecargar los anclajes"],0,"n"]]},
 
 {"t":"Desviadores",
@@ -207,7 +207,7 @@
  "x":"Sistemas de protección para transitar o trabajar donde hay riesgo de caída; son <b>anticaídas</b>. Norma <b>UNE 795</b>.<br>Por temporalidad: <b>provisionales</b> o <b>definitivas</b>. Por plano: <b>horizontales</b> o <b>verticales</b>. Por material: <b>rígidas</b> (cable) o <b>flexibles</b> (cuerda).",
  "q":[
   ["¿Qué norma regula las líneas de vida y los anclajes?",["UNE 795","EN 892","EN 1891"],0],
-  ["Según el temario, las líneas de vida se clasifican por su material en:",["Rígidas, de cable, o flexibles, de cuerda","Provisionales o definitivas","Horizontales o verticales"],0,"n"],
+  ["Según el temario, las líneas de vida se clasifican por su material en:",["Rígidas, de cable, o flexibles, de cuerda","Provisionales o definitivas","Horizontales, de cable, o verticales, de cuerda"],0,"n"],
   ["Por el plano en que se instalan, las líneas de vida se clasifican en:",["Horizontales y verticales","Provisionales y definitivas","Rígidas y flexibles"],0,"n"]]},
 
 {"t":"Síndrome del arnés",
@@ -216,7 +216,7 @@
   ["¿A partir de cuántos minutos de suspensión inerte empiezan los síntomas del síndrome del arnés?",["Unos 10 minutos","Unos 30 minutos","Unos 60 minutos"],0],
   ["¿En qué situación aparece el síndrome del arnés?",["En la suspensión inerte de una víctima inconsciente colgada del arnés","En caídas con factor de caída superior a 2","Al utilizar cuerdas semiestáticas en lugar de dinámicas"],0],
   ["En el síndrome del arnés el arnés actúa como…",["Un torniquete","Un amortiguador","Una cuerda","Un freno"],0,"n"],
-  ["¿Qué órganos pueden colapsar en el síndrome del arnés?",["Los riñones y el corazón","Los pulmones","El cerebro","El hígado"],0,"n"]]},
+  ["¿Qué órganos pueden colapsar en el síndrome del arnés?",["Los riñones y el corazón","Los pulmones y el hígado","El cerebro","El hígado"],0,"n"]]},
 
 {"t":"Línea de vida horizontal",
  "x":"Una <b>línea de vida horizontal provisional</b> se monta tensando una cuerda entre dos anclajes; el tránsito se hace con un dispositivo de enganche que se desliza por ella. La <b>fija</b> es una instalación permanente de cable de acero, de uso repetido, y se revisa periódicamente.",
@@ -230,7 +230,7 @@
  "x":"Trabajo en altura: actividad con riesgo de caída a distinto nivel de más de <b>1,5 m</b> (también bajo nivel 0: pozos, zanjas de más de 1,5 m, que comparten rasgos con los espacios confinados).<br>Reglas: anclajes rigurosos y seguros (en rescate y tirolinas, <b>duplicar o triplicar</b>); el anticaídas va al punto <b>\"A\"</b> del arnés, no impide la caída, la detiene y limita la fuerza de choque; prever la <b>altura libre</b>; montajes simples y verificados; autoaseguramiento independiente; plan de evacuación. Los EPI son para <b>una sola persona</b> (dos solo excepcionalmente).",
  "q":[
   ["¿Desde qué diferencia de cota se considera trabajo en altura?",["Más de 1,5 m","Más de 2 m","Más de 3,5 m"],0],
-  ["¿A qué punto del arnés se conecta el sistema anticaídas?",["Al punto de enganche A","Al ventral","Al lateral"],0],
+  ["¿A qué punto del arnés se conecta el sistema anticaídas?",["Al punto de enganche A","Al ventral de sujeción","Al lateral"],0],
   ["Un bombero trabaja dentro de una zanja de 2 m de profundidad. A efectos preventivos:",["Se considera trabajo en altura, por superar 1,5 m","No es trabajo en altura, porque está bajo el nivel 0","Solo es trabajo en altura si supera los 3 m"],0,"n"]]},
 
 {"t":"Escaleras de mano",

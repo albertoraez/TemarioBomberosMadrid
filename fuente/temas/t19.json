@@ -9,12 +9,12 @@
   ["¿Cuál es la fase 2 del Procedimiento Unificado?",["Planes de excarcelación","Extracción","Atención a la víctima"],0],
   ["El manual básico de rescate en accidentes de tráfico es de…",["APRAT y DGT","AENOR","Protección Civil","AEMET"],0,"n"],
   ["Según el Procedimiento Unificado de rescate en accidentes de tráfico, la fase 1 «Atención a la víctima» incluye:",["Las dos son correctas","Emplazamiento y zonificación, reconocimiento y prioridades iniciales","Control de riesgos, estabilización, acceso inicial y cuidados de emergencia"],0,"n"],
-  ["Según el Manual básico de rescate en accidentes de tráfico de APRAT y la DGT, el procedimiento consta de tres fases, que son:",["Atención a la víctima, planes de excarcelación y extracción","Aproximación, estabilización y excarcelación","Reconocimiento, control de riesgos y traslado"],0,"d"]]},
+  ["Según el Manual básico de rescate en accidentes de tráfico de APRAT y la DGT, el procedimiento consta de tres fases, que son:",["Atención a la víctima, planes de excarcelación y extracción","Aproximación al lugar, estabilización del vehículo y excarcelación","Reconocimiento, control de riesgos y traslado"],0,"d"]]},
 
 {"t":"Vehículos prioritarios (RGC arts. 67 y 68)",
  "x":"Los vehículos de urgencia en servicio tienen <b>prioridad de paso</b> y pueden superar los límites de velocidad, con <b>uso ponderado</b> y extremando precauciones en intersecciones y semáforos.<br>Pueden incumplir los títulos II, III y IV del RGC, <b>salvo las órdenes y señales de los agentes</b>, que son siempre obligatorias.<br>En autopista o autovía, excepcionalmente: media vuelta, marcha atrás, sentido contrario <b>por el arcén</b> o cruzar la mediana.<br>Señales acústicas y luminosas <b>simultáneas hasta la detención</b>. Error común: llevar también la luz de avería; hay que usar los <b>intermitentes</b>.",
  "q":[
-  ["¿Qué normas debe respetar siempre un vehículo prioritario en servicio urgente?",["Las órdenes y señales de los agentes","Los límites de velocidad","Los semáforos en rojo"],0],
+  ["¿Qué normas debe respetar siempre un vehículo prioritario en servicio urgente?",["Las órdenes y señales de los agentes","Los límites de velocidad de la vía","Los semáforos en rojo"],0],
   ["En autovía, un vehículo de urgencia puede circular en sentido contrario…",["Por el arcén, excepcionalmente","Por cualquier carril","Nunca"],0],
   ["Durante el desplazamiento prioritario, para indicar maniobras se usan…",["Los intermitentes","La luz de avería","Las ráfagas"],0],
   ["Los vehículos prioritarios están en los arts. del RGC…",["67 y 68","10 y 11","20 y 21","90 y 91"],0,"n"],
@@ -25,7 +25,7 @@
  "q":[
   ["¿Quién determina la ubicación de los vehículos de emergencia en el lugar del accidente?",["La Guardia Civil de Tráfico (ATGC)","El mando de bomberos","El primer vehículo en llegar"],0],
   ["¿A qué servicio corresponde la certificación de fallecidos?",["A los servicios sanitarios","A los bomberos","A la Guardia Civil de Tráfico"],0],
-  ["En un accidente de tráfico, ¿de qué se encarga la Guardia Civil de Tráfico?",["Del control del tráfico y del atestado","De la extricación","De la atención sanitaria","Del corte de corriente"],0,"n"],
+  ["En un accidente de tráfico, ¿de qué se encarga la Guardia Civil de Tráfico?",["Del control del tráfico y del atestado","De la extricación y del balizamiento","De la atención sanitaria","Del corte de corriente"],0,"n"],
   ["Usted ha sido activado para acudir con un vehículo prioritario de bomberos a un accidente de tráfico en el que se han visto involucrados dos vehículos ligeros con 2 víctimas con atrapamiento mecánico en el p.k. 19,000 de la A-2 y a su llegada ya se encuentran en el punto los agentes de la autoridad responsables de la vigilancia, regulación y control de tráfico competentes y les indican dónde deben situar su vehículo. ¿cómo debe proceder?",["Nunca hacer caso en estas situaciones porque se trata de una emergencia propia de bomberos y nosotros somos los agentes de la autoridad competentes","Hacer caso omiso y estacionar mi vehículo de emergencias en el lugar que mejor se ajuste a las pautas de su procedimiento operativo de trabajo, aún sabiendo que son los agentes de la autoridad competentes en la regulación del tráfico","Hacer caso a las indicaciones del agente de la autoridad responsable en la regulación de tráfico y estacionar mi vehículo de emergencias donde me indique, a pesar de que sus indicaciones vayan en contra de las pautas de su procedimiento operativo de trabajo"],2,"n","E26-38"]]}]},
 
 {"nv":1,"t":"Emplazamiento y zonificación","c":[
@@ -42,10 +42,10 @@
 {"t":"Ubicación de los vehículos",
  "x":"Por orden de preferencia: <b>fuera de la plataforma</b> por la derecha → arcén derecho → arcén y parte del carril → carril derecho → calzada.<br>Estacionar <b>antes del accidente</b> en el sentido de la marcha, en paralelo al eje de la vía, como <b>barrera de protección</b>. A distancia segura y pensando en salir rápido.<br>Un vehículo de la ATGC queda siempre <b>en último lugar</b> preseñalizando.<br>Estacionar donde no lo indican los agentes es <b>infracción grave</b>.",
  "q":[
-  ["¿Dónde se estaciona preferentemente el vehículo de emergencia?",["Fuera de la plataforma por el margen derecho","En el carril izquierdo","Detrás del vehículo accidentado"],0],
+  ["¿Dónde se estaciona preferentemente el vehículo de emergencia?",["Fuera de la plataforma por el margen derecho","En el carril izquierdo","En la mediana, detrás del vehículo accidentado"],0],
   ["Estacionar un vehículo de urgencia donde no lo han fijado los agentes es una infracción…",["Grave","Leve","Muy grave"],0],
   ["El mejor lugar de estacionamiento de los vehículos de bomberos es…",["Fuera de la plataforma por la derecha","El carril izquierdo","El centro de la calzada","Antes en sentido contrario"],0,"n"],
-  ["¿Dónde se estaciona el vehículo en relación con el accidente?",["Antes del accidente en el sentido de la marcha, en paralelo al eje de la vía, como barrera de protección","Después del accidente en el sentido de la marcha, para facilitar la salida","Antes del accidente, en perpendicular a la vía, cortando todos los carriles"],0,"n"],
+  ["¿Dónde se estaciona el vehículo en relación con el accidente?",["Antes del accidente en el sentido de la marcha, en paralelo al eje de la vía, como barrera de protección","Después del accidente en el sentido de la marcha, para facilitar la salida","Antes del accidente, en perpendicular al eje de la vía, cortando todos los carriles de la calzada"],0,"n"],
   ["Atendiendo a las normas generales de ubicación de los vehículos de emergencias marcadas por el Manual de la DGT-APRAT, ¿cómo se debe estacionar el vehículo en su aproximación al lugar del incidente?",["Se debe estacionar en un punto anterior al punto del accidente en sentido de la marcha, ocupando la parte disponible del arcén derecho, y sin orientación alguna, es decir, en paralelo al eje longitudinal medio de la vía.","Se debe estacionar en un punto anterior al punto del accidente en sentido de la marcha, ocupando la parte disponible del arcén derecho con el vehículo orientado hacia el eje longitudinal de la vía en el sentido de la marcha.","Ninguna de las anteriores es correcta."],0,"n","E26-39"]]},
 
 {"t":"Señalización",
@@ -83,7 +83,7 @@
  "q":[
   ["Si hay que romper un cristal para acceder, se elige…",["El más alejado del herido","El parabrisas","El más cercano al herido"],0],
   ["¿Por qué se evita al principio acceder por el parabrisas laminado?",["Porque su corte genera polvo de vidrio dañino","Porque es imposible de cortar con las herramientas de rescate","Porque en él va alojado el airbag frontal"],0],
-  ["¿Cuál es la primera prioridad inicial en el rescate?",["El abordaje seguro del sanitario","La extricación","El corte de batería","El triaje"],0,"n"],
+  ["¿Cuál es la primera prioridad inicial en el rescate?",["El abordaje seguro del sanitario","La extricación rápida del herido","El corte de batería","El triaje"],0,"n"],
   ["¿Por qué lado del vehículo se accede al herido atrapado?",["Por el menos deformado","Por el más deformado","Siempre por el del conductor","Por el más bajo"],0,"n"],
   ["Si hay que romper un cristal del vehículo, ¿cuál se rompe?",["El más alejado del herido, protegiéndolo","El más cercano al herido, para acceder antes","El parabrisas laminado, por ser el más amplio"],0,"d"]]}]},
 
@@ -97,7 +97,7 @@
   ["¿Qué tipo de colisión es la más frecuente?",["Frontal","Lateral","Vuelco"],0],
   ["¿Qué significa SRS?",["Sistema de Retención Suplementario","Sistema de Rescate Seguro","Sensor de Rueda y Suspensión"],0],
   ["¿Qué función tiene la seguridad activa del vehículo?",["Prevenir el accidente","Reducir sus consecuencias","Avisar a emergencias","Proteger al rescatador"],0,"n"],
-  ["¿Qué función tiene la seguridad pasiva del vehículo?",["Reducir las consecuencias del accidente","Prevenir el accidente","Mejorar la frenada","Controlar la estabilidad"],0,"n"],
+  ["¿Qué función tiene la seguridad pasiva del vehículo?",["Reducir las consecuencias del accidente","Evitar que se produzca el accidente","Mejorar la frenada","Controlar la estabilidad"],0,"n"],
   ["¿Con qué sigla se conoce el sistema de airbag?",["SRS","ABS","ESP","ROPS"],0,"n"]]},
 
 {"t":"Componentes del airbag",
@@ -109,7 +109,7 @@
   ["Según el temario, el inflado de un airbag frontal dura unos:",["150 ms","15 ms","1,5 s"],0,"n"],
   ["¿Qué permite que el airbag se pueda disparar aunque se haya cortado la batería?",["Condensadores de reserva","Pilas","Fusibles","Baterías de litio"],0,"n"],
   ["En los componentes de un airbag, ¿qué elemento es el encargado de preparar la señal que viene del sensor de aceleración para que pueda ser examinada por la unidad central?",["Zona A/D.","Watch-Dog.","Amplificador y filtro."],2,"n","B26-35"],
-  ["En el sistema de airbag, la unidad de control (ECU) dispone de condensadores de reserva cuya función es:",["Mantener la capacidad de disparo aunque se desconecte la batería","Almacenar los datos del accidente","Reducir la velocidad de inflado del airbag"],0,"d"]]},
+  ["En el sistema de airbag, la unidad de control (ECU) dispone de condensadores de reserva cuya función es:",["Mantener la capacidad de disparo aunque se desconecte la batería","Almacenar los datos del accidente para analizarlo después","Reducir la velocidad de inflado del airbag"],0,"d"]]},
 
 {"t":"Generadores de gas",
  "x":"<b>Químico</b>: pastillas de <b>nitruro sódico</b> que generan un gas con un <b>99 % de nitrógeno</b>. Si se rompe el envase, las pastillas son <b>reactivas al agua y muy tóxicas</b>.<br><b>Presurizado</b>: botellas con gas hasta <b>900 bar</b>.<br><b>Híbrido</b>: combustible + gas a presión; el más usado en airbags de cortina.<br>Pueden ser de 1 o 2 etapas. La bolsa tiene orificios calibrados y va empolvada con fécula o talco.",
@@ -133,7 +133,7 @@
   ["¿Cuántos años de vida tiene un airbag?",["10","5","20"],0],
   ["¿Qué airbag identifica la sigla SRS?",["El frontal","El lateral","El de rodilla","El de cortina"],0,"n"],
   ["¿Qué airbag identifica la sigla SIPS?",["El lateral","El frontal","El de rodilla","El central"],0,"n"],
-  ["¿Cuántos años duran los airbags?",["10 años","5 años","20 años","3 años"],0,"n"]]}]},
+  ["¿Cuántos años duran los airbags?",["10 años","5 años","20 años","15 años"],0,"n"]]}]},
 
 {"nv":2,"t":"Control de riesgos: otros sistemas","c":[
 {"t":"Pretensores",
@@ -148,7 +148,7 @@
  "i":"img/t19-rops.webp",
  "ic":"Sistema ROPS",
  "q":[
-  ["¿Dónde está oculto el sistema ROPS?",["Tras los reposacabezas traseros","En los montantes A","En el techo"],0],
+  ["¿Dónde está oculto el sistema ROPS?",["Tras los reposacabezas traseros","Dentro de los montantes A y B","En el techo"],0],
   ["¿Qué activa el reposacabezas activo?",["La presión del cuerpo en la zona lumbar ante un alcance trasero","Un detonador controlado por la unidad del airbag","La deceleración medida por el sensor piezoeléctrico"],0],
   ["¿En qué vehículos van los ROPS o arcos antivuelco?",["En los descapotables","En los camiones","En las motos","En las furgonetas"],0,"n"],
   ["¿En cuánto tiempo aproximado se despliegan los ROPS y el reposacabezas activo?",["0,25 s","2 s","5 s","1 min"],0,"n"]]},
@@ -165,9 +165,9 @@
 {"t":"Objetivos de la estabilización",
  "x":"Evitar movimientos que agraven lesiones y crear un lugar de trabajo seguro.<br>Primero el <b>vehículo seguro</b> (maniobra rápida), luego la <b>estabilización</b> en la posición en que está.<br>Anula movimientos <b>horizontales, verticales y de balanceo</b>.<br><b>Nunca mover</b> un vehículo con víctimas, salvo riesgo incontrolable. Empezar por la parte <b>más insegura</b> y no estorbar los cortes posteriores.",
  "q":[
-  ["¿Qué movimientos anula la estabilización?",["Horizontales, verticales y de balanceo","Verticales, únicamente","De balanceo, únicamente"],0],
-  ["¿Por dónde se empieza a estabilizar?",["Por la parte más insegura","Por delante","Por detrás"],0],
-  ["En la estabilización, primero se asegura el vehículo; ¿y después?",["La estabilización en la posición en que está el vehículo","El corte del techo para crear espacio","La extracción inmediata de la víctima"],0,"n"]]},
+  ["¿Qué movimientos anula la estabilización?",["Horizontales, verticales y de balanceo","Horizontales y verticales, únicamente","De balanceo, únicamente"],0],
+  ["¿Por dónde se empieza a estabilizar?",["Por la parte más insegura","Por la parte más accesible","Por detrás"],0],
+  ["En la estabilización, primero se asegura el vehículo; ¿y después?",["La estabilización en la posición en que está el vehículo","El corte del techo para crear espacio cuanto antes","La extracción inmediata de la víctima"],0,"n"]]},
 
 {"t":"Sobre sus ruedas",
  "x":"La más sencilla: tiene 4 apoyos.<br>1) <b>Cuñas</b> a ambos lados de una o dos ruedas (movimiento longitudinal); quitar el contacto y echar el freno de mano.<br>2) <b>Calzos</b> lo más cerca de la amortiguación: <b>4 puntos</b> bajo los pilares A y C, y un <b>5º bajo el maletero</b> si hace falta.<br>Nada debe sobresalir de los bajos.",
@@ -175,10 +175,10 @@
  "ic":"Estabilización sobre sus ruedas",
  "q":[
   ["En la estabilización sobre ruedas, los calzos se colocan bajo los pilares…",["A y C","B","Solo bajo el maletero"],0],
-  ["¿Para qué se ponen cuñas en las ruedas?",["Evitar el desplazamiento longitudinal","Anular la amortiguación","Evitar el vuelco"],0],
+  ["¿Para qué se ponen cuñas en las ruedas?",["Evitar el desplazamiento longitudinal","Anular la amortiguación de las ruedas","Evitar el vuelco"],0],
   ["¿Cuántos apoyos hay en un vehículo sobre sus ruedas?",["4","2","3","6"],0,"n"],
   ["Al estabilizar un vehículo sobre sus ruedas, ¿dónde se ponen primero las cuñas?",["A ambos lados de una o dos ruedas","Solo delante de las 4 ruedas","Bajo el techo","Bajo los pilares A y C"],0,"n"],
-  ["Para estabilizar un vehículo que se encuentra sobre sus ruedas, los calzos se colocarán:",["Lo más cerca posible de la amortiguación, bajo los pilares A y C","Bajo el centro del vehículo, entre los ejes","Bajo los paragolpes delantero y trasero"],0,"d"]]},
+  ["Para estabilizar un vehículo que se encuentra sobre sus ruedas, los calzos se colocarán:",["Lo más cerca posible de la amortiguación, bajo los pilares A y C","En el centro del vehículo, entre los ejes y bajo el pilar B","Bajo los paragolpes delantero y trasero"],0,"d"]]},
 
 {"t":"Sobre el techo y sobre el lateral",
  "x":"<b>Sobre el techo</b>: evitar desplazamiento y balanceo. Tacos entre techo y suelo, puntales laterales y cuñas entre el capó y el suelo.<br><b>Sobre un lateral</b>: la posición <b>más inestable</b> (poco contacto y centro de gravedad alto). Secuencia: <b>1º calzos</b> bajo los montantes A, B y C; <b>2º tensar los puntales</b> en el lado bajo.",
@@ -186,12 +186,12 @@
  "ic":"Estabilización sobre un lateral",
  "q":[
   ["¿Cuál es la posición más inestable de un vehículo?",["Sobre un lateral","Sobre sus ruedas","Sobre el techo"],0],
-  ["En un vehículo sobre su lateral, ¿qué se hace primero?",["Colocar calzos bajo los montantes","Tensar los puntales","Cortar el techo"],0],
+  ["En un vehículo sobre su lateral, ¿qué se hace primero?",["Colocar calzos bajo los montantes","Tensar los puntales por el techo","Cortar el techo"],0],
   ["En un vehículo volcado sobre un lateral, después de calzar bajo los montantes A, B y C, se procede a:",["Tensar los puntales en el lado bajo","Retirar los calzos","Colocar tacos entre el techo y el suelo"],0,"n"]]},
 
 {"t":"Emergencia, compleja y acceso inicial",
  "x":"<b>Estabilización de emergencia</b>: el personal sujeta el vehículo mientras otro accede a la víctima grave.<br><b>Compleja</b>: 1) asegura, 2) apuntala imaginando hacia dónde se moverá, 3) <b>únelo todo</b>. Con un vehículo sobre otro: primero el de abajo.<br><b>Acceso inicial</b>: el mando asigna a un bombero buscar un acceso rápido. Si se abre una puerta en vuelco lateral, asegurarla.",
  "q":[
-  ["Con un vehículo encima de otro, ¿qué se asegura primero?",["Lo más urgente del vehículo de abajo","El de arriba","Ambos a la vez sin orden"],0],
+  ["Con un vehículo encima de otro, ¿qué se asegura primero?",["Lo más urgente del vehículo de abajo","Lo más urgente del vehículo de arriba","Ambos a la vez sin orden"],0],
   ["En la estabilización compleja, tras asegurar y apuntalar, ¿cuál es el paso siguiente?",["Unirlo todo","Cortar","Elevar","Girar el vehículo"],0,"n"],
   ["Unos bomberos sujetan el vehículo con las manos mientras un compañero accede a una víctima grave. Es una estabilización:",["De emergencia","Compleja","Secundaria"],0,"n"]]}]}]}

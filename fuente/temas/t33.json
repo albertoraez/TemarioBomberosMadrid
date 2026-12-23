@@ -31,9 +31,9 @@
 {"t":"Dolor torácico isquémico",
  "x":"Dolor <b>opresivo</b>, retroesternal o precordial, que puede irradiarse a brazos, cuello, mandíbula o espalda y <b>no cambia</b> con la postura ni la respiración.<br>Acompañantes: palidez, sudor frío, náuseas, disnea. Factores de riesgo: tabaco, obesidad, HTA, diabetes, edad &gt;65.<br><b>Ángor</b>: obstrucción incompleta; con el esfuerzo; <b>menos de 10-15 min</b>; cede con reposo o nitroglicerina.<br><b>Infarto (IAM)</b>: obstrucción completa; dolor continuo de <b>más de 15 min</b> que no cede.",
  "q":[
-  ["¿Cómo es el dolor torácico de origen cardiaco?",["Opresivo y no cambia con la postura ni la respiración","Punzante y aumenta al respirar","Localizado a punta de dedo"],0],
-  ["¿Qué diferencia al infarto del ángor?",["El dolor dura más de 15 minutos y no cede con reposo ni nitroglicerina","El dolor es más leve y dura menos de 10 minutos","El dolor aparece solo con el esfuerzo"],0],
-  ["¿Cómo es el dolor torácico isquémico?",["Opresivo, retroesternal o precordial, sin cambios con la postura ni la respiración","Punzante, que aumenta al respirar y al cambiar de postura","Limitado al brazo izquierdo, sin afectar al pecho"],0,"n"],
+  ["¿Cómo es el dolor torácico de origen cardiaco?",["Opresivo y no cambia con la postura ni la respiración","Punzante, y aumenta con la postura y la respiración","Localizado a punta de dedo"],0],
+  ["¿Qué diferencia al infarto del ángor?",["El dolor dura más de 15 minutos y no cede con reposo ni nitroglicerina","El dolor dura menos de 10 minutos y cede con reposo o nitroglicerina","El dolor aparece solo con el esfuerzo"],0],
+  ["¿Cómo es el dolor torácico isquémico?",["Opresivo, retroesternal o precordial, sin cambios con la postura ni la respiración","Punzante, en un costado, que aumenta al respirar y al cambiar de postura","Limitado al brazo izquierdo, sin afectar al pecho"],0,"n"],
   ["Además de palidez, sudor frío y náuseas, ¿qué síntoma acompaña al dolor torácico isquémico?",["Disnea","Fiebre","Tos","Diarrea"],0,"n"]]},
 
 {"t":"Actuación en el síndrome coronario agudo",
@@ -42,7 +42,7 @@
   ["¿Qué se debe tener preparado ante un síndrome coronario agudo?",["Un DESA","Un collarín","Una férula"],0],
   ["¿Se le da medicación al paciente con dolor torácico?",["No","Sí, una aspirina siempre","Sí, un analgésico"],0],
   ["En el síndrome coronario, ¿por debajo de qué saturación se da oxígeno?",["95 %","100 %","85 %","90 %"],0,"n"],
-  ["¿Cuál es la causa del síndrome coronario agudo?",["Una placa de ateroma en una arteria coronaria","Una disección de la aorta","Un trombo en la arteria pulmonar","Una compresión de la vena cava"],0,"n"]]}]},
+  ["¿Cuál es la causa del síndrome coronario agudo?",["Una placa de ateroma en una arteria coronaria","Una disección de la aorta","Un trombo procedente de las venas de las piernas","Una compresión de la vena cava"],0,"n"]]}]},
 
 {"nv":2,"t":"Arritmias, insuficiencia cardiaca y síncope","c":[
 {"t":"Arritmias",
@@ -80,14 +80,14 @@
   ["¿Qué diferencia la emergencia de la urgencia hipertensiva?",["Que hay lesión de órganos diana","La cifra de tensión","La edad del paciente"],0],
   ["¿Qué tensión sistólica define una crisis hipertensiva?",["180","140","160","200"],0,"n"],
   ["¿Qué tensión diastólica define una crisis hipertensiva?",["120","90","100","110"],0,"n"],
-  ["¿Qué diferencia a la emergencia hipertensiva de la urgencia hipertensiva?",["Que hay lesión de órganos diana (cerebro, corazón, riñón)","Que hay enrojecimiento de la piel","Que la tensión sube por la noche","Que aparecen edemas en los pies"],0,"n"],
+  ["¿Qué diferencia a la emergencia hipertensiva de la urgencia hipertensiva?",["Que hay lesión de órganos diana (cerebro, corazón, riñón)","Que hay enrojecimiento de la piel","Que la tensión sube por la noche y baja durante el día","Que aparecen edemas en los pies"],0,"n"],
   ["Se considera crisis hipertensiva cuando:",["La sistólica supera 180 mmHg o la diastólica supera 120 mmHg","La sistólica supera 140 mmHg o la diastólica supera 90 mmHg","La sistólica supera 160 mmHg o la diastólica supera 100 mmHg"],0,"d"]]},
 
 {"t":"Tromboembolismo pulmonar",
  "x":"Un trombo obstruye la arteria pulmonar; 3.ª enfermedad cardiovascular. Suele venir de una <b>trombosis venosa profunda</b> de las piernas (dolor, calor, hinchazón).<br>Riesgo: grandes traumatismos, <b>anticonceptivos</b>, inmovilidad (&gt;3 días encamado, viajes largos).<br>Síntomas: <b>disnea y taquipnea súbitas</b>, dolor torácico <b>punzante</b>, tos y hemoptisis, síncope, ansiedad.<br>Actuación: reposo absoluto <b>sentado (Fowler)</b> y oxígeno si hay compromiso.",
  "q":[
   ["¿De dónde procede habitualmente el trombo de un TEP?",["De una trombosis venosa profunda de las piernas","De la aurícula izquierda del corazón","De la arteria carótida"],0],
-  ["¿Cómo es el dolor torácico del TEP?",["Punzante (pleurítico)","Opresivo","Urente"],0],
+  ["¿Cómo es el dolor torácico del TEP?",["Punzante (pleurítico)","Opresivo (anginoso)","Urente"],0],
   ["El TEP suele venir de una trombosis venosa profunda de…",["Las piernas","Los brazos","El cuello","El abdomen"],0,"n"]]},
 
 {"t":"Tipos de shock",
@@ -99,7 +99,7 @@
   ["¿Qué shock cursa con bradicardia y piel caliente?",["El neurogénico","El hipovolémico","El cardiogénico"],0],
   ["¿Qué tipo de shock es el shock anafiláctico?",["Distributivo","Hipovolémico","Cardiogénico"],0],
   ["¿Por qué se produce el shock hipovolémico?",["Por pérdida de líquido o sangre","Por fallo de la bomba (corazón)","Por alteración del tono vascular","Por una obstrucción"],0,"n"],
-  ["¿Por qué se produce el shock cardiogénico?",["Por fallo de la bomba (corazón)","Por una hemorragia","Por una sepsis","Por una embolia"],0,"n"],
+  ["¿Por qué se produce el shock cardiogénico?",["Por fallo de la bomba (corazón)","Por pérdida de volumen (hemorragia)","Por una sepsis","Por una embolia"],0,"n"],
   ["¿Qué se entiende por hipoperfusión?",["El aumento del flujo sanguíneo generalizado en nuestro organismo.","Una parada cardiorrespiratoria.","La disminución del flujo sanguíneo generalizada en nuestro organismo (shock)."],2,"n","B26-71"]]},
 
 {"t":"Shock hipovolémico: fases y actuación",
@@ -131,7 +131,7 @@
  "q":[
   ["¿Qué es el tiraje?",["El hundimiento de la piel entre las costillas y sobre las clavículas al inspirar","El ruido áspero que se oye al espirar cuando se estrechan los bronquios","El movimiento rápido de las aletas de la nariz en cada respiración"],0],
   ["¿Qué indica el estridor?",["Una obstrucción de la vía aérea alta, como un cuerpo extraño o edema de laringe","Una acumulación de líquido en los alvéolos, como en un edema de pulmón","Una entrada de aire en la cavidad pleural, como en un neumotórax a tensión"],0],
-  ["¿Dónde se produce el hundimiento en el tiraje?",["Entre las costillas y sobre las clavículas","En el esternón, al espirar","En el abdomen, al inspirar","En el ombligo"],0,"n"],
+  ["¿Dónde se produce el hundimiento en el tiraje?",["Entre las costillas y sobre las clavículas","En el esternón y en las últimas costillas","En el abdomen, al inspirar","En el ombligo"],0,"n"],
   ["El estridor es un ruido áspero por obstrucción de…",["La vía aérea superior","Los bronquios","Los alvéolos","La pleura"],0,"n"]]},
 
 {"t":"Insuficiencia respiratoria aguda",
@@ -184,7 +184,7 @@
  "q":[
   ["¿Cuál es la tríada del síndrome meníngeo?",["Cefalea, fiebre y rigidez de nuca","Tos, fiebre y diarrea","Dolor torácico, disnea y sudor"],0],
   ["¿Cuándo aparece el delirium tremens tras dejar el alcohol?",["A partir de las 72 horas","A las 2 horas","A la semana"],0],
-  ["¿Qué es lo primero ante un paciente agitado?",["Garantizar la seguridad","Sujetarlo","Darle agua"],0],
+  ["¿Qué es lo primero ante un paciente agitado?",["Garantizar la seguridad","Sujetarlo entre varios","Darle agua"],0],
   ["Además de cefalea y fiebre, ¿qué incluye el síndrome meníngeo?",["Rigidez de nuca","Diarrea","Cianosis","Hipotermia"],0,"n"],
   ["¿Qué mortalidad tiene el delirium tremens sin tratamiento?",["20 %","5 %","50 %","1 %"],0,"n"]]},
 
@@ -198,8 +198,8 @@
 {"t":"Emergencias psiquiátricas",
  "x":"Alteración del pensamiento, la conducta o el ánimo que necesita <b>ayuda inmediata</b>. Lo primero: saber si el paciente es una <b>amenaza para sí mismo o para los demás</b>.<br><b>Para sí mismo</b>: conducta suicida o incapacidad de cuidarse (abandono de la higiene y la ropa, o <b>verbaliza intención de suicidio</b>).<br><b>Para los demás</b>: sube el tono de voz (amenazas, insultos), <b>tensión muscular</b> (se agarra a una silla), nerviosismo, hiperactividad (camina de un lado a otro, se retuerce las manos) y <b>evita el contacto visual</b>.<br>Trastornos de conducta: comportamientos persistentes y repetitivos que no respetan los derechos de otros ni las normas sociales.",
  "q":[
-  ["¿Qué es lo primero que hay que determinar ante una emergencia psiquiátrica?",["Si el paciente es una amenaza para sí mismo o para los demás","Si el paciente toma medicación psiquiátrica","Si el paciente tiene antecedentes de ingreso"],0],
-  ["¿Cuál de estos signos indica que el paciente puede ser una amenaza para los demás?",["Tensión muscular y evitar el contacto visual","Abandono de la higiene personal","Somnolencia y respiración lenta"],0],
+  ["¿Qué es lo primero que hay que determinar ante una emergencia psiquiátrica?",["Si el paciente es una amenaza para sí mismo o para los demás","Si el paciente toma medicación psiquiátrica o tiene antecedentes de ingreso","Si el paciente tiene antecedentes de ingreso"],0],
+  ["¿Cuál de estos signos indica que el paciente puede ser una amenaza para los demás?",["Tensión muscular y evitar el contacto visual","Abandono de la higiene personal y de la ropa","Somnolencia y respiración lenta"],0],
   ["¿Cuál de estos signos indica que el paciente puede ser una amenaza para sí mismo?",["Verbaliza su intención de suicidarse","Habla en un tono de voz muy alto","Camina de un lado a otro retorciéndose las manos"],0]]}]},
 
 {"nv":2,"t":"Embarazo, parto y neonato","c":[
@@ -227,7 +227,7 @@
 {"t":"Urgencias del embarazo",
  "x":"<b>Rotura prematura de membranas</b> y <b>parto prematuro</b> (&lt;37 semanas): traslado.<br><b>Preeclampsia</b>: hipertensión del embarazo; <b>eclampsia</b>: convulsiones; mortalidad perinatal del 15-30 %. Decúbito lateral izquierdo y traslado.<br><b>Placenta previa</b>: toda hemorragia del 3.er trimestre lo es hasta que se demuestre lo contrario; sangrado brusco <b>sin dolor</b>. <b>Nunca explorar</b> la vagina.<br><b>Desprendimiento de placenta</b>: muerte fetal en el 15 %; shock y coagulación intravascular diseminada.",
  "q":[
-  ["¿Qué es la eclampsia?",["La aparición de convulsiones en la embarazada","La rotura de la bolsa","Un sangrado del primer trimestre"],0],
+  ["¿Qué es la eclampsia?",["La aparición de convulsiones en la embarazada","La rotura prematura de la bolsa amniótica","Un sangrado del primer trimestre"],0],
   ["Ante una posible placenta previa, ¿se explora la vagina?",["No, nunca","Sí, para ver el sangrado","Solo si hay dolor"],0],
   ["¿Cómo es el sangrado de la placenta previa?",["Brusco y sin dolor","Con mucho dolor","Siempre escaso"],0],
   ["¿Antes de qué semana se considera un parto prematuro?",["37 semanas","40 semanas","32 semanas","28 semanas"],0,"n"],
@@ -236,10 +236,10 @@
 {"t":"Asistir un parto inminente",
  "x":"No retrasar el traslado salvo parto inminente. Intimidad y la postura que prefiera.<br>Cabeza: que salga sola, sin forzar ni frenar; limpiar la cara. <b>Meconio</b> (líquido verde o negro): necesita cuidados especiales.<br><b>Vuelta de cordón</b>: pasarla por delante de la cabeza o pinzar con dos pinzas y cortar en medio.<br>Cordón: cortar cuando deje de latir (~<b>2 min</b>), la primera pinza a <b>5 cm</b> del ombligo (4 dedos). Piel con piel, secar y gorrito.<br><b>Nalgas</b>: no traccionar hasta que salgan; maniobra de <b>Bracht</b>. <b>Prolapso de cordón</b>: no reintroducir; Trendelenburg, lateral izquierdo, que no empuje.",
  "q":[
-  ["¿A qué distancia del ombligo se coloca la primera pinza del cordón?",["Unos 5 cm (4 dedos)","1 cm","20 cm"],0],
+  ["¿A qué distancia del ombligo se coloca la primera pinza del cordón?",["Unos 5 cm (4 dedos)","1 cm","Unos 20 cm (un palmo)"],0],
   ["¿Qué se hace ante un prolapso de cordón?",["No se reintroduce; se coloca en Trendelenburg y se le pide que no empuje","Se reintroduce con cuidado en el útero y se sienta a la mujer con las piernas juntas","Se tira suavemente del cordón mientras se le pide a la mujer que empuje con fuerza"],0],
   ["¿Qué maniobra se usa en el parto de nalgas?",["La de Bracht","La de Heimlich","La de Rautek"],0],
-  ["¿Cuándo se corta el cordón?",["Cuando deja de latir, unos 2 minutos después del nacimiento","Inmediatamente al nacer","Tras la salida de la placenta siempre"],0],
+  ["¿Cuándo se corta el cordón?",["Cuando deja de latir, unos 2 minutos después del nacimiento","Inmediatamente al nacer, antes de que el bebé respire","Tras la salida de la placenta siempre"],0],
   ["En un parto inminente, ¿cómo debe salir la cabeza del feto?",["Sola, sin forzar ni frenar su salida","Con tracción suave desde la barbilla","Frenándola con la mano para evitar desgarros"],0,"n"],
   ["¿De qué color es el líquido con meconio?",["Verde o negro","Rojo","Amarillo","Transparente"],0,"n"]]},
 
@@ -302,7 +302,7 @@
 {"t":"Código de colores del triaje",
  "x":"<b>Rojo</b>: críticos, inestables pero recuperables; <b>primera prioridad</b> de evacuación (en torno a 1 h).<br><b>Amarillo</b>: <b>graves pero estables</b>; segunda prioridad, pueden esperar unas horas (de media 2-4 h).<br><b>Verde</b>: leves, caminan; última prioridad, demorables.<br><b>Negro</b>: fallecidos o sin posibilidad de recuperación con los medios disponibles.<br>El triaje inicial de no sanitarios (START, SHORT…) se afina después con el triaje sanitario.",
  "q":[
-  ["En el triaje, ¿qué indica el color amarillo?",["Pacientes graves pero estables, que pueden esperar unas horas","Pacientes críticos, primera prioridad","Pacientes leves"],0],
+  ["En el triaje, ¿qué indica el color amarillo?",["Pacientes graves pero estables, que pueden esperar unas horas","Pacientes críticos pero recuperables, que hay que atender primero","Pacientes leves"],0],
   ["¿Qué color tiene la primera prioridad de evacuación?",["Rojo","Amarillo","Verde"],0],
   ["En el triaje se identifica a las víctimas mediante un código internacional de colores atendiendo a la gravedad y el tiempo de espera que pueden soportar. El color amarillo indica que:",["Son pacientes leves, última prioridad en traslado. Pueden ser demorados hasta 6 horas","Pacientes graves, críticos, inestables pero recuperables. Son la primera prioridad para evacuar. Tiempo máximo de espera de 1h","Pacientes graves pero estables, pueden esperar una media entre 2 y 4h a ser trasladados"],2,"n","E26-71"],
   ["En el triaje, el color verde identifica a pacientes:",["Leves, que caminan y pueden demorarse","Críticos pero recuperables","Sin posibilidad de recuperación"],0,"n"]]}]}]}
