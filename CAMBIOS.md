@@ -29,7 +29,8 @@ Trabajo de la noche del 23 de diciembre de 2026. Nada de esto está publicado: `
 | Fallar y salir cuenta como fallo | Antes se borraba |
 | «Cómo vas», «Temas en los que más fallas» y «Tarjetas que se te resisten» | Para saber dónde poner el tiempo |
 | Los test se guardan a medias | Si cierras la app, sigues donde estabas y con el reloj parado |
-| Simulacro con los 35 temas repartidos por igual | Antes pesaban más los temas con más preguntas |
+| Simulacro repartido como los exámenes | De 1 a 5 preguntas por tema según lo que cayó en 2026 (cuenta el doble) y 2021, con una arriba o abajo de margen. Antes pesaban más los temas con más preguntas en la app |
+| Test cortos con todos los temas elegidos por igual | Antes salían más los temas con más preguntas. «Mis fallos» sigue empezando por lo que más fallas |
 
 ## Fallos arreglados
 

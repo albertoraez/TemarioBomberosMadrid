@@ -715,12 +715,23 @@ function testPool(){
   return p}
 function fr(q){const s=S.qs[q.qid]||{ok:0,ko:0};return (s.ko+1)/(s.ok+s.ko+2)}
 let TR=null;
-// Simulacro como en las bases: 90 preguntas, 20 % del bloque común y 80 % del específico, con al menos una de cada tema.
-// Los temas se reparten por igual (no pesa más el que tiene más preguntas) y no sale dos veces la misma tarjeta.
+// Reparte n preguntas entre temas por turnos: todos pesan lo mismo y no se repite tarjeta mientras queden otras en ese tema.
+function evenQs(p,n){const P={};shuf(p).forEach(q=>(P[q.card.tema]=P[q.card.tema]||[]).push(q));
+  for(const t in P){const seen=new Set(),a=[],b=[];P[t].forEach(q=>seen.has(q.card.id)?b.push(q):(seen.add(q.card.id),a.push(q)));P[t]=a.concat(b)}
+  const ts=shuf(Object.keys(P)),out=[];for(let i=0;out.length<n&&ts.some(t=>P[t][i]);i++)for(const t of ts)if(out.length<n&&P[t][i])out.push(P[t][i]);
+  return out}
+// Preguntas de cada tema en el simulacro, según lo que cayó en los exámenes de 2026 (cuenta el doble) y 2021.
+// Un cuarto del peso se reparte por igual: que un tema no saliera una vez no quiere decir que no salga.
+const SIMW={1:2,2:4,3:1,4:2,5:2,6:2,7:3,8:2, 9:5,10:3,11:2,12:2,13:2,14:2,15:4,16:3,17:2,18:1,19:2,20:1,21:2,22:4,23:5,24:5,25:2,26:2,27:2,28:1,29:3,30:4,31:2,32:3,33:3,34:2,35:2};
+// Simulacro como en las bases: 90 preguntas, 18 del bloque común y 72 del específico. Cada tema se mueve como mucho una pregunta arriba o abajo y siempre sale.
+function simPlanQ(ts,n){const k={};ts.forEach(t=>k[t]=SIMW[t]);
+  const up=t=>k[t]<SIMW[t]+1,dn=t=>k[t]>Math.max(1,SIMW[t]-1),sum=()=>ts.reduce((a,t)=>a+k[t],0),pick=f=>shuf(ts.filter(f))[0];
+  for(let t;sum()<n&&(t=pick(up));)k[t]++;for(let t;sum()>n&&(t=pick(dn));)k[t]--;
+  for(let i=0;i<ts.length/3;i++){const a=pick(t=>k[t]===SIMW[t]&&dn(t)),b=pick(t=>t!==a&&k[t]===SIMW[t]);if(a&&b){k[a]--;k[b]++}}
+  return k}
 function simQs(){const out=[];
-  for(const [b,n] of [[1,18],[2,72]]){const ts=shuf(ROUTE.filter(id=>TM[id].b===b)),pools={};
-    ts.forEach(id=>{const seen=new Set();pools[id]=shuf(QS.filter(q=>q.card.tema===id)).filter(q=>!seen.has(q.card.id)&&seen.add(q.card.id))});
-    let k=0;while(k<n&&ts.some(id=>pools[id].length))for(const id of ts){if(k>=n)break;const q=pools[id].pop();if(q){out.push(q);k++}}}
+  for(const [b,n] of [[1,18],[2,72]]){const ts=ROUTE.filter(id=>TM[id].b===b),k=simPlanQ(ts,n);
+    ts.forEach(id=>out.push(...evenQs(QS.filter(q=>q.card.tema===id),k[id])))}
   return shuf(out)}
 // El test en curso se guarda en este dispositivo: si se cierra la app, se puede seguir donde estaba (el reloj se para)
 const TRK='temario-test';
@@ -742,7 +753,7 @@ function startTest(sim,list){
   let qs;
   if(list)qs=shuf(list);
   else if(sim)qs=simQs();
-  else{const p=testPool();qs=(TT.src==='fail'?p.slice(0,TT.n):shuf(p).slice(0,TT.n));qs=shuf(qs)}
+  else{const p=testPool();qs=TT.src==='fail'?p.slice(0,TT.n):evenQs(p,TT.n);qs=shuf(qs)}
   if(!qs.length)return;
   TR={sim,items:qs.map(q=>{const it=mkQ(q.card,q.qi,'mc');return {...it,a:null}}),i:0,mode:sim?'end':TT.mode,time:sim||TT.time,t0:Date.now(),done:false};
   TR.limit=TR.items.length*60;

@@ -7,7 +7,7 @@ App web de estudio para preparar la oposición de bombero/a conductor/a especial
 ## Qué hace
 
 - **Hoy**: tarjetas nuevas y repasos espaciados (FSRS), con una pregunta de un dato distinto cada vez.
-- **Practicar**: tests por temas o a medida, preguntas de exámenes oficiales, repaso de lo que se resiste y simulacro (90 preguntas en 90 minutos; cada fallo resta 1/3 de acierto).
+- **Practicar**: tests por temas o a medida, preguntas de exámenes oficiales, repaso de lo que se resiste y simulacro (90 preguntas en 90 minutos, con más peso para los temas que más cayeron en los exámenes de 2026 y 2021; cada fallo resta 1/3 de acierto).
 - **Temario**: los 35 temas (los 36 a 40, de distritos, no están). Cada tema se puede leer como apuntes y abrir su PDF para subrayarlo.
 - **Progreso**: cuánto recuerdas, nota aproximada si el examen fuera hoy y temas en los que más fallas.
 

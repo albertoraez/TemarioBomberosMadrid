@@ -64,8 +64,16 @@ async def motor(p):
     si('todas las tarjetas se pueden dominar', await p.evaluate("CARDS.every(c=>isDom({s:60,n:9,rc:1,qk:c.q.map((_,i)=>i)},c.id))"))
     si('segunda pregunta: dato distinto', await p.evaluate("CARDS.filter(c=>nFacts(c.id)>1).every(c=>factOf(c.id,secondQi(c))!==factOf(c.id,0))"))
     si('reintento: mismo dato', await p.evaluate("CARDS.every(c=>c.q.every((_,i)=>factOf(c.id,retryQi(c,i))===factOf(c.id,i)))"))
-    r = await p.evaluate("""()=>{const q=simQs(),t={};q.forEach(x=>t[x.card.tema]=(t[x.card.tema]||0)+1);return [q.length,q.filter(x=>x.card.tema<9).length,Object.keys(t).length,new Set(q.map(x=>x.card.id)).size,Math.max(...Object.values(t))]}""")
-    si('simulacro: 90 preguntas, 18 comunes, los 35 temas y sin repetir tarjeta', r[:4] == [90, 18, 35, 90] and r[4] <= 3, r)
+    r = await p.evaluate("""()=>{const M={},mal=[];let dist=new Set();for(let i=0;i<400;i++){const q=simQs(),t={};q.forEach(x=>t[x.card.tema]=(t[x.card.tema]||0)+1);
+      if(q.length!==90||q.filter(x=>x.card.tema<9).length!==18||new Set(q.map(x=>x.card.id)).size!==90)mal.push('total');
+      for(const id of ROUTE){const n=t[id]||0;M[id]=(M[id]||0)+n/400;if(n<1||Math.abs(n-SIMW[id])>1)mal.push(id+':'+n)}dist.add(ROUTE.map(id=>t[id]).join())}
+      return [mal.slice(0,9),dist.size,M]}""")
+    si('simulacro: 90 preguntas, 18 comunes, sin repetir tarjeta y cada tema a una del reparto', not r[0] and r[1] > 390, r)
+    m = r[2]; si('simulacro: caen más los temas que más salen', min(m[str(t)] for t in (9, 23, 24)) > 4.4 and max(m[str(t)] for t in (3, 18, 20, 28)) < 1.8, m)
+    print('  simulacro, media por tema:', {k: round(v, 1) for k, v in m.items()})
+    r = await p.evaluate("""()=>{const c=(p,n)=>{const q=evenQs(p,n),t={};q.forEach(x=>t[x.card.tema]=(t[x.card.tema]||0)+1);const v=Object.values(t);return [q.length,v.length,Math.max(...v)-Math.min(...v),new Set(q.map(x=>x.qid)).size]};
+      return [c(QS,20),c(QS,70),c(QS,90),c(QS.filter(q=>[1,22].includes(q.card.tema)),30),c(QS.filter(q=>q.ex),90)[0],c(QS.slice(0,7),30)[0]]}""")
+    si('test corto: todos los temas por igual', r == [[20, 20, 0, 20], [70, 35, 0, 70], [90, 35, 1, 90], [30, 2, 0, 30], 90, 7], r)
     r = await p.evaluate("estN()"); si('nota estimada razonable', 0 <= r <= 10, r)
     r = await p.evaluate("""()=>{const a=JSON.parse(JSON.stringify(S)),b=JSON.parse(JSON.stringify(DEF));b.rst=Date.now();const x=mergeS(b,a),y=mergeS(a,b);
       const c=JSON.parse(JSON.stringify(a));c.vu={n:3,at:1};c.set.npd=15;c.sat=Date.now()+5;c.at=1;const z=mergeS(a,c);
