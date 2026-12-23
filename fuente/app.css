@@ -562,6 +562,18 @@ b.trap{font-weight:700;text-decoration:underline;text-decoration-color:var(--acc
 [hidden]{display:none!important}
 .tc-g{margin:8px 0 0;padding:0 0 0 20px;display:flex;flex-direction:column;gap:6px;font-size:16px;color:var(--ink)}.tc-g li::marker{color:var(--accent)}
 .ex-tag{margin:8px 0 0;font-size:.86rem;color:var(--muted);padding-left:10px;border-left:3px solid var(--accent)}.ex-tag b{color:var(--ink);font-weight:600}
+.pv-b svg,.pv-modes svg{width:20px;height:20px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pv-b{display:inline-flex;align-items:center;justify-content:center}
+#nueva{position:fixed;z-index:400;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px 6px 6px 14px;box-shadow:0 6px 24px rgba(0,0,0,.22);width:max-content;max-width:calc(100vw - 24px);font-size:15px}
+.stats.est .stat{background:var(--surface);border:1px solid var(--line)}
+.col{display:flex;flex-direction:column;gap:8px}
+/* la última fila de una lista no lleva línea: ya la pone la sección siguiente */
+.grp .lst>.li:last-child{border-bottom:0}
+#tm-list{display:flex;flex-direction:column;gap:14px}#tm-list[hidden]{display:none}
+#tm-list>.lst>.li:last-child{border-bottom:0}
+#pl-res:empty{display:none}
+#pg-est,#pg-weak{display:flex;flex-direction:column;gap:10px}
+.stat span{display:block;line-height:1.3}
 /* barra de pestañas */
 #tabs{background:var(--surface);border-top:1px solid var(--line)}
 #tabs button{font-weight:500;padding:9px 4px 10px;gap:3px}
@@ -579,4 +591,13 @@ b.trap{font-weight:700;text-decoration:underline;text-decoration-color:var(--acc
   #tasks{grid-column:1}
   #h-t{font-size:48px}
   h1{font-size:40px}
+}
+/* tablet en vertical: se aprovecha todo el ancho */
+@media (min-width:640px) and (max-width:899px){
+  #app{max-width:none}
+  .scroll{max-width:720px;width:100%;margin:0 auto;padding:26px 24px 40px}
+  #tabs{padding-left:max(0px,calc((100vw - 720px)/2));padding-right:max(0px,calc((100vw - 720px)/2))}
+  .stage{padding:28px 24px 12px}.stage-in,.panel-in{max-width:680px}
+  .ficha h3{font-size:30px}.ficha .tx{font-size:18px}.qq{font-size:21px}.opt{font-size:17px;min-height:56px}
+  #h-t{font-size:46px}
 }

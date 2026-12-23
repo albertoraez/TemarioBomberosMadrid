@@ -56,6 +56,7 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
     <div class="fon-c"><b>5</b><span>v, l, ll</span></div><div class="fon-c"><b>6</b><span>s, z</span></div><div class="fon-c"><b>7</b><span>f, j</span></div><div class="fon-c"><b>8</b><span>g, x, ch</span></div><div class="fon-c"><b>9</b><span>p, b</span></div>
   </div></div></div>
 <div id="toast" role="status"></div>
+<div id="nueva" role="status" hidden><span>Hay una versión nueva de la app</span><button class="btn small primary" id="nueva-b">Actualizar</button><button class="ico" id="nueva-x" aria-label="Ahora no" onclick="this.parentNode.hidden=true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <div class="sheet" id="adj" hidden><div class="sheet-c" role="dialog" aria-modal="true" aria-label="Ajustar hoy">
   <div class="grab"></div>
   <div class="sheet-h"><h2>Ajustar hoy</h2><button class="ico" id="adj-x" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -102,15 +103,17 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
   <section class="view" id="v-pl">
     <div class="scroll">
       <header><h1>Practicar</h1><p class="sub">Para ratos libres. No cuenta como la sesión de Hoy, pero guarda tus aciertos y fallos.</p></header>
+      <div class="lst" id="pl-res"></div>
       <section class="grp"><h2>Como en el examen</h2><div class="lst">
         <button class="li" id="pl-test"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span><b>Test a tu medida</b><small>Eliges temas, número de preguntas y dificultad</small></span><i class="chev"></i></button>
-        <button class="li" id="tt-sim"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><span><b>Simulacro</b><small>Hasta 90 preguntas con 1 minuto por pregunta; los fallos restan</small></span><i class="chev"></i></button>
+        <button class="li" id="tt-sim"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><span><b>Simulacro</b><small>90 preguntas de todos los temas en 90 minutos; los fallos restan</small></span><i class="chev"></i></button>
         <button class="li" id="pl-sem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg><span><b>Test de la semana</b><small>30 preguntas de todo lo que has visto</small></span><i class="chev"></i></button>
       </div></section>
       <section class="grp"><h2>Para ratos sueltos</h2><div class="lst">
         <button class="li" id="p-reto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span><b>Reto de 2 minutos</b><small id="p-reto-n"></small></span><i class="chev"></i></button>
         <button class="li" id="p-pj"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14"/></svg><span><b>Parejas</b><small>Une cada dato con su valor</small></span><i class="chev"></i></button>
         <button class="li" id="p-fail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17H2.5z"/><path d="M12 10v4M12 17.5v.5"/></svg><span><b>Tus preguntas más falladas</b><small id="p-fail-n"></small></span><i class="chev"></i></button>
+        <button class="li" id="p-lee" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg><span><b>Tarjetas que se te resisten</b><small id="p-lee-n"></small></span><i class="chev"></i></button>
         <button class="li" id="p-tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg><span><b>Tablas resumen</b><small id="p-tab-n"></small></span><i class="chev"></i></button>
       </div></section>
       <section class="grp" id="tt-hist-c" hidden><h2>Tus últimos tests</h2><div id="tt-hist"></div></section>
@@ -121,6 +124,8 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
     <div class="scroll">
       <header><h1>Progreso</h1></header>
       <section class="grp"><h2>Plan hasta el examen</h2><div class="plan" id="plan"></div></section>
+      <section class="grp"><h2>Cómo vas</h2><div id="pg-est"></div></section>
+      <section class="grp"><h2>Temas en los que más fallas</h2><div id="pg-weak"></div></section>
       <section class="grp"><h2>Días de estudio</h2><div id="pg-cal"></div></section>
       <section class="grp"><h2>Acierto en los repasos, por formato</h2><div id="pg-fmt"></div></section>
       <section class="grp"><h2>Por qué fallas en los test</h2><div id="pg-why"></div></section>
@@ -155,7 +160,7 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
       <div class="card">
         <h2>Opciones</h2>
         <p class="lbl">Preguntas</p>
-        <div class="seg" id="tt-src"><button data-v="all" class="on">Todas</button><button data-v="seen">Ya estudiadas</button><button data-v="fail">Las que más fallo</button></div>
+        <div class="seg" id="tt-src"><button data-v="all" class="on">Todas</button><button data-v="seen">Ya estudiadas</button><button data-v="fail">Las que más fallo</button><button data-v="ex">De examen</button></div>
         <p class="lbl">Dificultad</p>
         <div class="seg" id="tt-dif"><button data-v="all" class="on">Todas</button><button data-v="f">Fáciles</button><button data-v="n">Medias</button><button data-v="d">Difíciles</button></div>
         <p class="note" id="tt-cnt"></p>
@@ -186,10 +191,10 @@ window.addEventListener("load",hide);setTimeout(hide,4000);})();</script>
     <header class="full"><button class="back" id="st-back">‹ Progreso</button><h1>Estadísticas de tiempo</h1><p class="sub" id="st-sub"></p></header>
     <div id="st-body"></div>
   </div></section>
-  <div id="pdfv" hidden data-m="read"><div class="pv-top"><button class="pv-b" id="pv-x" aria-label="Cerrar">‹</button><b id="pv-t"></b><span class="pv-pgn"><input id="pv-pi" inputmode="numeric" aria-label="Página">/<span id="pv-pt"></span></span><button class="pv-b" id="pv-zm" aria-label="Alejar">−</button><button class="pv-b" id="pv-zp" aria-label="Acercar">+</button><button class="pv-b" id="pv-find" aria-label="Buscar">🔍</button><button class="pv-b" id="pv-notes" aria-label="Subrayados y notas"><span class="ic">🗒️</span><span class="lb">Notas</span></button></div>
+  <div id="pdfv" hidden data-m="read"><div class="pv-top"><button class="pv-b" id="pv-x" aria-label="Cerrar">‹</button><b id="pv-t"></b><span class="pv-pgn"><input id="pv-pi" inputmode="numeric" aria-label="Página">/<span id="pv-pt"></span></span><button class="pv-b" id="pv-zm" aria-label="Alejar">−</button><button class="pv-b" id="pv-zp" aria-label="Acercar">+</button><button class="pv-b" id="pv-find" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button><button class="pv-b" id="pv-notes" aria-label="Subrayados y notas"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><span class="lb">Notas</span></button></div>
     <div id="pv-search" hidden><input id="pv-q" placeholder="Buscar en el PDF…" enterkeyhint="search"><span id="pv-qn"></span><button class="pv-b" id="pv-qp" aria-label="Anterior">↑</button><button class="pv-b" id="pv-qd" aria-label="Siguiente">↓</button><button class="pv-b" id="pv-qx" aria-label="Cerrar búsqueda">✕</button></div>
     <div id="pv-sc"><div id="pv-pages"></div></div>
-    <div id="pv-tools"><div id="pv-opts"></div><div class="pv-modes"><button data-m="read"><span>✋</span>Leer</button><button data-m="hl"><span>🖍️</span>Subrayar</button><button data-m="pen"><span>✏️</span>Lápiz</button><button data-m="note"><span>📝</span>Nota</button><button data-m="erase"><span>🧽</span>Borrar</button><i class="sep"></i><button id="pv-undo" aria-label="Deshacer"><span>↶</span>Deshacer</button><button id="pv-redo" aria-label="Rehacer"><span>↷</span>Rehacer</button></div></div>
+    <div id="pv-tools"><div id="pv-opts"></div><div class="pv-modes"><button data-m="read"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.800 6-1.800 9-.5V19c-3-1.300-6-1.300-9 .5-3-1.800-6-1.800-9-.5zM12 6v13.500"/></svg></span>Leer</button><button data-m="hl"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14l-2 4h5l1-2M9 14l7-10 4 3-7 9zM4 21h16"/></svg></span>Subrayar</button><button data-m="pen"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16.500 4.500l3 3L8 19zM14 7l3 3"/></svg></span>Lápiz</button><button data-m="note"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v11l-5 5H5zM14 20v-5h5M8 9h8M8 13h4"/></svg></span>Nota</button><button data-m="erase"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 19l-4-4L14 5l6 6-8 8zM8 19h12M9 10l6 6"/></svg></span>Borrar</button><i class="sep"></i><button id="pv-undo" aria-label="Deshacer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L4 9l4 4M4 9h10a5 5 0 0 1 0 10h-3"/></svg></span>Deshacer</button><button id="pv-redo" aria-label="Rehacer"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5l4 4-4 4M20 9H10a5 5 0 0 0 0 10h3"/></svg></span>Rehacer</button></div></div>
     <div id="pv-tool" hidden></div>
     <div id="pv-panel" hidden></div></div>
   <div id="vw"><div class="topbar"><button class="x" id="vw-x">‹ Atrás</button><span class="bar"></span><span class="left" id="vw-n"></span></div>

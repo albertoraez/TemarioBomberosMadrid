@@ -40,7 +40,8 @@ const DEF={at:0,cards:{},qs:{},daily:{d:0,nw:0,extra:0,rv:0},streak:{last:0,n:0}
 let S=load();
 function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.cards)return deep(DEF,j)}catch(e){}return JSON.parse(JSON.stringify(DEF))}
 function deep(d,j){const o=JSON.parse(JSON.stringify(d));for(const k in j){o[k]=(j[k]&&typeof j[k]==='object'&&!Array.isArray(j[k])&&d[k]&&typeof d[k]==='object'&&!Array.isArray(d[k]))?Object.assign(o[k],j[k]):j[k]}return o}
-function save(){S.at=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}cloudPush()}
+let SETJ=null; // los ajustes llevan su propia hora, para que gane el último cambio y no el último dispositivo abierto
+function save(){S.at=Date.now();const sj=JSON.stringify(S.set);if(SETJ!==null&&sj!==SETJ)S.sat=S.at;SETJ=sj;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}cloudPush()}
 function today(){const d=new Date();return Math.floor((d.getTime()-d.getTimezoneOffset()*60000)/86400000)}
 function rollDay(){const d=today();if(S.daily.d!==d){S.daily={d,nw:0,extra:0,rv:0};for(const k in S.rs)if(+k<d-30)delete S.rs[k];save()}}
 function cs(id){return S.cards[id]}
@@ -98,7 +99,12 @@ function vuDone(c){const s=cs(c.id);return !!s&&(s.v||1)>=vuN()}
 function vuCheck(){const n=vuN();if(CARDS.every(vuDone)){S.vu={n:n+1,at:today()};save();LASTVU=Date.now();SND('vu');toast(`¡Vuelta ${n} completada! Empieza la vuelta ${n+1}`);return true}return false}
 // Dominada: la recuerdas a más de 45 días vista, la has repasado al menos 5 veces, has acertado al menos 3 preguntas
 // distintas de la tarjeta (no solo la respuesta de una) y la has recordado sin opciones o explicado entera.
-function isDom(s,id){if(!s)return false;const nq=(CM[id]&&CM[id].q.length)||3;return (s.s||0)>=45&&(s.n||0)>=5&&(s.rc||0)>=1&&(s.qk||[]).length>=Math.min(3,nq)}
+// Varias preguntas de una tarjeta pueden preguntar lo mismo con otras palabras: QF dice qué preguntas comparten dato.
+const QFX=typeof QF!=='undefined'?QF:{};
+function factOf(id,i){const g=QFX[id];return g&&g[i]!=null?g[i]:i}
+function nFacts(id){const g=QFX[id];return g?new Set(g).size:((CM[id]&&CM[id].q.length)||3)}
+function factsOk(s,id){return new Set((s.qk||[]).map(i=>factOf(id,i)))}
+function isDom(s,id){if(!s)return false;return (s.s||0)>=45&&(s.n||0)>=5&&(s.rc||0)>=1&&factsOk(s,id).size>=Math.min(3,nFacts(id))}
 function mastery(id){const c=cs(id);if(!c)return 0;if(isDom(c,id))return 4;if((c.s||0)>=10)return 3;if(c.st>=2)return 2;return 1}
 const $=s=>document.querySelector(s);const $$=s=>[...document.querySelectorAll(s)];
 function figH(c){return c.i?`<figure class="fig"><img src="${c.i}" alt="${esc(c.ic||c.t)}" loading="lazy">${c.ic?`<figcaption>${esc(c.ic)}</figcaption>`:''}</figure>`:''}
@@ -113,12 +119,13 @@ function memBody(k){const d=MNX[k],u=S.notes[k];let h='';
   if(u&&u.t)h+=`<div class="mem-u"><b>Tu regla</b><p>${esc(u.t).replace(/\n/g,'<br>')}</p></div>`;
   if(!h)h='<p class="note">Aún no hay truco para esta tarjeta. Puedes añadir el tuyo.</p>';
   return h+`<div class="row"><button class="btn small mem-ed">${u&&u.t?'Editar mi regla':'Añadir mi regla'}</button></div>`}
+const memS=has=>has?'<i class="dot"></i>Truco':'Añadir truco';
 function memH(c){const k=mkey(c),has=MNX[k]||(S.notes[k]&&S.notes[k].t);
-  return `<details class="mem" data-k="${esc(k)}"><summary aria-label="Truco para recordar">${has?'<i class="dot"></i>':''}</summary><div class="mem-b">${memBody(k)}</div></details>`}
+  return `<details class="mem" data-k="${esc(k)}"><summary aria-label="Truco para recordar">${memS(has)}</summary><div class="mem-b">${memBody(k)}</div></details>`}
 document.addEventListener('click',e=>{const b=e.target.closest('.mem button');if(!b)return;const m=b.closest('.mem'),k=m.dataset.k,body=m.querySelector('.mem-b');e.stopPropagation();
   if(b.classList.contains('mem-ed')){const u=S.notes[k];body.innerHTML=`<textarea placeholder="Escribe tu regla, rima o asociación para recordar esta tarjeta">${esc(u&&u.t||'')}</textarea><div class="row"><button class="btn small primary mem-ok">Guardar</button><button class="btn small mem-no">Cancelar</button>${u&&u.t?'<button class="btn small mem-del">Borrar</button>':''}</div>`;body.querySelector('textarea').focus();return}
   if(b.classList.contains('mem-ok')||b.classList.contains('mem-del')){const t=b.classList.contains('mem-del')?'':body.querySelector('textarea').value.trim();S.notes[k]={t,at:Date.now()};save();toast(t?'Regla guardada':'Regla borrada');
-    $$('.mem').filter(x=>x.dataset.k===k).forEach(x=>{x.querySelector('.mem-b').innerHTML=memBody(k);const has=MNX[k]||t;x.querySelector('summary').innerHTML=has?'<i class="dot"></i>':''});return}
+    $$('.mem').filter(x=>x.dataset.k===k).forEach(x=>{x.querySelector('.mem-b').innerHTML=memBody(k);const has=MNX[k]||t;x.querySelector('summary').innerHTML=memS(has)});return}
   if(b.classList.contains('mem-no'))body.innerHTML=memBody(k)});
 function esc(s){return String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]))}
 function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -165,13 +172,13 @@ function blockPlan(all){rollDay();const B=S.set.min||20;const allDue=dueCards();
   return {due,nr,nl,B,rest:allDue.length-Math.min(allDue.length,due.length),why:brake().why}}
 
 // ---------- preguntas ----------
+// opciones que se refieren a las otras: «Las dos son correctas», «Ninguna es correcta»…
+const REFOP=/^(las dos|los dos|ambas|todas|ninguna)( de)?( las)?( (respuestas|opciones|afirmaciones))?( anteriores)?( (son|es) (correctas?|verdaderas?|falsas?|incorrectas?))?\.?$/i;
 function mkQ(card,qi,form){const q=card.q[qi%card.q.length];
-  const REF=/anteriores|ambas|ninguna|todas las|las dos|los dos/i;
-  const lock=q.o.some(o=>REF.test(o));
-  let idx=[0,1,2];
-  if(q.o.length>3&&!lock){const w=shuf(q.o.map((_,i)=>i).filter(i=>i!==q.c)).slice(0,2);idx=shuf([q.c,...w])}
-  else if(!lock)idx=shuf(idx);
-  else if(q.o.length===3){const r=[0,1,2].filter(i=>REF.test(q.o[i])),n=shuf([0,1,2].filter(i=>!REF.test(q.o[i])));idx=n.concat(r)} // "Las dos son correctas" siempre al final, como en el examen
+  const lock=q.o.some(o=>REFOP.test(o.trim()));
+  let idx=q.o.map((_,i)=>i);
+  if(idx.length>3)idx=[q.c,...shuf(idx.filter(i=>i!==q.c)).slice(0,2)];
+  idx=shuf(idx);if(lock)idx.sort((x,y)=>REFOP.test(q.o[x].trim())-REFOP.test(q.o[y].trim())); // «Las dos son correctas» siempre al final, como en el examen
   // con opciones que se refieren a las demás no tiene sentido verdadero/falso ni tarjeta
   if(lock&&form!=='mc')form='mc';
   const it={card,q,form,lock,opts:idx.map(i=>q.o[i]),corr:idx.indexOf(q.c)};
@@ -188,7 +195,7 @@ function fmtRate(f){const x=(S.fs||{})[f]||[0,0],P={fc:[6,10],mc:[8,10],vf:[7,10
 //   cuanto mejor te sale, antes se usa.
 // - Verdadero/falso de vez en cuando para variar, si te sale bien.
 function autoForm(c,qi){const s=cs(c.id)||{};const q=c.q[qi%c.q.length];
-  if(q.o.some(o=>/anteriores|ambas|ninguna|todas las|las dos|los dos/i.test(o)))return 'mc';
+  if(q.o.some(o=>REFOP.test(o.trim())))return 'mc';
   const st=s.s||1,R=cardR(s),rf=fmtRate('fc');
   if(st>=10&&R>=.8&&!s.ce&&Math.random()<.25)return 'tc';
   const fcOk=!OPTDEP.test(q.p)&&q.o[q.c].length<=70;
@@ -246,7 +253,7 @@ function buildSession(opts={}){
     grp.forEach(c=>Q.push({k:'q',card:c,qi:0,form:'mc'}));
     RV(2,grp[0].tema);
     // 5) una segunda pregunta distinta sobre cada tarjeta, en otro orden
-    shuf(grp).forEach(c=>Q.push({k:'q',card:c,qi:c.q.length>1?1:0,form:c.q.length>1?(S.set.vf&&Math.random()<.25?'vf':'mc'):(S.set.vf?'vf':'mc')}));
+    shuf(grp).forEach(c=>Q.push({k:'q',card:c,qi:secondQi(c),form:c.q.length>1?(S.set.vf&&Math.random()<.25?'vf':'mc'):(S.set.vf?'vf':'mc')}));
     RV(1,grp[0].tema);
   }
   rv.forEach(pushR);
@@ -259,7 +266,13 @@ function buildSession(opts={}){
   SES={Q,i:0,st,ok:0,ko:0,nw:news.length,total:Q.length,free:!!opts.free,ans:null};
   return SES;
 }
-function revQi(c){const s=cs(c.id);if(!s)return 0;const n=(s.st||0)<2?Math.min(2,c.q.length):c.q.length,k=s.qk||[],b=s.qi||0;for(let j=0;j<n;j++){const x=(b+j)%n;if(!k.includes(x))return x}return b%n}
+function revQi(c){const s=cs(c.id);if(!s)return 0;const n=(s.st||0)<2?Math.min(2,c.q.length):c.q.length,k=s.qk||[],b=s.qi||0,F=factsOk(s,c.id);
+  for(let j=0;j<n;j++){const x=(b+j)%n;if(!F.has(factOf(c.id,x)))return x} // primero, un dato que aún no has acertado
+  for(let j=0;j<n;j++){const x=(b+j)%n;if(!k.includes(x))return x}return b%n}
+// segunda pregunta de una tarjeta nueva: otro dato distinto del de la primera
+function secondQi(c){for(let i=1;i<c.q.length;i++)if(factOf(c.id,i)!==factOf(c.id,0))return i;return c.q.length>1?1:0}
+// pregunta para volver a comprobar lo que acabas de fallar: el mismo dato, con otras palabras si las hay
+function retryQi(c,qi){const n=c.q.length,b=qi%n,f=factOf(c.id,b);for(let j=1;j<n;j++){const x=(b+j)%n;if(factOf(c.id,x)===f)return x}return b}
 function resumeStudy(){
   // si la pregunta actual ya estaba contestada, se pasa a la siguiente para no contarla dos veces
   if(SES.ans!==null){SES.i++;SES.ans=null}
@@ -279,7 +292,7 @@ function finishCard(id){
   const r=SES.st[id];if(!r||r.done)return;r.done=1;if(SES.free&&!r.fail)return;
   const d=today();let s=cs(id);
   let g=r.fail?1:(r.doubt?2:3);if(g===3&&S.nu[id]&&S.nu[id].at>Date.now()-864e5)g=2; // "No lo entiendo" hoy: vuelve antes
-  if(r.nw){s=S.cards[id]={seen:d,ok:0,ko:0,qi:1,v:vuN()};fsrsGrade(s,g,d,false);s.due=d+1;S.daily.nw++} // nueva: siempre se repasa al día siguiente (después de dormir)
+  if(r.nw&&!s){s=S.cards[id]={seen:d,ok:0,ko:0,qi:1,v:vuN()};fsrsGrade(s,g,d,false);s.due=d+1;S.daily.nw++} // nueva: siempre se repasa al día siguiente (después de dormir)
   else if(s){const was=isDom(s,id);fsrsGrade(s,g,d,!!(r.ce&&!r.idk),false,r.f1==='mc'||r.f1==='vf');
     if(g===3&&r.first===1){if(r.f1==='fc'||r.f1==='tc')s.rc=(s.rc||0)+1;if(r.q1!=null&&r.f1!=='tc'){s.qk=s.qk||[];if(!s.qk.includes(r.q1%((CM[id]&&CM[id].q.length)||99)))s.qk.push(r.q1%((CM[id]&&CM[id].q.length)||99))}}
     if(!was&&isDom(s,id)){toast('Tarjeta dominada: '+(CM[id]?CM[id].t:''));SND('dom')}s.qi=(s.qi||0)+1;s.v=vuN();S.daily.rv=(S.daily.rv||0)+1}
@@ -413,11 +426,11 @@ function answer(ok,btn,idk,val){
     const qs=S.qs[Qi.q.qid]||(S.qs[Qi.q.qid]={ok:0,ko:0});
     if(ok){SES.ok++;qs.ok++;btn.classList.add('pop')}
     else{SES.ko++;qs.ko++;r.fail++;if(!idk)btn.classList.add('shake');
-      if(r.fail<=3){const at=Math.min(SES.Q.length,SES.i+6);SES.Q.splice(at,0,{k:'q',card:c,qi:it.qi+1,form:'mc',rev:it.rev,retry:1});r.left++}}
+      if(r.fail<=3){const at=Math.min(SES.Q.length,SES.i+6);SES.Q.splice(at,0,{k:'q',card:c,qi:retryQi(c,it.qi),form:'mc',rev:it.rev,retry:1});r.left++}}
     save();
     if(r.left<=0)SES.pf=c.id; // se cierra al pasar a la siguiente, por si marcas "Lo he dudado"
     const fb=ok?`<div class="fb ok">${pick(['¡Bien!','¡Correcto!','¡Eso es!','¡Perfecto!','¡Muy bien!'])}${vfFalse?' Lo correcto es: '+esc(right):''}</div>`
-      :`<div class="fb bad">${idk?'Sin problema. ':''}${it.form==='fc'?'Vuelve a salir en un momento con otra pregunta.':'Correcta: '+esc(right)}</div>`;
+      :`<div class="fb bad">${idk?'Sin problema. ':''}${it.form==='fc'?'Te la vuelvo a preguntar en un momento.':'Correcta: '+esc(right)}</div>`;
     const key=ok?'':keySentence(c,right);
     const nh=r.left<=0?nextHint(c.id,r):'';
     fbBox.innerHTML=fb+exTag(Qi.q)+(nh?`<p class="next-r" id="next-r">${nh}</p>`:'')+(key?`<div class="key-s">${key}</div><details class="more-card"><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`:`<details class="more-card"${ok?'':' open'}><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`);
@@ -480,7 +493,7 @@ function endStudy(){
 function exitStudy(){
   if(SES){Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&r.left<=0)finishCard(id)});
     // las nuevas vistas pero sin terminar quedan como recién vistas para hoy
-    Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(r.nw&&!r.done&&SES.Q.slice(0,SES.i+1).some(x=>x.card.id===id)){S.cards[id]={st:0,due:today(),seen:today(),ok:0,ko:0,qi:0,at:Date.now()};S.daily.nw++;r.done=1}});
+    Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(r.nw&&!r.done&&!cs(id)&&SES.Q.slice(0,SES.i+1).some(x=>x.card.id===id)){S.cards[id]={st:0,due:today(),seen:today(),ok:0,ko:0,qi:0,at:Date.now()};S.daily.nw++;r.done=1}});
     if(SES.ok+SES.ko>0&&S.streak.last!==today()){S.streak.n=(S.streak.last===today()-1)?S.streak.n+1:1;S.streak.last=today()}
     save()}
   SES=null;saveSES();document.body.classList.remove('studying');showView('home');renderHome();
@@ -555,13 +568,15 @@ function roadSVG(pr){const g=roadGeo(),ex=examDay(),td=today(),t0=Math.min(td,pr
   const posts=[];if(pr)pr.ends.forEach((e,i)=>{const d=Math.round(td+e);if(d>=ex)return;const [x,y]=g.at(pos(d));posts.push({x,y,d,n:pr.n0+i})});
   if(rsd>t0){const c=[g.XL+44,(g.XL+g.xf)/2,g.xf-46].find(cx=>!posts.some(p=>Math.abs(p.y-g.Y3)<1&&Math.abs(p.x-cx)<46));
     if(c)o.push(`<text class="rd-lab" x="${c.toFixed(1)}" y="${g.Y3-12}" text-anchor="middle">Recta final</text>`)}
-  let lastL=null;
+  let lastL=null;const LB=[]; // etiquetas ya puestas: [x inicial, x final, y]
+  const cabe=(x0,x1,y,yo)=>x0>=0&&x1<=350&&!posts.some(q=>q!==yo&&Math.abs(q.y-y)<34&&q.x+10>x0&&q.x-10<x1)&&!LB.some(l=>Math.abs(l[2]-y)<14&&l[1]+4>x0&&l[0]-4<x1);
   posts.forEach(p=>{const top=p.y-27.5;
     o.push(`<g class="rd-post"><rect x="${(p.x-7.5).toFixed(1)}" y="${top.toFixed(1)}" width="15" height="20" rx="3"/><path d="M${(p.x-7).toFixed(1)} ${(top+5.5).toFixed(1)}V${(top+3).toFixed(1)}a2.5 2.5 0 0 1 2.5-2.5h9a2.5 2.5 0 0 1 2.5 2.5V${(top+5.5).toFixed(1)}z"/><text x="${p.x.toFixed(1)}" y="${(top+16.5).toFixed(1)}" text-anchor="middle">${p.n}</text></g>`);
     const onS=Math.abs(p.y-g.Y3)<.5&&p.x>=g.XL,onRow=p.x>=g.XL&&p.x<=g.XR;if(!onS&&!onRow)return;
-    if(lastL&&Math.hypot(p.x-lastL.x,p.y-lastL.y)<64)return;lastL=p;const m=MES[dMonth(p.d)];
+    if(lastL&&Math.hypot(p.x-lastL.x,p.y-lastL.y)<64)return;const m=MES[dMonth(p.d)],w=m.length*6.3;
+    if(!onS&&!cabe(p.x+12,p.x+12+w,p.y,p)&&!cabe(p.x-12-w,p.x-12,p.y,p))return;lastL=p;
     if(onS)o.push(`<text class="rd-lab" x="${p.x.toFixed(1)}" y="${g.Y3+24}" text-anchor="middle">${m}</text>`);
-    else{const right=p.x+12+62<345;o.push(`<text class="rd-lab" x="${(right?p.x+12:p.x-12).toFixed(1)}" y="${(p.y-14).toFixed(1)}"${right?'':' text-anchor="end"'}>${m}</text>`)}});
+    else{const right=cabe(p.x+12,p.x+12+w,p.y,p);LB.push(right?[p.x+12,p.x+12+w,p.y]:[p.x-12-w,p.x-12,p.y]);o.push(`<text class="rd-lab" x="${(right?p.x+12:p.x-12).toFixed(1)}" y="${(p.y-14).toFixed(1)}"${right?'':' text-anchor="end"'}>${m}</text>`)}});
   o.push(`<circle class="rd-me" cx="${hx.toFixed(1)}" cy="${hy.toFixed(1)}" r="7.5"/><text class="rd-hoy" x="${hx.toFixed(1)}" y="${(hy-15).toFixed(1)}" text-anchor="middle">Hoy</text>`);
   const al='Carretera hasta el examen. '+(posts.length?posts.map(p=>`Vuelta ${p.n} en ${MES[dMonth(p.d)]} de ${dYear(p.d)}`).join(', ')+'. ':'')+`Examen en ${MES[dMonth(ex)]} de ${dYear(ex)}.`;
   return `<svg viewBox="0 0 350 152" role="img" aria-label="${al}">${o.join('')}</svg>`}
@@ -628,13 +643,13 @@ function renderTasks(P){const el=$('#tasks');if(!el)return;const out=[];const no
   if(seen>=40&&now-lastTest(x=>x.k==='sem'||x.sim)>7*864e5)out.push(row('sem','doc','Test de la semana','30 preguntas de todo lo visto, como en el examen'));
   if(!unseen&&now-lastTest(x=>x.sim)>(daysLeft()<=90?7:30)*864e5)out.push(row('sim','clock','Simulacro de examen','Examen completo con tiempo'));
   if(P.rest&&(S.daily.rv||0)>=REVCAP)out.push(row('more','redo','Seguir con los atrasados',`${P.rest} repasos que había dejado para otros días`));
-  el.innerHTML=out.join('');
+  el.innerHTML=trRow()+out.join('');
   $$('#tasks .task').forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t==='more'){startStudy({all:1});return}quickTest(t,+b.dataset.tm||0,'home')})}
 let TRBACK='test';
-function quickTest(kind,tema,back){showView('test');TRBACK=back||'home';TT.dif='all';TT.time=false;
+function quickTest(kind,tema,back){if(TR&&!TR.done){confirmDrop(()=>quickTest(kind,tema,back));return}showView('test');TRBACK=back||'home';TT.dif='all';TT.time=false;
   if(kind==='cierre'){TT.sel=new Set([tema]);TT.src='all';TT.n=Math.min(25,QS.filter(q=>q.card.tema===tema).length);TT.mode='now'}
   else{TT.sel=new Set(ROUTE.filter(id=>CARDS.some(c=>c.tema===id&&cs(c.id))));TT.src='seen';TT.n=30;TT.mode='end'}
-  renderTestSetup();startTest(kind==='sim');if(TR){TR.kind=kind;TR.tema=tema}}
+  renderTestSetup();startTest(kind==='sim');if(TR){TR.kind=kind;TR.tema=tema;saveTR()}}
 function temaStats(id){const cs_=CARDS.filter(c=>c.tema===id);const cnt=[0,0,0,0,0];cs_.forEach(c=>cnt[mastery(c.id)]++);return{n:cs_.length,cnt,q:cs_.reduce((a,c)=>a+c.q.length,0)}}
 function routeRow(id){return tmRow({id,n:TM[id].n,b:TM[id].b})}
 function curTema(){const n=nextNew(1)[0];return n?n.tema:S.set.cur}
@@ -651,11 +666,11 @@ function renderTestSetup(){
   $$('#tt-src button').forEach(b=>b.classList.toggle('on',b.dataset.v===TT.src));
   $$('#tt-mode button').forEach(b=>b.classList.toggle('on',b.dataset.v===TT.mode));
   $$('#tt-dif button').forEach(b=>b.classList.toggle('on',b.dataset.v===TT.dif));
-  {const pl=testPool(),dn={all:'de cualquier dificultad',f:'fáciles',n:'de dificultad media',d:'difíciles'}[TT.dif],sn={all:'',seen:' de tarjetas ya estudiadas',fail:' que has fallado'}[TT.src];
+  {const pl=testPool(),dn={all:'de cualquier dificultad',f:'fáciles',n:'de dificultad media',d:'difíciles'}[TT.dif],sn={all:'',seen:' de tarjetas ya estudiadas',fail:' que has fallado',ex:' de exámenes oficiales'}[TT.src];
    $('#tt-cnt').innerHTML=`<b>${pl.length}</b> preguntas ${dn}${sn} en ${TT.sel.size} tema${TT.sel.size==1?'':'s'}.`}
   $('#tt-time').classList.toggle('on',TT.time);
   const pool=testPool();const av=pool.length;
-  $('#tt-av').textContent=av?`${av} preguntas disponibles con esta selección.`:(TT.src==='seen'?'Aún no has estudiado tarjetas de estos temas en Hoy.':TT.src==='fail'?'Todavía no tienes fallos registrados en estos temas.':'Elige al menos un tema.');
+  $('#tt-av').textContent=av?`${av} preguntas disponibles con esta selección.`:(TT.src==='seen'?'Aún no has estudiado tarjetas de estos temas en Hoy.':TT.src==='fail'?'Todavía no tienes fallos registrados en estos temas.':TT.src==='ex'&&TT.sel.size?'No hay preguntas de examen con esta selección.':'Elige al menos un tema.');
   TT.n=Math.max(5,Math.min(TT.n,90));$('#tt-n').textContent=Math.min(TT.n,av)||TT.n;
   $('#tt-go').disabled=!av;
   renderHist();
@@ -666,25 +681,51 @@ function testPool(){
   let p=QS.filter(q=>TT.sel.has(q.card.tema));
   if(TT.dif!=='all')p=p.filter(q=>q.d===TT.dif);
   if(TT.src==='seen')p=p.filter(q=>cs(q.card.id));
+  if(TT.src==='ex')p=p.filter(q=>q.ex);
   if(TT.src==='fail'){p=p.filter(q=>(S.qs[q.qid]||{}).ko>0).sort((a,b)=>fr(b)-fr(a))}
   return p}
 function fr(q){const s=S.qs[q.qid]||{ok:0,ko:0};return (s.ko+1)/(s.ok+s.ko+2)}
 let TR=null;
-function startTest(sim){
+// Simulacro como en las bases: 90 preguntas, 20 % del bloque común y 80 % del específico, con al menos una de cada tema.
+// Los temas se reparten por igual (no pesa más el que tiene más preguntas) y no sale dos veces la misma tarjeta.
+function simQs(){const out=[];
+  for(const [b,n] of [[1,18],[2,72]]){const ts=shuf(ROUTE.filter(id=>TM[id].b===b)),pools={};
+    ts.forEach(id=>{const seen=new Set();pools[id]=shuf(QS.filter(q=>q.card.tema===id)).filter(q=>!seen.has(q.card.id)&&seen.add(q.card.id))});
+    let k=0;while(k<n&&ts.some(id=>pools[id].length))for(const id of ts){if(k>=n)break;const q=pools[id].pop();if(q){out.push(q);k++}}}
+  return shuf(out)}
+// El test en curso se guarda en este dispositivo: si se cierra la app, se puede seguir donde estaba (el reloj se para)
+const TRK='temario-test';
+function saveTR(){try{if(!TR||TR.done){localStorage.removeItem(TRK);return}
+  const {tk,items,...o}=TR;o.el=TR.pau?TR.el:(Date.now()-TR.t0)/1000;o.at=Date.now();o.items=items.map(it=>({id:it.card.id,qid:it.q.qid,opts:it.opts,corr:it.corr,a:it.a,a0:it.a0,cf:it.cf,chg:it.chg,why:it.why}));
+  localStorage.setItem(TRK,JSON.stringify(o))}catch(e){}}
+function loadTR(){try{const o=JSON.parse(localStorage.getItem(TRK));if(!o||Date.now()-o.at>3*864e5)return null;
+  const items=o.items.map(x=>{const card=CM[x.id],q=card&&card.q.find(q=>q.qid===x.qid);return q&&x.opts[x.corr]===q.o[q.c]?{...x,card,q}:null});
+  if(!items.length||items.some(x=>!x))return null;return {...o,items,pau:1,done:false,tk:null}}catch(e){return null}}
+function pauseTest(){if(!TR||TR.done||TR.pau)return;clearInterval(TR.tk);TR.el=(Date.now()-TR.t0)/1000;TR.pau=1;saveTR();document.body.classList.remove('studying')}
+function resumeTest(){if(!TR||TR.done)return;if(TR.pau){TR.t0=Date.now()-(TR.el||0)*1000;TR.pau=0}
+  showView('test');$('#test-setup').style.display='none';$('#test-run').style.display='flex';document.body.classList.add('studying');
+  clearInterval(TR.tk);if(TR.time)TR.tk=setInterval(tick,1000);tick();if(TR&&!TR.done)renderTQ()}
+function trRow(){if(!TR||TR.done)return '';const n=TR.items.filter(x=>x.a!==null).length;return `<button class="li" data-res="1">${IC.clock}<span><b>Seguir con el ${TR.sim?'simulacro':'test'}</b><small>Llevas ${n} de ${TR.items.length} contestadas</small></span><i class="chev"></i></button>`}
+document.addEventListener('click',e=>{if(e.target.closest('[data-res]'))resumeTest()});
+function confirmDrop(ok){const d=dlg(`<div class="rep-box" role="dialog" aria-label="Test a medias"><b>Tienes un ${TR.sim?'simulacro':'test'} a medias</b><p class="note">Si empiezas otro, el que tenías se descarta.</p><div class="col"><button class="btn primary" id="cd-r">Seguir con el que tenía</button><button class="btn" id="cd-n">Empezar otro</button></div></div>`);
+  $('#cd-r').onclick=()=>{d.remove();resumeTest()};$('#cd-n').onclick=()=>{d.remove();clearInterval(TR.tk);TR=null;saveTR();ok()};return false}
+function startTest(sim,list){
   let qs;
-  if(sim){const b2=shuf(QS.filter(q=>q.card.tema>=9)),b1=shuf(QS.filter(q=>q.card.tema<9));const n=Math.min(90,b2.length+b1.length);let n1=Math.min(b1.length,Math.round(n*.2));qs=shuf(b2.slice(0,n-n1).concat(b1.slice(0,n1)));}
+  if(list)qs=shuf(list);
+  else if(sim)qs=simQs();
   else{const p=testPool();qs=(TT.src==='fail'?p.slice(0,TT.n):shuf(p).slice(0,TT.n));qs=shuf(qs)}
   if(!qs.length)return;
   TR={sim,items:qs.map(q=>{const it=mkQ(q.card,q.qi,'mc');return {...it,a:null}}),i:0,mode:sim?'end':TT.mode,time:sim||TT.time,t0:Date.now(),done:false};
   TR.limit=TR.items.length*60;
   $('#test-setup').style.display='none';const r=$('#test-run');r.style.display='flex';document.body.classList.add('studying');
   clearInterval(TR.tk);if(TR.time)TR.tk=setInterval(tick,1000);tick();
-  renderTQ();
+  renderTQ();saveTR();
 }
 function tick(){if(!TR||!TR.time){$('#tr-timer').textContent='';return}const left=TR.limit-Math.floor((Date.now()-TR.t0)/1000);
   const el=$('#tr-timer');el.textContent=Math.floor(Math.max(0,left)/60)+':'+String(Math.max(0,left)%60).padStart(2,'0');el.classList.toggle('low',left<120);
   if(left<=0&&!TR.done){clearInterval(TR.tk);toast('Se acabó el tiempo');endTest()}}
 function renderTQ(){
+  saveTR();
   const it=TR.items[TR.i],N=TR.items.length;
   $('#tr-bar i').style.width=(100*TR.i/N)+'%';$('#tr-left').textContent=(TR.i+1)+'/'+N;
   const c=it.card;
@@ -707,7 +748,7 @@ function renderTQ(){
   $('.view#test-run .stage').scrollTop=0;
 }
 function endTest(){
-  TR.done=true;clearInterval(TR.tk);const N=TR.items.length;let a=0,f=0,b=0;const d=today();
+  TR.done=true;clearInterval(TR.tk);saveTR();const N=TR.items.length;let a=0,f=0,b=0;const d=today();
   TR.items.forEach(it=>{const qs=S.qs[it.q.qid]||(S.qs[it.q.qid]={ok:0,ko:0});
     if(it.a===null){b++;return}
     if(it.a===it.corr){a++;qs.ok++}else{f++;qs.ko++;const s=cs(it.card.id);if(s){s.due=d;s.at=Date.now()}}});
@@ -725,7 +766,7 @@ function endTest(){
    ${wrong.length?`<div class="card"><h2>Repasa ${wrong.length===1?'esta':'estas '+wrong.length}</h2>${wrong.map(it=>`<div class="rv"><span class="note">Tema ${it.card.tema}</span><span class="q">${esc(it.q.p)}</span><span class="a">✓ ${esc(it.q.o[it.q.c])}</span>${exTag(it.q)}<span class="y${it.a===null?' blank':''}">${it.a===null?'En blanco':'✗ '+esc(it.opts[it.a])}</span>${it.a!==null?causeH(it):''}<details><summary>Ver la tarjeta</summary><div class="ficha mini" style="margin-top:8px"><h3>${esc(it.card.t)}</h3><div class="tx">${it.card.x}</div>${memH(it.card)}</div></details></div>`).join('')}</div>`:'<div class="fb ok">¡Pleno! Ninguna incorrecta.</div>'}`;
   causeBind($('#tr-stage'));
   $('#tr-panel').innerHTML=`<div class="row"><button class="btn block" id="tq-again">Otro test igual</button><button class="btn primary block" id="tq-out">Volver</button></div>`;
-  $('#tq-out').onclick=()=>closeTest();$('#tq-again').onclick=()=>{const s=TR.sim,b=TRBACK;closeTest(1);TRBACK=b;showView('test');startTest(s)};
+  $('#tq-out').onclick=()=>closeTest();$('#tq-again').onclick=()=>{const s=TR.sim,b=TRBACK,k=TR.kind,tm=TR.tema,wk=TR.wk;closeTest(1);TRBACK=b;if(wk){weakTest(wk);return}showView('test');startTest(s);if(TR&&k){TR.kind=k;TR.tema=tm;saveTR()}};
   $('.view#test-run .stage').scrollTop=0;
 }
 const CAUSES=[['ns', 'No lo sabía'], ['lm', 'Lo leí mal'], ['cb', 'Dudé y la cambié'], ['cf', 'Lo confundí con otro dato']];
@@ -740,7 +781,7 @@ function riskH(items,N){const L={s:'Seguras',d:'Dudo entre dos',c:'A ciegas'},st
     return `<div class="rk"><span>${L[k]}</span><span>${st[k][1]} de ${st[k][0]} (${Math.round(100*p)} %)</span><b class="${p>.25?'ok':'ko'}">${p>.25?'Contéstalas':'Mejor en blanco'}</b></div>`}).join('');
   return `<div class="card"><h2>Cuándo te compensa arriesgar</h2><p class="note">Con un tercio de penalización, contestar compensa si aciertas más del 25 % de las veces.</p>${rows}
     <div class="rk rk2"><span>Nota si solo contestas las seguras</span><b>${fm(nota(['s']))}</b></div><div class="rk rk2"><span>Nota con las seguras y las de dudo entre dos</span><b>${fm(nota(['s','d']))}</b></div><div class="rk rk2"><span>Nota contestándolo todo (la real)</span><b>${fm(nota(['s','d','c']))}</b></div></div>`}
-function closeTest(stay){if(TR)clearInterval(TR.tk);TR=null;$('#test-run').style.display='none';$('#test-setup').style.display='';document.body.classList.remove('studying');renderTestSetup();
+function closeTest(stay){if(TR)clearInterval(TR.tk);TR=null;saveTR();$('#test-run').style.display='none';$('#test-setup').style.display='';document.body.classList.remove('studying');renderTestSetup();
   const b=TRBACK;TRBACK='test';if(!stay&&b!=='test')go(b)}
 
 // ---------- temario ----------
@@ -789,7 +830,7 @@ function retoQ(){if(PR.i>=PR.pool.length)PR.pool=PR.pool.concat(shuf(PR.pool));c
     $$('#pr-panel .opt').forEach(x=>x.classList.add(+x.dataset.i===it.corr?'good':(x===b?'wrong':'dim')));PR.i++;
     const me=PR;setTimeout(()=>{if(PR===me&&!PR.done)retoQ()},ok?350:1300)})}
 function retoEnd(){PR.done=true;clearInterval(PR.tk);const best=S.prac.reto||0,nb=PR.ok>best;if(nb)S.prac.reto=PR.ok;save();prTop(1,'','0:00');
-  $('#pr-stage').innerHTML=`<div class="card"><h2>${nb?'¡Nuevo récord!':'¡Tiempo!'}</h2><div class="stats"><div class="stat"><b style="color:var(--ok)">${PR.ok}</b><span>aciertos</span></div><div class="stat"><b style="color:var(--bad)">${PR.ko}</b><span>fallos</span></div><div class="stat"><b>${Math.max(best,PR.ok)}</b><span>récord</span></div></div><p class="note">Las preguntas salen de las tarjetas que ya has estudiado. Las que falles aparecerán en «Mis 10 más falladas».</p></div>`;
+  $('#pr-stage').innerHTML=`<div class="card"><h2>${nb?'¡Nuevo récord!':'¡Tiempo!'}</h2><div class="stats"><div class="stat"><b style="color:var(--ok)">${PR.ok}</b><span>aciertos</span></div><div class="stat"><b style="color:var(--bad)">${PR.ko}</b><span>fallos</span></div><div class="stat"><b>${Math.max(best,PR.ok)}</b><span>récord</span></div></div><p class="note">Las preguntas salen de las tarjetas que ya has estudiado. Las que falles aparecerán en «Tus preguntas más falladas».</p></div>`;
   $('#pr-panel').innerHTML=`<div class="row"><button class="btn block" id="pr-out">Volver</button><button class="btn primary block" id="pr-again">Otra vez</button></div>`;
   $('#pr-again').onclick=startReto;$('#pr-out').onclick=closePrac}
 // Parejas
@@ -812,6 +853,13 @@ function pjEnd(){const P=PR;P.end=true;clearInterval(P.tk);const sec=Math.round(
   $('#pr-stage').innerHTML=`<div class="card"><h2>${P.err?'¡Hecho!':(nb?'¡Pleno y récord!':'¡Pleno!')}</h2><div class="stats"><div class="stat"><b>${fmt(sec)}</b><span>tiempo</span></div><div class="stat"><b style="color:var(--bad)">${P.err}</b><span>fallos</span></div><div class="stat"><b>${S.prac.pj[k]?fmt(S.prac.pj[k]):'—'}</b><span>récord sin fallos</span></div></div></div><div class="card"><b>${esc(P.tb.t)}</b>${tbHtml(P.tb)}</div>`;
   $('#pr-panel').innerHTML=`<div class="row"><button class="btn block" id="pr-same">Repetir</button><button class="btn primary block" id="pr-again">Otra tabla</button></div><button class="btn block small" id="pr-out">Volver</button>`;
   $('#pr-same').onclick=()=>startPj(P.ti);$('#pr-again').onclick=()=>startPj();$('#pr-out').onclick=closePrac}
+// Tarjetas que se resisten: 4 fallos o más en repasos y aún sin afianzar. Insistir igual no funciona: hay que cambiar la forma de estudiarla.
+function leeches(){return CARDS.filter(c=>{const s=cs(c.id);return s&&(s.l||0)>=4&&(s.s||0)<21}).sort((a,b)=>cs(b.id).l-cs(a.id).l)}
+function showLee(){const L=leeches();openPrac('pl');PR={k:'lee'};prTop(0,'','');
+  $('#pr-stage').innerHTML=`<h2 class="pj-t">Tarjetas que se te resisten</h2><p class="note">Las has fallado 4 veces o más. Repetirlas igual cuesta mucho y rinde poco: mira por qué se te escapan, léelas en el PDF y escribe un truco tuyo en «Añadir truco».</p><div class="lst">${L.map(c=>`<button class="li" data-c="${c.id}"><span><b>${esc(c.t)}</b><small>Tema ${c.tema}. ${cs(c.id).l} fallos${(S.notes[mkey(c)]||{}).t?'. Ya tiene truco tuyo':''}</small></span><i class="chev"></i></button>`).join('')}</div>`;
+  $('#pr-panel').innerHTML=`<button class="btn primary block" id="pr-out">Volver</button>`;$('#pr-out').onclick=closePrac;
+  const ids=L.map(c=>c.id);$$('#pr-stage [data-c]').forEach(b=>b.onclick=()=>openViewer(ids,ids.indexOf(b.dataset.c)))}
+$('#p-lee').onclick=showLee;
 // Tablas resumen
 function tbHtml(t){return `<table class="tb"><thead><tr><th>${esc(t.h[0])}</th><th>${esc(t.h[1])}</th></tr></thead><tbody>${t.r.map(r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b></td></tr>`).join('')}</tbody></table>${t.n?`<p class="note tb-n">${esc(t.n)}</p>`:''}`}
 function showTablas(tm,back){openPrac(back);PR={k:'tab'};prTop(0,'','');const list=TBX.map((t,i)=>({t,i})).filter(x=>tm==null||x.t.tm===tm);
@@ -850,10 +898,24 @@ function renderSet(){
 function applyTheme(){const r=document.documentElement;if(S.set.theme==='auto')r.removeAttribute('data-theme');else r.setAttribute('data-theme',S.set.theme)}
 
 // ---------- Practicar ----------
-function renderPl(){$('#p-reto-n').textContent=S.prac.reto?`Tu récord: ${S.prac.reto} aciertos`:'Todas las que puedas contra el reloj';
+function renderPl(){$('#pl-res').innerHTML=trRow();
+  {const L=leeches();$('#p-lee').hidden=!L.length;$('#p-lee-n').textContent=L.length===1?'Una tarjeta que has fallado muchas veces':`${L.length} tarjetas que has fallado muchas veces`}
+  $('#p-reto-n').textContent=S.prac.reto?`Tu récord: ${S.prac.reto} aciertos`:'Todas las que puedas contra el reloj';
   const nf=Object.values(S.qs).filter(x=>x.ko>0).length;$('#p-fail-n').textContent=nf?`${nf} pregunta${nf===1?'':'s'} con algún fallo`:'Aún no has fallado ninguna';
   $('#p-tab-n').textContent=`${TBX.length} tablas de cifras y plazos`;renderHist()}
 // ---------- Progreso ----------
+// Acierto por tema: aciertos y fallos de todas sus preguntas (mínimo 12 respuestas), suavizado para que pocos datos no engañen
+function weakT(){return ROUTE.map(id=>{let ok=0,ko=0;CARDS.forEach(c=>{if(c.tema!==id)return;c.q.forEach(q=>{const x=S.qs[q.qid];if(x){ok+=x.ok||0;ko+=x.ko||0}})});return {id,n:ok+ko,p:(ok+4)/(ok+ko+5)}}).filter(x=>x.n>=12).sort((a,b)=>a.p-b.p)}
+function weakTest(id){if(TR&&!TR.done&&!confirmDrop(()=>weakTest(id)))return;showView('test');TRBACK='prog';TT.dif='all';TT.time=false;TT.mode='now';TT.sel=new Set([id]);
+  const p=QS.filter(q=>q.card.tema===id&&cs(q.card.id));TT.src=p.length>=5?'seen':'all';TT.n=15;renderTestSetup();
+  const L=p.filter(q=>S.qs[q.qid]).sort((a,b)=>fr(b)-fr(a)).slice(0,10),r=shuf(p.filter(q=>!L.includes(q))).slice(0,15-L.length);startTest(false,L.length+r.length?L.concat(r):null);if(TR){TR.wk=id;saveTR()}}
+// Nota aproximada si el examen fuera hoy. Cada tarjeta vista cuenta con lo que probablemente recuerdas (FSRS) y, si no te acuerdas,
+// con acertar 1 de cada 3. Lo no visto se deja en blanco. Se pondera 20 % común y 80 % específico, por temas, como en las bases.
+function estN(){const d=today(),B={1:[],2:[]};ROUTE.forEach(id=>{let net=0,n=0;CARDS.forEach(c=>{if(c.tema!==id)return;n++;const s=cs(c.id);if(!s)return;const R=cardR(s,d),p=R+(1-R)/3;net+=p-(1-p)/3});B[TM[id].b].push(n?net/n:0)});
+  const m=a=>a.reduce((x,y)=>x+y,0)/Math.max(1,a.length);return 10*(.2*m(B[1])+.8*m(B[2]))}
+function estH(){const seen=CARDS.filter(c=>cs(c.id)),d=today();if(seen.length<20)return '<p class="note">Cuando hayas visto 20 tarjetas, aquí verás cuánto recuerdas y qué nota sacarías.</p>';
+  const R=seen.reduce((a,c)=>a+cardR(cs(c.id),d),0)/seen.length,pv=seen.length/CARDS.length;
+  return `<div class="stats est"><div class="stat"><b>${Math.round(100*R)} %</b><span>recuerdas de lo visto</span></div><div class="stat"><b>${Math.round(100*pv)} %</b><span>del temario visto</span></div><div class="stat"><b>${f1(Math.max(0,estN()))}</b><span>nota si fuera hoy</span></div></div><p class="note">Es una estimación: supone que dejas en blanco lo que no has visto y no cuenta los temas 36 a 40, que no están en la app. Lo que importa es que vaya subiendo.</p>`}
 function renderProg(){renderPlan();const td=today(),N=CARDS.length;
   const act=new Set(activeDays());Object.values(S.cards).forEach(c=>{if(c.seen!=null)act.add(c.seen);if(c.lr!=null)act.add(c.lr)});Object.keys(S.rs||{}).forEach(d=>act.add(+d));
   const wd=(new Date(td*86400000).getUTCDay()+6)%7,start=td-wd-28;
@@ -873,6 +935,9 @@ function renderProg(){renderPlan();const td=today(),N=CARDS.length;
   $('#pg-fc').innerHTML=`<div class="f14" role="img" aria-label="Repasos por día en las próximas dos semanas">${fc.map(n=>`<i style="height:${Math.round(100*n/mx)}%" title="${n}"></i>`).join('')}</div><div class="f14x"><span>Hoy</span><span>Dentro de dos semanas</span></div><p class="note">Hoy ${fc[0]} contando los atrasados; mañana ${fc[1]}.</p>`;
   const cnt=[0,0,0,0,0];CARDS.forEach(c=>cnt[mastery(c.id)]++);
   $('#pg-mk').innerHTML=`<div class="bar mk" style="height:10px;border-radius:5px">${[4,3,2,1].map(m=>`<i style="width:${100*cnt[m]/N}%;background:var(--m${m})"></i>`).join('')}</div><div class="mk-legend"><span><i style="background:var(--m4)"></i>${cnt[4]} dominadas</span><span><i style="background:var(--m3)"></i>${cnt[3]} bien</span><span><i style="background:var(--m2)"></i>${cnt[2]} empezadas</span><span><i style="background:var(--m1)"></i>${cnt[1]} recién vistas</span><span><i style="background:var(--m0)"></i>${cnt[0]} sin ver</span></div><p class="note">Dominada: la recuerdas a más de 45 días vista, has acertado al menos 3 preguntas distintas de la tarjeta y la has recordado sin opciones.</p>`;
+  $('#pg-est').innerHTML=estH();
+  {const W=weakT();$('#pg-weak').innerHTML=W.length?`<div class="parts">${W.slice(0,5).map(x=>`<button class="part wk" data-t="${x.id}"><span>${x.id}</span><span>${esc(TM[x.id].n)}</span><span class="ct">${Math.round(100*x.p)} %</span><div class="bar"><i style="width:${Math.round(100*x.p)}%;background:${x.p>=.8?'var(--ok)':x.p>=.65?'var(--warn)':'var(--accent)'}"></i></div></button>`).join('')}</div><p class="note">Porcentaje de aciertos en todas las preguntas que has contestado de cada tema. Toca uno para hacer un test corto con lo que más fallas de él.</p>`:'<p class="note">Cuando hayas contestado unas cuantas preguntas de cada tema, aquí verás en cuáles fallas más.</p>';
+   $$('#pg-weak .wk').forEach(b=>b.onclick=()=>weakTest(+b.dataset.t))}
   const ts=ROUTE.map(id=>({id,s:temaStats(id)})).filter(x=>x.s.n>x.s.cnt[0]).sort((a,b)=>(b.s.n-b.s.cnt[0])/b.s.n-(a.s.n-a.s.cnt[0])/a.s.n||(b.s.n-b.s.cnt[0])-(a.s.n-a.s.cnt[0])).slice(0,5);
   $('#pg-tm').innerHTML=ts.length?`<div class="parts">${ts.map(x=>{const v=x.s.n-x.s.cnt[0],p=v/x.s.n;return `<button class="part" data-t="${x.id}"><span>${x.id}</span><span>${esc(TM[x.id].n)}</span><span class="ct">${v}/${x.s.n}</span><div class="bar"><i style="width:${(100*p).toFixed(1)}%;background:${p>=1?'var(--ok)':'var(--accent)'}"></i></div></button>`}).join('')}</div>`:'<p class="note">Todavía no has empezado ningún tema.</p>';
   $$('#pg-tm .part').forEach(b=>b.onclick=()=>{TMV=+b.dataset.t;TMTAB='map';go('temario',1)});
@@ -940,10 +1005,10 @@ function go(v,keep){if(v==='temario'&&!keep&&CURV==='temario')TMV=null;showView(
 $$('#tabs button[data-tab]').forEach(b=>b.onclick=()=>{
   const v=b.dataset.tab;
   if(v==='home'&&SES){resumeStudy();return}   // Hoy: vuelve a la sesión en curso
-  if(v==='pl'&&TR&&!TR.done){closeViewer();showView('test');return} // vuelve al test en curso
+  if(v==='pl'&&TR&&!TR.done&&!TR.pau){closeViewer();showView('test');return} // vuelve al test en curso
   closeViewer();if(SES){pauseStudy()}         // otra pestaña: la sesión se conserva
   if(PR){if(PR.tk)clearInterval(PR.tk);PR=null;document.body.classList.remove('studying')}
-  if(TR&&!TR.done){if(!confirmLeave())return;closeTest(1)}
+  if(TR&&!TR.done)pauseTest();else if(TR)closeTest(1)
   go(v)});
 $('#h-set').onclick=()=>go('set');$('#set-back').onclick=()=>go('home');
 $('#h-adj').onclick=openAdj;$('#adj-x').onclick=closeAdj;$('#adj').onclick=e=>{if(e.target.id==='adj')closeAdj()};
@@ -961,6 +1026,27 @@ $$('#set-trap button').forEach(b=>b.onclick=()=>{S.set.trap=b.dataset.v;save();r
 $$('#set-mix button').forEach(b=>b.onclick=()=>{S.set.mix=b.dataset.v;save();renderSet()});
 $$('#set-snd button').forEach(b=>b.onclick=()=>{S.set.snd=+b.dataset.v;save();renderSet();if(S.set.snd)SND('ok')});
 $('#sr-q').oninput=()=>{const q=$('#sr-q');clearTimeout(q.h);q.h=setTimeout(doSearch,150)};
+// ---------- botón Atrás del móvil ----------
+// Cierra lo que esté abierto encima o vuelve a la pantalla anterior, en lugar de salir de la app.
+function backStep(){
+  const D=$('#rep-dlg');if(D)return ()=>D.remove();
+  if(!$('#fon').hidden)return ()=>{$('#fon').hidden=true};
+  if(!$('#cele').hidden)return ()=>{$('#cele').hidden=true};
+  if(!$('#adj').hidden)return closeAdj;
+  if(PV)return ()=>{if(!$('#pv-panel').hidden)$('#pv-panel').hidden=true;else if(!$('#pv-search').hidden)$('#pv-qx').click();else pvClose()};
+  if(VW)return closeViewer;
+  if(CURV==='study')return ()=>{pauseStudy();go('home')};
+  if(CURV==='test')return TR&&!TR.pau?(TR.done?()=>closeTest():leaveTest):()=>go('pl');
+  if(CURV==='prac')return closePrac;
+  if(CURV==='stats')return ()=>go('prog');
+  if(CURV==='temario'&&TMV)return ()=>{TMV=null;renderTemario()};
+  if(CURV==='temario'&&$('#sr-q').value)return ()=>{$('#sr-q').value='';doSearch()};
+  if(CURV!=='home')return ()=>go('home');
+  return null}
+let ARM=false,IGN=false;
+function armBack(){const w=!!backStep();try{if(w&&!ARM){history.pushState({t:1},'');ARM=true}else if(!w&&ARM){ARM=false;IGN=true;history.back()}}catch(e){}}
+addEventListener('popstate',()=>{if(IGN){IGN=false;armBack();return}ARM=false;const f=backStep();if(f){f();armBack()}});
+document.addEventListener('click',()=>setTimeout(armBack,0));document.addEventListener('keyup',()=>setTimeout(armBack,0));
 // ---------- sonidos (sintetizados, sin archivos) ----------
 let LASTVU=0;
 const SND=(()=>{let AC=null,MS=null;
@@ -989,8 +1075,8 @@ $('#fon-x').onclick=()=>{$('#fon').hidden=true};
 })();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#fon').hidden=true});
 // Guardar la sesión al ocultar o cerrar la página
-document.addEventListener('visibilitychange',()=>{if(document.hidden){if(SES)saveSES();save()}});
-addEventListener('pagehide',()=>{if(SES)saveSES();save()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(SES)saveSES();if(TR&&!TR.done)saveTR();save()}});
+addEventListener('pagehide',()=>{if(SES)saveSES();if(TR&&!TR.done)saveTR();save()});
 
 // ---------- tiempo de estudio ----------
 // Cuenta segundos solo en Hoy (sesión), Test y Practicar, con la app visible y con actividad reciente (3 min)
@@ -1007,7 +1093,7 @@ function minOf(d){return Math.round(daySecs(d)/60)}
 let TPEND=0;
 setInterval(()=>{
   if(document.hidden||Date.now()-LASTACT>180000)return;
-  const mode=SES?'h':(TR&&!TR.done)?'t':PR?'p':null;
+  const mode=PV?(SES&&$('#v-study').classList.contains('on')?'h':null):CURV==='study'&&SES?'h':CURV==='test'&&TR&&!TR.done&&!TR.pau?'t':CURV==='prac'&&PR?'p':null;
   if(!mode)return;
   const d=today();S.time=S.time||{};const r=S.time[d]=dayRec(d);
   const dv=r[DEV]=r[DEV]||{h:0,t:0,p:0};dv[mode]++;
@@ -1289,14 +1375,17 @@ async function renderPdfSet(){
   const have=new Set(await idbKeys());const off=pub.filter(k=>have.has(k)).length;
   let cloud=new Set();if(SB.u&&priv.length){try{const r=await SB.c.storage.from(PDFB).list(SB.u.id,{limit:100});(r.data||[]).forEach(f=>cloud.add(f.name.replace(/\.pdf$/,'')))}catch(e){}}
   el.innerHTML=`<p>Los PDF de los temas ya vienen con la app: se abren desde cada tema del Temario (pestaña <b>PDF</b> de cada tema). Tus subrayados, dibujos y notas se guardan en tu cuenta y se sincronizan entre dispositivos.</p>
-  <p><b>${off} de ${pub.length}</b> guardados en este dispositivo para usarlos sin conexión.</p>
-  <div class="row"><button class="btn small" id="pdf-all">Guardar todos sin conexión</button><button class="btn small" id="pdf-clr">Liberar espacio</button></div>
+  <p><b>${off} de ${pub.length}</b> PDF guardados en este dispositivo. Las tarjetas y las preguntas ya funcionan siempre sin conexión.</p>
+  <div class="row"><button class="btn small" id="pdf-all">Guardar PDF y dibujos (unos 150 MB)</button><button class="btn small" id="pdf-clr">Liberar espacio</button></div>
   ${priv.length?`<p class="note" style="margin-top:12px">${priv.map(k=>'Tema '+PDFS[k].t.join('-')).join(', ')}: este PDF no se publica en la web (es material propio de una academia). Se guarda solo en tu cuenta privada: súbelo una vez desde aquí${SB.u?'':' (inicia sesión primero)'}. ${priv.map(k=>`${k}: ${cloud.has(k)?'subido':'sin subir'}`).join(', ')}</p>${SB.u?'<button class="btn small" id="pdf-up">Subir PDF privado…</button>':''}`:''}
   <p class="note" id="pdf-msg"></p>`;
-  $('#pdf-all').onclick=async()=>{const b=$('#pdf-all');b.disabled=true;let i=0;
+  $('#pdf-all').onclick=async()=>{const b=$('#pdf-all');b.disabled=true;let i=0,mal=0;
+    // el visor de PDF y los dibujos de las tarjetas los guarda sw.js al pedirlos
+    $('#pdf-msg').textContent='Guardando los dibujos de las tarjetas…';
+    await Promise.all([pdfLib(),fetch(PJS+'pdf.worker.min.js'),...[...new Set(CARDS.map(c=>c.i).filter(Boolean))].map(u=>fetch(u))].map(x=>Promise.resolve(x).catch(()=>{mal++})));
     for(const k of pub){i++;$('#pdf-msg').textContent=`Descargando ${k} (${i}/${pub.length})…`;const c=await idbGet(k);if(c&&c.v===PDFV)continue;
-      try{const r=await fetch('pdf/'+k+'.pdf?v='+PDFV);if(r.ok)await idbPut(k,{buf:await r.arrayBuffer(),v:PDFV,at:Date.now()})}catch(e){}}
-    toast('PDF guardados sin conexión');renderPdfSet()};
+      try{const r=await fetch('pdf/'+k+'.pdf?v='+PDFV);if(r.ok)await idbPut(k,{buf:await r.arrayBuffer(),v:PDFV,at:Date.now()});else mal++}catch(e){mal++}}
+    toast(mal?'Algo no se ha podido guardar: inténtalo otra vez con conexión':'Todo guardado para usarlo sin conexión');renderPdfSet()};
   $('#pdf-clr').onclick=async()=>{await idbClear();toast('Espacio liberado');renderPdfSet()};
   if($('#pdf-up'))$('#pdf-up').onclick=()=>$('#pdf-in').click();
 }
@@ -1364,7 +1453,6 @@ $('#st-body').onclick=e=>{const t=e.target.closest('[data-act],[data-day],[data-
   else if(t.dataset.m){const [y,m]=t.dataset.m.split('-').map(Number);STM={y,m};SDAY=null}
   renderStats()};
 $('#st-back').onclick=()=>go('prog');
-function confirmLeave(){return true}
 $('#b-study').onclick=()=>{const P=blockPlan();if(SES||P.nr||P.nl)startStudy();else moreBlock()};
 $('#st-exit').onclick=exitStudy;
 $$('[data-npd]').forEach(b=>b.onclick=()=>{S.set.npd=Math.max(1,Math.min(30,S.set.npd+ +b.dataset.npd));save();renderHome();renderSet()});
@@ -1378,9 +1466,16 @@ $$('#tt-dif button').forEach(b=>b.onclick=()=>{TT.dif=b.dataset.v;renderTestSetu
 $$('#tt-mode button').forEach(b=>b.onclick=()=>{TT.mode=b.dataset.v;renderTestSetup()});
 $('#tt-time').onclick=()=>{TT.time=!TT.time;renderTestSetup()};
 $$('[data-tn]').forEach(b=>b.onclick=()=>{const av=testPool().length;TT.n=Math.max(5,Math.min(90,Math.min(av||90,TT.n+ +b.dataset.tn)));if(+b.dataset.tn>0&&TT.n>av)TT.n=av;renderTestSetup()});
-$('#tt-go').onclick=()=>{TRBACK='test';startTest(false)};
-$('#tt-sim').onclick=()=>{TRBACK='pl';showView('test');renderTestSetup();startTest(true)};
-$('#tr-exit').onclick=()=>{if(TR&&!TR.done){const x=$('#tr-exit');if(!x.dataset.sure){x.dataset.sure=1;x.textContent='¿Salir sin corregir?';setTimeout(()=>{x.dataset.sure='';x.textContent='Salir'},2500);return}x.dataset.sure='';x.textContent='Salir'}closeTest()};
+$('#tt-go').onclick=()=>{if(TR&&!TR.done){confirmDrop(()=>$('#tt-go').click());return}TRBACK='test';startTest(false)};
+$('#tt-sim').onclick=()=>{if(TR&&!TR.done){confirmDrop(()=>$('#tt-sim').click());return}TRBACK='pl';showView('test');renderTestSetup();startTest(true)};
+function leaveTest(){if(!TR||TR.done){closeTest();return}
+  if(!TR.items.some(x=>x.a!==null)){closeTest();return}
+  const d=dlg(`<div class="rep-box" role="dialog" aria-label="Salir del test"><b>¿Salir del ${TR.sim?'simulacro':'test'}?</b><p class="note">Llevas ${TR.items.filter(x=>x.a!==null).length} de ${TR.items.length} contestadas. Si lo dejas para luego, el reloj se para y lo encuentras en Hoy y en Practicar.</p>
+    <div class="col"><button class="btn primary" id="lt-p">Dejarlo para luego</button><button class="btn" id="lt-c">Corregir lo que llevo</button><button class="btn" id="lt-x">Descartarlo</button><button class="btn" id="lt-n">Seguir con el test</button></div></div>`);
+  $('#lt-n').onclick=()=>d.remove();$('#lt-p').onclick=()=>{d.remove();pauseTest();const b=TRBACK==='test'?'pl':TRBACK;go(b)};
+  $('#lt-c').onclick=()=>{d.remove();endTest()};$('#lt-x').onclick=()=>{d.remove();closeTest()}}
+$('#tr-exit').onclick=leaveTest;
+TR=loadTR();
 $('#set-exm').onchange=$('#set-exy').onchange=()=>{S.set.exam=$('#set-exy').value+'-'+$('#set-exm').value;save();renderSet();renderHome()};
 $$('#set-hy button').forEach(b=>b.onclick=()=>{S.set.hy=+b.dataset.v;save();renderSet()});
 $$('#set-theme button').forEach(b=>b.onclick=()=>{S.set.theme=b.dataset.v;save();applyTheme();renderSet()});
@@ -1399,7 +1494,7 @@ function resetStep(n){const box=$('#set-reset-box');box.hidden=false;
   const inp=$('#rs-ans'),go=$('#rs-go');
   inp.oninput=()=>{go.disabled=(+inp.value!==r)};
   inp.focus();$('#rs-no').onclick=resetClose;
-  go.onclick=()=>{if(+inp.value!==r){$('#rs-err').textContent='Respuesta incorrecta';return}resetClose();S=JSON.parse(JSON.stringify(DEF));save();applyTheme();toast('Progreso borrado');renderSet()};
+  go.onclick=()=>{if(+inp.value!==r){$('#rs-err').textContent='Respuesta incorrecta';return}resetClose();SES=null;saveSES();S=JSON.parse(JSON.stringify(DEF));S.rst=Date.now();save();if(SB.u)sbSync();applyTheme();toast('Progreso borrado');renderSet()};
 }
 function resetClose(){const box=$('#set-reset-box');box.hidden=true;box.innerHTML=''}
 $('#set-reset').onclick=()=>resetStep(1);
@@ -1412,7 +1507,7 @@ document.addEventListener('keydown',e=>{
     if((k==='enter'||k===' ')&&$('#hy-show')){$('#hy-show').click();e.preventDefault();return}
     if(k==='d'&&$('#st-panel .doubt')){$('#st-panel .doubt').click();return}
     const it=SES.Q[SES.i];if(!it||it.k!=='q'||SES.ans!==null)return;
-    if(it.form==='fc'){if((k===' '||k==='enter')&&$('#fc-show')){$('#fc-show').click();e.preventDefault()}else if(k==='n'||k==='s'||k==='m'){const o=$(`#st-panel .opt[data-v="${k==='s'?1:k==='m'?'h':0}"]`);o&&o.click()}return}
+    if(it.form==='fc'||it.form==='tc'){if((k===' '||k==='enter')&&$('#fc-show')){$('#fc-show').click();e.preventDefault()}else if(k==='n'||k==='s'||k==='m'){const o=$(`#st-panel .opt[data-v="${k==='s'?1:k==='m'?'h':0}"]`);o&&o.click()}return}
     if(k==='0'&&$('#st-panel .idk')){$('#st-panel .idk').click();return}
     if(it.form==='vf'){if(k==='v')$('#st-panel .opt[data-v="1"]').click();if(k==='f')$('#st-panel .opt[data-v="0"]').click()}
     else{const i={'1':0,'2':1,'3':2,a:0,b:1,c:2}[k];if(i!==undefined)$$('#st-panel .opt')[i].click()}
@@ -1447,7 +1542,12 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&CL.dirty){
 // ---------- cuenta (Supabase, misma que el Callejero) ----------
 const SUPA={url:"https://idroicmqyqhisqxzyyga.supabase.co",key:"sb_publishable_Msw7aTL-DOkERMdMX0Uqkg_t4GbxGHC",tb:"temario_progreso"};
 const SB={c:null,u:null,dirty:false,busy:false};
-function mergeS(a,b){const o=deep(DEF,a);b=deep(DEF,b);
+function mergeS(a,b){
+  // si en un dispositivo se borró todo el progreso, lo anterior al borrado no vuelve desde la otra copia
+  if((a.rst||0)>(b.rst||0))return deep(DEF,a);if((b.rst||0)>(a.rst||0))return deep(DEF,b);
+  const o=deep(DEF,a);b=deep(DEF,b);
+  if(b.vu&&(b.vu.n||1)>((o.vu&&o.vu.n)||1))o.vu=b.vu;
+  o.prac.reto=Math.max(o.prac.reto||0,b.prac.reto||0);for(const k in b.prac.pj||{})if(!o.prac.pj[k]||b.prac.pj[k]<o.prac.pj[k])o.prac.pj[k]=b.prac.pj[k];
   for(const k in b.cards){const x=o.cards[k],y=b.cards[k];if(!x||(y.at||0)>(x.at||0)||(!y.at&&!x.at&&((y.n||0)>(x.n||0)||(y.st||0)>(x.st||0))))o.cards[k]=y}
   for(const k in b.qs){const x=o.qs[k]||{},y=b.qs[k]||{};o.qs[k]=Object.assign({},x,y,{ok:Math.max(x.ok||0,y.ok||0),ko:Math.max(x.ko||0,y.ko||0)})}
   const seen=new Set(o.tests.map(t=>t.at));b.tests.forEach(t=>{if(!seen.has(t.at))o.tests.push(t)});o.tests.sort((p,q)=>(p.at||0)-(q.at||0));
@@ -1463,9 +1563,10 @@ function mergeS(a,b){const o=deep(DEF,a);b=deep(DEF,b);
     o.time[d]=x}
   for(const k in (b.pdfh||{})){const m={};(o.pdfh[k]||[]).concat(b.pdfh[k]||[]).forEach(h=>{const x=m[h.id];if(!x||(h.at||0)>(x.at||0))m[h.id]=h});o.pdfh[k]=Object.values(m)}
   for(const k in (b.pdfp||{})){const x=o.pdfp[k],y=b.pdfp[k];if(!x||(y.at||0)>(x.at||0))o.pdfp[k]=y}
-  if((b.at||0)>(o.at||0))o.set=b.set;o.at=Math.max(o.at||0,b.at||0);return o}
+  if((b.sat||b.at||0)>(o.sat||o.at||0)){o.set=b.set;if(b.sat)o.sat=b.sat}o.at=Math.max(o.at||0,b.at||0);return o}
 const ADMIN='albertoraez1998@gmail.com';
-function gateUI(){const g=$('#gate');if(!g||!SB.gate)return;g.hidden=!!SB.u}
+const hasTok=()=>{try{return Object.keys(localStorage).some(k=>/^sb-.*-auth-token$/.test(k))}catch(e){return false}};
+function gateUI(){const g=$('#gate');if(!g||!SB.gate)return;g.hidden=!!SB.u||((SB.off||navigator.onLine===false)&&hasTok())}
 async function admList(){const el=$('#adm-list');if(!el||!SB.u||SB.u.email!==ADMIN)return;el.innerHTML='<p class="note">Cargando…</p>';
   const r=await SB.c.from('temario_accesos').select('*').order('ultimo_acceso',{ascending:false});
   if(r.error){el.innerHTML='<p class="note">Error: '+esc(r.error.message)+'</p>';return}
@@ -1474,29 +1575,38 @@ async function admList(){const el=$('#adm-list');if(!el||!SB.u||SB.u.email!==ADM
 function sbUI(m){const u=SB.u;gateUI();const ad=$('#adm-card');if(ad){ad.hidden=!(u&&u.email===ADMIN);if(!ad.hidden&&$('#v-set').classList.contains('on')&&!SB.admT){SB.admT=1;admList()}}
   if(u&&SB.c&&SB.logged!==u.id){SB.logged=u.id;SB.c.rpc('temario_log_acceso').then(()=>{},()=>{})}$('#sb-in').hidden=!!u;$('#sb-sync').hidden=!u;$('#sb-out').hidden=!u;
   $('#sb-msg').textContent=m||(u?'Sesión iniciada como '+(u.email||'usuario')+'. Tu progreso se sincroniza automáticamente.':'Inicia sesión con Google para guardar tu progreso en la nube y tenerlo igual en el móvil y el PC.')}
-async function sbSync(manual){if(!SB.c||!SB.u||SB.busy)return;if(SES||TR){SB.dirty=true;return}SB.busy=true;
+async function sbSync(manual){if(!SB.c||!SB.u||SB.busy)return;SB.busy=true;SB.dirty=false;
   try{const r=await SB.c.from(SUPA.tb).select('data').eq('user_id',SB.u.id).maybeSingle();if(r.error)throw r.error;
     const rm=r.data&&r.data.data;const before=JSON.stringify(S);
     if(rm&&rm.cards){S=mergeS(S,rm);fsrsMigAll();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
     const w=await SB.c.from(SUPA.tb).upsert({user_id:SB.u.id,data:S,updated_at:new Date().toISOString()});if(w.error)throw w.error;
-    SB.dirty=false;rqFlush();if(JSON.stringify(S)!==before){applyTheme();renderHome();if($('#v-set').classList.contains('on'))renderSet()}
+    rqFlush();if(JSON.stringify(S)!==before){applyTheme();renderHome();if($('#v-set').classList.contains('on'))renderSet()}
     sbUI();if(manual)toast('Progreso sincronizado')}
-  catch(e){sbUI('No se pudo sincronizar: '+(e.message||e))}
+  catch(e){SB.dirty=true;sbUI(navigator.onLine===false?'Sin conexión: tu progreso está guardado en este dispositivo y se subirá al volver.':'No se pudo sincronizar: '+(e.message||e))}
   SB.busy=false}
 function sbLoad(){return new Promise((ok,ko)=>{if(window.supabase)return ok();const s=document.createElement('script');s.src='estatico/supabase-2.45.4.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s)})}
-(async()=>{if(!/^https?:/.test(location.protocol)||/claude/.test(location.host)){$('#sb-card').hidden=true;return}
-  const hadSes=Object.keys(localStorage).some(k=>/^sb-.*-auth-token$/.test(k));
+async function sbSes(){let x;try{x=await SB.c.auth.getSession()}catch(e){x={data:{},error:e}}SB.u=x.data.session&&x.data.session.user||null;SB.off=!SB.u&&!!x.error;sbUI();if(SB.u)await sbSync()}
+async function sbInit(){if(!/^https?:/.test(location.protocol)||/claude/.test(location.host)){$('#sb-card').hidden=true;return}
+  if(SB.c)return;
+  const hadSes=hasTok();
   try{await sbLoad()}catch(e){sbUI('Sin conexión: el inicio de sesión no está disponible ahora.');if(!hadSes){SB.gate=1;$('#gate').hidden=false;$('#gate-msg').textContent='Sin conexión. Conéctate a internet para iniciar sesión.'}return}
   SB.gate=1;
   SB.c=supabase.createClient(SUPA.url,SUPA.key);
   SB.c.auth.onAuthStateChange((ev,ses)=>{const nu=ses&&ses.user||null;const ch=(nu&&nu.id)!==(SB.u&&SB.u.id);SB.u=nu;sbUI();if(nu&&ch)setTimeout(()=>sbSync(),0)});
-  const {data}=await SB.c.auth.getSession();SB.u=data.session&&data.session.user||null;sbUI();if(SB.u)sbSync();
-})();
+  await sbSes();
+}
+sbInit();
 $('#gate-in').onclick=()=>$('#sb-in').click();
 $('#sb-in').onclick=()=>SB.c&&SB.c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
 $('#sb-out').onclick=async()=>{if(SB.c){await SB.c.auth.signOut();SB.u=null;sbUI()}};
 $('#sb-sync').onclick=()=>sbSync(true);
 const _save=save;save=function(){_save();SB.dirty=true};
+addEventListener('online',()=>{if(SB.c)sbSes();else sbInit()});
 setInterval(()=>{if(SB.dirty)sbSync()},60000);
 document.addEventListener('visibilitychange',()=>{if(SB.u&&(document.hidden?SB.dirty:true))sbSync()});
-if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.host)){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.host)){
+  const had=!!navigator.serviceWorker.controller;let tocado=false;['pointerdown','keydown'].forEach(e=>addEventListener(e,()=>{tocado=true},{once:true}));
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had)return;
+    if(!tocado){location.reload();return}
+    const n=$('#nueva');n.hidden=false;$('#nueva-b').onclick=()=>{if(SES)saveSES();if(TR&&!TR.done)saveTR();save();location.reload()}});
+  navigator.serviceWorker.register('sw.js').then(r=>{let u=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-u>36e5){u=Date.now();r.update().catch(()=>{})}})}).catch(()=>{})}
