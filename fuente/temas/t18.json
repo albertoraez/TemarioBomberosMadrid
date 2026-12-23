@@ -1,0 +1,222 @@
+{
+"id":18,"b":2,"n":"Equipos y herramientas de extinción","s":"Mangueras, bifurcaciones, reducciones, lanzas, monitores, acortinador, espumógenos y lanzas de espuma, proporcionador, Propak, hidrantes, mochila, antorcha de goteo y ventiladores",
+"L":[
+{"nv":1,"t":"Riesgos del incendio y mangueras","c":[
+{"t":"Riesgos del incendio",
+ "x":"<b>Gases tóxicos</b>: principal causa de muerte en los incendios.<br><b>Humos y gases calientes</b>: quemaduras externas e internas por inhalación y pérdida de visión.<br><b>Calor de las llamas</b>: extenuación, deshidratación y bloqueo respiratorio.<br><b>Pánico</b>: altera el comportamiento.<br>Para combatirlos se usa sobre todo el <b>agua</b>, pero también agua con aditivos o el propio fuego.",
+ "q":[
+  ["¿Cuál es la principal causa de muerte en los incendios?",["Los gases tóxicos","Las llamas","El colapso estructural"],0],
+  ["Según el temario, el calor de las llamas puede producir:",["Las dos son correctas","Extenuación y deshidratación","Bloqueo respiratorio"],0,"n"],
+  ["Según el temario, los humos y gases calientes de un incendio provocan:",["Quemaduras externas e internas por inhalación y pérdida de visión","Solo molestias oculares leves","Descargas eléctricas por ionización"],0,"n"]]},
+
+{"t":"La manguera",
+ "x":"Conduce el agua a presión desde la bomba. Resiste la presión interior positiva, pero <b>no sirve para aspirar</b> porque, al ser flexible, se colapsa.<br>Partes: <b>manguera</b> (tubo flexible) y <b>racores</b> (piezas metálicas de unión). En España el más extendido es el <b>racor Barcelona</b>.",
+ "i":"img/t18-manguera.webp",
+ "ic":"Manguera con racores Barcelona",
+ "q":[
+  ["¿Por qué una manguera flexible no sirve para aspirar?",["Porque se colapsa con la presión negativa","Porque pierde carga","Porque los racores se sueltan"],0],
+  ["¿Qué racor es el más extendido en España?",["Barcelona","Storz","Guillemin"],0],
+  ["¿Por qué no sirve una manguera para aspirar?",["Porque, al ser flexible, se colapsa con la depresión","Porque no resiste la presión interior positiva","Porque sus racores no son estancos en aspiración"],0,"n"],
+  ["¿Qué son los racores de una manguera?",["Las piezas metálicas de unión de sus extremos","Las capas textiles que la refuerzan","El forro interior de caucho","Las fundas de plástico que la protegen"],0,"n"]]},
+
+{"t":"Tipos de manguera",
+ "x":"<b>Lino</b>: en desuso, se cuartean y las atacan insectos, roedores y bacterias.<br><b>Cubiertas</b>: lino con cubierta de caucho.<br><b>Doble chaqueta</b>: capa textil exterior, para intervenciones <b>petroquímicas</b>.<br><b>Forestal</b>: deja exudar agua y se humedece por fuera para no quemarse (<b>percolación</b>), con gran pérdida de carga.<br><b>Devanadera fija o carrete de pronto socorro</b>: <b>semirrígida, 25 mm y unos 40 m</b>; no hace falta desplegarla entera.<br><b>Armtex</b> (granate) y <b>Blindex</b> (igual con capa añadida de caucho RLH, más resistente).",
+ "i":"img/t18-blindex.webp",
+ "ic":"Manguera tipo Blindex",
+ "q":[
+  ["La manguera de devanadera o carrete de pronto socorro tiene un diámetro de…",["25 mm","45 mm","70 mm"],0],
+  ["¿Qué manguera exuda agua para humedecerse y no quemarse?",["La forestal","La de doble chaqueta","La Blindex"],0],
+  ["La manguera Blindex se diferencia de la Armtex en…",["Una capa añadida de caucho RLH","Una cubierta exterior textil para petroquímica","Su diámetro, de 25 mm frente a 45 mm"],0],
+  ["¿En qué situación está la manguera de lino?",["Desuso","Auge","Obligatoriedad","Uso forestal"],0,"n"],
+  ["¿Dónde se usa la manguera de doble chaqueta?",["Intervenciones petroquímicas","Incendios forestales","Primeros auxilios desde carrete"],0,"n"]]},
+
+{"t":"Datos técnicos",
+ "x":"<table><tr><td>Diámetro</td><td>25</td><td>45</td><td>70 mm</td></tr><tr><td>Peso g/m</td><td>200</td><td>375</td><td>650</td></tr><tr><td>Rotura tracción kg</td><td>1050</td><td>2000</td><td>3200</td></tr><tr><td>Rotura presión kg/cm²</td><td>80</td><td>55</td><td>50</td></tr></table>Longitudes habituales: <b>15, 20 y 30 m</b>. Flexibilidad entre <b>−20 y +80 ºC</b>.<br>Ensayo a 600 ºC: Armtex ±18 s, Blindex ±80 s. La norma de fabricación es la <b>UNE 23091</b>.",
+ "q":[
+  ["¿Qué manguera tiene mayor presión media de rotura?",["La de 25 mm","La de 45 mm","La de 70 mm"],0],
+  ["¿Qué norma regula la fabricación de mangueras para bomberos?",["UNE 23091","UNE 23400","NFPA 1964"],0],
+  ["¿Cuáles son las longitudes habituales de las mangueras?",["15, 20 y 30 m","10, 25 y 50 m","20, 40 y 60 m"],0],
+  ["¿Cuál es la presión de rotura de una manguera de 25 mm?",["80 kg/cm²","55 kg/cm²","50 kg/cm²","100 kg/cm²"],0,"n"],
+  ["¿Cuánto pesa por metro una manguera de 70 mm?",["650 g/m","375 g/m","200 g/m","1.000 g/m"],0,"n"],
+  ["¿Cuál es la presión de rotura de una manguera de 45 mm?",["55 kg/cm²","80 kg/cm²","50 kg/cm²","45 kg/cm²"],0,"d"],
+  ["Según el temario, la norma de fabricación de las mangueras para bomberos es la:",["UNE 23091","UNE 23400","UNE 23026"],0,"d"],
+  ["¿Entre qué temperaturas es flexible una manguera?",["−20 y +80 ºC","−40 y +100 ºC","0 y +60 ºC","−10 y +50 ºC"],0,"d"],
+  ["Según sus datos técnicos, la manguera de 45 mm tiene un peso aproximado de:",["375 g/m","200 g/m","650 g/m"],0,"d"]]},
+
+{"t":"Uso, plegado y mantenimiento",
+ "x":"Nunca apuntar a un compañero ni abrir o cerrar la lanza bruscamente (<b>retroceso</b>). Si el empuje es alto, pisar o sentarse en la manguera. Una lanza suelta es muy peligrosa: abrazarla.<br>Evitar arrastres y paso de vehículos (usar <b>salvamangueras</b>).<br>Plegados: <b>recogida simple</b>, <b>doble</b>, <b>Cleveland</b> (se extienden 1,5–2 m antes del pliegue), <b>devanadera</b>, <b>madeja</b> (queda fuera de servicio hasta lavarla) y <b>zeta</b> (para instalaciones verticales).<br>Se limpian desplegadas con cepillo al llegar al parque y se dejan secar.",
+ "q":[
+  ["¿Qué plegado de manguera es útil para instalaciones verticales?",["En zeta","En madeja","Cleveland"],0],
+  ["¿Qué ocurre con una manguera que se recoge en madeja?",["Queda fuera de servicio hasta lavarla y recogerla correctamente","Está lista para usar en el siguiente servicio","Es el plegado más adecuado para instalaciones verticales"],0],
+  ["En el plegado Cleveland, antes del pliegue se extienden…",["Entre 1,5 y 2 m","5 m","Toda la manguera"],0],
+  ["¿Qué hay que hacer si la lanza queda suelta?",["Hay que abrazarla","Soltarla","Apartarse","Cerrar de golpe"],0,"n"],
+  ["¿Cómo no se debe abrir o cerrar nunca una lanza?",["Bruscamente","Despacio","Con guantes","En posición baja"],0,"n"]]}]},
+
+{"nv":1,"t":"Piezas de unión","c":[
+{"t":"Bifurcaciones",
+ "x":"Con racor Barcelona, permiten que de una manguera salgan <b>dos de diámetro menor</b>. De aleación de aluminio, con <b>dos válvulas de bola de ¼ de vuelta</b>.<br>Tipos: <b>70 → 2×45</b> y <b>45 → 2×25</b>. Para hidrantes: entrada <b>N/F de 100 mm</b> y dos salidas de 70.<br>Norma <b>UNE 23400</b>. Solo con presión positiva.",
+ "i":"img/t18-bifurcacion.webp",
+ "ic":"Partes de una bifurcación",
+ "q":[
+  ["¿Qué tipo de válvulas llevan las bifurcaciones?",["De bola de ¼ de vuelta","De compuerta","De mariposa"],0],
+  ["¿Qué salidas tiene una bifurcación de 70 mm?",["45 mm","25 mm","70 mm"],0],
+  ["¿Qué permite una bifurcación en una instalación de mangueras?",["Que de una manguera salgan dos de diámetro menor","Que de una manguera salgan tres del mismo diámetro","Unir dos mangueras en una de diámetro mayor","Que de una manguera salgan cuatro de 25 mm"],0,"n"],
+  ["¿En qué se divide una bifurcación de 70 mm?",["2×45","2×25","3×25","2×70"],0,"n"],
+  ["Una bifurcación para hidrantes tiene:",["Una entrada de 100 mm y dos salidas de 70 mm","Una entrada de 70 mm y dos salidas de 45 mm","Una entrada de 45 mm y dos salidas de 25 mm"],0,"d"]]},
+
+{"t":"Reducciones",
+ "x":"Dos racores roscados entre sí que unen elementos de <b>distinto diámetro</b>. De aluminio. Tipos habituales: <b>25–45, 45–70 y 70–100 mm</b>.<br>Solo para <b>impulsión</b>, no para aspiración, porque los racores Barcelona tienden a soltarse.",
+ "i":"img/t18-reduccion.webp",
+ "ic":"Partes de una reducción",
+ "q":[
+  ["¿Por qué las reducciones no sirven para aspiración?",["Los racores Barcelona tienden a soltarse","Pierden demasiada carga","Son de plástico"],0],
+  ["¿Para qué se pueden usar las reducciones de racores?",["Solo para impulsión","Solo para aspiración","Para impulsión y aspiración","Solo para cebar la bomba"],0,"n"],
+  ["¿Qué tipos de reducción son habituales?",["25-45, 45-70 y 70-100","15-25 y 25-45","70-100 y 100-150","45-70 solo"],0,"n"]]},
+
+{"t":"Colector de dos bocas (pantalón)",
+ "x":"Abastece una bomba con racor <b>N/F</b> desde <b>dos mangueras de 70 mm</b> con racor Barcelona. De aluminio.<br>Se usa <b>solo para meter agua a la bomba</b>, no en los tendidos. Aumenta la capacidad de impulsión, útil para grandes desniveles, por ejemplo para alimentar una <b>columna seca</b>.",
+ "i":"img/t18-pantalon.webp",
+ "ic":"Colector de dos bocas",
+ "q":[
+  ["El colector de dos bocas (pantalón) se usa para…",["Introducir agua a una bomba desde dos mangueras de 70 mm","Dividir un tendido de 70 mm en dos de 45 mm","Reducir el diámetro de un tendido de 70 a 45 mm"],0],
+  ["El colector de dos bocas es útil, por ejemplo, para:",["Alimentar una columna seca en grandes desniveles","Dividir el caudal entre dos lanzas de 25 mm","Aspirar agua desde un depósito abierto"],0,"n"],
+  ["¿Para qué se usa el colector de dos bocas (pantalón)?",["Meter agua a la bomba","Tendidos","Aspiración","Impulsión"],0,"n"]]}]},
+
+{"nv":2,"t":"Lanzas, monitores y otros","c":[
+{"t":"Tipos de chorro",
+ "x":"Un chorro depende de la <b>velocidad</b> del agua, el <b>tamaño de gota</b> y el <b>caudal</b>.<br><b>Chorro sólido</b>: el de mayor alcance; consume mucha agua, poca superficie de contacto y poca absorción de calor.<br><b>Cono de ataque</b>: <b>30º–45º</b>; menos alcance, más fácil de manejar, desplaza humos y absorbe más calor.<br><b>Cortina de protección</b>: <b>más de 90º</b>; el menor alcance; protege de la radiación y para cortar válvulas.",
+ "q":[
+  ["¿Qué apertura tiene el cono de ataque?",["Entre 30º y 45º","Más de 90º","Entre 60º y 90º"],0],
+  ["¿Qué chorro tiene mayor alcance?",["El chorro sólido","El cono de ataque","La cortina"],0],
+  ["¿Qué apertura tiene la cortina de protección de una lanza?",["Más de 90º","45º","15º"],0],
+  ["¿Qué tipo de chorro tiene mayor alcance?",["El sólido","El cono de ataque","La niebla","La cortina"],0,"n"],
+  ["¿Qué ángulo tiene el cono de ataque de una lanza?",["30º-45º","10º-20º","60º-90º","0º"],0,"n"]]},
+
+{"t":"Lanza de agua",
+ "x":"Partes: 1 racor · 2 mango · 3 llave de apertura (bola) · 4 selector de caudal · 5 indicador de chorro · 6 selector de chorro.<br>Normas <b>NFPA 1964</b> y <b>UNE 23400</b>. Presión máxima <b>40 bar</b>; por debajo de <b>7 bar</b> pierde mucha eficacia.<br>Abrir tirando del maneral hacia la entrada; cerrar hacia la salida. Girar el búmper en sentido horario da chorro fino. Cambiar caudal con al menos <b>100 psi</b>. Autolavado en posición <b>«Flush»</b>.",
+ "i":"img/t18-lanza.webp",
+ "ic":"Partes de una lanza de agua",
+ "q":[
+  ["¿Cuál es la presión máxima de trabajo de la lanza de agua?",["40 bar","16 bar","7 bar"],0],
+  ["Por debajo de qué presión la lanza pierde mucha eficacia?",["7 bar","15 bar","2 bar"],0],
+  ["¿Qué posición del selector permite el autolavado de la lanza?",["Flush","Off","Fog"],0],
+  ["En la lanza de agua, el cambio de caudal debe hacerse con al menos:",["100 psi","50 psi","200 psi"],0,"n"],
+  ["Para cerrar la lanza de agua:",["Se empuja el maneral hacia la salida","Se tira del maneral hacia la entrada","Se gira el búmper en sentido horario"],0,"n"],
+  ["¿Qué normas regulan las lanzas de agua?",["NFPA 1964 y UNE 23400","EN 136","EN 1146","UNE 23026"],0,"n"]]},
+
+{"t":"Monitor con trípode",
+ "x":"Regula caudal y forma de un chorro de <b>gran caudal</b> (algunos más de <b>4.000 lpm</b>). Fijos (techo del camión, hidrantes, cesta de autoescala) o <b>portátiles con trípode</b>, alimentados por mangueras.<br>Para grandes caudales, grandes distancias o cuando la presencia de personal es peligrosa.<br>Cargar lentamente para evitar el <b>golpe de ariete</b>; nunca desatendido sin el pasador de bloqueo; nunca moverlo con flujo; fijar con la <b>cadena de seguridad</b>.",
+ "i":"img/t18-monitor.webp",
+ "ic":"Monitor con trípode",
+ "q":[
+  ["Al cargar las líneas del monitor hay que hacerlo lentamente para evitar…",["El golpe de ariete","La cavitación","Que se enfríe"],0],
+  ["En modo portátil, ¿con qué se fija el monitor con trípode?",["La cadena de seguridad","Cuerdas","Sacos terreros"],0],
+  ["¿Qué caudal pueden superar algunos monitores?",["4.000 lpm","500 lpm","1.000 lpm","200 lpm"],0,"n"]]},
+
+{"t":"Acortinador y pistola de alta presión",
+ "x":"<b>Acortinador</b> (hydroshield o «pavo real»): pantalla de agua para proteger de la radiación. <b>No sirve para extinguir</b>. Entradas de <b>45 mm (1.100 l/min)</b> y <b>70 mm (1.200 l/min)</b>, a <b>8 bar</b>. Partes: racor, asa y pantalla dispersora.<br><b>Pistola de alta presión</b>: actúa como llave de corte con <b>gatillo</b>, seguro anticierre y regulador; chorro sólido o pulverizado. Para <b>pequeños conatos</b> sin altas temperaturas. Algunos modelos dan el caudal en <b>GPM</b> (1 galón = 3,8 l).",
+ "i":"img/t18-acortinador.webp",
+ "ic":"Acortinador",
+ "q":[
+  ["¿Para qué NO está indicado el acortinador?",["Para extinguir","Para proteger de la radiación","Para proteger estructuras"],0],
+  ["¿A qué presión trabaja el acortinador?",["8 bar","4 bar","16 bar"],0],
+  ["¿Cuántos litros tiene un galón (GPM)?",["3,8","4,5","1"],0],
+  ["¿De qué protege el acortinador?",["La radiación","El humo","El fuego directo","Los gases"],0,"n"],
+  ["El acortinador o «pavo real»:",["Crea una pantalla de agua que protege de la radiación, pero no sirve para extinguir","Crea una pantalla de agua para extinguir fuegos de líquidos","Sirve para extinguir pequeños conatos sin altas temperaturas"],0,"n"],
+  ["¿Qué caudal tiene un acortinador con entrada de 70 mm?",["1.200 l/min","1.100 l/min","500 l/min","2.000 l/min"],0,"n"]]}]},
+
+{"nv":2,"t":"Espumas","c":[
+{"t":"Espumógenos: óleo-fóbica y óleo-fílica",
+ "x":"Un espumógeno modifica la <b>tensión superficial</b> del agua y forma burbujas; la espuma <b>flota</b> sobre el combustible.<br><b>Óleo-fóbica</b>: repele líquidos apolares (derivados del petróleo). Espumógenos de <b>clase B</b>.<br><b>Óleo-fílica</b>: se introduce por capilaridad en los productos de la pirólisis y se adhiere como barrera. Espumógenos de <b>clase A</b>.<br>Concentraciones típicas: <b>1 %, 3 % o 6 %</b>.",
+ "q":[
+  ["¿Con qué clase de espumógenos funciona la espuma óleo-fóbica?",["B","A","D"],0],
+  ["Concentraciones típicas de espumógeno:",["1 %, 3 % o 6 %","5 %, 10 % o 15 %","0,5 % y 2 %"],0],
+  ["¿Qué líquidos repele el espumógeno óleo-fóbico?",["Líquidos apolares","Polares","Agua","Gases"],0,"n"],
+  ["¿Para qué fuegos se emplean los espumógenos de clase B?",["Fuegos de líquidos apolares, como los derivados del petróleo","Fuegos de sólidos con brasa","Fuegos de metales"],0,"n"]]},
+
+{"t":"Químicos y mecánicos",
+ "x":"<b>Químicos</b>: la espuma se forma por reacción química. <b>Mecánicos</b> (los más usados): mezcla física con agua y luego con aire.<br><b>Proteínicos</b> (origen animal): baratos, espuma estable y resistente al calor; <b>incompatibles</b> con polvo químico seco, disolventes polares, depósitos de acero inoxidable o aluminio y tuberías galvanizadas. Fluoroproteínicos, <b>FFFP</b> y <b>FFFP-AR</b>.<br><b>Sintéticos</b>: <b>AFFF</b> (película acuosa, no vale para disolventes polares), <b>AFFF-AR</b> (antialcohol, con polímeros), de <b>alta expansión</b> (inundar el riesgo) y de <b>clase A</b>.",
+ "q":[
+  ["¿Con qué agente es incompatible el espumógeno proteínico?",["El polvo químico seco","El agua","Los hidrocarburos"],0],
+  ["Para un fuego de alcohol (disolvente polar) se necesita espumógeno…",["AFFF-AR","AFFF","Proteínico"],0],
+  ["¿Qué espumógeno se usa para inundar el riesgo en almacenes o hangares?",["De alta expansión","AFFF","De clase A"],0],
+  ["¿Qué espumógenos son los más usados?",["Mecánicos","Químicos","Eléctricos","Térmicos"],0,"n"],
+  ["¿Cómo son los espumógenos proteínicos?",["De origen animal, baratos y estables, pero incompatibles con el polvo químico seco","De origen sintético, con película acuosa, aptos para disolventes polares","De origen animal, compatibles con polvo y con disolventes polares"],0,"n"]]},
+
+{"t":"Generador y lanzas de espuma",
+ "x":"La lanza debe tener el <b>mismo caudal nominal</b> que el proporcionador. Más toma de aire = mayor <b>coeficiente de expansión</b>.<br>Lanzas: <b>200–800 lpm a unos 7 bar</b>, alcance de 2 a 20 m. <b>Baja expansión</b>: mayor alcance y burbuja más pequeña. <b>Media expansión</b>: menos alcance, más volumen, con manómetro.<br><b>Generador de alta expansión</b>: ventilador movido por el agua (rueda <b>Pelton</b>) que sopla aire a través de una red. El recinto debe tener una abertura de ventilación <b>más alta</b> que el nivel previsto de espuma.",
+ "i":"img/t18-generador.webp",
+ "ic":"Generador de alta expansión",
+ "q":[
+  ["¿Qué mueve el ventilador del generador de alta expansión?",["El agua a presión sobre una rueda Pelton","Un motor eléctrico siempre","Aire comprimido"],0],
+  ["La lanza de espuma de mayor alcance es la de…",["Baja expansión","Media expansión","Alta expansión"],0],
+  ["En un recinto a llenar de espuma, la abertura de ventilación debe estar…",["Más alta que el nivel previsto de la espuma","A ras de suelo, junto a la entrada del generador","Por debajo del nivel previsto de la espuma"],0],
+  ["La lanza debe tener el mismo caudal nominal que…",["El proporcionador","La bomba","La manguera","El depósito"],0,"n"],
+  ["¿Qué efecto tiene una mayor toma de aire en una lanza de espuma?",["Mayor coeficiente de expansión","Mayor alcance de la espuma","Menor consumo de espumógeno"],0,"n"]]},
+
+{"t":"Proporcionador y Propak",
+ "x":"<b>Proporcionador</b>: hidromezclador por <b>efecto Venturi</b> desde un bidón, dosificación de <b>0 a 6 %</b>. Modelos <b>Z2 (200 l/min)</b> y <b>Z4 (400 l/min)</b>. Presión máxima de entrada <b>10 bar</b>. Pierde un <b>35–40 %</b> de la presión, por eso se pone antes del <b>último tramo</b>.<br><b>Propak</b>: sistema portátil. <b>0,1–1 %</b> en clase A y <b>1, 3 o 6 %</b> en clase B. Depósito de <b>10 l</b>, 45 l/min a 7 bar, máximo 40 bar. Alcance a 7 bar: chorro lleno ~15 m, baja expansión ~11 m, media ~3 m. No mezclar espumógenos.",
+ "i":"img/t18-proporcionador.webp",
+ "ic":"Proporcionador con tubo de succión",
+ "q":[
+  ["¿En qué principio se basa el proporcionador?",["Efecto Venturi","Principio de Pascal","Rueda Pelton"],0],
+  ["¿Qué caudal tiene un proporcionador Z4?",["400 l/min","200 l/min","800 l/min"],0],
+  ["¿Qué pérdida de carga introduce un hidromezclador?",["Entre el 35 y el 40 %","Un 5 %","Un 70 %"],0],
+  ["¿Qué capacidad tiene el depósito del Propak?",["10 litros","20 litros","5 litros"],0],
+  ["¿Por qué efecto funciona el proporcionador?",["Venturi","Pascal","Torricelli","Bernoulli inverso"],0,"n"],
+  ["¿Hasta qué porcentaje dosifica el proporcionador?",["6 %","10 %","3 %","1 %"],0,"n"],
+  ["¿Qué caudal tiene el proporcionador de espuma modelo Z2?",["200 l/min","400 l/min","100 l/min","800 l/min"],0,"n"],
+  ["¿Qué pérdida de presión provoca el proporcionador?",["35-40 %","10 %","5 %","60 %"],0,"d"],
+  ["¿Cuál es la presión máxima de entrada del proporcionador de espuma?",["10 bar","7 bar","20 bar","5 bar"],0,"d"],
+  ["El proporcionador (hidromezclador) se coloca antes del último tramo de manguera porque:",["Pierde un 35–40 % de la presión de entrada","Necesita una presión de entrada mínima de 20 bar","Solo funciona con mangueras de 25 mm"],0,"d"]]},
+
+{"t":"Proporcionador con tubo de succión",
+ "x":"Se conecta a la línea de la lanza o de la bomba y el <b>tubo de succión</b> se introduce directamente en el bidón de espumógeno, que aspira y mezcla con el agua en la proporción ajustada (1 %, 3 % o 6 %, según el espumógeno).",
+ "q":[
+  ["¿Qué hace el tubo de succión de un proporcionador?",["Aspira el espumógeno del bidón y lo mezcla con el agua","Expulsa la espuma ya formada hacia la lanza","Enfría el bidón de concentrado","Filtra el agua antes de la bomba"],0,"n"],
+  ["¿Qué porcentajes de mezcla puede ajustar el proporcionador con tubo de succión?",["1 %, 3 % o 6 %","0,5 %, 1 % y 2 %","10 %, 20 % y 30 %","2 %, 4 % y 8 %"],0,"n"],
+  ["¿Dónde se conecta el proporcionador con tubo de succión?",["En la línea de la lanza o de la bomba","En la salida del ventilador","En el racor de la columna seca, siempre"],0,"n"]]}]},
+
+{"nv":3,"t":"Hidrantes, forestal y ventilación","c":[
+{"t":"Columna de hidrante y boca de riego",
+ "x":"<b>Columna de hidrante</b>: tubo metálico de <b>1 m</b>, entrada de rosca de 80–100 mm y bifurcación con dos llaves de volante. Se abre hasta el final y luego se <b>cierra un cuarto de vuelta</b>.<br><b>Codo de boca de riego</b>: aluminio, gira <b>360º</b>, racor Barcelona de <b>45 mm</b>.<br>Las bocas de riego pueden tener rosca <b>macho o hembra</b>: llevar ambas.",
+ "i":"img/t18-columna.webp",
+ "ic":"Columna de hidrante",
+ "q":[
+  ["Tras abrir del todo la llave de la columna de hidrante se…",["Cierra un cuarto de vuelta","Deja abierta del todo","Cierra media vuelta"],0],
+  ["¿Qué racor tiene el codo de boca de riego?",["Barcelona de 45 mm","Barcelona de 70 mm","Storz de 25 mm"],0],
+  ["¿Cuánto mide la columna de hidrante?",["1 m","2 m","50 cm","3 m"],0,"n"],
+  ["Al abrir una columna de hidrante, se abre la llave hasta el final y luego se cierra…",["Un cuarto de vuelta","Media vuelta","Una vuelta","Nada"],0,"n"],
+  ["¿Cuántos grados gira el codo de una boca de riego?",["360º","180º","90º","270º"],0,"n"]]},
+
+{"t":"Extintor de mochila",
+ "x":"Para pequeños incendios, pastos, focos secundarios y remate. Depósito rígido o de lona de <b>15–20 l</b> y lanza-bomba de <b>doble efecto</b>. Chorro de unos <b>8 m</b> o pulverizado.<br>La lanza siempre <b>por encima del depósito</b>. Con retardantes, usar máscara. Engrasar el émbolo.",
+ "i":"img/t18-mochila.webp",
+ "ic":"Extintor de mochila",
+ "q":[
+  ["¿Qué capacidad tiene el extintor de mochila?",["15–20 litros","5–10 litros","30–40 litros"],0],
+  ["La bomba de la mochila es de doble efecto porque…",["Impulsa agua tanto en el movimiento hacia delante como hacia atrás","Tiene dos depósitos, uno de agua y otro de retardante","Permite elegir entre chorro y pulverizado"],0],
+  ["¿Qué capacidad tiene un extintor de mochila?",["15-20 l","5 l","50 l","100 l"],0,"n"],
+  ["¿Dónde va siempre la lanza del extintor de mochila?",["Por encima del depósito","Por debajo","A un lado","Colgada"],0,"n"]]},
+
+{"t":"Antorcha de goteo",
+ "x":"Para <b>contrafuegos</b> y quemas controladas. Tubo con <b>bucle</b> para que el fuego no retroceda. Combustible: <b>queroseno y gasóleo, 30 % y 70 %</b>. Capacidades de <b>0,65 a 5 l</b>.<br>Encender sobre una pequeña pila de hojarasca. Solo la usan expertos.",
+ "i":"img/t18-antorcha.webp",
+ "ic":"Antorcha de goteo",
+ "q":[
+  ["¿Qué mezcla usa la antorcha de goteo?",["Queroseno y gasóleo al 30/70 %","Gasolina y aceite al 50 %","Solo gasóleo"],0],
+  ["¿Para qué sirve el bucle del tubo de la antorcha?",["Impedir que el fuego retroceda al depósito","Regular el caudal de combustible que gotea","Mezclar el queroseno con el gasóleo"],0],
+  ["La antorcha de goteo usa… % de gasóleo",["70 %","30 %","50 %","100 %"],0,"n"],
+  ["¿Qué porcentaje de queroseno lleva la mezcla de la antorcha de goteo?",["30 %","70 %","50 %","10 %"],0,"n"],
+  ["¿Para qué se emplea la antorcha de goteo?",["Contrafuegos y quemas controladas","Extinción en interior","Rescates","Ventilación"],0,"n"]]},
+
+{"t":"Ventiladores",
+ "x":"Mejoran la visibilidad, bajan la temperatura y reducen el riesgo de <b>flashover y backdraft</b>. Crean una junta de aire en la entrada.<br>Tipos: <b>turboventilador</b> (motor de explosión), <b>hidroventilador</b> (turbina movida por agua; puede pulverizar agua) y <b>electroventilador</b>.<br>No arrancar con olor a gas. Repostar en otro lugar, esperando <b>2 minutos</b> tras parar, y dejar <b>1 cm</b> libre en el depósito.<br>Mantenimiento: aceite a las <b>5 primeras horas</b>; cada <b>8 h</b> revisar nivel; cada <b>25 h</b> aceite y prefiltro; cada <b>50 h</b> aceite y filtro de carburante; cada <b>100 h</b> filtro de aire y bujía.",
+ "i":"img/t18-ventilador.webp",
+ "ic":"Turboventilador",
+ "q":[
+  ["¿Qué ventilador usa el agua de una motobomba para mover su turbina?",["El hidroventilador","El turboventilador","El electroventilador"],0],
+  ["¿Cuánto hay que esperar tras parar el motor para repostar el ventilador?",["2 minutos","10 minutos","No hace falta esperar"],0],
+  ["¿Cada cuántas horas se cambia la bujía del ventilador?",["100","50","25"],0],
+  ["¿Con qué funciona el hidroventilador?",["Turbina movida por agua","Motor de explosión","Batería","Aire comprimido"],0,"n"],
+  ["¿Qué riesgos reducen los ventiladores en un incendio?",["Flashover y backdraft","Cavitación","Golpe de ariete","Radiación"],0,"n"]]}]}]}

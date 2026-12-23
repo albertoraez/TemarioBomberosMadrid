@@ -1,0 +1,162 @@
+{
+"id":26,"b":2,"n":"Grúas móviles y señales gestuales","s":"NTP 1077 Grúas móviles autopropulsadas: seguridad (partes, riesgos, terreno, apoyos, estrobado, líneas eléctricas, viento y elevación de personas) y RD 485/1997, anexo VI: señales gestuales",
+"L":[
+{"nv":1,"t":"La grúa móvil autopropulsada","c":[
+{"t":"Normativa y alcance",
+ "x":"La <b>NTP 1077</b> (2016) sustituye a la NTP 208. Complementa la <b>ITC MIE-AEM-4</b>, aprobada por el <b>RD 837/2003</b> (Reglamento de aparatos de elevación y manutención).<br>La ITC fija seguridad, mantenimiento, inspecciones y formación del operador, pero <b>no</b> trata la resistencia del suelo, el viento ni la elevación excepcional de personas: eso lo completa la NTP.<br>La grúa móvil no es lo mismo que el <b>camión grúa</b> (grúa hidráulica articulada, NTP 868 y 869).",
+ "q":[
+  ["¿Qué real decreto aprueba la ITC MIE-AEM-4 de grúas móviles autopropulsadas?",["RD 837/2003","RD 485/1997","RD 1215/1997"],0],
+  ["¿Qué NTP sustituye la NTP 1077?",["La NTP 208","La NTP 868","La NTP 955"],0],
+  ["¿Qué NTP sustituye la NTP 1077 (2016) sobre grúas móviles?",["208","1005","837","1215"],0,"d"],
+  ["¿Qué real decreto aprobó la ITC MIE-AEM-4 de grúas móviles autopropulsadas?",["837/2003","1215/1997","1644/2008","773/1997"],0,"d"],
+  ["La ITC MIE-AEM-4 complementa la NTP 1077 y pertenece al Reglamento de…",["Aparatos de elevación y manutención","Equipos a presión","Instalaciones petrolíferas","Seguridad contra incendios"],0,"d"]]},
+
+{"t":"Partes",
+ "x":"<b>Chasis portante</b>: estructura con propulsión y dirección.<br><b>Superestructura</b>: plataforma sobre <b>corona de orientación</b> que gira <b>360º</b>; soporta la <b>pluma</b> (de celosía o telescópica), el equipo de elevación, la cabina y a veces un <b>contrapeso</b>.<br><b>Estabilizadores</b>: gatos hidráulicos en brazos extensibles que amplían el <b>polígono de sustentación</b>.",
+ "i":"img/t26-partes.webp",
+ "ic":"Partes de la grúa móvil",
+ "q":[
+  ["¿Qué elemento une la superestructura al chasis y permite el giro de 360º?",["La corona de orientación","El contrapeso","El estabilizador"],0],
+  ["¿Para qué sirven los estabilizadores?",["Para aumentar el polígono de sustentación","Para permitir el giro de la pluma","Para frenar el vehículo durante la maniobra"],0],
+  ["La superestructura de la grúa móvil gira sobre la corona de orientación…",["360º","270º","180º","Solo 90º"],0,"d"],
+  ["En una grúa móvil, ¿qué es el chasis portante?",["La estructura que lleva la propulsión y la dirección","La plataforma giratoria que soporta la pluma y la cabina","El conjunto de contrapeso y estabilizadores","El equipo de cables y poleas de elevación"],0,"d"]]},
+
+{"t":"Riesgos",
+ "x":"Vuelco, caída de la carga, atrapamientos, contactos eléctricos, caídas…<br><b>Sobreesfuerzos</b>: no manipular material auxiliar de más de <b>25 kg</b> ni frenar oscilaciones a mano.<br><b>Ruido</b> por encima de <b>87 dB(A)</b>, quemaduras y <b>intoxicación</b> por humos de escape.",
+ "q":[
+  ["¿Qué peso máximo de material auxiliar se debe manipular a mano?",["25 kg","50 kg","15 kg"],0],
+  ["En una grúa móvil autopropulsada, el riesgo por ruido se da por encima de:",["87 dB(A)","80 dB(A)","95 dB(A)"],0,"d"],
+  ["El riesgo de ruido en la grúa se da por encima de…",["87 dB(A)","80 dB(A)","85 dB(A)","90 dB(A)"],0,"d"],
+  ["Si la carga de una grúa oscila, el operario:",["No debe frenarla a mano","Debe sujetarla con las manos","Debe colgarse de ella para estabilizarla"],0,"n"]]}]},
+
+{"nv":1,"t":"Estabilidad y terreno","c":[
+{"t":"Estabilidad",
+ "x":"Si la grúa no está nivelada, el centro de gravedad se desplaza hacia la arista exterior: se falsean las <b>tablas de carga</b> y aumenta el <b>momento de vuelco</b>.<br>Es estable si el centro de gravedad de máquina + carga queda entre la arista más desfavorable y el eje (longitudinal si trabaja de lado; transversal si trabaja por delante o detrás).<br>Si un apoyo se hunde, <b>detener</b> los trabajos de inmediato.",
+ "q":[
+  ["¿Qué ocurre si la grúa trabaja desnivelada?",["Se falsean las tablas de carga y aumenta el momento de vuelco","No influye mientras la carga sea inferior a la nominal","Aumenta su capacidad de carga en el lado bajo"],0],
+  ["Si se hunde un apoyo de la grúa:",["Hay que detener los trabajos de inmediato","Se termina la maniobra y después se nivela","Se compensa extendiendo más la pluma"],0,"d"],
+  ["La grúa es estable si el centro de gravedad de máquina más carga queda…",["Entre las aristas de vuelco","Fuera del polígono","Sobre el estabilizador","Sobre la pluma"],0,"d"]]},
+
+{"t":"Apoyos",
+ "x":"<b>Sobre neumáticos</b>: bloquear la suspensión, calzar las ruedas y echar el freno de mano.<br><b>Sobre estabilizadores</b> (lo recomendable aunque la carga permita los neumáticos): brazos <b>extendidos al máximo</b>, máquina horizontal y neumáticos <b>separados del suelo</b>. Usar placas de reparto bajo los gatos.<br>Junto a un talud, la distancia del gato al pie del talud: <b>A = 2 × B</b>.",
+ "i":"img/t26-estabilizadores.webp",
+ "ic":"Apoyos de los estabilizadores",
+ "q":[
+  ["Cuando la grúa trabaja sobre estabilizadores, los neumáticos deben quedar…",["Totalmente separados del suelo","Apoyados en el suelo para repartir la carga","Desinflados para bajar el centro de gravedad"],0],
+  ["¿Qué se recomienda aunque la carga permita trabajar sobre neumáticos?",["Trabajar sobre estabilizadores","Desinflar las ruedas","Quitar el contrapeso"],0],
+  ["Sobre neumáticos hay que bloquear la suspensión, calzar las ruedas y…",["Echar el freno de mano","Retirar el contrapeso","Extender la pluma","Quitar el contacto solo"],0,"d"],
+  ["Junto a un talud, la distancia A del gato al pie del talud debe ser:",["El doble de la profundidad B del talud","Igual a la profundidad B del talud","La mitad de la profundidad B del talud"],0,"d"]]},
+
+{"t":"Resistencia del terreno (DIN 1054)",
+ "x":"Presión admisible: lodo, turba <b>0</b> · relleno sin compactar 0–10 · arena fina y media <b>15</b> · arena gruesa a grava 20 · grava compactada 25 · asfalto <b>20</b> · suelos cohesivos blandos 4, consistentes 10, semisólidos 20, duros 30 · <b>roca viva 100 N/cm²</b>.<br>El <b>director de maniobra</b> revisa el terreno antes de la maniobra.",
+ "q":[
+  ["¿Qué presión admite la roca viva según DIN 1054?",["100 N/cm²","30 N/cm²","20 N/cm²"],0],
+  ["¿Qué presión admisible tiene el lodo o la turba?",["0 N/cm²","10 N/cm²","15 N/cm²"],0],
+  ["¿Qué presión admite el asfalto?",["20 N/cm²","100 N/cm²","5 N/cm²"],0],
+  ["Según la tabla DIN 1054, ¿qué presión admisible tiene la arena gruesa a grava?",["20","15","25","10"],0,"d"],
+  ["Según la tabla DIN 1054, ¿qué presión admisible tiene la grava compactada?",["25","20","30","15"],0,"d"],
+  ["Según la tabla DIN 1054, ¿qué presión admisible tiene la arena fina y media?",["15","20","10","25"],0,"d"],
+  ["Según la tabla DIN 1054, ¿qué presión admisible tiene el relleno sin compactar?",["0-10","15","20","25"],0,"d"],
+  ["Según la tabla DIN 1054, ¿qué presión admisible tienen los suelos cohesivos duros?",["30","20","10","4"],0,"d"],
+  ["Según la norma DIN 1054, ¿cuál de los siguientes terrenos tiene mayor presión admisible?",["Grava compactada","Arena fina y media","Suelo cohesivo consistente"],0,"d"]]}]},
+
+{"nv":2,"t":"La maniobra","c":[
+{"t":"Peso de la carga y tiro",
+ "x":"Hay que conocer el peso; si no, estimarlo <b>por exceso</b>: para acero, <b>7,85–8 kg/dm³</b>.<br>Con el peso, comprobar en las <b>tablas de carga</b> el ángulo y el alcance de la pluma.<br>En <b>rescates de vehículos</b> o desmantelamientos, si la carga está aprisionada y el tiro <b>no es vertical</b>, el momento sobre la arista puede superar el máximo admisible.",
+ "q":[
+  ["¿Qué peso específico se aplica al acero para estimar una carga?",["7,85–8 kg/dm³","2,7 kg/dm³","1 kg/dm³"],0],
+  ["¿Por qué es peligroso tirar de una carga aprisionada con un tiro no vertical?",["Puede superarse el momento máximo admisible sobre la arista de vuelco","Siempre se rompe el gancho de la grúa","No es peligroso si la carga es inferior a la nominal"],0],
+  ["Si no se conoce el peso de la carga:",["Se estima por exceso; para el acero, 7,85-8 kg/dm³","Se estima por defecto; para el acero, 2,7 kg/dm³","Se eleva unos centímetros para que la grúa lo indique"],0,"d"],
+  ["Si no se conoce el peso de la carga, ¿cómo se estima?",["Por exceso","Por defecto","Con la media","No se levanta nunca"],0,"d"]]},
+
+{"t":"Estrobado",
+ "x":"Reparto de carga homogéneo y <b>cantoneras</b> en las aristas vivas.<br>Ángulo entre estrobos: <b>nunca más de 120º</b>, mejor <b>menos de 90º</b>.<br>Desechar el cable si los hilos rotos en un tramo de menos de <b>8 veces su diámetro</b> superan el <b>10 %</b>.<br>Zona señalizada y libre; en vía pública, luces <b>amarillo-auto</b> intermitentes o giratorias. Nadie acompaña la carga; un <b>único señalista</b>.",
+ "q":[
+  ["¿Qué ángulo máximo pueden formar los estrobos entre sí?",["120º","90º","150º"],0],
+  ["¿Cuándo se desecha un cable de acero?",["Si los hilos rotos en un tramo de menos de 8 veces su diámetro superan el 10 %","Si tiene más de cinco años de uso","Si presenta un solo hilo roto en toda su longitud"],0],
+  ["¿De qué color son las luces del vehículo grúa en vía pública?",["Amarillo-auto","Azul","Rojo"],0],
+  ["Según el temario, en el estrobado:",["Se colocan cantoneras en las aristas vivas","Un operario acompaña la carga para guiarla y hay varios señalistas","Las dos son correctas"],0,"d"],
+  ["¿Qué ángulo del estrobado es mejor no superar?",["90º","60º","120º","45º"],0,"d"],
+  ["El cable se desecha si los hilos rotos en un tramo de 8 diámetros superan el…",["10 %","5 %","20 %","1 %"],0,"d"],
+  ["Según NTP-1077-GRÚAS MÓVILES AUTOPROPULSADAS, el ángulo que forman los estrobos entre sí no superará, en ningún caso:",["90°","120°","150°"],1,"n","E26-55"]]},
+
+{"t":"Líneas eléctricas",
+ "x":"Toma de tierra con <b>pica de cobre a 3 m</b> como mínimo.<br>Pedir el corte si la distancia es o puede ser <b>menor de 5 m</b>. Distancias (UNE 58151-1): hasta 1 kV <b>1 m</b> · hasta 110 kV <b>3 m</b> · hasta 220 y 380 kV <b>5 m</b> · tensión desconocida <b>5 m</b>.<br>Si no se puede, <b>pantalla de protección</b> (traviesas a 0,5 m; a 5 m de la línea si ≥50 kV, 3 m si es menor).<br>En contacto accidental: el gruista <b>se queda en la cabina</b>; si tiene que salir, <b>saltando con los pies juntos</b> lo más lejos posible.",
+ "i":"img/t26-pantalla.webp",
+ "ic":"Pantalla de protección",
+ "q":[
+  ["¿Qué distancia mínima debe mantener una grúa a una línea eléctrica de hasta 110 kV?",["3 m","1 m","5 m"],0],
+  ["Ante un contacto de la pluma con una línea en tensión, el gruista debe…",["Permanecer en la cabina","Bajar enseguida","Tocar el suelo con una mano"],0],
+  ["Según el temario, se debe pedir el corte de la línea eléctrica si la distancia de trabajo es o puede ser menor de:",["5 m","3 m","1 m"],0],
+  ["¿A qué profundidad mínima se clava la pica de cobre de toma de tierra de una grúa?",["3 m como mínimo","1 m","5 m","10 m"],0,"d"],
+  ["Al trabajar con una grúa cerca de una línea eléctrica, hay que pedir el corte de la corriente si la distancia es o puede ser menor de…",["5 m","3 m","1 m","10 m"],0,"d"],
+  ["Según la UNE 58151-1, ¿qué distancia se mantiene a líneas eléctricas de hasta 1 kV?",["1 m","3 m","5 m","0,5 m"],0,"d"],
+  ["Según la UNE 58151-1, la distancia mínima a una línea eléctrica de hasta 1 kV es:",["1 m","3 m","5 m"],0,"d"],
+  ["Según la UNE 58151-1, la distancia mínima a una línea de 220 o 380 kV, o de tensión desconocida, es:",["5 m","3 m","10 m"],0,"d"],
+  ["Según NTP-1077-GRÚAS MÓVILES AUTOPROPULSADAS, ¿cuál es la distancia mínima de seguridad frente a líneas eléctricas de >110 kV hasta 220 kV?",["5 m","3 m","1 m"],0,"n","E26-53"]]},
+
+{"t":"Equipos de protección individual",
+ "x":"Durante la maniobra, el personal usa los EPI que indique la evaluación de riesgos. Como mínimo, casco y calzado de seguridad, y guantes para el estrobado de cargas.",
+ "q":[
+  ["¿Qué EPI deben usarse, como mínimo, durante la maniobra de una grúa móvil?",["Casco y calzado de seguridad, y guantes para el estrobado","Solo chaleco reflectante","Mascarilla y gafas de soldadura","Únicamente protectores auditivos"],0,"n"],
+  ["Al estrobar la carga de una grúa móvil, además de casco y calzado de seguridad, se usarán:",["Guantes","Gafas de soldador","Protectores auditivos, en todo caso"],0,"n"],
+  ["¿Qué determina los EPI que debe llevar el personal en una maniobra con grúa móvil?",["La evaluación de riesgos","El fabricante de la carga","El criterio del gruista"],0,"n"]]}]},
+
+{"nv":2,"t":"Viento y elevación de personas","c":[
+{"t":"Viento",
+ "x":"Con viento excesivo se interrumpe el trabajo y se asegura la flecha en posición de marcha.<br>Cargas de <b>gran superficie</b> (p. ej., aspas eólicas) pueden superar los valores de la <b>UNE-EN 13000</b>: hay que recalcular a la baja la velocidad máxima de las tablas.<br>El <b>viento lateral</b> es el más perjudicial.",
+ "q":[
+  ["¿Qué viento es el más perjudicial para una grúa?",["El lateral","El frontal","El trasero"],0],
+  ["Con viento excesivo se asegura la flecha en posición de…",["Marcha","Trabajo","Reposo extendido","Máximo alcance"],0,"d"],
+  ["¿Qué norma es la referencia para el viento en grúas móviles?",["UNE-EN 13000","UNE 58151","EN 361","EN 795"],0,"d"]]},
+
+{"t":"Elevación de personas",
+ "x":"Elevar personas con grúa móvil <b>no está permitido</b> (RD 1215/1997), salvo <b>excepcionalmente</b>: cuando sea técnicamente imposible usar equipos para personas o los riesgos del entorno sean mayores.<br>Procedimiento: justificar, <b>autorización del coordinador de seguridad</b>, procedimiento específico, medios, evaluación de riesgos y medidas de control. Recurso preventivo del contratista.<br>Las señales gestuales siguen el <b>anexo VI del RD 485/1997</b>.",
+ "q":[
+  ["¿Qué norma prohíbe con carácter general elevar personas con grúa móvil?",["RD 1215/1997","RD 485/1997","RD 837/2003"],0],
+  ["¿Quién autoriza el procedimiento excepcional de elevar personas?",["El coordinador de seguridad","El propio gruista","El cliente que solicita el servicio"],0],
+  ["Elevar personas con grúa móvil lo regula el RD…",["1215/1997","837/2003","773/1997","1644/2008"],0,"d"],
+  ["Según el temario, elevar personas con una grúa móvil autopropulsada:",["Solo se admite excepcionalmente, cuando sea técnicamente imposible usar equipos para personas o los riesgos del entorno sean mayores","Está permitido si se usa una cesta homologada, sin más requisitos","Está prohibido en todo caso, sin excepciones"],0,"d"],
+  ["Según el RD 1215/1997, la elevación de personas con una grúa móvil:",["No está permitida, salvo con carácter excepcional y, entre otros requisitos, con autorización del coordinador de seguridad","Está permitida siempre que se use una cesta homologada y la persona elevada lleve arnés, sin más requisitos ni autorizaciones","Está prohibida en todo caso, incluso con carácter excepcional y aunque la autorice el coordinador de seguridad"],0,"d"]]}]},
+
+{"nv":3,"t":"Señales gestuales (RD 485/1997)","c":[
+{"t":"Reglas de uso",
+ "x":"Señal gestual: <b>precisa, simple, amplia</b>, fácil y distinguible. Los dos brazos, de forma <b>simétrica</b> y para una sola señal.<br>El <b>encargado de las señales</b> da instrucciones al <b>operador</b>. Debe ver las maniobras sin estar amenazado y dedicarse solo a ellas.<br>El operador <b>suspende</b> la maniobra si no puede ejecutarla con seguridad.<br>Identificación: chaqueta, manguitos, brazal, casco o raquetas de <b>colores vivos</b>, de uso exclusivo.",
+ "q":[
+  ["¿Cómo se llama quien recibe las señales gestuales?",["Operador","Encargado de las señales","Gruista jefe"],0],
+  ["¿Qué debe hacer el operador si no puede ejecutar una orden con seguridad?",["Suspender la maniobra y pedir nuevas instrucciones","Ejecutarla con precaución y comunicarlo después","Esperar a que el encargado repita la señal tres veces"],0],
+  ["La señal gestual debe ser precisa, simple, amplia, fácil y…",["Distinguible","Rápida","Silenciosa","Corta"],0,"d"],
+  ["¿A quién da instrucciones el encargado de las señales?",["Al operador","Al jefe de intervención","Al estrobador","A los sanitarios"],0,"d"]]},
+
+{"t":"Gestos generales",
+ "x":"<b>Comienzo</b> (atención, toma de mando): los dos brazos extendidos en horizontal, palmas hacia delante.<br><b>Alto</b> (interrupción, fin del movimiento): brazo derecho extendido hacia arriba, palma hacia delante.<br><b>Fin de las operaciones</b>: las dos manos juntas a la altura del pecho.",
+ "i":"img/t26-gestos-generales.webp",
+ "ic":"Gestos generales",
+ "q":[
+  ["¿Qué gesto indica «comienzo, atención»?",["Los dos brazos extendidos en horizontal, con las palmas hacia delante","El brazo derecho extendido hacia arriba, con la palma hacia delante","Las dos manos juntas a la altura del pecho"],0],
+  ["Las dos manos juntas a la altura del pecho significan…",["Fin de las operaciones","Alto","Peligro"],0],
+  ["El brazo derecho extendido hacia arriba con la palma hacia delante significa…",["Alto, interrupción","Izar","Peligro"],0],
+  ["En las señales gestuales, ¿qué indican las dos manos juntas a la altura del pecho?",["Fin de las operaciones","Comienzo o toma de mando","Alto o interrupción"],0,"d"],
+  ["En las señales gestuales, ¿cómo se hace el gesto de alto?",["El brazo derecho extendido hacia arriba, con la palma hacia delante","Los dos brazos extendidos hacia arriba, con las palmas hacia delante","El brazo derecho extendido en horizontal, con la palma hacia abajo"],0,"d"]]},
+
+{"t":"Movimientos verticales",
+ "x":"<b>Izar</b>: brazo derecho extendido hacia arriba, palma hacia delante, describiendo lentamente un <b>círculo</b>.<br><b>Bajar</b>: brazo derecho extendido hacia abajo, palma hacia dentro, describiendo lentamente un círculo.<br><b>Distancia vertical</b>: las manos indican la distancia.",
+ "i":"img/t26-gestos-verticales.webp",
+ "ic":"Movimientos verticales",
+ "q":[
+  ["¿Cómo se indica «izar»?",["Brazo derecho hacia arriba describiendo un círculo","Los dos brazos arriba","Brazo derecho hacia abajo describiendo un círculo"],0],
+  ["¿Cómo se indica «bajar»?",["El brazo derecho extendido hacia abajo, palma hacia dentro, describiendo lentamente un círculo","El brazo derecho extendido hacia arriba, palma hacia delante, describiendo lentamente un círculo","Los dos brazos extendidos hacia abajo, palmas hacia dentro"],0],
+  ["En las señales gestuales, ¿cómo se indica izar?",["El brazo derecho extendido hacia arriba, palma hacia delante, describiendo lentamente un círculo","El brazo derecho extendido hacia abajo, palma hacia dentro, describiendo lentamente un círculo","Los dos brazos extendidos hacia arriba, palmas hacia delante"],0,"d"],
+  ["En las señales gestuales, la distancia vertical se indica:",["Con las manos","Con el brazo derecho describiendo círculos","Con los dedos de la mano izquierda"],0,"d"],
+  ["Según NTP-1077-GRÚAS MÓVILES AUTOPROPULSADAS, ¿qué tipo de señal gestual indica “bajar”?",["Brazo derecho hacia arriba, palma hacia adelante, describiendo lentamente un círculo","Brazo derecho hacia abajo, palma hacia el interior, describiendo lentamente un círculo","Brazo derecho hacia abajo, palma hacia el exterior, describiendo lentamente un círculo"],1,"n","E26-54"]]},
+
+{"t":"Movimientos horizontales y peligro",
+ "x":"<b>Avanzar</b>: brazos doblados, palmas hacia dentro, antebrazos se mueven lentamente <b>hacia el cuerpo</b>.<br><b>Retroceder</b>: brazos doblados, palmas hacia fuera, antebrazos se mueven <b>alejándose del cuerpo</b>.<br><b>Derecha / izquierda</b> (respecto al encargado): el brazo de ese lado extendido en horizontal, palma hacia abajo, con pequeños movimientos.<br><b>Peligro</b> (alto o parada de emergencia): <b>los dos brazos extendidos hacia arriba</b>, palmas hacia delante.<br><b>Rápido</b>: los gestos con rapidez. <b>Lento</b>: muy lentamente.",
+ "i":"img/t26-gestos-peligro.webp",
+ "ic":"Gestos de peligro",
+ "q":[
+  ["¿Qué gesto indica peligro o parada de emergencia?",["Los dos brazos extendidos hacia arriba, con las palmas hacia delante","El brazo derecho extendido hacia arriba, con la palma hacia delante","Los dos brazos extendidos en horizontal, con las palmas hacia delante"],0],
+  ["En las señales gestuales, ¿respecto a quién se indica la dirección «derecha»?",["El encargado de las señales","El operador de la grúa","La propia carga"],0],
+  ["Antebrazos moviéndose hacia el cuerpo con palmas hacia dentro significa…",["Avanzar","Retroceder","Bajar"],0],
+  ["En las señales gestuales, ¿cómo se indica avanzar?",["Brazos doblados, palmas hacia dentro, antebrazos moviéndose lentamente hacia el cuerpo","Brazos doblados, palmas hacia fuera, antebrazos alejándose lentamente del cuerpo","Brazo derecho extendido en horizontal, palma hacia abajo"],0,"d"],
+  ["En las señales gestuales, ¿cómo se indica retroceder?",["Brazos doblados, palmas hacia fuera, antebrazos alejándose lentamente del cuerpo","Brazos doblados, palmas hacia dentro, antebrazos moviéndose hacia el cuerpo","Brazo izquierdo extendido en horizontal, palma hacia abajo"],0,"d"]]}]}]}

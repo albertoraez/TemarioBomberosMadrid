@@ -1,0 +1,217 @@
+{
+"id":22,"b":2,"n":"Mecánica: estructura, motor y alimentación","s":"Manual VIII DGT: el automóvil y su estructura, fuerzas sobre el vehículo, el motor diésel (constitución, ciclo de 4 tiempos, características, híbridos y eléctricos) y sistema de alimentación",
+"L":[
+{"nv":1,"t":"El automóvil y su estructura","c":[
+{"t":"Sistemas del automóvil",
+ "x":"<b>Automóvil</b>: vehículo que se mueve por sí mismo gracias a un motor.<br>Sistemas: <b>estructura metálica</b> (bastidor y carrocería), <b>motor</b>, <b>equipo eléctrico</b>, <b>transmisión</b>, <b>ruedas</b>, <b>suspensión</b> (estabilidad y comodidad), <b>dirección</b> y <b>frenos</b>.",
+ "q":[
+  ["¿Qué sistema aporta estabilidad y comodidad al automóvil?",["La suspensión","La transmisión","La dirección"],0],
+  ["El automóvil se mueve por sí mismo gracias a…",["Un motor","Una batería","Un remolque","La gravedad"],0,"n"],
+  ["¿Qué aporta la suspensión además de estabilidad?",["Comodidad","Potencia","Dirección","Velocidad"],0,"n"]]},
+
+{"t":"Bastidor y carrocería",
+ "x":"En turismos, bastidor y carrocería forman la <b>carrocería autoportante</b>.<br><b>Bastidor</b>: vigas que forman la base del chasis; lo habitual son <b>dos largueros y varios travesaños</b>. En autobuses se usa el <b>bastidor de celosía</b>.<br><b>Seguridad pasiva</b>: parachoques y subchasis menos rígidos que se deforman de forma programada para proteger la <b>célula de supervivencia</b>, que debe quedar casi sin deformar.<br>Limpiar los bajos, sobre todo en ambientes salinos, contra la corrosión.",
+ "q":[
+  ["¿Cómo se llama el espacio de los ocupantes que debe conservarse sin deformar?",["Célula de supervivencia","Zona de deformación","Habitáculo autoportante"],0],
+  ["¿Qué tipo de bastidor se usa en la construcción de autobuses?",["De celosía","Autoportante","De un solo larguero"],0],
+  ["¿Cuál es la construcción más convencional del bastidor de un vehículo?",["Dos largueros y varios travesaños","Una sola viga central","Un tubo"],0],
+  ["¿Qué forman bastidor y carrocería en los turismos?",["Carrocería autoportante","Cabina","Caja","Plataforma"],0,"n"],
+  ["Además de dos largueros, ¿qué tiene un bastidor habitual?",["Travesaños","Pilares","Ejes","Muelles"],0,"n"]]},
+
+{"t":"Fuerzas sobre el vehículo",
+ "x":"<b>Resistencia a la rodadura</b>: depende de la masa, la geometría de dirección, los neumáticos y su presión, la velocidad y el firme. F = m · g · f.<br><b>Resistencia aerodinámica</b>: depende de la forma (coeficiente <b>Cx</b>), la superficie frontal, la densidad del aire y crece con el <b>cuadrado de la velocidad</b>.<br><b>Resistencia de pendiente</b>.",
+ "q":[
+  ["¿En qué proporción aumenta la resistencia aerodinámica respecto a la velocidad?",["Con el cuadrado de la velocidad","De forma proporcional a la velocidad","Con la masa del vehículo"],0],
+  ["¿Qué coeficiente indica lo aerodinámica que es una carrocería?",["Cx","f","Rc"],0],
+  ["La resistencia a la rodadura depende, entre otros factores, de:",["La masa del vehículo y los neumáticos y su presión","La potencia del motor y su par máximo","Las dos son correctas"],0,"n"]]}]},
+
+{"nv":1,"t":"El motor","c":[
+{"t":"Tipos de motor",
+ "x":"El motor transforma energía para mover el vehículo. Tendencia: más potencia con menos cilindrada.<br><b>Encendido provocado</b> (chispa): gasolina. <b>Encendido por compresión</b>: gasóleo; el <b>100 % de los vehículos industriales</b> (camiones, autobuses).<br><b>Eléctricos</b>: transforman energía eléctrica (batería o pila de hidrógeno) en mecánica.",
+ "q":[
+  ["¿Qué motor usan el 100 % de los vehículos industriales?",["El motor de encendido por compresión (gasóleo)","El motor de encendido provocado por chispa (gasolina)","El motor eléctrico de batería"],0],
+  ["¿Qué motor funciona con encendido por compresión?",["Gasóleo","Gasolina","GLP","Hidrógeno"],0,"n"],
+  ["¿Qué motor funciona con encendido provocado por chispa?",["Gasolina","Gasóleo","Eléctrico","Biodiésel"],0,"n"]]},
+
+{"t":"Elementos fijos y móviles",
+ "x":"<b>Fijos</b>: <b>tapa de balancines</b>, <b>culata</b>, <b>bloque</b> (parte central, cilindros en línea o en V) y <b>cárter</b> (abajo, aloja el cigüeñal). La <b>junta de culata</b> resiste presión y temperatura.<br><b>Móviles</b>: pistones, bielas, <b>cigüeñal</b>, volante de inercia y distribución.<br>El movimiento <b>rectilíneo</b> del pistón se convierte en <b>circular</b> mediante <b>biela y cigüeñal</b>. El <b>bulón</b> une pistón y biela.",
+ "i":"img/t22-motor.webp",
+ "ic":"Conjunto motor",
+ "q":[
+  ["¿Qué elementos transforman el movimiento rectilíneo del pistón en circular?",["La biela y el cigüeñal","El árbol de levas y las válvulas","El volante y el embrague"],0],
+  ["¿Qué pieza une el pistón con la biela?",["El bulón","El cojinete","El taqué"],0],
+  ["¿Dónde se aloja el cigüeñal?",["En la cámara que forman el bloque y el cárter","En la culata, sobre las válvulas","En la tapa de balancines"],0],
+  ["¿Qué aloja el cárter en el motor?",["El cigüeñal","La culata","Las válvulas","Los pistones"],0,"n"],
+  ["¿Cuáles son los elementos móviles del motor?",["Pistones, bielas y cigüeñal","Culata y bloque","Cárter","Tapa de balancines"],0,"n"]]},
+
+{"t":"Distribución y cilindros",
+ "x":"<b>Distribución</b>: válvulas (al menos dos), <b>árbol de levas</b> sincronizado con los pistones y mecanismo de accionamiento. Necesita holgura: <b>juego de taqués</b>. En camiones y autobuses, engranajes en cascada.<br>Cilindros: <b>4, 6, 8 o 10</b>, en línea o en <b>V</b> (lo más usado, a <b>90º</b>).",
+ "q":[
+  ["¿Cómo se llama la holgura necesaria en el sistema de distribución?",["Juego de taqués","Juego de bielas","Cilindrada"],0],
+  ["¿Qué ángulo es el más utilizado en los motores en V?",["90º","60º","120º"],0],
+  ["¿Qué es el juego de taqués?",["La holgura necesaria en el sistema de distribución","La presión de compresión de los cilindros","La separación entre el pistón y la culata en el PMS"],0,"n"],
+  ["¿Cómo es la distribución en camiones y autobuses?",["Engranajes en cascada","Correa","Cadena","Cable"],0,"n"]]},
+
+{"t":"Ciclo diésel de 4 tiempos",
+ "x":"<b>Admisión → compresión → combustión (expansión) → escape</b>. Un ciclo = <b>4 carreras</b> del pistón y <b>2 vueltas</b> del cigüeñal.<br>El cilindro se llena solo de <b>aire</b>; al inyectar el gasóleo, este <b>se autoinflama</b>.<br>Relación de compresión diésel: <b>22/1 a 24/1</b>. Inyección a <b>más de 1.000 bar</b>. Régimen máximo en motores grandes: no supera las <b>3.000 rpm</b>.<br>La potencia se regula variando la cantidad de carburante inyectado.",
+ "q":[
+  ["¿Cuántas vueltas da el cigüeñal en un ciclo de 4 tiempos?",["2","4","1"],0],
+  ["¿Qué relación de compresión tienen los motores diésel?",["De 22/1 a 24/1","De 8/1 a 10/1","De 40/1"],0],
+  ["En el diésel, durante la admisión entra en el cilindro…",["Solo aire","Mezcla de aire y gasóleo","Solo gasóleo"],0],
+  ["El ciclo diésel de 4 tiempos: admisión, compresión, combustión y…",["Escape","Inyección","Encendido","Carga"],0,"n"],
+  ["En el ciclo diésel de 4 tiempos, un ciclo completo equivale a:",["4 carreras del pistón y 2 vueltas del cigüeñal","2 carreras del pistón y 1 vuelta del cigüeñal","4 carreras del pistón y 4 vueltas del cigüeñal"],0,"n"],
+  ["En la admisión del ciclo diésel de 4 tiempos, ¿de qué se llena el cilindro?",["Aire","Mezcla","Gasóleo","Gas"],0,"n"]]},
+
+{"t":"Características del motor",
+ "x":"<b>Cilindrada unitaria</b>: volumen que recorre el pistón del PMS al PMI. La <b>total</b> = unitaria × nº de cilindros.<br><b>Relación de compresión</b> = volumen total del cilindro / volumen de la cámara de compresión (p. ej., 17 a 1).<br><b>Par motor</b> en <b>Nm</b>. <b>Potencia</b>: trabajo en un tiempo. <b>Régimen</b>: vueltas del cigüeñal por minuto. <b>Consumo específico</b> en <b>g/kWh</b>; en el ejemplo, mínimo hacia las <b>1.600 rpm</b>.",
+ "q":[
+  ["¿En qué unidad se mide el par motor?",["Nm","kW","g/kWh"],0],
+  ["¿Qué es la relación de compresión de un motor?",["El cociente entre el volumen total del cilindro y el de la cámara de compresión","El cociente entre la cilindrada total y el número de cilindros","El cociente entre la potencia y el par motor"],0],
+  ["¿En qué se expresa el consumo específico de carburante?",["g/kWh","l/100 km","rpm"],0],
+  ["Un motor de 6 cilindros tiene una cilindrada unitaria de 500 cm³. ¿Cuál es su cilindrada total?",["3.000 cm³","500 cm³","1.500 cm³","6.000 cm³"],0,"n"],
+  ["¿Cómo se calcula la cilindrada total de un motor?",["Multiplicando la cilindrada unitaria por el número de cilindros","Sumando el volumen de la cámara de compresión de todos los cilindros","Multiplicando la relación de compresión por la cilindrada unitaria"],0,"n"],
+  ["Cilindrada unitaria se trata del volumen de solo uno de los cilindros del motor, se trata de medir el espacio entre el punto muerto superior y su punto muerto inferior del pistón, lo que se obtiene con la fórmula:",["Cilindrada unitaria = π × (diámetro del cilindro)³ / 2 × carrera del pistón","Cilindrada unitaria = π × (diámetro del cilindro)² / 4 × carrera del pistón","Cilindrada unitaria = π × diámetro del cilindro / 2 × carrera del pistón"],1,"n","E21-76"]]},
+
+{"t":"Híbridos y eléctricos",
+ "x":"<b>Híbrido con motor eléctrico de asistencia</b>: el térmico es el principal y se para al detener el vehículo.<br>En otros, el térmico se <b>desconecta por debajo de 30 km/h</b> y lo arranca el propio motor eléctrico.<br><b>Motor eléctrico</b>: convierte energía por interacción entre corriente y campo magnético; económico, limpio y seguro. Fuentes: <b>baterías</b> (mucha masa y volumen) o <b>pila de hidrógeno</b>.",
+ "q":[
+  ["¿Por debajo de qué velocidad se desconecta el motor térmico en algunos híbridos?",["30 km/h","50 km/h","10 km/h"],0],
+  ["En un híbrido con motor eléctrico de asistencia:",["El motor térmico es el principal y se para al detener el vehículo","El motor eléctrico es el principal y el térmico solo recarga la batería","El motor térmico solo funciona por encima de 30 km/h"],0,"n"],
+  ["¿Qué fuentes de energía puede tener un motor eléctrico de automóvil, según el temario?",["Baterías o pila de hidrógeno","Solo baterías de plomo","Gasóleo o GNC"],0,"n"]]}]},
+
+{"nv":2,"t":"Sistema de alimentación","c":[
+{"t":"Misión e inyección",
+ "x":"Lleva aire y carburante a los cilindros. En el diésel entran <b>por separado</b> y se mezclan en la cámara.<br>No suele haber mariposa de aire: la cantidad de aire la marca la aspiración; el pedal dosifica el <b>carburante</b>.<br><b>Inyección directa</b> (la mayoría de camiones y autobuses): <b>300–2.000 bar</b>, con el aire a unos <b>80 bar</b>. <b>Indirecta</b>: en una cámara secundaria (p. ej., de turbulencia).",
+ "i":"img/t22-alimentacion.webp",
+ "ic":"Sistema de alimentación",
+ "q":[
+  ["¿Qué tipo de inyección usan la mayoría de camiones y autobuses?",["Directa","Indirecta","Por carburador"],0],
+  ["En el diésel, con el pedal acelerador el conductor regula…",["La cantidad de carburante inyectado","La cantidad de aire que entra en los cilindros","El avance del encendido por chispa"],0],
+  ["En el diésel el aire y el carburante entran…",["Por separado","Mezclados","En el carburador","Con mariposa"],0,"n"],
+  ["En el motor diésel, ¿qué marca la cantidad de aire?",["La aspiración","El pedal","La mariposa","La inyección"],0,"n"]]},
+
+{"t":"Circuito de aire y arranque en frío",
+ "x":"Filtros <b>secos</b> (los más usados) o en baño de aceite, con separadores que decantan el polvo.<br>Arranque en frío: precalentamiento por llama, resistencia en el colector o <b>bujías de precalentamiento</b>: no arrancar hasta que se apague el testigo.",
+ "q":[
+  ["¿Cuándo se acciona el arranque en un diésel con bujías de precalentamiento?",["Cuando se apaga el testigo","Nada más encenderse el testigo","Da igual"],0],
+  ["¿Qué tipo de filtros de aire son los más usados?",["Secos","En baño de aceite","Húmedos","Magnéticos"],0,"n"],
+  ["En el arranque en frío de un motor diésel, ¿qué bujías se usan?",["Precalentamiento","Encendido","Arranque","Compresión"],0,"n"]]},
+
+{"t":"Sobrealimentación",
+ "x":"<b>Atmosférico</b>: aspira solo por la depresión de los pistones (~1 atm). <b>Sobrealimentado</b>: hasta unas 2 atm. Todos los motores actuales de camiones y autobuses lo son.<br><b>Turbocompresor</b>: <b>turbina</b> en el escape y <b>compresor</b> en la admisión unidos por un eje; más de <b>100.000 rpm</b>. La <b>válvula de descarga</b> desvía gases para limitar la presión.<br><b>Intercooler</b>: enfría el aire comprimido (aire/aire) a la mitad de temperatura. Turbo + intercooler: hasta <b>+50 %</b> de potencia (70 → 105 kW).",
+ "i":"img/t22-turbo.webp",
+ "ic":"Turbocompresor",
+ "q":[
+  ["En el turbocompresor, ¿dónde está la turbina?",["En el escape","En la admisión","En el cárter"],0],
+  ["¿Para qué sirve el intercooler?",["Para enfriar el aire de admisión","Para enfriar el aceite","Para calentar el gasóleo"],0],
+  ["¿Qué aumento de potencia permite un turbo con intercooler?",["Del orden del 50 %","Un 10 %","El doble"],0],
+  ["¿Hasta qué presión aproximada alcanza un motor sobrealimentado?",["2 atm","1 atm","10 atm","0,5 atm"],0,"n"],
+  ["¿Cómo aspira el aire un motor atmosférico?",["La depresión de los pistones","El turbo","El compresor","La presión exterior alta"],0,"n"],
+  ["¿Cuál de estos elementos tiene la misión de enfriar el aire de admisión?",["Intercooler","Radiador","Turbocompresor"],0,"n","E26-45"]]},
+
+{"t":"Circuito de carburante",
+ "x":"<b>Baja presión</b> (<b>1–2 bar</b>): depósito, bomba de alimentación, <b>filtros</b> y conductos. Un filtro sucio da mala combustión, menos potencia y más consumo.<br><b>Alta presión</b> (<b>500–2.000 bar</b>): <b>mecánico</b> (bomba de inyección ~1.000 bar con <b>regulador</b> que limita las rpm máximas y el ralentí, e inyectores) o <b>electrónico</b>: <b>bomba-inyector</b> (una por cilindro, accionada por el árbol de levas) o <b>Common Rail</b> (presión igual en todos los inyectores e independiente del régimen).",
+ "q":[
+  ["¿A qué presión trabaja el circuito de baja presión de carburante?",["1–2 bar","50–100 bar","500 bar"],0],
+  ["¿En qué sistema la presión de inyección es independiente del régimen y la misma en todos los inyectores?",["Common Rail","Bomba-inyector","Bomba mecánica en línea"],0],
+  ["¿Qué limita las revoluciones máximas en la bomba de inyección mecánica?",["El regulador de velocidad","El inyector","El filtro"],0],
+  ["En el circuito de carburante, el sistema Common Rail:",["Mantiene la misma presión en todos los inyectores, independiente del régimen","Tiene una bomba-inyector por cilindro accionada por el árbol de levas","Trabaja a 1-2 bar con bomba de alimentación y filtros"],0,"n"],
+  ["¿Qué produce un filtro de carburante sucio?",["Mala combustión, menos potencia y más consumo","Mejor combustión y menos consumo","Más potencia y menos consumo"],0,"n"],
+  ["¿Cuál es la presión del circuito de alta presión de carburante?",["500-2.000 bar","1-2 bar","50 bar","10.000 bar"],0,"d"],
+  ["En el sistema de inyección Common Rail:",["La presión es igual en todos los inyectores e independiente del régimen del motor","Hay una bomba-inyector por cilindro accionada por el árbol de levas","La presión de inyección es de 1 a 2 bar"],0,"d"]]}]},
+
+{"nv":2,"t":"Ampliación: estructura, resistencias y colisión","c":[
+{"t":"Los 8 sistemas del automóvil",
+ "x":"· <b>Estructura metálica</b>: bastidor y carrocería.<br>· <b>Motor</b>: distribución, alimentación, lubricación y refrigeración.<br>· <b>Equipo eléctrico</b>: batería, generador, motor de arranque y accesorios.<br>· <b>Transmisión</b>: embrague, caja de velocidades, diferencial y palieres.<br>· <b>Ruedas</b>: llantas y neumáticos.<br>· <b>Suspensión</b>: muelles, barras estabilizadoras y amortiguadores.<br>· <b>Dirección</b>: volante, columna, engranaje y acoplamientos.<br>· <b>Frenos</b>: mando, circuito y elementos frenantes.",
+ "q":[
+  ["¿Qué elementos forman la transmisión?",["Embrague, caja de velocidades, diferencial y palieres","Motor, embrague, caja de velocidades y ruedas","Volante, columna de dirección y engranaje"],0],
+  ["¿Qué forma la suspensión?",["Muelles, barras estabilizadoras y amortiguadores","Llantas y neumáticos","Mando, circuito y elementos frenantes"],0],
+  ["El volante, la columna, el engranaje y los acoplamientos forman el sistema de:",["Dirección","Suspensión","Transmisión"],0,"n"]]},
+
+{"t":"Bastidor y cabina",
+ "x":"Bastidor convencional: <b>dos largueros y varios travesaños</b> (según la longitud); refuerzos en los puntos críticos. Autobuses: bastidor de <b>celosía</b>. Aloja ejes y transmisión y soporta cabina y carrocería; depósitos de carburante <b>laterales</b>.<br>La estructura debe soportar el <b>peso de la carga, del conductor y de los pasajeros</b>. En turismos, bastidor + carrocería = <b>carrocería autoportante</b>; en camiones son conjuntos distintos.<br>Camión: <b>cabina</b> (fija o abatible) + <b>plataforma</b>. Basculado de cabina: bomba hidráulica en el lateral <b>opuesto a la circulación</b>; si no queda enclavada, se enciende un testigo.<br>Luna delantera: <b>laminada</b> con temple diferenciado (dos cristales y lámina de plástico), la grieta no se propaga.",
+ "q":[
+  ["¿Cuál es la construcción más convencional del bastidor?",["Dos largueros y varios travesaños","Tres largueros y tres travesaños","Cuatro largueros y dos travesaños"],0],
+  ["¿Dónde está la bomba de basculación de la cabina?",["En el lateral opuesto a la circulación de otros vehículos","En el salpicadero, junto al conductor","Junto al depósito de carburante"],0],
+  ["¿Cómo es la luna delantera de un camión?",["Laminada, con temple diferenciado","Templada sin lámina","De policarbonato"],0],
+  ["La construcción más convencional del bastidor es la que se compone de:",["Tres largueros y tres travesaños.","Dos largueros y varios travesaños.","Cuatro largueros y dos travesaños."],1,"n","E21-84"]]},
+
+{"t":"Las tres resistencias al avance",
+ "x":"<b>Rodadura</b>: F = m·g·f; depende de la masa, geometría de dirección, tipo, perfil y <b>presión</b> de los neumáticos, velocidad y firme.<br><b>Aerodinámica</b>: F = ½·Cx·A·ρ·v²; crece con el <b>cuadrado de la velocidad</b>. El aire actúa en 3 direcciones: <b>avance</b> (longitudinal), <b>sustentación</b> (vertical) y <b>deriva</b> (transversal). Caja de carga abierta: hasta <b>+30 %</b> de consumo.<br><b>Pendiente</b>: depende del <b>perfil de la calzada y de la masa</b>; F = m·g·sen α. 6 % = 6 m de subida en 100 m ≈ <b>3,5º</b>. Se minimiza engranando la marcha adecuada <b>antes</b> de la subida, cambiando lo menos posible y circulando <b>con brío</b> dentro de los límites.",
+ "q":[
+  ["¿Qué resistencia aumenta con el cuadrado de la velocidad?",["La aerodinámica","La de rodadura","La de pendiente"],0],
+  ["¿Cómo se minimiza la resistencia de pendiente?",["Engranando la marcha adecuada antes de la subida y cambiando lo menos posible","Cambiando de marcha continuamente para mantener altas revoluciones","Subiendo en punto muerto en los tramos más suaves"],0],
+  ["¿A qué ángulo equivale aproximadamente una pendiente del 6 %?",["3,5º","6º","10º"],0],
+  ["¿En qué dirección actúa la resistencia de deriva?",["Transversal","Longitudinal","Vertical"],0],
+  ["¿Qué resistencia aumenta proporcionalmente con el cuadrado de la velocidad del vehículo?",["Resistencia de pendiente","Resistencia aerodinámica","Resistencia a la rodadura"],1,"n","E26-44"],
+  ["La resistencia de una pendiente depende del perfil de la calzada y de la masa del vehículo. Pero esta resistencia puede minimizarse si:",["Se engrana oportunamente la relación de transmisión adecuada durante la subida progresivamente","Se circula con brío en el motor dentro de los límites fijados cambiando de velocidad lo menos posible durante la subida","Se circula a un régimen medio de revoluciones de su par motor, realizando continuamente cambios en la relación de transmisión"],1,"n","E21-74"]]},
+
+{"t":"Comportamiento ante una colisión",
+ "x":"Dos factores muy importantes para la seguridad vial de los vehículos en circulación: la <b>forma exterior de la carrocería</b> y su <b>comportamiento frente a la deformación</b>.<br>Parachoques, amortiguadores de impacto y subchasis son <b>menos rígidos</b> para deformarse de forma programada; el habitáculo es la <b>célula de supervivencia</b>, que no debe deformarse. Protección <b>antiempotramiento</b> lateral en vehículos industriales. Superficies interiores sin aristas cortantes.",
+ "q":[
+  ["¿Qué dos factores son muy importantes para la seguridad vial de los vehículos en circulación?",["La forma exterior de la carrocería y su comportamiento frente a la deformación","La longitud del vehículo y la distribución de la carga","La altura del chasis y la rigidez del parachoques"],0],
+  ["¿Cómo se llama el espacio del habitáculo que no debe deformarse?",["Célula de supervivencia","Zona de absorción","Subchasis"],0],
+  ["¿Qué tipo de fuerzas intervienen en una colisión?",["Fuerzas interiores y las fuerzas exteriores.","Fuerzas direccionales y fuerzas angulares.","Fuerzas trasversales y fuerzas angulares."],0,"n","E21-67"],
+  ["¿Qué factores son muy importantes para la seguridad Vial de los vehículos cuando estos se encuentran circulando?",["La longitud del vehículo y el transporte con determinadas cargas que realiza","La forma exterior de la carrocería y su comportamiento frente a la deformación","La altura y robustez de sus chasis, para mantener intacto el habitáculo y así proteger a los ocupantes del vehículo"],1,"n","E21-73"]]},
+
+{"t":"Cinturón de seguridad y airbag",
+ "x":"La cabina debe resistir la deformación <b>lateral y superior</b> (vuelco) y llevar los sistemas de retención más eficaces: <b>cinturón y airbag</b>.<br><b>Cinturón</b>: <b>tres puntos</b> de fijación al asiento y a la estructura; se desenrolla con facilidad y un <b>muelle recuperador</b> lo tensa sobre el cuerpo. En un frenazo brusco se <b>bloquea</b> por un mecanismo <b>mecánico o pirotécnico</b> según la deceleración.<br><b>Airbag</b>: bolsa que se infla con gas cuando la deceleración es tan grande que el conductor chocaría con el volante. Se infla en <b>milisegundos</b> por una <b>carga pirotécnica</b> en el centro del volante.<br>En choques entre vehículos sufren más los <b>más pequeños</b>: la rigidez y la altura del bastidor de los industriales es un riesgo para los turismos.",
+ "q":[
+  ["¿Cuántos puntos de fijación debe tener el cinturón de seguridad de la cabina?",["Tres","Dos","Cuatro"],0],
+  ["¿Cómo se infla el airbag?",["Con el gas que genera una carga pirotécnica","Con aire comprimido del circuito de frenos","Con un pequeño compresor eléctrico"],0],
+  ["¿Qué produce el bloqueo del cinturón en un frenazo brusco?",["Un mecanismo mecánico o pirotécnico según la deceleración","Únicamente un sensor del pedal de freno","El muelle recuperador al llegar a su tope"],0]]}]},
+
+{"nv":2,"t":"Ampliación: el motor por dentro","c":[
+{"t":"Pistón, biela, cigüeñal y volante",
+ "x":"<b>Pistón</b>: movimiento lineal alternativo; <b>segmentos</b> para que no escapen gases (desgastados: pérdida de potencia y consumo de aceite); <b>bulón</b> une pistón y biela; refrigeración por chorro de aceite bajo el pistón.<br><b>Biela</b>: transforma el movimiento lineal en giratorio.<br><b>Cigüeñal (eje motor)</b>: con su giro acciona la <b>distribución, bombas de lubricación y refrigeración, ventilador, generador, compresor del aire acondicionado, bomba de la dirección asistida y compresor del sistema neumático de frenos y suspensión</b>.<br><b>Volante de inercia</b>: en un extremo del cigüeñal; lleva el embrague y la <b>corona dentada</b> para el arranque. Al otro extremo, discos antivibradores.",
+ "q":[
+  ["Con su giro, el cigüeñal (eje motor) acciona, entre otros elementos:",["Las dos son correctas","La distribución y las bombas de lubricación y refrigeración","El generador, el ventilador y el compresor del aire acondicionado"],0],
+  ["¿Qué une el pistón con la biela?",["El bulón","El segmento","El cojinete de bancada"],0],
+  ["¿Dónde va la corona dentada en la que engrana el motor de arranque?",["En la periferia del volante de inercia","En el extremo del árbol de levas","En el interior del cárter"],0],
+  ["¿Qué elementos no acciona el eje motor con su giro?",["Generador, ventilador, bomba de la dirección asistida.","Compresor del sistema neumático de frenos y suspensión.","Acciona los de ambas respuestas."],2,"n","E21-85"]]},
+
+{"t":"Distribución",
+ "x":"Abre y cierra las <b>válvulas</b> (mínimo 2: admisión y escape) en la culata, cada una mantenida en su asiento por un muelle. El <b>árbol de levas</b> va sincronizado con los pistones; también puede mover la bomba de inyección, el compresor o la bomba de aceite. En camiones y autobuses el árbol se arrastra con <b>engranajes en cascada</b>.<br><b>Juego de taqués</b>: holgura necesaria; los <b>taqués hidráulicos</b> lo regulan solos con el aceite.",
+ "q":[
+  ["¿Qué regula automáticamente el juego de taqués?",["Los taqués hidráulicos","El termostato","El árbol de levas"],0],
+  ["¿Cómo se arrastra el árbol de levas en la mayoría de camiones y autobuses?",["Con engranajes en cascada","Con correa dentada","Con cadena"],0],
+  ["Además de abrir las válvulas, el árbol de levas puede mover:",["La bomba de inyección, el compresor o la bomba de aceite","El cigüeñal y las bielas","El motor de arranque"],0,"n"]]},
+
+{"t":"Cilindros: número y disposición",
+ "x":"4, 6, 8 o 10 cilindros. <b>En línea</b>: uno al lado del otro, suelen ser <b>seis</b>. <b>En V</b>: dos bloques; el ángulo más utilizado es <b>90º</b>.<br><b>Cilindrada unitaria</b> = π × D² × L / 4 (D diámetro, L carrera). Total = unitaria × número de cilindros.<br><b>Relación de compresión</b> = volumen total ÷ volumen de la cámara.",
+ "q":[
+  ["¿Qué ángulo es el más usado en los motores en V?",["90º","45º","35º"],0],
+  ["¿Cuál es la fórmula de la cilindrada unitaria?",["π × D² × L / 4","π × D × L","D² × L / 2"],0],
+  ["En los motores de cilindros en V, están repartidos en dos bloques. El ángulo que forman las ramas de la “V” pueden tener distintos valores, siendo los más utilizados los de…",["35º","90º","45º"],1,"n","E21-75"],
+  ["Los motores con los cilindros en línea suelen tener:",["Seis cilindros","Diez cilindros","Doce cilindros"],0,"n"]]},
+
+{"t":"Diésel de 4 tiempos: datos",
+ "x":"Llenado <b>solo con aire</b>; el gasóleo se autoinflama. Relación de compresión del orden de <b>22/1 a 24/1</b> (en el texto también 17 a 22 veces). Ciclo = <b>4 carreras y 2 vueltas</b> de cigüeñal.<br>Compresión: <b>50-80 bar</b> y casi <b>600 ºC</b>. Inyección a más de <b>1.000 bar</b>, hasta 35º de giro. Admisión y escape abiertas más de media vuelta.<br>Calentadores en la cámara para el arranque en frío. Régimen máximo de motores grandes: no supera <b>3.000 rpm</b>. Poca emisión de gases tóxicos, pero muchas <b>partículas</b>.",
+ "q":[
+  ["¿Cuántas vueltas de cigüeñal completan un ciclo de 4 tiempos?",["Dos","Una","Cuatro"],0],
+  ["¿Qué presión alcanza el aire al final de la compresión en un diésel?",["50 a 80 bar","10 a 20 bar","200 bar"],0],
+  ["¿Qué emite en abundancia el motor diésel?",["Partículas sólidas","Monóxido de carbono","Hidrocarburos"],0],
+  ["En un motor diésel de 4 tiempos, durante la carrera de admisión el cilindro se llena de:",["Solo aire","Mezcla de aire y gasóleo","Gasóleo pulverizado"],0,"d"]]},
+
+{"t":"Motor eléctrico: funcionamiento y ventajas",
+ "x":"Transforma energía <b>eléctrica en mecánica</b> por la interacción de una corriente y un campo magnético. Partes: <b>rotor</b> (electroimán móvil) y <b>estátor</b> (electroimán fijo). Algunos son reversibles (generadores, frenada regenerativa).<br>Fuente: <b>baterías</b> (mucha masa y horas de recarga) o <b>pila de combustible</b> de hidrógeno (residuo: agua caliente).<br><b>Ventajas</b> frente al térmico: <b>menor peso y tamaño</b> para la misma potencia; <b>par elevado y constante</b>; rendimiento de alrededor del <b>75 %</b> (térmico 30-40 %); cualquier tamaño.",
+ "q":[
+  ["¿Cuáles son ventajas del motor eléctrico frente al térmico?",["Rendimiento superior y par elevado y constante","Mayor autonomía","Rendimiento igual y menor peso"],0],
+  ["¿Qué rendimiento aproximado tiene un motor eléctrico?",["75 %","35 %","95 %"],0],
+  ["¿Qué residuo produce la pila de combustible de hidrógeno?",["Agua caliente","CO₂","Óxidos de nitrógeno"],0],
+  ["¿Las ventajas de los motores eléctricos respecto a los térmicos son?",["Un rendimiento superior y un par elevado y constante.","Mayor autonomía.","Su rendimiento es igual y su peso menor."],0,"n","E21-68"]]}]},
+
+{"nv":2,"t":"Ampliación: alimentación y carburantes","c":[
+{"t":"Circuitos de carburante",
+ "x":"<b>Baja presión</b> (1-2 bar): saca el carburante del depósito, lo <b>filtra</b> y alimenta la bomba de inyección. Filtro sucio: combustión defectuosa, menos potencia, más consumo.<br><b>Alta presión</b>: inyección entre <b>500 y 2.000 bar</b>. Mecánico: bomba de inyección (≈1.000 bar), con <b>regulador</b> que limita las rpm máximas. Electrónico: <b>bomba-inyector</b> (una por cilindro, movida por el árbol de levas) y <b>Common Rail</b>; en ambos la inyección se separa de la generación de presión.<br>Turbo: parar el motor <b>al ralentí estable</b> para no dejarlo sin lubricación. Fugas de aire: se notan por un <b>silbido</b>.",
+ "q":[
+  ["¿A qué presión trabaja el circuito de baja presión del gasóleo?",["Entre 1 y 2 bar","Entre 8 y 10 bar","Unos 1.000 bar"],0],
+  ["¿Entre qué presiones se inyecta el carburante?",["Entre 500 y 2.000 bar","Entre 50 y 80 bar","Entre 10 y 50 bar"],0],
+  ["¿Cómo hay que parar un motor turboalimentado?",["Con el motor al ralentí estable","Acelerando antes de apagar","En marcha"],0]]},
+
+{"t":"Carburantes",
+ "x":"<b>Gasolina</b>: motores de encendido provocado; característica principal el <b>índice de octano</b> (resistencia a la <b>detonación</b>).<br><b>Gasóleo</b>: <b>índice de cetano</b> (tiempo entre la inyección y el inicio de la combustión); bajo cetano = más ruido, emisiones y fatiga.<br><b>Biodiésel</b>: B100 puro; B5, B15, B30, B50 = % en volumen. <b>Bioetanol</b>: E10 y E85 (10 % y 85 % de etanol).",
+ "q":[
+  ["¿Qué indica el índice de octano?",["La resistencia del carburante a la detonación","El tiempo hasta la combustión","La viscosidad"],0],
+  ["¿Qué característica principal tiene el gasóleo?",["El índice de cetano","El índice de octano","El índice de Wobbe"],0],
+  ["¿Qué significa E85?",["Mezcla con un 85 % de etanol","Biodiésel al 85 %","Gasolina de 85 octanos"],0]]}]}]}

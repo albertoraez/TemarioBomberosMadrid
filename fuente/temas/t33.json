@@ -1,0 +1,308 @@
+{
+"id":33,"b":2,"n":"Urgencias cardiocirculatorias, respiratorias, neurológicas, gestacionales y múltiples víctimas","s":"Sistema cardiocirculatorio, SCA, arritmias, insuficiencia cardiaca, síncope, hipertensión, TEP, shock; aparato respiratorio, insuficiencia respiratoria, asma y EPOC; urgencias neurológicas y psiquiátricas, intoxicaciones; embarazo, parto, APGAR; hoja de registro y triaje en accidentes con múltiples víctimas",
+"L":[
+{"nv":1,"t":"El sistema cardiocirculatorio","c":[
+{"t":"El corazón",
+ "x":"En el <b>mediastino</b>, desplazado a la izquierda; tamaño de un puño, <b>275-450 g</b>. 4 cavidades: 2 aurículas y 2 ventrículos.<br>Derecho: AD (cavas) → <b>tricúspide</b> → VD → <b>pulmonar</b>. Izquierdo: AI (venas pulmonares) → <b>mitral</b> → VI → <b>aórtica</b>.<br>Capas: <b>pericardio</b> (externa), <b>miocardio</b> (media, la más gruesa), <b>endocardio</b> (interna). Lo nutren las <b>arterias coronarias</b>.<br>Conducción: <b>nodo sinusal</b> (marcapasos natural, en la AD, 60-100/min) → nodo AV (frena) → haz de His → fibras de Purkinje.",
+ "i":"img/t33_corazon.webp",
+ "ic":"Cavidades, válvulas y grandes vasos del corazón",
+ "q":[
+  ["¿Qué válvula separa la aurícula y el ventrículo izquierdos?",["La mitral","La tricúspide","La aórtica"],0],
+  ["¿Dónde se origina el impulso eléctrico normal del corazón?",["En el nodo sinusal","En el nodo aurículo-ventricular","En el haz de His"],0],
+  ["¿Cuál es la capa más gruesa del corazón?",["El miocardio","El pericardio","El endocardio"],0],
+  ["¿Cuánto pesa el corazón?",["275-450 g","1.000 g","50-100 g","600-800 g"],0,"n"],
+  ["¿Cuántas cavidades tiene el corazón?",["4","2","3","6"],0,"n"],
+  ["¿Qué válvula separa la aurícula derecha del ventrículo derecho?",["Tricúspide","Mitral","Pulmonar","Aórtica"],0,"n"]]},
+
+{"t":"Pulso, tensión y relleno capilar",
+ "x":"FC normal adulto: <b>60-100 lpm</b>. Taquicardia &gt;100, bradicardia &lt;60. Pulso con índice y medio, <b>nunca el pulgar</b>. En lactantes, <b>braquial</b>.<br>TA normal <b>120/80</b>. Hipotensión: TAS &lt;<b>90</b> o TAD &lt;60.<br>TAS mínima según el pulso que se nota: <b>radial 80</b> · <b>femoral 70</b> · <b>carotídeo 60</b> mmHg.<br>Relleno capilar &gt;<b>2 s</b>: mala perfusión.",
+ "q":[
+  ["Si se palpa el pulso radial, la tensión sistólica es al menos de…",["80 mmHg","60 mmHg","120 mmHg"],0],
+  ["Si solo se palpa el pulso carotídeo, la sistólica es al menos de…",["60 mmHg","80 mmHg","70 mmHg"],0],
+  ["¿Qué tensión sistólica se considera hipotensión?",["Menos de 90 mmHg","Menos de 120 mmHg","Menos de 60 mmHg"],0],
+  ["¿Qué frecuencia cardiaca define la taquicardia en adultos?",["> 100 lpm","> 80 lpm","> 120 lpm","> 60 lpm"],0,"n"],
+  ["¿Qué frecuencia cardiaca define la bradicardia en adultos?",["< 60 lpm","< 40 lpm","< 80 lpm","< 50 lpm"],0,"n"],
+  ["¿Cuál es la tensión arterial normal?",["120/80","140/90","100/60","160/100"],0,"n"],
+  ["¿Por debajo de qué tensión arterial sistólica se considera hipotensión?",["90","100","110","80"],0,"n"],
+  ["¿Cómo se denomina el pulso que localiza entre el bíceps y el tríceps?",["Radial","Braquial","Poplíteo"],1,"n","E26-41"],
+  ["En caso de hemorragia masiva de una víctima, ¿cuál es el último pulso en desaparecer?",["Femoral","Poplíteo","Carotídeo"],2,"n","E26-91"]]}]},
+
+{"nv":2,"t":"Dolor torácico y síndrome coronario","c":[
+{"t":"Dolor torácico isquémico",
+ "x":"Dolor <b>opresivo</b>, retroesternal o precordial, que puede irradiarse a brazos, cuello, mandíbula o espalda y <b>no cambia</b> con la postura ni la respiración.<br>Acompañantes: palidez, sudor frío, náuseas, disnea. Factores de riesgo: tabaco, obesidad, HTA, diabetes, edad &gt;65.<br><b>Ángor</b>: obstrucción incompleta; con el esfuerzo; <b>menos de 10-15 min</b>; cede con reposo o nitroglicerina.<br><b>Infarto (IAM)</b>: obstrucción completa; dolor continuo de <b>más de 15 min</b> que no cede.",
+ "q":[
+  ["¿Cómo es el dolor torácico de origen cardiaco?",["Opresivo y no cambia con la postura ni la respiración","Punzante y aumenta al respirar","Localizado a punta de dedo"],0],
+  ["¿Qué diferencia al infarto del ángor?",["El dolor dura más de 15 minutos y no cede con reposo ni nitroglicerina","El dolor es más leve y dura menos de 10 minutos","El dolor aparece solo con el esfuerzo"],0],
+  ["¿Cómo es el dolor torácico isquémico?",["Opresivo, retroesternal o precordial, sin cambios con la postura ni la respiración","Punzante, que aumenta al respirar y al cambiar de postura","Limitado al brazo izquierdo, sin afectar al pecho"],0,"n"],
+  ["Además de palidez, sudor frío y náuseas, ¿qué síntoma acompaña al dolor torácico isquémico?",["Disnea","Fiebre","Tos","Diarrea"],0,"n"]]},
+
+{"t":"Actuación en el síndrome coronario agudo",
+ "x":"Causa: <b>placa de ateroma</b> en la coronaria. Complicaciones: insuficiencia cardiaca, <b>FV</b>, shock, parada.<br>ABCDE: oxígeno si disnea, cianosis o SatO₂ &lt;<b>95 %</b>; <b>DESA a mano</b>; paciente <b>tumbado en reposo</b> y tranquilo.<br>Avisar al servicio de emergencias. <b>No dar</b> bebida, comida ni medicación. No dejarlo solo. Recoger datos del dolor y antecedentes.",
+ "q":[
+  ["¿Qué se debe tener preparado ante un síndrome coronario agudo?",["Un DESA","Un collarín","Una férula"],0],
+  ["¿Se le da medicación al paciente con dolor torácico?",["No","Sí, una aspirina siempre","Sí, un analgésico"],0],
+  ["En el síndrome coronario, ¿por debajo de qué saturación se da oxígeno?",["95 %","100 %","85 %","90 %"],0,"n"],
+  ["¿Cuál es la causa del síndrome coronario agudo?",["Una placa de ateroma en una arteria coronaria","Una disección de la aorta","Un trombo en la arteria pulmonar","Una compresión de la vena cava"],0,"n"]]}]},
+
+{"nv":2,"t":"Arritmias, insuficiencia cardiaca y síncope","c":[
+{"t":"Arritmias",
+ "x":"<b>Extrasístole</b>: latido prematuro, frecuente y benigno.<br><b>Fibrilación auricular</b> (~400/min) y <b>flutter</b> (~200/min): frecuentes en ancianos; forman <b>trombos</b> que causan embolias, sobre todo cerebrales.<br><b>Bradiarritmias</b> (bloqueos): mareo y síncope.<br><b>Taquicardia ventricular</b> y <b>fibrilación ventricular</b>: las más graves; en la FV no hay bombeo y se pierde la consciencia de inmediato. El <b>DESA</b> es su único tratamiento eficaz.",
+ "q":[
+  ["¿Qué arritmia tiene como único tratamiento eficaz la desfibrilación?",["La fibrilación ventricular","La fibrilación auricular","La extrasístole"],0],
+  ["¿Qué complicación típica produce la fibrilación auricular?",["Embolias por trombos","Hipertermia","Hemorragia digestiva"],0],
+  ["¿A qué frecuencia late la aurícula en la fibrilación auricular?",["400/min","200/min","100/min","60/min"],0,"n"],
+  ["¿A cuántos latidos por minuto late el flutter auricular?",["200/min","400/min","100/min","150/min"],0,"n"],
+  ["La FA forma trombos que causan embolias, sobre todo…",["Cerebrales","Pulmonares","Renales","Hepáticas"],0,"n"]]},
+
+{"t":"Insuficiencia cardiaca y edema agudo de pulmón",
+ "x":"El corazón no bombea lo suficiente: taquicardia, menos orina, <b>edemas</b> en las piernas, disnea de esfuerzo, al tumbarse y <b>nocturna</b>, ingurgitación yugular.<br><b>Edema agudo de pulmón</b>: disnea intensa (no puede hablar), tos, <b>esputo sanguinolento</b>, taquipnea, cianosis.<br>Actuación: <b>sentado o semisentado + oxígeno</b>; RCP si para.",
+ "q":[
+  ["¿En qué posición se coloca al paciente con edema agudo de pulmón?",["Sentado o semisentado","Tumbado con las piernas elevadas","En PLS"],0],
+  ["¿Qué esputo es típico del edema agudo de pulmón?",["Sanguinolento","Verde","Negro"],0],
+  ["En el edema agudo de pulmón hay disnea intensa y…",["Espuma rosada","Fiebre","Cianosis solo","Sed"],0,"n"],
+  ["En la insuficiencia cardiaca es típica:",["La disnea de esfuerzo, al tumbarse y nocturna","La disnea solo con el ejercicio intenso","La disnea súbita con dolor punzante"],0,"n"]]},
+
+{"t":"Síncope",
+ "x":"Pérdida de consciencia <b>breve</b> con recuperación espontánea por falta transitoria de riego cerebral.<br>1 <b>Reflejo</b> (el más frecuente): vasovagal (calor, estar de pie mucho tiempo), situacional (micción, tos), seno carotídeo.<br>2 <b>Ortostático</b>: al levantarse rápido; ancianos.<br>3 <b>Cardiaco</b> (el más grave): arritmias; puede dar muerte súbita. Todo síncope durante el <b>ejercicio</b> se deriva al servicio médico.<br>Actuación: tumbado con las <b>piernas elevadas</b> (Trendelenburg), buscar lesiones por la caída.",
+ "q":[
+  ["¿Cuál es el síncope más frecuente?",["El reflejo (vasovagal)","El cardiaco","El ortostático"],0],
+  ["¿Cuál es el tipo de síncope más grave?",["El cardiaco","El vasovagal","El situacional"],0],
+  ["¿En qué posición se coloca a un paciente tras un síncope?",["Tumbado con las piernas elevadas","Sentado con la cabeza entre las piernas","De pie, caminando para activar la circulación"],0],
+  ["¿Cuál es el tipo de síncope más frecuente?",["Reflejo (vasovagal)","Cardiaco","Ortostático","Neurológico"],0,"n"],
+  ["¿Qué es un síncope?",["Una pérdida de consciencia breve con recuperación espontánea por falta transitoria de riego cerebral","Una pérdida de consciencia prolongada, con convulsiones y mordedura de la lengua","Una alteración de la consciencia con confusión y fiebre, sin llegar a perderla"],0,"n"],
+  ["Dentro de los tipos de síncope (pérdida súbita de conciencia, de segundos o pocos minutos de duración y con recuperación espontánea), ¿cuál es potencialmente más grave?",["Síncope cardíaco.","Síncope reflejo.","Síncope ortostático."],0,"n","B26-75"]]}]},
+
+{"nv":2,"t":"Hipertensión, TEP y shock","c":[
+{"t":"Crisis hipertensiva",
+ "x":"Normal &lt;120/80; alta 120-139/80-89. <b>Crisis</b>: TAS &gt;<b>180</b> o TAD &gt;<b>120</b>.<br><b>Urgencia hipertensiva</b>: sin lesión de órganos diana ni síntomas.<br><b>Emergencia hipertensiva</b>: lesión de órganos diana (cerebro, corazón, riñón): cefalea, focalidad, dolor torácico, disnea. Riesgo vital.<br>Actuación: no medicar; tumbado con la cabeza elevada <b>30-40º</b>; tomar la tensión en los dos brazos si se tiene tensiómetro.",
+ "q":[
+  ["¿A partir de qué cifras hay crisis hipertensiva?",["TAS superior a 180 o TAD superior a 120","TAS superior a 140 o TAD superior a 90","TAS superior a 160 o TAD superior a 100"],0],
+  ["¿Qué diferencia la emergencia de la urgencia hipertensiva?",["Que hay lesión de órganos diana","La cifra de tensión","La edad del paciente"],0],
+  ["¿Qué tensión sistólica define una crisis hipertensiva?",["180","140","160","200"],0,"n"],
+  ["¿Qué tensión diastólica define una crisis hipertensiva?",["120","90","100","110"],0,"n"],
+  ["¿Qué diferencia a la emergencia hipertensiva de la urgencia hipertensiva?",["Que hay lesión de órganos diana (cerebro, corazón, riñón)","Que hay enrojecimiento de la piel","Que la tensión sube por la noche","Que aparecen edemas en los pies"],0,"n"],
+  ["Se considera crisis hipertensiva cuando:",["La sistólica supera 180 mmHg o la diastólica supera 120 mmHg","La sistólica supera 140 mmHg o la diastólica supera 90 mmHg","La sistólica supera 160 mmHg o la diastólica supera 100 mmHg"],0,"d"]]},
+
+{"t":"Tromboembolismo pulmonar",
+ "x":"Un trombo obstruye la arteria pulmonar; 3.ª enfermedad cardiovascular. Suele venir de una <b>trombosis venosa profunda</b> de las piernas (dolor, calor, hinchazón).<br>Riesgo: grandes traumatismos, <b>anticonceptivos</b>, inmovilidad (&gt;3 días encamado, viajes largos).<br>Síntomas: <b>disnea y taquipnea súbitas</b>, dolor torácico <b>punzante</b>, tos y hemoptisis, síncope, ansiedad.<br>Actuación: reposo absoluto <b>sentado (Fowler)</b> y oxígeno si hay compromiso.",
+ "q":[
+  ["¿De dónde procede habitualmente el trombo de un TEP?",["De una trombosis venosa profunda de las piernas","De la aurícula izquierda del corazón","De la arteria carótida"],0],
+  ["¿Cómo es el dolor torácico del TEP?",["Punzante (pleurítico)","Opresivo","Urente"],0],
+  ["El TEP suele venir de una trombosis venosa profunda de…",["Las piernas","Los brazos","El cuello","El abdomen"],0,"n"]]},
+
+{"t":"Tipos de shock",
+ "x":"Hipoperfusión generalizada. Como un circuito hidráulico:<br><b>Hipovolémico</b> («pérdida de fluido»): el más frecuente; hemorragia o deshidratación.<br><b>Cardiogénico</b> («fallo de bomba»): IAM, arritmias.<br><b>Distributivo</b> («alteración de la canalización»): <b>neurogénico</b> (bradicardia, piel <b>caliente y sonrosada</b>), <b>anafiláctico</b> (urticaria, angioedema), <b>séptico</b> (fiebre, petequias).",
+ "i":"img/t33_shock_hipo.webp",
+ "ic":"Shock hipovolémico: el circuito pierde fluido",
+ "q":[
+  ["¿Cuál es el tipo de shock más frecuente?",["El hipovolémico","El cardiogénico","El anafiláctico"],0],
+  ["¿Qué shock cursa con bradicardia y piel caliente?",["El neurogénico","El hipovolémico","El cardiogénico"],0],
+  ["¿Qué tipo de shock es el shock anafiláctico?",["Distributivo","Hipovolémico","Cardiogénico"],0],
+  ["¿Por qué se produce el shock hipovolémico?",["Pérdida de fluido","Fallo de bomba","Alteración del tono","Obstrucción"],0,"n"],
+  ["¿Por qué se produce el shock cardiogénico?",["Fallo de bomba","Hemorragia","Sepsis","Embolia"],0,"n"],
+  ["¿Qué se entiende por hipoperfusión?",["El aumento del flujo sanguíneo generalizado en nuestro organismo.","Una parada cardiorrespiratoria.","La disminución del flujo sanguíneo generalizada en nuestro organismo (shock)."],2,"n","B26-71"]]},
+
+{"t":"Shock hipovolémico: fases y actuación",
+ "x":"Pérdida <b>&lt;750 ml</b>: sin síntomas. <b>750-1.500 ml</b>: relleno &gt;2 s, piel pálida, fría y sudorosa, ansiedad, pulso débil, <b>taquicardia</b> (signos precoces). <b>&gt;1.500 ml</b>: taquipnea &gt;30, baja la consciencia, <b>hipotensión</b>, sin pulso radial.<br>La <b>hipotensión es un signo tardío</b> y de mal pronóstico.<br>Actuación: ABCDE, oxígeno, cohibir hemorragias (presión, hemostáticos, torniquete como último recurso) y <b>abrigar</b>: la hipotermia agrava el shock.",
+ "q":[
+  ["¿A partir de qué pérdida de sangre aparecen la hipotensión y la bajada de consciencia?",["Más de 1.500 ml","Más de 500 ml","Más de 3.000 ml"],0],
+  ["¿Es la hipotensión un signo precoz de shock?",["No, es un signo tardío y de mal pronóstico","Sí, es el primer signo que aparece","Solo en los niños"],0],
+  ["¿Por qué hay que abrigar al paciente en shock?",["Porque la hipotermia agrava el shock","Para que no vea las heridas","Para subir la tensión con calor"],0],
+  ["¿Qué ocurre con una pérdida de sangre menor de 750 ml?",["Sin síntomas","Taquicardia","Hipotensión","Coma"],0,"n"],
+  ["En el shock hipovolémico con pérdida mayor de 1.500 ml, ¿qué frecuencia respiratoria aparece?",["> 30","> 20","> 15","> 40"],0,"n"]]}]},
+
+{"nv":2,"t":"Urgencias respiratorias","c":[
+{"t":"Aparato respiratorio y valoración",
+ "x":"Vía aérea superior: fosas nasales, boca, faringe, <b>laringe</b> (cuerdas vocales, glotis, epiglotis). Inferior: tráquea, bronquios (el <b>derecho es más ancho</b>), bronquiolos y <b>alvéolos</b> (unidad funcional).<br>Respiración: ventilación, difusión y perfusión.<br>Eupnea <b>12-20 rpm</b>; taquipnea &gt;20 (significativa &gt;30); bradipnea &lt;12. SatO₂ normal <b>95-100 %</b>.<br><b>Cianosis central</b> (labios y lengua, hipoxemia) o <b>periférica</b> (dedos, por frío o mala circulación).",
+ "i":"img/t33_cianosis.webp",
+ "ic":"Cianosis central (labios) y periférica (dedos)",
+ "q":[
+  ["¿Cuál es la unidad funcional del pulmón?",["El alvéolo","El bronquio","La pleura"],0],
+  ["¿Qué bronquio es más ancho?",["El derecho","El izquierdo","Son iguales"],0],
+  ["¿Dónde se ve la cianosis central?",["En labios y lengua","En los dedos de los pies","En las orejas solo"],0],
+  ["La cianosis periférica, visible en los dedos, se debe a:",["Frío o mala circulación","Hipoxemia, siempre","Exceso de oxígeno en sangre","Hipertensión arterial"],0,"n"],
+  ["¿Cuál de estas partes pertenece a la vía aérea superior?",["La laringe","La tráquea","Los bronquios","Los alvéolos"],0,"n"],
+  ["Una frecuencia respiratoria de 10 respiraciones por minuto en un adulto se denomina:",["Bradipnea","Eupnea","Taquipnea"],0,"d"]]},
+
+{"t":"Trabajo respiratorio",
+ "x":"Signos: taquipnea, <b>musculatura accesoria</b>, aleteo nasal, respiración por la boca, <b>tiraje</b> (hundimiento entre costillas y sobre clavículas), <b>respiración paradójica</b> (fatiga del diafragma).<br><b>Estridor</b>: ruido áspero por obstrucción de la vía alta (cuerpo extraño, edema de laringe); grave.<br>Disnea grave si se asocia a baja consciencia, no poder hablar o hipoperfusión.",
+ "i":"img/t33_tiraje.webp",
+ "ic":"Tiraje intercostal",
+ "q":[
+  ["¿Qué es el tiraje?",["El hundimiento de la piel entre las costillas y sobre las clavículas al inspirar","El ruido áspero que se oye al espirar cuando se estrechan los bronquios","El movimiento rápido de las aletas de la nariz en cada respiración"],0],
+  ["¿Qué indica el estridor?",["Una obstrucción de la vía aérea alta, como un cuerpo extraño o edema de laringe","Una acumulación de líquido en los alvéolos, como en un edema de pulmón","Una entrada de aire en la cavidad pleural, como en un neumotórax a tensión"],0],
+  ["¿Dónde se produce el hundimiento en el tiraje?",["Clavículas","Esternón","Abdomen","Ombligo"],0,"n"],
+  ["El estridor es un ruido áspero por obstrucción de…",["Vía aérea superior","Bronquios","Alvéolos","Pleura"],0,"n"]]},
+
+{"t":"Insuficiencia respiratoria aguda",
+ "x":"Signo principal: <b>hipoxemia</b> (SatO₂ &lt;<b>90 %</b>), a veces <b>hipercapnia</b> (CO₂ alto: piel caliente y roja, somnolencia) y disnea.<br>Causas: fallo ventilatorio (SNC, asma, EPOC) o de difusión (edema pulmonar), o aire pobre en O₂ (altitud &gt;3.000 m).<br>Actuación: ABCDE; si SatO₂ &lt;90 %, <b>oxígeno urgente</b>; <b>sentado o semisentado</b>.",
+ "q":[
+  ["¿Qué saturación define la hipoxemia de la insuficiencia respiratoria?",["Menos del 90 %","Menos del 98 %","Menos del 80 %"],0],
+  ["¿Qué es la hipercapnia?",["Exceso de CO₂ en sangre","Falta de oxígeno","Exceso de glucosa"],0],
+  ["¿Por debajo de qué saturación de oxígeno hay hipoxemia?",["90 %","96 %","80 %","95 %"],0,"n"],
+  ["¿Cómo está la piel en la hipercapnia?",["Caliente y roja","Fría y pálida","Azul","Amarilla"],0,"n"]]},
+
+{"t":"Asma y EPOC",
+ "x":"<b>Asma</b>: inflamación y estrechamiento bronquial por alergenos, ejercicio o estrés. Sibilancias, tos, tiraje. Grave: <b>silencio respiratorio</b>, cianosis, baja consciencia. Paciente <b>sentado</b>; ayudar con su medicación habitual.<br><b>EPOC</b>: daño pulmonar permanente, sobre todo por <b>tabaco</b>, desde los 40 años. Reagudización por infección. Gravedad: cianosis, obnubilación, FR &gt;25, FC &gt;110, tiraje. <b>El oxígeno al EPOC solo lo da personal facultativo</b>.",
+ "q":[
+  ["¿Quién debe administrar oxígeno a un paciente con EPOC?",["Solo personal facultativo","Cualquier bombero","Nadie, está prohibido"],0],
+  ["¿Qué puede aparecer en una crisis de asma grave?",["Ausencia de ruidos respiratorios","Bradicardia por sí sola","Fiebre alta"],0],
+  ["¿Cuál es la causa principal de la EPOC?",["El tabaquismo","El asma infantil","La altitud"],0],
+  ["¿Qué aparece en el asma grave?",["Silencio respiratorio","Tos fuerte","Sibilancias fuertes","Fiebre"],0,"n"],
+  ["¿Cómo se coloca al paciente con crisis asmática o EPOC?",["Sentado","Tumbado","Prono","Lateral"],0,"n"]]}]},
+
+{"nv":2,"t":"Urgencias neurológicas y psiquiátricas","c":[
+{"t":"Nivel de consciencia y focalidad",
+ "x":"De menos a más grave: <b>letargo</b>, obnubilación, delirio, <b>estupor</b> (responde a estímulos intensos), <b>coma</b>.<br>Escalas: <b>AVDN</b> y <b>Glasgow</b> (de <b>3</b>, coma profundo, a <b>15</b>, alerta): respuesta ocular, verbal y motora.<br><b>Focalidad neurológica</b>: fallo en una zona concreta (parálisis de medio cuerpo, afasia, visión doble…). Causas: ictus, tumor, TCE.<br>Signos de alarma: consciencia, respiración, pupilas, fuerza y convulsiones de <b>más de 5 minutos</b>.",
+ "q":[
+  ["¿Qué puntuación mínima tiene la escala de Glasgow?",["3","0","1"],0],
+  ["¿Qué parámetros valora el Glasgow?",["Respuesta ocular, verbal y motora","Pulso, tensión y respiración","Pupilas, reflejos y temperatura"],0],
+  ["Una convulsión es una emergencia grave si dura más de…",["5 minutos","30 segundos","30 minutos"],0],
+  ["Ordenados de menor a mayor gravedad, los niveles de consciencia son:",["Letargo, obnubilación, delirio, estupor y coma","Obnubilación, letargo, estupor, delirio y coma","Estupor, letargo, delirio, obnubilación y coma"],0,"n"],
+  ["Ordenando el nivel de consciencia de menor a mayor gravedad (letargo, obnubilación, delirio, estupor…), ¿cuál es el último?",["Coma","Sueño","Síncope","Aura"],0,"n"],
+  ["Según el tema 33: Urgencias y emergencias cardiocirculatorias y respiratorias, se trata de una emergencia neurológica grave cuando una persona tiene convulsiones con una duración de más de:",["1 minuto","3 minutos","5 minutos"],2,"n","E26-70"]]},
+
+{"t":"Convulsiones y epilepsia",
+ "x":"Actividad eléctrica cerebral anormal y brusca. Epilépticas (repetidas) o no (fiebre, fármacos, alcohol; en niños, <b>convulsión febril</b>). Epilepsia: <b>dos crisis</b> espontáneas.<br>A veces <b>aura</b> (20 %); la crisis dura 1-2 min; después, confusión.<br>Actuación: <b>no meter nada en la boca</b>, proteger de golpes, aflojar el cuello, algo blando bajo la cabeza y <b>posición lateral</b>.",
+ "q":[
+  ["Durante una convulsión, ¿se mete algo en la boca para proteger la lengua?",["No","Sí, una cuchara","Sí, un pañuelo"],0],
+  ["¿Cuándo se diagnostica la epilepsia?",["Tras dos crisis espontáneas","Tras la primera crisis","Si hay fiebre"],0],
+  ["¿Cuánto dura una crisis convulsiva típica?",["1-2 min","10 min","30 s","20 min"],0,"n"],
+  ["¿Cómo son las crisis de la epilepsia?",["Espontáneas","Febriles","Alcohólicas","Tóxicas"],0,"n"]]},
+
+{"t":"Ictus",
+ "x":"Se interrumpe el riego de una parte del cerebro; <b>tiempo-dependiente</b>. <b>Isquémico</b> (trombo; la mayoría) o <b>hemorrágico</b>. El <b>accidente isquémico transitorio</b> dura menos de <b>24 h</b>.<br>Síntomas repentinos: debilidad o parálisis de un lado, dificultad para hablar, confusión, alteración visual, cefalea brusca.<br>Actuación: <b>anotar la hora de inicio</b>, cabeza y hombros algo elevados, PLS si queda inconsciente, nada por boca y no dejarle solo.",
+ "q":[
+  ["¿Qué dato es fundamental anotar en un ictus?",["La hora de inicio de los síntomas","La tensión del día anterior","El peso"],0],
+  ["¿Cuánto dura como máximo un accidente isquémico transitorio?",["Menos de 24 horas","Menos de 1 hora","Una semana"],0],
+  ["¿Qué tipo de ictus es el más frecuente?",["El isquémico","El hemorrágico","Ambos igual"],0],
+  ["¿Cuánto dura como máximo un AIT?",["24 h","1 h","12 h","48 h"],0,"n"],
+  ["¿Cuál es el tipo de ictus más frecuente?",["Isquémico","Hemorrágico","Mixto","Traumático"],0,"n"]]},
+
+{"t":"Meningitis, delirium tremens y agitación",
+ "x":"<b>Síndrome meníngeo</b>: cefalea, <b>fiebre y rigidez de nuca</b>; puede parecer leve y ser grave.<br><b>Delirium tremens</b>: abstinencia alcohólica; mortalidad sin tratamiento del <b>20 %</b>. Fases: <b>8-12 h</b> temblor y ansiedad; <b>24 h</b> temblor intenso y posibles convulsiones; <b>72 h</b> delirium con alucinaciones visuales.<br><b>Agitación</b>: primero la <b>seguridad</b>; contención verbal; la mecánica solo si hay peligro y no hay otra forma.",
+ "q":[
+  ["¿Cuál es la tríada del síndrome meníngeo?",["Cefalea, fiebre y rigidez de nuca","Tos, fiebre y diarrea","Dolor torácico, disnea y sudor"],0],
+  ["¿Cuándo aparece el delirium tremens tras dejar el alcohol?",["A partir de las 72 horas","A las 2 horas","A la semana"],0],
+  ["¿Qué es lo primero ante un paciente agitado?",["Garantizar la seguridad","Sujetarlo","Darle agua"],0],
+  ["Además de cefalea y fiebre, ¿qué incluye el síndrome meníngeo?",["Rigidez de nuca","Diarrea","Cianosis","Sudor frío"],0,"n"],
+  ["¿Qué mortalidad tiene el delirium tremens sin tratamiento?",["20 %","5 %","50 %","1 %"],0,"n"]]},
+
+{"t":"Intoxicaciones",
+ "x":"Por ingestión, inhalación, piel, ojos o inyección: CO, alimentos, químicos, fármacos, productos de limpieza, plantas, insecticidas, disolventes.<br>Seguridad de la escena. En PCR con lesiones en la boca o tóxico desconocido: <b>solo compresiones</b> (o con protector).<br><b>No provocar el vómito</b> ni dar leche o agua salvo indicación médica. Guardar envases y anotar la hora. Piel: quitar la ropa. Ojos: lavar con agua unos <b>20 minutos</b>.",
+ "q":[
+  ["¿Se debe provocar el vómito a un intoxicado?",["No, salvo indicación médica","Sí, siempre","Solo si es un niño"],0],
+  ["¿Cuánto tiempo se lava un ojo afectado por un tóxico?",["Unos 20 minutos","1 minuto","2 horas"],0],
+  ["En una intoxicación, ¿qué se asegura primero?",["La escena","El antídoto","El lavado","El traslado"],0,"n"]]},
+
+{"t":"Emergencias psiquiátricas",
+ "x":"Alteración del pensamiento, la conducta o el ánimo que necesita <b>ayuda inmediata</b>. Lo primero: saber si el paciente es una <b>amenaza para sí mismo o para los demás</b>.<br><b>Para sí mismo</b>: conducta suicida o incapacidad de cuidarse (abandono de la higiene y la ropa, o <b>verbaliza intención de suicidio</b>).<br><b>Para los demás</b>: sube el tono de voz (amenazas, insultos), <b>tensión muscular</b> (se agarra a una silla), nerviosismo, hiperactividad (camina de un lado a otro, se retuerce las manos) y <b>evita el contacto visual</b>.<br>Trastornos de conducta: comportamientos persistentes y repetitivos que no respetan los derechos de otros ni las normas sociales.",
+ "q":[
+  ["¿Qué es lo primero que hay que determinar ante una emergencia psiquiátrica?",["Si el paciente es una amenaza para sí mismo o para los demás","Si el paciente toma medicación psiquiátrica","Si el paciente tiene antecedentes de ingreso"],0],
+  ["¿Cuál de estos signos indica que el paciente puede ser una amenaza para los demás?",["Tensión muscular y evitar el contacto visual","Abandono de la higiene personal","Somnolencia y respiración lenta"],0],
+  ["¿Cuál de estos signos indica que el paciente puede ser una amenaza para sí mismo?",["Verbaliza su intención de suicidarse","Habla en un tono de voz muy alto","Camina de un lado a otro retorciéndose las manos"],0]]}]},
+
+{"nv":2,"t":"Embarazo, parto y neonato","c":[
+{"t":"Embarazo y recién nacido",
+ "x":"Útero grande: eleva el diafragma (más riesgo de <b>hipoxemia</b>) y comprime aorta y cava en supino (<b>compresión aortocava</b>): desplazar el útero a la <b>izquierda</b> o cuña en el lado derecho. Más riesgo de aspiración.<br>Recién nacido: <b>3.100-3.400 g</b> y unos 50 cm; prematuro &lt;<b>2.500 g</b>. <b>Prematuro &lt;37 semanas</b>, a término 37-42, postérmino &gt;42.",
+ "i":"img/t33_aortocava.webp",
+ "ic":"Compresión aortocava por el útero en decúbito supino",
+ "q":[
+  ["¿Por debajo de qué semana de gestación se considera prematuro?",["37","40","32"],0],
+  ["¿Hacia dónde se desplaza el útero para evitar la compresión aortocava?",["Hacia la izquierda","Hacia la derecha","Hacia arriba"],0],
+  ["¿Por debajo de qué peso se considera prematuro o de bajo peso a un recién nacido?",["2.500 g","3.500 g","1.000 g"],0],
+  ["¿Qué eleva el útero grande en el embarazo?",["Diafragma","Corazón","Hígado","Riñón"],0,"n"],
+  ["¿Qué compresión se produce si la embarazada se tumba en decúbito supino?",["Aortocava","Cardiaca","Pulmonar","Hepática"],0,"n"]]},
+
+{"t":"El parto y sus periodos",
+ "x":"Inicio: al menos <b>2 contracciones cada 10 min</b>.<br><b>Dilatación</b>: de 2 a <b>10 cm</b>; 10-12 h en primíparas, 6-8 en multíparas; tapón mucoso.<br><b>Expulsivo</b>: hasta la salida del feto; unos <b>50 min</b> en primíparas y 20 en multíparas.<br><b>Alumbramiento</b>: salida de la placenta.<br><b>Parto inminente</b>: abombamiento del periné, <b>coronación</b>, contracciones cada <b>2-3 min</b> de 60-90 s, ganas imperiosas de empujar.",
+ "q":[
+  ["¿Cuáles son los tres periodos del parto?",["Dilatación, expulsivo y alumbramiento","Contracción, dilatación y expulsión","Rotura, dilatación y nacimiento"],0],
+  ["¿Hasta cuántos centímetros llega la dilatación completa?",["10 cm","5 cm","15 cm"],0],
+  ["¿Qué fase del parto es el alumbramiento?",["La salida de la placenta","La salida del bebé","La rotura de la bolsa"],0],
+  ["¿Cuántas contracciones cada 10 minutos marcan el inicio del parto?",["10 min","30 min","1 h","5 min"],0,"n"],
+  ["¿Cuánto mide la dilatación en el parto?",["2 a 10 cm","0 a 5 cm","5 a 15 cm","1 a 3 cm"],0,"n"],
+  ["¿Cuánto dura la dilatación en primíparas?",["10-12 h","6-8 h","1 h","24 h"],0,"n"]]},
+
+{"t":"Urgencias del embarazo",
+ "x":"<b>Rotura prematura de membranas</b> y <b>parto prematuro</b> (&lt;37 semanas): traslado.<br><b>Preeclampsia</b>: hipertensión del embarazo; <b>eclampsia</b>: convulsiones; mortalidad perinatal del 15-30 %. Decúbito lateral izquierdo y traslado.<br><b>Placenta previa</b>: toda hemorragia del 3.er trimestre lo es hasta que se demuestre lo contrario; sangrado brusco <b>sin dolor</b>. <b>Nunca explorar</b> la vagina.<br><b>Desprendimiento de placenta</b>: muerte fetal en el 15 %; shock y coagulación intravascular diseminada.",
+ "q":[
+  ["¿Qué es la eclampsia?",["La aparición de convulsiones en la embarazada","La rotura de la bolsa","Un sangrado del primer trimestre"],0],
+  ["Ante una posible placenta previa, ¿se explora la vagina?",["No, nunca","Sí, para ver el sangrado","Solo si hay dolor"],0],
+  ["¿Cómo es el sangrado de la placenta previa?",["Brusco y sin dolor","Con mucho dolor","Siempre escaso"],0],
+  ["¿Antes de qué semana se considera un parto prematuro?",["37 semanas","40 semanas","32 semanas","28 semanas"],0,"n"],
+  ["¿Qué aparece en la eclampsia además de la hipertensión?",["Convulsiones","Fiebre","Sangrado","Coma"],0,"n"]]},
+
+{"t":"Asistir un parto inminente",
+ "x":"No retrasar el traslado salvo parto inminente. Intimidad y la postura que prefiera.<br>Cabeza: que salga sola, sin forzar ni frenar; limpiar la cara. <b>Meconio</b> (líquido verde o negro): necesita cuidados especiales.<br><b>Vuelta de cordón</b>: pasarla por delante de la cabeza o pinzar con dos pinzas y cortar en medio.<br>Cordón: cortar cuando deje de latir (~<b>2 min</b>), la primera pinza a <b>5 cm</b> del ombligo (4 dedos). Piel con piel, secar y gorrito.<br><b>Nalgas</b>: no traccionar hasta que salgan; maniobra de <b>Bracht</b>. <b>Prolapso de cordón</b>: no reintroducir; Trendelenburg, lateral izquierdo, que no empuje.",
+ "q":[
+  ["¿A qué distancia del ombligo se coloca la primera pinza del cordón?",["Unos 5 cm (4 dedos)","1 cm","20 cm"],0],
+  ["¿Qué se hace ante un prolapso de cordón?",["No se reintroduce; se coloca en Trendelenburg y se le pide que no empuje","Se reintroduce con cuidado en el útero y se sienta a la mujer con las piernas juntas","Se tira suavemente del cordón mientras se le pide a la mujer que empuje con fuerza"],0],
+  ["¿Qué maniobra se usa en el parto de nalgas?",["La de Bracht","La de Heimlich","La de Rautek"],0],
+  ["¿Cuándo se corta el cordón?",["Cuando deja de latir, unos 2 minutos después del nacimiento","Inmediatamente al nacer","Tras la salida de la placenta siempre"],0],
+  ["En un parto inminente, ¿cómo debe salir la cabeza del feto?",["Sola, sin forzar ni frenar su salida","Con tracción suave desde la barbilla","Frenándola con la mano para evitar desgarros"],0,"n"],
+  ["¿De qué color es el líquido con meconio?",["Verde o negro","Rojo","Amarillo","Transparente"],0,"n"]]},
+
+{"t":"Test de APGAR y alumbramiento",
+ "x":"<b>APGAR</b> al <b>1 y a los 5 minutos</b>: latido, respiración, respuesta a estímulos, tono y color, cada uno de 0 a 2. <b>8-10</b> buen estado; <b>3-6</b> depresión moderada; <b>0-2</b> intensa. Nunca retrasa el traslado.<br>Secar, abrigar y gorrito; estimular frotando la espalda o los pies si no respira.<br><b>Alumbramiento</b>: hasta ~<b>30 min</b>, de forma natural. <b>Nunca tirar del cordón</b> (inversión uterina). Masaje uterino tras salir. La <b>hemorragia posparto</b> (2 %) es la principal causa de muerte materna; causa: <b>atonía</b> del útero. Placenta sin cortar el cordón: bajo la axila de la madre (<b>Vázquez-Rodríguez</b>).",
+ "q":[
+  ["¿Cuándo se hace el test de APGAR?",["Al minuto y a los 5 minutos","Al nacer y a la hora","A los 10 minutos"],0],
+  ["¿Qué puntuación de APGAR indica buen estado?",["8 a 10","3 a 6","0 a 2"],0],
+  ["¿Por qué no se debe tirar del cordón umbilical?",["Puede provocar una inversión uterina","Duele al bebé","Se rompe la placenta siempre"],0],
+  ["¿Cuál es la principal causa de la hemorragia posparto?",["La atonía uterina","El desgarro vaginal","La coagulación"],0],
+  ["APGAR se hace al minuto 1 y a los…",["5 minutos","10 minutos","3 minutos","30 min"],0,"n"],
+  ["¿Qué significa un APGAR de 8 a 10?",["Buen estado","Depresión moderada","Depresión intensa","Muerte"],0,"n"],
+  ["¿Qué significa un APGAR de 0 a 2?",["Depresión intensa","Buen estado","Moderada","Leve"],0,"n"]]}]},
+
+{"nv":3,"t":"Hoja de registro","c":[
+{"t":"Registro y transmisión",
+ "x":"Anotar la <b>hora</b> del contacto con el médico coordinador, la oxigenoterapia (mascarilla, concentración y litros), el uso del DESA (hora y número de descargas) y los inmovilizadores (hora, pulsos distales).<br>Posturas: respiratorios <b>sentados</b>; cardiológicos y síncopes en <b>decúbito supino</b>; accidentados en supino con el eje alineado; TCE con elevación de <b>30º</b> en bloque; inconsciente que respira (no traumático) en <b>lateral</b>.<br>El informe siempre lleva la <b>firma</b> del profesional. Comunicaciones de las ambulancias: <b>RD 836/2012</b>.",
+ "q":[
+  ["¿En qué posición se coloca a un paciente con problemas respiratorios?",["Sentado","Decúbito supino","Decúbito prono"],0],
+  ["Al usar el DESA, ¿qué se anota en el registro?",["La hora de colocación y el número de descargas","Solo la marca y el modelo del aparato","Solo si se ha recuperado el pulso"],0],
+  ["Un paciente con traumatismo craneoencefálico se coloca:",["Con elevación de 30º en bloque","En posición lateral de seguridad","Sentado con las piernas colgando"],0,"n"]]}]},
+
+{"nv":1,"t":"Accidentes con múltiples víctimas","c":[
+{"t":"Triaje START",
+ "x":"<b>Simple Triage And Rapid Treatment</b>; de 1983 (Newport Beach). Regla <b>Ca-R-P-M</b>: ¿Camina? ¿Respira? ¿Pulso radial? ¿Mental?<br>Solo se permiten las maniobras salvadoras: <b>abrir la vía aérea</b> y <b>taponar hemorragias</b>.<br>1 Camina → <b>verde</b>. 2 No respira tras abrir la vía aérea → <b>negro</b> (no se mueve). FR &gt;<b>30</b> → <b>rojo</b>. 3 Relleno &gt;<b>2 s</b> o sin pulso radial → rojo. 4 No obedece → rojo; obedece → <b>amarillo</b>.",
+ "i":"img/t33_start.webp",
+ "ic":"Algoritmo de triaje START",
+ "q":[
+  ["¿Qué significa la regla Ca-R-P-M del triaje START?",["Camina, Respira, Pulso radial, Mental","Cabeza, Respiración, Pelvis, Miembros","Consciencia, Riesgo, Prioridad, Muerte"],0],
+  ["En el START, una víctima que respira a más de 30 rpm es…",["Roja","Amarilla","Verde"],0],
+  ["¿Qué maniobras se permiten durante el triaje START?",["Abrir la vía aérea y taponar hemorragias","La RCP completa y la desfibrilación","Inmovilizar fracturas y colocar collarín"],0],
+  ["En el START, una víctima que no camina, respira normal, tiene pulso radial y obedece órdenes es…",["Amarilla","Roja","Verde"],0],
+  ["En el triaje START, ¿qué significa la T final?",["Treatment","Transport","Time","Test"],0,"f"],
+  ["La regla Ca-R-P-M: ¿Camina? ¿Respira? ¿Pulso radial? ¿…?",["Mental","Moribundo","Móvil","Muscular"],0,"n"],
+  ["Las únicas maniobras permitidas en START son abrir la vía aérea y…",["Taponar hemorragias","Dar oxígeno","Vendar","Inmovilizar"],0,"n"]]},
+
+{"t":"Triaje SHORT",
+ "x":"Modelo <b>español</b> (País Vasco, 2005). Acrónimo: <b>S</b>ale caminando · <b>H</b>abla sin dificultad · <b>O</b>bedece órdenes sencillas · <b>R</b>espira · <b>T</b>aponar hemorragias (a la vez que los demás).<br>«¡Todo el que pueda caminar, que me siga!» → <b>verde</b>. Habla y obedece → <b>amarillo</b>. Respira o tiene signos de circulación → <b>rojo</b> (PLS si inconsciente). No respira tras abrir la vía aérea → <b>negro</b>.",
+ "i":"img/t33_short.webp",
+ "ic":"Triaje SHORT",
+ "q":[
+  ["¿De dónde es el modelo de triaje SHORT?",["De España (País Vasco)","De Estados Unidos","De Australia"],0],
+  ["¿Qué significa la T de SHORT?",["Taponar hemorragias","Trasladar","Tórax"],0],
+  ["En el SHORT, una víctima que no camina pero habla y obedece órdenes es…",["Amarilla","Roja","Verde"],0],
+  ["¿De qué país es el modelo de triaje SHORT?",["Español (País Vasco)","Francés","Australiano","Americano"],0,"n"],
+  ["En el triaje SHORT, una víctima que no camina pero habla sin dificultad y obedece órdenes sencillas se clasifica como:",["Amarilla","Roja","Verde"],0,"n"]]},
+
+{"t":"Triaje Care Flight y SIEVE",
+ "x":"<b>Care Flight</b> (Australia): solo parámetros funcionales; <b>no cuenta la frecuencia respiratoria</b>. Camina y obedece → verde; no respira tras abrir → negro; respira solo tras abrir la vía aérea → rojo; sin pulso radial → rojo; no obedece → rojo; obedece → amarillo.<br><b>SIEVE</b> (Reino Unido, Mundial 2010): esquema <b>C-ABC</b>; <b>no valora el estado mental</b>. FR &lt;<b>10</b> o &gt;<b>30</b> → rojo; relleno &gt;2 s, sin pulso radial o pulso &gt;<b>120</b> → rojo; si no, amarillo.<br>Los modelos que separan «camina/no camina» pueden <b>infratriar</b> a heridos en shock inicial. El segundo triaje lo hace el puesto médico avanzado.",
+ "i":"img/t33_sieve.webp",
+ "ic":"Triaje SIEVE",
+ "q":[
+  ["¿Qué modelo de triaje no tiene en cuenta la frecuencia respiratoria?",["Care Flight","START","SIEVE"],0],
+  ["¿Qué modelo no valora el estado mental?",["SIEVE","START","SHORT"],0],
+  ["En el SIEVE, un pulso de más de… lpm clasifica como rojo",["120","100","140"],0],
+  ["¿De qué país es el triaje Care Flight?",["Australia","Reino Unido","EE.UU.","Francia"],0,"n"],
+  ["¿Qué parámetro no cuenta en el triaje Care Flight?",["Frecuencia respiratoria","Consciencia","Marcha","Pulso radial"],0,"n"]]}]},
+
+{"nv":2,"t":"Ampliación: colores del triaje","c":[
+{"t":"Código de colores del triaje",
+ "x":"<b>Rojo</b>: críticos, inestables pero recuperables; <b>primera prioridad</b> de evacuación (en torno a 1 h).<br><b>Amarillo</b>: <b>graves pero estables</b>; segunda prioridad, pueden esperar unas horas (de media 2-4 h).<br><b>Verde</b>: leves, caminan; última prioridad, demorables.<br><b>Negro</b>: fallecidos o sin posibilidad de recuperación con los medios disponibles.<br>El triaje inicial de no sanitarios (START, SHORT…) se afina después con el triaje sanitario.",
+ "q":[
+  ["En el triaje, ¿qué indica el color amarillo?",["Pacientes graves pero estables, que pueden esperar unas horas","Pacientes críticos, primera prioridad","Pacientes leves"],0],
+  ["¿Qué color tiene la primera prioridad de evacuación?",["Rojo","Amarillo","Verde"],0],
+  ["En el triaje se identifica a las víctimas mediante un código internacional de colores atendiendo a la gravedad y el tiempo de espera que pueden soportar. El color amarillo indica que:",["Son pacientes leves, última prioridad en traslado. Pueden ser demorados hasta 6 horas","Pacientes graves, críticos, inestables pero recuperables. Son la primera prioridad para evacuar. Tiempo máximo de espera de 1h","Pacientes graves pero estables, pueden esperar una media entre 2 y 4h a ser trasladados"],2,"n","E26-71"],
+  ["En el triaje, el color verde identifica a pacientes:",["Leves, que caminan y pueden demorarse","Críticos pero recuperables","Sin posibilidad de recuperación"],0,"n"]]}]}]}

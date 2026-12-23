@@ -1,0 +1,171 @@
+{
+"id":25,"b":2,"n":"Vehículos del SEIS de Madrid","s":"Información básica de los vehículos del Servicio de Extinción de Incendios del Ayuntamiento de Madrid: bombas urbanas, escalas y brazos, colchones, vehículos rurales y tanques, especiales, contenedores, grúas y vehículos ligeros",
+"L":[
+{"nv":1,"t":"Clasificación y bombas urbanas","c":[
+{"t":"Cómo se clasifican",
+ "x":"Colores de la ficha: <b>rojo</b> V. fuego · <b>verde</b> V. salvamento · <b>azul</b> V. agua · <b>morado</b> V. especiales · <b>amarillo</b> V. grúa · <b>gris</b> ligeros/bus.<br><b>RENT</b> = renting; <b>PROP</b> = propiedad del Ayuntamiento. <b>MMA</b> = masa máxima autorizada en kg.<br>Nomenclatura de bombas: <b>FPN 10/2000</b> = a <b>10 bar</b> da <b>2.000 l/min</b> (baja presión). <b>FPH 40/500</b> = a <b>40 bar</b>, 500 l/min (alta presión).",
+ "q":[
+  ["¿Qué significa FPN 10/2000?",["A 10 bar proporciona 2.000 l/min","2.000 l a 10 m de altura","10 mangueras de 2.000 l"],0],
+  ["En la ficha de vehículos, ¿qué color corresponde a los vehículos de salvamento?",["Verde","Rojo","Azul"],0],
+  ["¿Qué indica PROP en un vehículo?",["Que es propiedad del Ayuntamiento","Que es de renting","Que es un vehículo de propulsión doble"],0],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color rojo?",["Vehículos de fuego","Salvamento","Agua","Especiales"],0,"n"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color verde?",["Vehículos de salvamento","Fuego","Agua","Grúa"],0,"n"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color azul?",["Vehículos de agua","Fuego","Salvamento","Ligeros"],0,"n"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color morado?",["Vehículos especiales","Grúa","Ligeros","Agua"],0,"d"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color amarillo?",["Vehículos grúa","Especiales","Fuego","Agua"],0,"d"],
+  ["En las fichas de vehículos del Cuerpo, ¿qué representa el color gris?",["Ligeros y autobuses","Fuego","Salvamento","Grúa"],0,"d"],
+  ["¿Qué significa RENT en la clasificación de vehículos?",["Renting","Reparación","Rescate","Retén"],0,"d"],
+  ["En la nomenclatura de bombas, FPH 40/500 significa:",["Que a 40 bar da 500 l/min (alta presión)","Que a 500 bar da 40 l/min (alta presión)","Que a 40 bar da 500 l/min (presión normal)"],0,"d"]]},
+
+{"t":"BUL: Bomba Urbana Ligera",
+ "x":"También llamada <b>Coche de Primera Salida</b>. 4x2, cabina doble, <b>5 plazas</b>.<br>Bomba centrífuga de presión normal <b>FPN 10/2000</b> con regulación automática.<br>COCH 1111–1120: MMA <b>9.800 kg</b>, cisterna de <b>1.500 l</b>, premezclador manual al 1 % o 3 %.<br>COCH 1121–1127: MMA 12.000 kg, cisterna de <b>1.700 l</b> y <b>50 l</b> de espumógeno multiexpansión, premezclador electrónico (0,2 a 3 %).<br>Cabestrante eléctrico de unos <b>5.400 kg</b>.",
+ "i":"img/t25-bul.webp",
+ "ic":"BUL (Coche de Primera Salida)",
+ "q":[
+  ["¿Cómo se denomina también la BUL?",["Coche de Primera Salida","Bomba Nodriza","Bomba de Pasto"],0],
+  ["¿Qué bomba lleva la BUL?",["FPN 10/2000","FPN 10/3500 y FPH 40/500","FPN 10/6500"],0],
+  ["¿Cuántos litros de agua lleva la BUL COCH 1111–1120?",["1.500","3.000","4.500"],0],
+  ["La BUL COCH 1121-1127:",["Las dos son correctas","Tiene una MMA de 12.000 kg y cisterna de 1.700 l","Lleva 50 l de espumógeno multiexpansión con premezclador electrónico"],0,"n"],
+  ["La BUL es 4x2 con… plazas",["5","8","3","9"],0,"n"],
+  ["¿Cuál es la MMA de la Bomba Urbana Ligera (COCH 1111-1120)?",["9.800 kg","13.200 kg","15.000 kg","26.000 kg"],0,"n"],
+  ["¿Qué capacidad tiene la cisterna de la Bomba Urbana Ligera?",["1.500 l","4.500 l","5.000 l","12.000 l"],0,"n"]]},
+
+{"t":"COBO y BUP",
+ "x":"<b>COBO (Coche Bomba)</b>: 4x2 con <b>eje trasero direccional</b>, MMA 13.200 kg, cisterna de 1.500 l.<br><b>BUP (Bomba Urbana Pesada)</b>: MMA <b>15.000 kg</b>, cabina <b>triple, 8 plazas</b>. Bomba de <b>presión combinada</b> (baja y alta a la vez).<br>BO 1222–1231: <b>FPN 10/3500 y FPH 40/500</b>, cisterna de <b>3.000 l</b>, premezclador al 3 %.<br>BO 1235–1241: FPN 10/3000 y FPH 40/250, <b>2.800 l</b> y 100 l de espumógeno; cabestrante de 6.800 kg que hay que desmontar para circular.",
+ "q":[
+  ["¿Cuántas plazas tiene la BUP?",["8","5","3"],0],
+  ["¿Qué particularidad tiene el COBO?",["Eje trasero direccional","Tracción 4x4","Escala de 12 m"],0],
+  ["¿Qué cisterna lleva la BUP BO 1222–1231?",["3.000 l","1.500 l","6.500 l"],0],
+  ["¿Cuál es la MMA del COBO?",["13.200 kg","9.800 kg","15.000 kg","26.000 kg"],0,"n"],
+  ["¿Cómo es el eje trasero del COBO?",["Direccional","Rígido","Motor","Elevable"],0,"n"],
+  ["La BUP BO 1222-1231 lleva una bomba de presión combinada:",["FPN 10/3500 y FPH 40/500","FPN 10/2000 y FPH 40/250","FPN 10/3000 y FPH 40/500"],0,"n"],
+  ["¿Cuál es la MMA de la Bomba Urbana Pesada (BUP)?",["15.000 kg","13.200 kg","9.800 kg","26.000 kg"],0,"n"]]}]},
+
+{"nv":1,"t":"Escalas y brazos","c":[
+{"t":"Escalas de 27 y 32 m",
+ "x":"<b>Escala Metz 27 m</b>: 4 tramos, altura de rescate 25,4 m y de trabajo 27,4 m; cesta <b>450 kg</b>; campo −22º a +75º.<br><b>Riffaud 32 m articulada</b>: 5 tramos; cesta 400 kg; no usar con viento de más de <b>12,5 m/s</b>.<br><b>Magirus 32 m</b> (articulada o no): cesta <b>290 kg</b> (unas 3 personas); campo −17º a +75º; lanza de <b>2.000 l/min a 10 bar</b>; sin restricciones hasta <b>12 m/s</b>, de 12 a 14 m/s con vientos (tensores).<br>Todas: torreta de <b>360º</b>, función «<b>pozo</b>» (mantiene el volado), columna seca de <b>70 mm</b> y soporte de camilla.",
+ "i":"img/t25-escala32.webp",
+ "ic":"Escala articulada de 32 m",
+ "q":[
+  ["¿Qué carga máxima admite la cesta de la escala Magirus de 32 m?",["290 kg","450 kg","500 kg"],0],
+  ["¿Hasta qué viento puede usarse sin restricciones la Magirus de 32 m?",["12 m/s","7 m/s","22 m/s"],0],
+  ["¿Para qué sirve la función «pozo» de las escalas?",["Mantener la misma proyección horizontal al variar el ángulo de la escala","Bajar la cesta por debajo del nivel del suelo","Achicar agua desde la cesta"],0],
+  ["Escala Metz 27 m tiene… tramos",["4","5","6","3"],0,"n"],
+  ["¿Qué carga soporta la cesta de la escala Metz de 27 m?",["450 kg","400 kg","290 kg","500 kg"],0,"n"],
+  ["La Riffaud 32 m no se usa con viento de más de…",["12,5 m/s","20 m/s","5 m/s","30 m/s"],0,"n"],
+  ["¿Qué diferencia existe entre la altura de rescate y la altura de trabajo de la escala EA32 1346 a 1349?",["2,0 m","1,0 m","1,5 m"],0,"n","E26-51"],
+  ["En la escala articulada y telescópica de 32 m marca Magirus, la máxima capacidad de la lanza monitora es:",["40 litros por segundo.","43,33 litros por segundo.","33,33 litros por segundo."],2,"n","B26-81"]]},
+
+{"t":"Escala de 55 m",
+ "x":"Magirus, <b>6x2</b>, MMA 26.000 kg, 6 tramos. Altura de rescate 53,5 m, de trabajo <b>55 m</b>.<br>Cesta 290 kg; campo −10º a +75º; apoyo máximo 5,2 m (con 3,7 m alcanza 42 m).<br><b>Ascensor de salvamento</b> de <b>180 kg</b>: funciona a partir de <b>40º</b> y 17,5 m de extensión.<br>Viento: sin restricciones hasta <b>7 m/s</b>, de 7 a 9 con vientos.",
+ "i":"img/t25-escala55.webp",
+ "ic":"Escala de 55 m",
+ "q":[
+  ["¿Qué capacidad tiene el ascensor de salvamento de la escala de 55 m?",["180 kg","290 kg","400 kg"],0],
+  ["¿Hasta qué viento se usa sin restricciones la escala de 55 m?",["7 m/s","12 m/s","14 m/s"],0],
+  ["¿Qué altura de trabajo tiene la escala de 55 m?",["55 m","53,5 m","70 m","42 m"],0,"n"],
+  ["¿Qué carga soporta la cesta de la escala de 55 m?",["290 kg","450 kg","400 kg","500 kg"],0,"n"],
+  ["¿Cuántos tramos tiene la escala de 55 m?",["6","4","5","7"],0,"n"]]},
+
+{"t":"Brazos articulados de 70 y 53 m",
+ "x":"<b>BR70</b>: <b>10x4</b>, MMA <b>40.000 kg</b>. Altura de trabajo <b>70 m</b>, alcance horizontal 32,5 m, −6 m bajo el suelo. Cesta <b>500 kg</b> (410 con lanza). Grúa pesada <b>2.000 kg</b>; ligera 500 kg. Lanza de 1.325 a <b>3.800 l/min</b> a 7 bar; bomba FPN 10/6500. Apoyos de 8 m. Viento máximo 12,5 m/s.<br><b>BR53</b>: 8x4, 35.000 kg; trabajo 53 m, alcance 23,1 m, −5 m. Cesta 400 kg. Columna seca continua de 70 mm, máximo <b>16 bar</b>.",
+ "i":"img/t25-brazo70.webp",
+ "ic":"Brazo articulado de 70 m",
+ "q":[
+  ["¿Qué altura de trabajo tiene el brazo articulado más alto del SEIS?",["70 m","55 m","53 m"],0],
+  ["¿Qué carga admite la cesta del BR70?",["500 kg","290 kg","180 kg"],0],
+  ["¿Qué presión máxima admite la columna seca de los brazos?",["16 bar","10 bar","40 bar"],0],
+  ["El brazo articulado BR53:",["Tiene 53 m de altura de trabajo y 23,1 m de alcance horizontal","Tiene 70 m de altura de trabajo y 32,5 m de alcance horizontal","Tiene 53 m de altura de trabajo y 32,5 m de alcance horizontal"],0,"n"],
+  ["¿Qué carga soporta la cesta del brazo articulado BR70?",["500 kg (410 con lanza)","450 kg","290 kg","1.000 kg"],0,"n"],
+  ["¿Cuál es la MMA del brazo articulado BR70?",["40.000 kg","26.000 kg","15.000 kg","36.000 kg"],0,"n"],
+  ["El brazo articulado BR70 tiene un alcance horizontal de:",["32,5 m","23,1 m","70 m"],0,"d"]]},
+
+{"t":"Vehículos de colchones",
+ "x":"<b>Colchones de salvamento</b>:<br><b>SP16</b>: caída máxima <b>16 m</b>, 3,5×3,5 m, botella de 6,8 l a 300 bar.<br><b>SP25</b>: <b>25 m</b>, 4,6×4,6 m, botella de 9 l.<br><b>SP60</b>: <b>60 m</b>, 8,5×6,5 m, con <b>ventilador eléctrico</b>.<br>Llevan <b>camilla bariátrica</b> de 400 kg.",
+ "q":[
+  ["¿Qué altura máxima de caída admite el colchón SP25?",["25 m","16 m","60 m"],0],
+  ["¿Cómo se llena el colchón SP60?",["Con ventilador eléctrico","Con botella de 300 bar","Con compresor del camión"],0],
+  ["¿Cuál es la caída máxima del vehículo de colchones SP16?",["16 m","25 m","60 m","8 m"],0,"n"],
+  ["¿Cómo se llena el colchón de salvamento SP60?",["Con un ventilador eléctrico","Con una botella de 9 l","Con una botella de 6,8 l a 300 bar"],0,"n"],
+  ["¿Qué lleva el vehículo de colchones SP60?",["Ventilador eléctrico","Botella de 6,8 l","Camilla","Grúa"],0,"n"],
+  ["El vehículo de colchones dispone de varios colchones de salvamento. Señale la respuesta incorrecta sobre dichos colchones:",["Modelo SP 16, para una altura máxima de caída de 16 m.","Modelo SP 50, para una altura máxima de caída de 50 m.","Modelo SP 25, para una altura máxima de caída de 25 m."],1,"n","B26-82"]]}]},
+
+{"nv":2,"t":"Vehículos rurales y de agua","c":[
+{"t":"BRP y Bomba Forestal",
+ "x":"<b>BRP (Bomba Rural Pesada o Bomba de Pasto)</b>: <b>4x4</b>, FPN 10/2000, cisterna de <b>4.500 l</b>, motobomba de achique de 1.100 l/min.<br><b>Bomba Forestal</b>: 4x4, FPN 10/3000 y FPH 40/500, <b>2.700 l + 300 l reservados para autoprotección</b> y 100 l de espumógeno.",
+ "i":"img/t25-bopa.webp",
+ "ic":"Bomba Rural Pesada",
+ "q":[
+  ["¿Cómo se llama también la BRP?",["Bomba de Pasto","Bomba Nodriza","Coche de Primera Salida"],0],
+  ["¿Cuántos litros reserva la Bomba Forestal para autoprotección?",["300","100","1.000"],0],
+  ["¿Qué significa BRP?",["Bomba Rural Pesada","Bomba Rural Ligera","Bomba Rápida Pesada","Bomba de Rescate"],0,"n"],
+  ["¿Qué capacidad tiene la cisterna de la Bomba Rural Pesada (BRP)?",["4.500 l","1.500 l","2.700 l","12.000 l"],0,"n"],
+  ["¿Qué cisterna tiene la Bomba Forestal?",["2.700 l, más 300 l reservados para autoprotección","4.500 l, más 300 l reservados para autoprotección","3.000 l, sin reserva para autoprotección"],0,"n"]]},
+
+{"t":"Tanques (bombas nodriza)",
+ "x":"<b>Tanque pequeño</b>: <b>5.000 l</b>, 300 l de AFFF-AR, FPN 10/3500.<br><b>Tanque mediano</b>: <b>6.500 l</b>, 500 l de AFFF-AR (o 100 l multiexpansión), lanza en techo con joystick.<br><b>Tanque grande</b>: <b>12.000 l</b>, 6x2, MMA 26.000 kg; FPN <b>10/5500</b>; 500 l de AFFF-AR; lanza de 2.500 l/min con alcance de <b>67 m</b>; generador de 25 kVA.<br>Llevan motobomba de achique de 1.100 l/min.",
+ "q":[
+  ["¿Cuántos litros de agua lleva el tanque grande?",["12.000","6.500","5.000"],0],
+  ["¿Qué espumógeno lleva el tanque mediano de 500 l?",["AFFF-AR","Multiexpansión de clase A","Proteínico"],0],
+  ["¿Qué alcance tiene la lanza monitora del tanque grande?",["67 m","45 m","20 m"],0],
+  ["¿Qué capacidad tiene el tanque pequeño (bomba nodriza)?",["5.000 l","6.500 l","12.000 l","4.500 l"],0,"n"],
+  ["¿Qué capacidad tiene el tanque mediano (bomba nodriza)?",["6.500 l","5.000 l","12.000 l","4.500 l"],0,"n"],
+  ["¿Qué capacidad tiene el tanque grande (bomba nodriza)?",["12.000 l","6.500 l","5.000 l","9.000 l"],0,"n"]]}]},
+
+{"nv":2,"t":"Vehículos especiales","c":[
+{"t":"Desagües, apeos y salvamento",
+ "x":"<b>Desagües</b>: plataforma elevadora de 1.000 kg, generador de 25–26 kVA, mástil de iluminación de 7 m.<br><b>Apeos</b>: plataforma de 1.500 kg, depósito de 800 l, generador de 30 kVA.<br><b>Salvamento y Desescombro (BREC)</b> y <b>Descontaminación</b>.<br><b>Electroventilador</b>: ventilación por presión positiva y aspiración.<br><b>Rampa de carga</b>: compresor de botellas de ERA a <b>200 y 300 bar</b>; transporta <b>56 botellas</b> de ERA.",
+ "i":"img/t25-desagues.webp",
+ "ic":"Vehículo de desagües",
+ "q":[
+  ["¿Qué vehículo carga botellas de ERA a 200 y 300 bar?",["La rampa de carga","El electroventilador","El vehículo de apeos"],0],
+  ["¿Cuántas botellas de ERA transporta la rampa de carga?",["56","20","100"],0],
+  ["¿Qué carga soporta la plataforma elevadora del vehículo de desagües?",["1.000 kg","1.500 kg","2.000 kg","500 kg"],0,"n"],
+  ["¿Qué carga soporta la plataforma elevadora del vehículo de apeos?",["1.500 kg","1.000 kg","2.000 kg","500 kg"],0,"n"],
+  ["¿Qué altura tiene el mástil de iluminación del vehículo de desagües?",["7 m","10 m","5 m","15 m"],0,"n"]]},
+
+{"t":"Polibrazos y contenedores",
+ "x":"<b>Polibrazo</b> (cabina simple o doble): gancho de hasta <b>18 t</b>, 50º.<br>Contenedores: <b>Gran Desagüe</b> (bomba de <b>10.000 l/min</b> a 10 bar, generador de 65 kVA), <b>Agentes Especiales</b> (polvo ABC con nitrógeno, CO₂, espumógenos, generadores de alta expansión), <b>Material de Extinción</b>, <b>Salvamento y Desescombro</b> (robot de demolición, lanza térmica…), <b>Protección Especial</b> (RBQ, trajes de categoría III) y <b>Recuperación de Hidrocarburos</b> (depósito neumático de 3.000 l, herramientas antideflagrantes de bronce).",
+ "q":[
+  ["¿Qué caudal tiene la bomba del contenedor de Gran Desagüe?",["10.000 l/min","2.000 l/min","50.000 l/min"],0],
+  ["¿Qué contenedor lleva los trajes RBQ de categoría III?",["El de Protección Especial","El de Agentes Especiales","El de Material de Extinción"],0],
+  ["¿Hasta cuántas toneladas carga el polibrazo?",["18 t","10 t","35 t","50 t"],0,"n"],
+  ["¿Qué bomba lleva el Gran Desagüe?",["10.000 l/min a 10 bar","5.000 l/min","1.100 l/min","3.000 l/min"],0,"n"]]},
+
+{"t":"Furgonetas y remolques",
+ "x":"Furgonetas: centro de mando (<b>ALMA</b>), salvamento acuático, avituallamiento, <b>enjambres</b> (himenópteros), detección RBQ, búsqueda técnica BREC, múltiples víctimas y <b>búsqueda cinológica</b> (perros).<br>Remolques: cisternas de gasoil (998 l) y gasolina, grupo electrógeno de 45 kVA, <b>ventilador de gran caudal</b> (200.000 m³/h), espumógeno AFFF-AR de <b>1.000 l</b> y embarcaciones (pontona y zodiacs).<br>Maquinaria: retropala, apiladora y minicargadora.",
+ "q":[
+  ["¿Qué furgoneta se usa para retirar enjambres de himenópteros?",["Furgoneta de Enjambres","ALMA","Furgón BREC"],0],
+  ["¿Qué capacidad tiene el remolque de espumógeno?",["1.000 l de AFFF-AR","500 l","5.000 l"],0],
+  ["¿Qué función tiene la furgoneta ALMA?",["Centro de mando","Avituallamiento","Salvamento acuático","Búsqueda con perros"],0,"n"]]}]},
+
+{"nv":3,"t":"Grúas y vehículo de emergencias","c":[
+{"t":"Vehículo de Emergencias",
+ "x":"4x2, MMA 15.000 kg, cabina triple (8 plazas).<br><b>Grúa</b> de 13,6 m de alcance: <b>2.100 kg</b> con prolongas recogidas, 560 kg extendidas y 440 kg con la manual.<br><b>Bomba de alta presión</b>: 300 l de agua, <b>38 l/min a 100 bar</b>, 60 m de manguera y 20 l de AFFF-AR al 3 %.<br>Cabestrante hidráulico de 8.165 kg con <b>60 m</b> de cable; generador de 30 kVA.",
+ "i":"img/t25-emergencias.webp",
+ "ic":"Vehículo de Emergencias",
+ "q":[
+  ["¿Qué caudal da la bomba de alta presión del vehículo de emergencias?",["38 l/min a 100 bar","2.000 l/min a 10 bar","500 l/min a 40 bar"],0],
+  ["¿Cuánto eleva la grúa del vehículo de emergencias con las prolongas recogidas?",["2.100 kg","560 kg","35 t"],0],
+  ["¿Cuántas plazas tiene la cabina triple del Vehículo de Emergencias?",["8 plazas","5 plazas","3 plazas","2 plazas"],0,"n"],
+  ["¿Qué alcance tiene la grúa del Vehículo de Emergencias?",["13,6 m","26,66 m","32,5 m","70 m"],0,"n"],
+  ["La grúa del Vehículo de Emergencias eleva:",["2.100 kg con prolongas recogidas y 560 kg extendidas","560 kg con prolongas recogidas y 2.100 kg extendidas","2.100 kg con prolongas recogidas y 440 kg extendidas"],0,"n"]]},
+
+{"t":"Grúas de 35 y 50 t",
+ "x":"<b>GR35 Luna</b>: 4x4, <b>35 t</b> con 8 reenvíos; alcance 26,66 m de altura y 24 m de radio; campo 75º a 0º; zancas siempre al máximo.<br><b>GR50 Grove</b>: <b>6x6</b>, MMA 36.000 kg; <b>45 t con 10 reenvíos</b> (50 t con un implemento adicional); 38 m de altura y 34 m de radio; campo 82º a −3º; gancho de 500 kg y 150 m de cable.",
+ "i":"img/t25-grua50.webp",
+ "ic":"Grúa de 50 t",
+ "q":[
+  ["¿Cuántas toneladas eleva la grúa Grove con 10 reenvíos?",["45 t","50 t","35 t"],0],
+  ["¿Qué tracción tiene la grúa de 50 t?",["6x6","4x4","8x4"],0],
+  ["¿Qué capacidad tiene la grúa GR35 Luna?",["35 t con 8 reenvíos","50 t","45 t","20 t"],0,"n"],
+  ["La grúa GR50 Grove:",["Eleva 45 t con 10 reenvíos, o 50 t con un implemento adicional","Eleva 50 t con 8 reenvíos, sin implementos","Eleva 35 t con 8 reenvíos"],0,"n"],
+  ["¿Cómo se usan las zancas de la grúa GR35?",["Siempre al máximo","A medias","Recogidas","Sin importancia"],0,"n"],
+  ["En la Grúa de 50 toneladas marca Grove, ¿cuál es el peso de la pasteca?",["550 kg","450 kg","500 kg"],2,"n","E26-52"]]},
+
+{"t":"Vehículos ligeros",
+ "x":"<b>Coches de mando</b> (4x4, con rotativos) y coches de movimientos internos (con y sin rotativos).<br>Furgonetas de vestuario de la <b>UALI</b> (Unidad de Apoyo Logístico a la Intervención), de transporte de personal y carga, furgón de carga, <b>microbús</b> (32+1) y <b>autobús</b> (56+1).",
+ "q":[
+  ["¿Qué significa UALI?",["Unidad de Apoyo Logístico a la Intervención","Unidad de Ataque Ligero a Incendios","Unidad Auxiliar de Limpieza"],0],
+  ["¿Qué capacidad tiene el autobús del Cuerpo?",["56+1 plazas","32+1 plazas","45+1 plazas"],0,"n"],
+  ["¿Qué capacidad tiene el microbús del Cuerpo?",["32+1 plazas","56+1 plazas","16+1 plazas"],0,"n"]]}]}]}

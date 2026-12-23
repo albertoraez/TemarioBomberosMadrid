@@ -1,0 +1,169 @@
+{
+"id":21,"b":2,"n":"Vehículos híbridos, eléctricos, gas y 4x4","s":"Anexo I del manual APRAT (vehículos híbridos, eléctricos y a gas e intervención) y técnicas de conducción de vehículos de bomberos (ergonomía, conducción de emergencia y 4x4)",
+"L":[
+{"nv":1,"t":"Vehículos híbridos y eléctricos","c":[
+{"t":"VE y VH",
+ "x":"<b>Eléctrico (VE)</b>: solo motor eléctrico. <b>Híbrido (VH)</b>: motor térmico + eléctrico, juntos o por separado; los <b>enchufables (Plug-In)</b> se cargan desde fuera.<br>Componentes: motor eléctrico (corriente <b>alterna</b>), generador, <b>inversor/convertidor</b> (pasa la continua de la batería a alterna y al revés, y gestiona el sistema), <b>batería de alto voltaje (AV)</b>, <b>cables naranja</b>, interruptor <b>Plug Service</b>, toma de carga y <b>batería auxiliar de 12/24 V</b>.",
+ "i":"img/t21-hibrido.webp",
+ "ic":"Componentes de un híbrido",
+ "q":[
+  ["¿Qué componente convierte la corriente continua de la batería en alterna para el motor?",["El inversor/convertidor","El generador","El Plug Service"],0],
+  ["¿Con qué corriente funciona el motor eléctrico de un VE?",["Alterna","Continua","Ambas"],0],
+  ["Un vehículo híbrido enchufable (Plug-In):",["Tiene motor térmico y eléctrico y se carga desde una toma exterior","Tiene solo motor eléctrico y se carga desde una toma exterior","Tiene motor térmico y eléctrico y solo se recarga al frenar"],0,"n"],
+  ["En un vehículo eléctrico, el inversor/convertidor:",["Pasa la corriente continua de la batería a alterna y al revés","Almacena la energía del sistema de alto voltaje","Las dos son correctas"],0,"n"]]},
+
+{"t":"Batería y cables de alto voltaje",
+ "x":"En vehículos, «alto voltaje» es el de los componentes de tracción (no el del REBT, donde baja tensión es ≤1.000 V alterna y ≤1.500 V continua).<br>Baterías AV entre <b>100 y 600 V</b> (Renault ZOE 400 V, Toyota Auris 202 V). Electrolitos: NiMH, NiCd, <b>Li-Ion</b> y LMP.<br>Ubicación: turismos, variable (piso, maletero, asientos); <b>autobuses, en el techo</b>; camiones, en los laterales del chasis.<br>Cables de AV de color <b>naranja</b>, hasta <b>750 V</b>.",
+ "i":"img/t21-cables.webp",
+ "ic":"Cableado naranja de alto voltaje",
+ "q":[
+  ["¿De qué color son los cables de alto voltaje en VE y VH?",["Naranja","Rojo","Amarillo"],0],
+  ["¿Dónde suelen ir las baterías AV en los autobuses?",["En el techo","Bajo el piso","En el motor"],0],
+  ["¿Qué tensión pueden alcanzar los cables de alto voltaje?",["750 V","230 V","1.500 V"],0],
+  ["¿Entre qué tensiones trabajan las baterías de alto voltaje?",["100 y 600 V","12 y 24 V","1.000 y 2.000 V","10 y 50 V"],0,"n"],
+  ["Según el temario, en un vehículo se considera «alto voltaje»:",["El de los componentes de tracción, aunque sea baja tensión según el REBT","Solo el superior a 1.000 V en alterna y 1.500 V en continua","El de la batería auxiliar de 12 V"],0,"n"]]},
+
+{"t":"Identificación y seguridad",
+ "x":"Identificación: logotipo, <b>sin tubo de escape</b> (VE), tablero con tonos azules e indicadores «power»/«charge», cables naranja y toma de carga.<br>Seguridad: cables naranja <b>fuera de las zonas de corte</b>, baterías en zonas protegidas, fusibles y <b>relés</b> (actúan en accidente, al desconectar la batería auxiliar o al quitar el contacto) y el <b>Plug Service</b> manual.<br>¡Ojo! Los condensadores mantienen tensión unos minutos (Prius III: <b>10 min</b>).",
+ "i":"img/t21-plug.webp",
+ "ic":"Interruptor de servicio (Plug Service)",
+ "q":[
+  ["¿Qué rasgo identifica a un VE frente a un vehículo de combustión?",["No tiene tubo de escape","Lleva cables rojos","Tiene dos depósitos"],0],
+  ["¿Cuánto tiempo mantienen tensión los condensadores de un Toyota Prius III tras desconectar?",["10 minutos","1 minuto","1 hora"],0],
+  ["¿De qué color son los cables de alto voltaje en un vehículo eléctrico o híbrido?",["Naranja","Rojo","Azul","Amarillo"],0,"n"],
+  ["¿Qué elemento no tienen los vehículos eléctricos?",["Tubo de escape","Batería","Volante","Frenos"],0,"n"]]},
+
+{"t":"Riesgos de la batería AV",
+ "x":"Corriente de alto voltaje, <b>arco eléctrico</b> al manipular el Plug Service, gases <b>tóxicos y corrosivos</b> en incendio.<br><b>Aceleración térmica</b>: la batería incendiada emite vapores muy inflamables que aumentan la potencia del fuego. El incendio puede durar <b>hasta una hora</b> y es difícil de extinguir por su hermeticidad.",
+ "q":[
+  ["¿Qué es la aceleración térmica de una batería AV?",["Emisión de vapores muy inflamables que aviva el fuego","Un sobrecalentamiento sin fuego","La recarga rápida"],0],
+  ["¿Cuánto puede durar el incendio de una batería AV?",["Hasta una hora","Unos 5 minutos","Varios días"],0],
+  ["¿Qué emite una batería de alto voltaje en la aceleración térmica?",["Vapores muy inflamables","Agua","Aire frío","Gases inertes"],0,"n"],
+  ["¿Qué elemento puede provocar un arco eléctrico al manipularlo en un vehículo eléctrico?",["El Plug Service","El volante","El motor","El depósito"],0,"n"]]}]},
+
+{"nv":1,"t":"Vehículos a gas","c":[
+{"t":"GLP, GNC y GNL",
+ "x":"<b>GLP (Autogas)</b>: butano + propano; licuado a baja presión (<b>2–15 bar</b>), llenado al <b>80 %</b>. <b>Más pesado que el aire</b>: se acumula abajo. LII 2 %, LSI 9 %.<br><b>GNC</b>: metano comprimido a <b>200 bar</b>. <b>Más ligero</b> que el aire, se disipa (0,8 m/s). LII 5 %, LSI 15 %.<br><b>GNL</b>: metano licuado a <b>−161 ºC</b> y 7–10 bar; vehículos pesados de larga distancia.<br>Incoloros, insípidos (con odorizante) y no tóxicos. El hidrógeno es aún muy raro.",
+ "q":[
+  ["¿A qué presión se almacena el GNC?",["200 bar","2–15 bar","7–10 bar"],0],
+  ["En caso de fuga, ¿qué gas se acumula en las zonas bajas?",["GLP","GNC","GNL"],0],
+  ["¿A qué temperatura se licúa el GNL?",["−161 ºC","−42 ºC","−20 ºC"],0],
+  ["¿Por qué gases está formado el GLP?",["Butano y propano","Metano","Etano","Hidrógeno"],0,"n"],
+  ["¿Hasta qué porcentaje se llena un depósito de GLP?",["80 %","100 %","50 %","95 %"],0,"n"],
+  ["¿Cómo es el GLP respecto al aire?",["Pesado","Ligero","Igual","Frío"],0,"n"],
+  ["Según el temario, el GNC:",["Es metano comprimido a 200 bar, más ligero que el aire, que se disipa","Es butano y propano licuados a 2-15 bar, más pesados que el aire","Es metano licuado a −161 ºC y 7-10 bar"],0,"d"],
+  ["¿Cuáles son los límites de inflamabilidad del GLP?",["2 % - 9 %","5 % - 15 %","1 % - 5 %","10 % - 50 %"],0,"d"],
+  ["Los combustibles gaseosos más utilizados para la automoción son GLP, GNC y GNL. Indique cuál de las siguientes afirmaciones describe correctamente su composición principal.",["El GLP está compuesto principalmente por metano, mientras que el GNC y el GNL están formados por una mezcla de propano y butano","El GLP y el GNC están compuesto principalmente por metano, mientras que el GNL está formado por una mezcla de propano y butano","El GLP está compuesto principalmente por una mezcla de propano y butano, mientras que tanto el GNC, como el GNL están compuestos casi en su totalidad por metano"],2,"n","E26-42"],
+  ["En relación con las características de almacenamiento de los combustibles gaseosos, ¿cuáles son las condiciones específicas de almacenamiento del Gas Natural Licuado (GNL)?",["Se almacena comprimido a temperatura ambiente a una presión constante de 200 bares","Se almacena licuado a -161 ºC y a una baja presión comprendida entre 7 y 10 bares","Se almacena comprimido y licuado a presión media de entre 2 y 15 bares en depósitos toroidales"],1,"n","E26-43"]]},
+
+{"t":"Sistemas y componentes",
+ "x":"<b>Bi-Fuel</b>: gasolina convertida a gas, con <b>conmutador</b> en el salpicadero. <b>Dual Fuel</b>: mezcla de gas y diésel (camiones con GNL). <b>Exclusivos</b>: solo gas.<br>Depósitos: GLP <b>toroidal</b> (hueco de la rueda de repuesto) o cilíndrico; GNC cilíndrico grueso o de composite (autobuses en el techo); GNL de acero inoxidable aislado.<br>Tuberías: GLP de termoplástico o cobre; gas natural de <b>acero</b>. El <b>reductor-vaporizador</b> baja la presión (y vaporiza el GLP).",
+ "i":"img/t21-toroidal.webp",
+ "ic":"Depósito toroidal de GLP",
+ "q":[
+  ["¿Qué forma tiene habitualmente el depósito de GLP de un turismo convertido?",["Toroidal, en el hueco de la rueda de repuesto, o cilíndrica","Esférica, en el techo del vehículo","De composite, bajo los asientos traseros"],0],
+  ["¿Cómo funciona un vehículo Bi-Fuel?",["Gasolina o gas alternativamente","Gas y diésel mezclados","Solo gas"],0],
+  ["¿Qué es un sistema de combustible Bi-Fuel?",["Un vehículo de gasolina convertido a gas, con conmutador en el salpicadero","Un vehículo que usa una mezcla de gas y diésel a la vez","Un vehículo que funciona solo con gas"],0,"n"],
+  ["¿Qué es un sistema de combustible Dual Fuel?",["Mezcla de gas y diésel","Gasolina y gas","Solo GLP","Eléctrico y gas"],0,"n"]]},
+
+{"t":"Seguridad y riesgos del gas",
+ "x":"Válvulas: límite de llenado (GLP y GNL), <b>exceso de flujo</b>, <b>sobrepresión</b> (GLP y GNL), <b>termofusible</b> (abre a unos <b>110 ºC</b>), electroválvula y llave de cierre manual. Caja estanca en turismos.<br>Riesgos: <b>antorcha de fuego</b>, explosión del depósito o de la fuga, asfixia en recinto cerrado.<br><b>GLP</b>: la válvula de sobrepresión libera a <b>27 bar</b> de forma intermitente; si el vehículo está <b>volcado</b>, la fase líquida la bloquea (riesgo de explosión).<br><b>GNC</b>: solo termofusible; en depósitos largos el fuego puede debilitar una zona alejada de la válvula.",
+ "i":"img/t21-antorcha.webp",
+ "ic":"Antorcha de fuego",
+ "q":[
+  ["¿A qué temperatura actúa la válvula termofusible?",["Unos 110 ºC","Unos 60 ºC","Unos 300 ºC"],0],
+  ["¿A qué presión libera gas la válvula de sobrepresión del GLP?",["27 bar","200 bar","10 bar"],0],
+  ["¿Por qué es peligroso un vehículo de GLP volcado en un incendio?",["Porque la fase líquida bloquea la válvula de sobrepresión y aumenta el riesgo de explosión","Porque se cierra la electroválvula y el gas ya no puede salir del depósito","Porque el gas, más ligero que el aire, se acumula en las zonas altas"],0],
+  ["¿A qué temperatura abre la válvula termofusible de un depósito de gas?",["110 ºC","50 ºC","200 ºC","300 ºC"],0,"n"]]}]},
+
+{"nv":2,"t":"Métodos de intervención","c":[
+{"t":"Medidas iniciales: IRPIA",
+ "x":"1º <b>zona segura</b>, 2º <b>vehículo seguro</b> con <b>IRPIA</b>: <b>I</b>dentificación · <b>R</b>econocimiento (daños, explosímetro) · <b>P</b>rohibición (no tocar lo dañado) · <b>I</b>nmovilización (estabilizar y quitar el contacto) · <b>A</b>islamiento.<br>Aislamiento <b>fase rápida</b>: desconectar la <b>batería auxiliar 12/24 V</b> (relés y electroválvulas). <b>Fase lenta</b>: <b>Plug Service</b> y cierre manual de depósitos de gas: neutralización al 100 %.<br>Llaves inteligentes a <b>al menos 5 m</b>. Un VE puede estar encendido aunque no suene.",
+ "q":[
+  ["¿Qué significa la A de IRPIA?",["Aislamiento","Ataque","Alerta"],0],
+  ["¿Qué se hace en la fase rápida del aislamiento?",["Desconectar la batería auxiliar de 12/24 V","Quitar el Plug Service","Cerrar los depósitos a mano"],0],
+  ["Ante un vehículo eléctrico o híbrido accidentado, ¿a qué distancia hay que alejar su llave inteligente?",["Al menos 5 m","1 m","20 m"],0],
+  ["En las medidas iniciales IRPIA, ¿qué significa la P?",["Prohibición","Protección","Presión","Prevención"],0,"n"],
+  ["En las medidas iniciales IRPIA, ¿qué significa la I inicial?",["Identificación","Inmovilización","Intervención","Información"],0,"n"]]},
+
+{"t":"Incendio",
+ "x":"Perímetro aconsejable de <b>50 m</b>; puesto base <b>frontal</b> al vehículo; <b>dos líneas de 45</b> y dos equipos.<br>Progresión (40 m): <b>250 l/min a chorro</b>. Aproximación (10 m) y extinción: <b>125 l/min y cono de 45º</b>.<br>Ataque por la trayectoria <b>¾ desde los intermitentes delanteros</b>. Equipo 1 enfría depósitos o batería; equipo 2 extingue el habitáculo. En <b>autobuses y camiones</b>, primero los dos enfrían.<br>Gas natural en recinto cerrado con antorcha: <b>no extinguir la antorcha</b>, proteger alrededor.",
+ "i":"img/t21-ataque.webp",
+ "ic":"Ataque a un vehículo incendiado",
+ "q":[
+  ["¿Qué caudal se usa en la fase de progresión hacia el vehículo incendiado?",["250 l/min a chorro","125 l/min en cono","500 l/min"],0],
+  ["En un autobús a gas incendiado, ¿qué hacen primero los equipos?",["Enfriar los depósitos o baterías","Extinguir el habitáculo","Abrir las puertas"],0],
+  ["Ante una antorcha de gas natural en un recinto confinado…",["No se extingue la antorcha y se protege el entorno","Se apaga inmediatamente con polvo químico","Se cubre con espuma de alta expansión"],0],
+  ["¿Qué perímetro es aconsejable en un incendio de vehículo con baterías de alto voltaje o gas?",["50 m","10 m","100 m","200 m"],0,"n"],
+  ["En un incendio de vehículo, en la aproximación (10 m) y extinción se emplean:",["125 l/min con cono de 45º","250 l/min a chorro","500 l/min con cono de 90º"],0,"n"],
+  ["¿Qué caudal y cono se emplean en la aproximación (10 m) y extinción de un vehículo incendiado?",["125 l/min y cono de 45º","250 l/min a chorro","500 l/min","50 l/min"],0,"n"]]},
+
+{"t":"Accidente, fuga e inmersión",
+ "x":"<b>Accidente</b>: los apoyos de la estabilización no deben coincidir con componentes de AV o gas; no cortar en esas zonas. Una fuga de electrolito es poco probable (celdas estancas); absorberla con EPI.<br><b>Fuga de gas</b>: perímetro de <b>50 m</b>, sin fuentes de ignición, agua presurizada, explosímetro, priorizar el <b>cierre de depósitos</b>, diluir la nube y ventilar. Riesgo de <b>quemadura por frío</b>.",
+ "q":[
+  ["¿Qué perímetro se recomienda ante una fuga de gas vehicular?",["50 m","10 m","200 m"],0],
+  ["¿Con qué no deben coincidir los apoyos de estabilización en un vehículo de gas o alto voltaje?",["Componentes de AV o gas","El suelo","Las ruedas","El chasis"],0,"n"],
+  ["En una fuga de gas de un vehículo se debe priorizar:",["El cierre de los depósitos","El corte del pilar A","La retirada inmediata del vehículo con grúa"],0,"n"]]}]},
+
+{"nv":3,"t":"Técnicas de conducción","c":[
+{"t":"Ergonomía del conductor",
+ "x":"Respaldo con buen apoyo lumbar; con los brazos estirados, la <b>muñeca toca la parte superior del volante</b>; pedales con el talón apoyado.<br>Reposacabezas: su <b>parte media a la altura de los ojos</b> y a <b>4–6 cm</b> de la cabeza (nunca más de <b>9 cm</b>). Inclinación del asiento ≤ <b>25º</b> (evita el «efecto submarino»).<br>Más de <b>30 cm</b> entre volante y conductor. Cinturón: banda torácica por la <b>clavícula</b>, ventral por debajo de las <b>crestas ilíacas</b>.<br>Horas más peligrosas de noche: <b>3 a 6</b> de la madrugada.",
+ "i":"img/t21-postura.webp",
+ "ic":"Ajuste del asiento",
+ "q":[
+  ["¿A qué distancia debe estar el reposacabezas de la cabeza?",["4–6 cm, nunca más de 9","10–15 cm","Pegado"],0],
+  ["¿Qué inclinación máxima del asiento evita el efecto submarino?",["25º","45º","10º"],0],
+  ["¿Qué distancia mínima debe haber entre volante y conductor por el airbag?",["30 cm","10 cm","50 cm"],0],
+  ["En la postura de conducción, con los brazos estirados, ¿dónde debe tocar la muñeca?",["La parte superior del volante","El centro","La parte inferior","El freno"],0,"n"]]},
+
+{"t":"Conducción de emergencia",
+ "x":"Objetivo: llegar <b>rápido pero con seguridad</b>, nunca a cualquier precio. Conducción <b>defensiva</b>.<br>El tren de salida va en <b>convoy</b> (al ritmo del más lento) o de forma independiente.<br>Rectas para ganar velocidad; curvas a velocidad <b>moderada y constante</b>. Frenar fuerte <b>en línea recta</b>, reducir sin dejar de frenar, y <b>soltar el freno justo al inicio de la curva</b>; manos en las <b>tres menos cuarto</b> y salir acelerando.",
+ "i":"img/t21-curva.webp",
+ "ic":"Trazado de una curva",
+ "q":[
+  ["¿Cuándo se suelta el freno al tomar una curva en conducción de emergencia?",["Justo al inicio de la curva","A mitad de la curva","Antes de reducir"],0],
+  ["¿En qué posición van las manos al trazar la curva?",["Las tres menos cuarto","Las doce","Las diez y diez"],0],
+  ["¿Cuál es el objetivo de la conducción de emergencia?",["Llegar rápido pero con seguridad","A cualquier precio","Primero llegar","Reducir consumo"],0,"n"]]},
+
+{"t":"Conducción 4x4",
+ "x":"<b>Tracción permanente</b>: diferencial central; bloquearlo reparte la fuerza a partes iguales (hielo, nieve, barro). <b>Conectable</b>: 4x2 con conexión 4x4.<br>Palancas: <b>2H</b> carretera · <b>4H</b> campo con poca adherencia · <b>N</b> toma de fuerza (cabrestante) · <b>4L</b> reductora para gran dificultad.<br><b>Reductora</b>: más fuerza y menos velocidad. Bloqueo simulado del diferencial con freno de mano (trasero) o de servicio (delantero).<br>Ángulos de <b>ataque</b>, <b>salida</b> y <b>ventral</b>; altura libre; profundidad de vadeo (admisión de aire).",
+ "i":"img/t21-angulo.webp",
+ "ic":"Ángulo de ataque",
+ "q":[
+  ["¿Qué posición de palanca usa la reductora en tracción conectable?",["4L","4H","2H"],0],
+  ["La posición N de la palanca del 4x4 sirve para…",["La toma de fuerza (cabrestante, bomba)","Circular por carretera","Bloquear el diferencial"],0],
+  ["El ángulo formado por las líneas desde los neumáticos hasta el centro de los bajos es el…",["Ángulo ventral","Ángulo de ataque","Ángulo de salida"],0],
+  ["¿Para qué tipo de conducción se usa la posición 2H en un 4x4?",["Carretera","Campo con poca adherencia","Neutro","Reductora"],0,"n"],
+  ["¿Para qué tipo de conducción se usa la posición 4H en un 4x4?",["Campo con poca adherencia","Carretera","Neutro","Autopista"],0,"n"],
+  ["En un vehículo 4x4 conectable, la posición 4L de la palanca corresponde a:",["Tracción a las cuatro ruedas con reductora, para gran dificultad","Tracción a las cuatro ruedas para carretera","Punto muerto para utilizar la toma de fuerza"],0,"d"]]},
+
+{"t":"Arena, barro y nieve",
+ "x":"<b>Arena</b>: mejor <b>a primera hora</b> (más compacta). Presión de neumáticos no menos de <b>1,5 bar</b>. Tramos cortos en <b>2ª con reductora</b>; largos en 3ª o 4ª. No acelerar bruscamente si se atasca.<br><b>Barro resbaladizo</b>: reductora, marchas largas, altas revoluciones; seguir las roderas. <b>Barro atrapador</b>: cadenas, reductora, <b>marchas cortas</b>. Se pueden desinflar los neumáticos hasta la mitad.<br><b>Nieve</b>: suavidad, ritmo constante, cadenas y curvas a baja velocidad.",
+ "q":[
+  ["¿Cuándo es mejor afrontar un tramo de arena?",["A primera hora de la mañana, cuando está más compacta","A mediodía, cuando está más seca y suelta","Por la tarde, cuando está más caliente"],0],
+  ["En arena blanda, la presión de los neumáticos no debe bajar de…",["1,5 bar","0,5 bar","3 bar"],0],
+  ["¿Qué se recomienda en barro atrapador?",["Cadenas, reductora y marchas cortas","Marchas largas y sin reductora","Frenar a menudo"],0],
+  ["Según el temario, en barro atrapador se recomienda:",["Cadenas, reductora y marchas cortas","Marchas largas y altas revoluciones, siguiendo las roderas","Neumáticos a la máxima presión y sin reductora"],0,"n"],
+  ["¿A qué hora del día se conduce mejor sobre arena?",["Primera hora","Mediodía","Tarde","Noche"],0,"n"]]},
+
+{"t":"Ángulos y altura libre de la 4x4",
+ "x":"<b>Ángulo de ataque</b>: máximo que puede formar el suelo con la parte delantera sin tocarla. <b>Ángulo de salida</b>: lo mismo para la parte trasera. <b>Ángulo ventral</b>: el que puede formar el suelo con la parte central. <b>Altura libre</b>: distancia desde el suelo hasta el punto más bajo del vehículo. <b>Profundidad de vadeo</b>: altura máxima de agua que puede atravesar.",
+ "q":[
+  ["¿Cómo se denomina el ángulo máximo que puede formar el suelo con la parte delantera del vehículo sin tocarla?",["Ángulo de ataque","Ángulo de salida","Ángulo ventral","Ángulo de vadeo"],0,"n"],
+  ["¿Qué mide la profundidad de vadeo de un vehículo 4x4?",["La altura máxima de agua que puede atravesar","La distancia entre los ejes delantero y trasero","El ángulo de inclinación lateral máximo","La profundidad de las ruedas en el barro"],0,"n"],
+  ["¿Cómo se llama la distancia desde el suelo hasta el punto más bajo del vehículo?",["Altura libre","Altura de carga","Altura de vadeo","Altura del techo"],0,"n"]]}]},
+
+{"nv":2,"t":"Ampliación: conducción todoterreno","c":[
+{"t":"Pendientes",
+ "x":"Antes, reconocer a pie la rampa y lo que hay al otro lado.<br><b>Subida</b>: con decisión, en <b>2.ª con reductora</b>, sin cambiar de marcha ni pisar el embrague, de frente y sin parar. Si se queda a mitad: <b>frenar fuerte hasta calar</b> (sin embrague ni freno de mano), meter <b>marcha atrás</b> sin soltar el freno, arrancar con la llave sin embrague y sin acelerar, soltar el freno y bajar en línea recta dejando que frene el motor.<br><b>Bajada</b>: con decisión, en <b>1.ª o 2.ª con reductora</b>, sin acelerar, evitando inclinaciones laterales.<br><b>Pendiente lateral</b>: lo más peligroso (vuelco); cargar más el lado alto; si cae la trasera, girar hacia abajo; nunca frenar ni contravolantear.",
+ "q":[
+  ["¿En qué marcha se sube una pendiente fuerte con un todoterreno?",["En 2.ª con reductora","En 1.ª sin reductora","En 4.ª"],0],
+  ["Si el vehículo se queda a mitad de una rampa, ¿qué se hace primero?",["Frenar fuerte hasta calar el motor, sin pisar el embrague ni usar el freno de mano","Pisar el embrague y dejar que el vehículo caiga hacia atrás","Acelerar a fondo para intentar coronar la rampa"],0],
+  ["Circulando con un todoterreno por una pendiente lateral, si la parte trasera comienza a deslizar:",["Se debe girar hacia abajo, sin frenar ni contravolantear","Se debe frenar con fuerza","Se debe girar hacia arriba de la pendiente"],0,"d"]]},
+
+{"t":"Vadeos, zanjas y crestas",
+ "x":"<b>Vadeo</b>: comprobar profundidad, corriente y fondo; al ralentí 1-2 minutos antes de entrar (choque térmico, sobre todo turbodiésel); entrar sin brusquedad, no sobrepasar la ola, <b>no decelerar ni parar</b>. Si entra agua por la admisión y se para, <b>no arrancar</b>. Snorkel: toma de aire elevada.<br><b>Zanjas</b>: siempre <b>tres ruedas en el suelo</b>; si es grande, con decisión en 1.ª o 2.ª con reductora y <b>en diagonal</b>, nunca las dos ruedas de un eje a la vez.<br><b>Crestas</b>: subir con impulso para no quedar empanzado; al rebasar la cresta, <b>soltar el acelerador</b>. Influye la distancia entre ejes.",
+ "q":[
+  ["¿Cómo se cruza una zanja grande con un todoterreno?",["En diagonal, con tres ruedas siempre en el suelo","De frente, las dos ruedas a la vez","Marcha atrás"],0],
+  ["Si entra agua por la admisión en un vadeo y el motor se para…",["No se intenta arrancar","Se arranca enseguida","Se acelera"],0],
+  ["Antes de meter el todoterreno en un vadeo se recomienda dejar el motor al ralentí 1 o 2 minutos para:",["Evitar un choque térmico","Cargar la batería","Aumentar la presión de los neumáticos"],0,"n"]]}]}]}

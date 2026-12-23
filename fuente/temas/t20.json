@@ -1,0 +1,155 @@
+{
+"id":20,"b":2,"n":"Rescate en accidentes de tráfico II","s":"Cuidados de emergencia (atención psicológica, valoración primaria ABCDE, niveles de atrapamiento, valoración secundaria), planes de excarcelación y extracción",
+"L":[
+{"nv":1,"t":"Atención psicológica","c":[
+{"t":"Contexto y objetivos",
+ "x":"Según la OMS, los accidentes de tráfico son la <b>tercera causa de muerte</b> en los países occidentales y la <b>primera entre adultos jóvenes (14–29 años)</b>. En España hay unos <b>350 heridos al día</b>.<br>Objetivos: entrenar al rescatista, facilitar un escenario seguro, permitir el desahogo y <b>respetar los silencios</b>, minimizar el daño psicológico, dar apoyo, escucha y orientación, aliviar el sufrimiento y activar los mecanismos de afrontamiento.",
+ "q":[
+  ["Según la OMS, los accidentes de tráfico son en los países occidentales la…",["Tercera causa de muerte","Primera causa de muerte","Décima causa de muerte"],0],
+  ["¿Cuántas personas resultan heridas al día en España en accidentes de tráfico?",["Unas 350","Unas 50","Unas 1.000"],0],
+  ["Según la OMS, los accidentes de tráfico son la primera causa de muerte entre adultos de…",["14-29 años","30-45 años","18-65 años","0-14 años"],0,"n"],
+  ["En España hay unos… heridos al día en accidentes de tráfico",["350","100","1.000","35"],0,"n"]]},
+
+{"t":"Pautas de comunicación",
+ "x":"<b>Presentarse</b> con nombre y profesión («Hola, soy Jorge, bombero, estamos aquí para ayudarte») y preguntar su nombre.<br>Transmitir seguridad y control. Si el rescatista se ve sobrepasado, debe <b>informar al mando</b> y pedir ayuda.<br>Conducta <b>PAS</b>: Proteger, Alertar y Socorrer. Proteger dura toda la intervención.",
+ "q":[
+  ["¿Qué significa PAS?",["Proteger, Alertar y Socorrer","Prevenir, Avisar y Salvar","Parar, Asegurar y Sacar"],0],
+  ["Con el herido hay que presentarse con nombre y…",["Profesión, y preguntar su nombre","Rango","Apellidos solamente","Nada"],0,"n"],
+  ["Si un rescatador se siente sobrepasado durante el rescate, debe:",["Informar al mando y pedir ayuda","Seguir hasta terminar la maniobra","Decírselo a la víctima"],0,"n"]]},
+
+{"t":"Pautas durante la intervención",
+ "x":"<b>Contacto visual</b> y, si se puede, a su misma altura; respetar los <b>silencios</b>. Mensajes cortos; lenguaje no verbal (mirada, contacto físico si lo permite).<br>Informar <b>sin mentir</b>: mejor un «no sé» que una mentira; sin detalles ni tecnicismos y sin quitar importancia («no ha pasado nada», «hay quien está peor»).<br>Atenderla <b>donde está</b>; si salió despedida, no moverla hasta que sea seguro. Explicarle qué se hace y por qué (cortes, cristales). <b>Darle la mano</b> si lo permite; el guante de látex no es barrera. <b>No dejarla sola</b> nunca, sobre todo a los niños.<br>No hablar delante de ella como si no estuviera; sin culpas ni juicios. A una persona muy alterada, <b>distraerla</b> con una tarea. Sus pertenencias en el vehículo las custodia la <b>Guardia Civil</b>. A los <b>curiosos</b>, darles una tarea sencilla (mantas, sujetar un suero).",
+ "q":[
+  ["Si la víctima pregunta por el estado de un acompañante y no lo sabes, ¿qué debes hacer?",["Decirle que no lo sabes, sin mentir","Decirle que está bien para tranquilizarla","Cambiar de tema sin contestar"],0],
+  ["¿Qué se recomienda hacer con los curiosos en un accidente de tráfico?",["Darles alguna tarea sencilla, como buscar mantas","Pedirles siempre que se marchen del lugar","Dejar que miren mientras no molesten"],0],
+  ["Ante una persona francamente alterada en el lugar del accidente, el manual recomienda:",["Distraerla dándole alguna tarea o preguntándole algo irrelevante","Dejarla sola hasta que se calme","Explicarle con detalle el estado de los heridos"],0],
+  ["Durante la intervención, si la víctima pregunta algo cuya respuesta desconoce el rescatador, lo adecuado es:",["Reconocer que no lo sabe: mejor un «no sé» que una mentira","Decirle que no ha pasado nada para tranquilizarla","Cambiar de tema sin responder"],0,"d"]]}]},
+
+{"nv":1,"t":"Valoración primaria ABCDE","c":[
+{"t":"Aproximación y A (vía aérea)",
+ "x":"Situarse en el <b>campo visual</b> del herido para que no mueva la cabeza, también si está inconsciente.<br><b>A</b>: si habla, la vía aérea es permeable. En el traumático, <b>subluxación (tracción) mandibular</b>, sin mover el eje cabeza-cuello. Si no responde, a superficie dura e iniciar <b>RCP</b>.<br>Prioridad: <b>vida → órganos → función → estética</b>.<br><b>Control cervical bimanual</b> siempre, incluso con collarín: este solo impide la flexo-extensión, no la lateralización ni la rotación.",
+ "i":"img/t20-cervical.webp",
+ "ic":"Control cervical bimanual",
+ "q":[
+  ["¿Qué maniobra se usa para abrir la vía aérea en un paciente traumático?",["Subluxación mandibular","Frente-mentón","Heimlich"],0],
+  ["¿Qué movimiento NO impide el collarín cervical?",["La lateralización y la rotación","La flexión","La extensión"],0],
+  ["En la valoración del herido, si habla, ¿cómo está la vía aérea?",["Permeable","Obstruida","Dudosa","Alterada"],0,"n"],
+  ["En un herido traumático, ¿qué maniobra se usa para abrir la vía aérea?",["Mandibular (tracción)","Cervical","Occipital","Lingual"],0,"n"]]},
+
+{"t":"B (ventilación)",
+ "x":"Descubrir el tórax y observar expansión, musculatura accesoria, heridas soplantes o <b>volet costal</b>.<br>Frecuencia en adulto: apnea · lenta <b>&lt;10</b> · normal <b>10–20</b> · rápida <b>20–30</b> · muy rápida <b>&gt;30</b>.<br>Niños: 0–6 meses 30–50 · 6 m–1 año 20–40 · 1–2 años 20–30 · 2–6 años 15–25 · 6–10 años 15–20.<br>Oxígeno a <b>alto flujo</b> si hay orden médica o autorización.",
+ "q":[
+  ["¿Cuál es la frecuencia respiratoria normal de un adulto?",["10–20 por minuto","20–30 por minuto","5–10 por minuto"],0],
+  ["Una frecuencia respiratoria de 35 en un adulto se considera…",["Muy rápida","Normal","Rápida"],0],
+  ["¿Cuál es la frecuencia respiratoria normal de un adulto en la valoración del herido?",["10-20","20-30","<10","30-40"],0,"n"],
+  ["¿Cuál se considera una frecuencia respiratoria rápida en el adulto?",["20-30","10-20","<10",">30"],0,"n"],
+  ["¿Cuál se considera una frecuencia respiratoria muy rápida en el adulto?",[">30","20-30","10-20","<10"],0,"n"],
+  ["En la valoración de la ventilación de un adulto, una frecuencia respiratoria de 25 respiraciones por minuto se considera:",["Rápida","Normal","Muy rápida"],0,"d"]]},
+
+{"t":"C (circulación)",
+ "x":"En hemorragias <b>masivas exanguinantes</b> se comprime primero (orden <b>CAB</b>).<br>Hemorragia externa: presión directa con gasas; si es masiva en una extremidad, <b>torniquete</b>.<br>Pulsos: carotídeo, braquial (niños), radial, femoral, poplíteo y pedio. En hemorragias masivas, el <b>carotídeo es el último en desaparecer</b>.<br>Piel rosada = buena perfusión; pálida = deficiente; cianótica = sin oxígeno. <b>Relleno capilar &lt; 2 s</b>; el frío puede alterarlo.",
+ "q":[
+  ["En hemorragias masivas, ¿qué pulso es el último en desaparecer?",["Carotídeo","Radial","Pedio"],0],
+  ["¿Qué tiempo de relleno capilar es normal?",["Menos de 2 segundos","Menos de 5 segundos","Más de 3 segundos"],0],
+  ["¿Qué pulso es muy utilizado en niños?",["Braquial","Poplíteo","Femoral"],0],
+  ["Ante hemorragias exanguinantes, ¿qué orden de valoración se aplica?",["CAB","ABC","BAC","ACB"],0,"n"],
+  ["Ante una hemorragia masiva en una extremidad, ¿qué se aplica?",["Torniquete","Vendaje flojo","Elevación solo","Hielo"],0,"n"]]},
+
+{"t":"D y E",
+ "x":"<b>D</b>: <b>Escala de Glasgow</b>, de <b>15</b> (mejor) a <b>3</b> (peor). Ocular <b>4</b> · verbal <b>5</b> · motora <b>6</b>. Se recomienda dar cada parte por separado.<br>Alternativa: <b>AVDN</b> (Alerta, Verbal, Dolor, No responde). Valorar pupilas.<br><b>E</b>: exponer el cuerpo de forma <b>cráneo-caudal y anteroposterior</b>, protegiendo la intimidad, y tapar cuanto antes para evitar la pérdida de calor.",
+ "q":[
+  ["¿Qué puntuación mínima tiene la escala de Glasgow?",["3","0","1"],0],
+  ["¿Cuántos puntos tiene como máximo la respuesta motora en Glasgow?",["6","5","4"],0],
+  ["¿Qué significa la D de AVDN?",["Dolor","Despierto","Desorientado"],0],
+  ["¿Qué rango de puntuación tiene la escala de Glasgow?",["15 (mejor) a 3 (peor)","3 (mejor) a 15","1 a 10","0 a 15"],0,"n"],
+  ["¿Cuántos puntos tiene la respuesta ocular en la escala de Glasgow (máxima)?",["4","5","6","3"],0,"n"],
+  ["¿Cuántos puntos tiene la respuesta verbal en la escala de Glasgow (máxima)?",["5","4","6","3"],0,"n"],
+  ["En la escala de Glasgow, la puntuación máxima es:",["Ocular 4, verbal 5 y motora 6","Ocular 5, verbal 4 y motora 6","Ocular 4, verbal 6 y motora 5"],0,"n"],
+  ["En la escala AVDN, ¿qué significa la N?",["No responde","Nervioso","Normal","Neurológico"],0,"n"]]}]},
+
+{"nv":2,"t":"Atrapamiento y valoración secundaria","c":[
+{"t":"Niveles de atrapamiento",
+ "x":"<b>Persona atrapada</b>: la que, por el accidente, no puede salir del coche por su propio pie.<br><b>Mecánico</b>: no sale por motivos <b>estructurales</b> (puertas bloqueadas).<br><b>Físico 1</b>: no sale por sus <b>lesiones</b> (fracturas, dolor de espalda o cuello). Es el que <b>menos se reconoce</b> al dar el aviso.<br><b>Físico 2</b>: la deformación le atrapa algún <b>miembro</b>. El <b>atrapamiento exterior</b> (bajo el vehículo, contra una farola…) también es Físico 2.<br>Debe estar determinado <b>antes de la fase 2</b>. En Físico 2 no se libera sin sanitarios, salvo riesgo vital.",
+ "q":[
+  ["Una víctima que no puede salir por sus lesiones, sin estar atrapada por la estructura, tiene un atrapamiento…",["Físico 1","Mecánico","Físico 2"],0],
+  ["Una persona atropellada que queda bajo el vehículo tiene un atrapamiento…",["Físico 2","Físico 1","Mecánico"],0],
+  ["¿Qué nivel de atrapamiento se da cuando la deformación del vehículo le atrapa algún miembro a la víctima?",["Físico 2","Físico 1","Mecánico"],0],
+  ["¿Qué significa atrapamiento mecánico de una víctima?",["La víctima no puede salir por motivos estructurales, como puertas bloqueadas","La víctima no puede salir por sus lesiones","La deformación del vehículo le atrapa algún miembro"],0,"n"],
+  ["¿Qué significa atrapamiento físico de una víctima?",["No sale por sus lesiones","Por puertas bloqueadas","Por el cristal","Por el airbag"],0,"n"],
+  ["Durante la valoración de una víctima en un accidente de tráfico, se observa que el habitáculo mantiene un espacio de supervivencia suficiente y ninguna parte del vehículo comprime directamente al ocupante. Sin embargo, la víctima presenta una sospecha de lesión medular y los sanitarios desaconsejan cualquier movilización no controlada debido al riesgo de agravamiento. Según la clasificación del Manual DGT-APRAT, ¿cómo debe catalogarse esta situación?",["Atrapamiento mecánico","Atrapamiento físico 1","Atrapamiento físico 2"],1,"n","E26-40"]]},
+
+{"t":"Valoración secundaria",
+ "x":"Exploración <b>sistemática, cefalocaudal</b>, tras la primaria y nunca antes.<br>Historia <b>SAMPLE</b>: Signos y síntomas, Alergias, Medicación, Patologías previas, Última ingesta (Last), Eventos.<br>Técnicas: inspección, auscultación, palpación y percusión.<br>Signos: «<b>ojos de mapache</b>» (hematoma periorbitario) y <b>signo de Battle</b> (hematoma retroauricular); hematoma en la zona del cinturón; síndrome compartimental o de aplastamiento.",
+ "q":[
+  ["¿Qué significa la L de SAMPLE?",["Última ingesta","Lesiones","Lucidez"],0],
+  ["¿Cómo se conoce el hematoma retroauricular?",["Signo de Battle","Ojos de mapache","Signo de Cullen"],0],
+  ["¿Cómo es la valoración secundaria respecto a la primaria?",["Cefalocaudal, tras la primaria","Antes de la primaria","Solo del tórax","De pies a cabeza"],0,"n"],
+  ["En la valoración secundaria se busca el signo de Battle, que es:",["Un hematoma retroauricular","Un hematoma periorbitario","Un hematoma en la zona del cinturón"],0,"n"]]}]},
+
+{"nv":2,"t":"Planes de excarcelación","c":[
+{"t":"Información para elegir el plan",
+ "x":"Los define el <b>mando de bomberos</b>, que los explica al equipo y los comunica a los sanitarios.<br><b>Entorno seguro</b>: sin peligros o controlables (aceite, pequeños derrames, cristales…). <b>Inseguro</b>: fuego, explosión, tóxicos, agua que sube, colapso.<br><b>Víctima</b>: estable · inestable · <b>riesgo vital inminente</b> (vía aérea no resoluble, shock profundo, sangrado incontrolable, PCR).",
+ "q":[
+  ["¿Quién define los planes de excarcelación?",["El mando de bomberos","El jefe sanitario","La ATGC"],0],
+  ["Un vehículo con riesgo de incendio inmediato es un entorno…",["Inseguro","Seguro","Controlado"],0],
+  ["Según el temario, ¿cuál de estas situaciones de la víctima supone riesgo vital inminente?",["Las dos son correctas","Una vía aérea no resoluble","Un sangrado incontrolable"],0,"n"],
+  ["¿Cómo se define un entorno inseguro para elegir el plan de extracción?",["Fuego, explosión, tóxicos","Aceite, pequeños derrames","Cristales","Barro"],0,"n"]]},
+
+{"t":"Plan A, Plan B y Emergencia",
+ "x":"<b>Plan A (salida segura)</b>: máximos huecos interiores y exteriores; extracción con tabla a ángulo 0º. Unos <b>20 min</b>.<br><b>Plan B (salida rápida)</b>: máximo hueco interior y mínimo exterior, con tabla. Unos <b>10 min</b>.<br><b>Plan de Emergencia</b>: salida más rápida <b>sin tabla ni inmovilización</b>. Unos <b>3 min</b>.<br>Prevalece: <b>vida → función → estética</b>.",
+ "q":[
+  ["¿Cuánto tiempo aproximado requiere el Plan A?",["20 minutos","10 minutos","3 minutos"],0],
+  ["¿Qué plan extrae a la víctima sin tabla espinal?",["El Plan de Emergencia","El Plan B","El Plan A"],0],
+  ["¿Qué caracteriza al Plan B de extracción?",["Máximo hueco interior y mínimo exterior","Máximos huecos exteriores","No usar tabla"],0],
+  ["¿Cuánto dura aproximadamente el Plan A de extracción?",["20 min","10 min","3 min","30 min"],0,"n"],
+  ["¿Cuánto dura aproximadamente el Plan B de extracción?",["10 min","20 min","3 min","30 min"],0,"n"],
+  ["¿Cuánto dura aproximadamente el Plan Emergencia?",["3 min","10 min","20 min","1 min"],0,"n"]]},
+
+{"t":"Selección y orden",
+ "x":"Por norma se preparan <b>dos planes</b> y se ejecuta <b>primero el de menor espacio y tiempo</b>, luego el mayor.<br>Seguro + estable → A (20′) y B (10′). Seguro + inestable → B (10′) y Emergencia (3′). Inseguro o riesgo vital → <b>solo Emergencia</b>.<br>Con varias víctimas, triaje consensuado entre rescate y sanitarios; decide el mando de bomberos.",
+ "q":[
+  ["Si hay dos planes, ¿cuál se ejecuta primero?",["El de menor espacio y tiempo","El de mayor espacio","El que elija el sanitario"],0],
+  ["Con entorno seguro y víctima inestable, ¿qué planes se preparan?",["B y Emergencia","A y B","Solo A"],0],
+  ["Si el entorno es seguro y el paciente estable, ¿qué planes se usan?",["A y B","B y Emergencia","Emergencia","A y Emergencia"],0,"n"],
+  ["Con entorno seguro y víctima estable, ¿qué planes se preparan?",["Plan A (20 min) y plan B (10 min)","Plan B (10 min) y plan de emergencia (3 min)","Solo el plan de emergencia"],0,"n"],
+  ["Según el procedimiento unificado de rescate en accidentes de tráfico DGT-APRAT, en la selección y desarrollo de planes de excarcelación, cuando se han elegido dos planes distintos, el procedimiento establece que:",["Debe ejecutarse primero el plan de mayor espacio para garantizar la alineación espinal.","Debe desarrollarse inicialmente el plan de menor espacio y menor tiempo de ejecución.","Ambos planes deben desarrollarse simultáneamente por equipos independientes."],1,"n","B26-31"]]}]},
+
+{"nv":3,"t":"Extracción","c":[
+{"t":"Claves de la extracción",
+ "x":"Tres claves: <b>posicionamiento, comunicación y coordinación</b>.<br>La mejor extracción no es la más rápida, sino la que se ajusta a la víctima. Durante la extracción <b>dirige el mando sanitario</b>, y los movimientos los ordena <b>quien controla la cabeza</b>.<br>Órdenes: «preparados… (acción)… tensión… ya». Cualquiera puede decir <b>STOP</b>.<br>Toda víctima de un accidente importante tiene lesión de columna hasta que se demuestre radiológicamente lo contrario.",
+ "q":[
+  ["¿Quién da las órdenes de movimiento durante la extracción?",["Quien controla la cabeza de la víctima","El mando de bomberos","El conductor de la ambulancia"],0],
+  ["¿Qué palabra detiene la manipulación si alguien no está preparado?",["STOP","ALTO","YA"],0],
+  ["Las tres claves de la extracción son posicionamiento, comunicación y…",["Coordinación","Rapidez","Fuerza","Seguridad"],0,"n"],
+  ["¿Quién dirige la extracción del paciente?",["El mando sanitario","El mando de bomberos","El conductor","La ATGC"],0,"n"]]},
+
+{"t":"Salidas y ángulos",
+ "x":"Se busca el ángulo <b>0º</b> del eje espinal.<br><b>Conductor o acompañante</b>: portón trasero <b>0º</b> → puerta trasera del mismo lado <b>25º</b> → trasera contraria <b>60º</b> → delanteras <b>90º</b>.<br><b>Asientos traseros</b>: portón 0º → delantera del mismo lado <b>20º</b> → delantera contraria 60º → traseras 90º.<br>Víctima sobre el techo: puede haber dos salidas a 0º (cabeza y pies). Si la víctima es <b>inestable</b>, prima el tiempo sobre el ángulo 0º.",
+ "i":"img/t20-porton.webp",
+ "ic":"Extracción por el portón trasero",
+ "q":[
+  ["¿Por dónde se extrae al conductor con ángulo 0º?",["Por el portón trasero","Por su puerta","Por la puerta trasera del mismo lado"],0],
+  ["La extracción del conductor por la puerta trasera de su mismo lado supone un ángulo de…",["25º","60º","90º"],0],
+  ["Para un ocupante trasero, la puerta delantera del mismo lado supone…",["20º","25º","90º"],0],
+  ["Para un ocupante de los asientos traseros, la salida con ángulo 0º es:",["El portón trasero","La puerta delantera del mismo lado","La puerta trasera de su lado"],0,"n"],
+  ["En el orden de salidas del rescate, ¿a cuántos grados se abre después la puerta trasera contraria?",["60º","25º","90º","0º"],0,"n"],
+  ["En el orden de salidas del rescate, ¿a cuántos grados se abren después las puertas delanteras?",["90º","60º","25º","45º"],0,"n"]]},
+
+{"t":"Técnicas de manejo",
+ "x":"<b>Tracción axilar</b>: para abatir o cortar el respaldo; 3 rescatadores más el de la tabla.<br><b>Rotación sentado</b>: salida por las puertas delanteras girando 90º; 4 + tabla; pies siempre hacia fuera.<br><b>Elevación en decúbito supino</b>: 4 + tabla.<br><b>Puente holandés</b>: todos los rescatadores <b>mirando a la cintura</b> de la víctima; 4 + tabla.<br><b>Maniobra de Rautek</b>: extracción rápida sin material.",
+ "i":"img/t20-puente.webp",
+ "ic":"Puente holandés",
+ "q":[
+  ["En el puente holandés, ¿hacia dónde miran los rescatadores?",["La cintura de la víctima","La cabeza","Los pies"],0],
+  ["¿Para qué se usa la tracción axilar?",["Para abatir o cortar el respaldo de la víctima","Para girar a la víctima 90º y sacarla por la puerta delantera","Para extraerla por el techo en decúbito supino"],0],
+  ["En la tracción axilar, además de los tres rescatadores, ¿quién interviene?",["El de la tabla","El sanitario","El conductor","El mando"],0,"n"],
+  ["En la rotación sentado, ¿cuántos grados se gira al paciente?",["90º","180º","45º","30º"],0,"n"],
+  ["En la introducción de la tabla espinal por la zona de los pies de la víctima son necesarios 4 rescatadores más el que introduce la tabla. ¿Qué rescatador se coloca por encima de la víctima en la zona pélvica, con una pierna a cada lateral del accidentado, mirando en dirección a la pelvis y cogiéndolo de la misma?",["Tercer rescatador.","Primer rescatador.","Segundo rescatador."],0,"n","B26-36"]]}]},
+
+{"nv":2,"t":"Ampliación: acciones finales","c":[
+{"t":"Acciones finales tras el rescate",
+ "x":"<b>Reconocimiento perimetral</b>: el mando asigna bomberos para descartar víctimas despedidas del vehículo (sobre todo tras vueltas de campana); fijarse en ropa, sillas infantiles… y preguntar a las víctimas si iban solas.<br><b>Recogida de datos</b> para el parte (documentación de víctimas y vehículo), que se comparte con las fuerzas de seguridad; se mantiene la estabilización.<br><b>Limpieza de calzada</b>: si hay <b>fallecidos</b> no se modifica la escena hasta que terminen los agentes y el <b>juez</b>; después, retirar restos, desengrasante y agua a presión.<br><b>Recuperación de material</b> cuanto antes y vuelta a la normalidad en el parque.",
+ "q":[
+  ["¿Cuándo se puede limpiar la calzada si hay víctimas mortales?",["Cuando la autoridad judicial haya terminado su labor","Inmediatamente","Nunca la limpian los bomberos"],0],
+  ["¿Para qué sirve el reconocimiento perimetral?",["Para descartar víctimas despedidas del vehículo","Para medir el accidente","Para buscar fugas de combustible"],0],
+  ["¿Con quién se comparten los datos recogidos para el parte del accidente?",["Con las fuerzas de seguridad","Con las compañías de seguros","Con los medios de comunicación"],0,"n"]]}]}]}

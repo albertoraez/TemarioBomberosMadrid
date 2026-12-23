@@ -1,0 +1,218 @@
+{
+"id":8,"b":1,"n":"Prevención de Riesgos Laborales","s":"Ley 31/1995: objeto y definiciones, derechos y obligaciones, servicios de prevención, consulta y participación y obligaciones de fabricantes",
+"L":[
+{"nv":1,"t":"Objeto, ámbito y definiciones (arts. 1–4)","c":[
+{"t":"Arts. 1 y 2. Normativa y objeto",
+ "x":"La normativa de prevención la forman la <b>Ley 31/1995</b>, sus normas de desarrollo y cualquier otra norma, legal o convencional, con medidas preventivas en el ámbito laboral.<br><b>Objeto</b>: promover la <b>seguridad y la salud de los trabajadores</b> aplicando medidas para prevenir los riesgos derivados del trabajo.<br>Sus disposiciones laborales son <b>Derecho necesario mínimo indisponible</b>: los <b>convenios colectivos</b> pueden <b>mejorarlas y desarrollarlas</b>.",
+ "q":[
+  ["Las disposiciones laborales de la Ley 31/1995 tienen carácter de…",["Derecho necesario mínimo indisponible","Derecho dispositivo","Recomendación técnica"],0],
+  ["¿Qué pueden hacer los convenios colectivos con la Ley 31/1995?",["Mejorarla y desarrollarla","Rebajar sus mínimos","Dejarla sin efecto"],0],
+  ["La Ley de Prevención de Riesgos Laborales es la…",["Ley 31/1995","Ley 39/2015","Ley 7/1985","Ley 22/2006"],0,"f"],
+  ["Según el art. 2 LPRL, la ley tiene por objeto:",["Promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas para prevenir los riesgos derivados del trabajo","Regular las prestaciones de la Seguridad Social por accidente de trabajo y enfermedad profesional","Sancionar a las empresas que incumplan las normas de seguridad en el trabajo"],0,"n"]]},
+
+{"t":"Art. 3. Ámbito de aplicación",
+ "x":"Se aplica a las relaciones laborales del Estatuto de los Trabajadores y a las relaciones <b>administrativas o estatutarias</b> del personal de las Administraciones Públicas, y a las <b>cooperativas</b> con socios trabajadores.<br><b>No se aplica</b> en las actividades cuyas particularidades lo impidan en: <b>policía, seguridad y resguardo aduanero</b>; <b>servicios operativos de protección civil</b> y peritaje forense en casos de <b>grave riesgo, catástrofe y calamidad pública</b>; <b>Fuerzas Armadas</b> y actividades militares de la Guardia Civil. Aun así, la ley <b>inspirará</b> su normativa específica.",
+ "q":[
+  ["Los servicios operativos de protección civil quedan fuera de la Ley 31/1995…",["En los casos de grave riesgo, catástrofe y calamidad pública","En todo caso, por su propia naturaleza","Solo durante las labores de extinción de incendios"],0],
+  ["La Ley 31/1995, ¿se aplica al personal funcionario de las Administraciones Públicas?",["Sí, con sus peculiaridades","No, nunca","Solo al personal laboral"],0],
+  ["Según el art. 3 LPRL, la ley se aplica:",["Las dos son correctas","A las relaciones laborales del Estatuto de los Trabajadores","A las relaciones administrativas o estatutarias del personal al servicio de las Administraciones Públicas"],0,"n"],
+  ["Según el art. 3 LPRL, ¿en qué ámbitos no se aplica la ley cuando lo impidan sus particularidades?",["Policía, seguridad y resguardo aduanero, y servicios operativos de protección civil y peritaje forense en catástrofes","Sanidad, educación y servicios sociales en situaciones de emergencia","Fuerzas Armadas en tiempo de paz y servicios de extinción de incendios en general"],0,"n"],
+  ["En las actividades de protección civil y emergencias, la LPRL…",["Inspirará la normativa específica que se dicte para regular su protección","Se aplicará íntegramente, sin excepciones","No tendrá ninguna aplicación, ni siquiera supletoria"],0,"d"]]},
+
+{"t":"Art. 4. Definiciones (I)",
+ "x":"<b>Prevención</b>: actividades o medidas en todas las fases de la actividad de la empresa para evitar o disminuir los riesgos del trabajo.<br><b>Riesgo laboral</b>: posibilidad de que un trabajador sufra un daño derivado del trabajo. Su gravedad se valora con la <b>probabilidad</b> y la <b>severidad</b> del daño.<br><b>Daños derivados del trabajo</b>: enfermedades, patologías o lesiones con motivo u ocasión del trabajo.<br><b>Riesgo grave e inminente</b>: probable racionalmente que se materialice en un <b>futuro inmediato</b> y pueda suponer un daño grave.",
+ "q":[
+  ["Para calificar la gravedad de un riesgo se valoran conjuntamente…",["La probabilidad y la severidad del daño","El coste y el tiempo","El número de trabajadores"],0],
+  ["El riesgo que es racionalmente probable que se materialice en un futuro inmediato y cause daño grave es el riesgo…",["Grave e inminente","Potencialmente peligroso","Leve"],0],
+  ["Según el art. 4 LPRL, se entiende por prevención:",["El conjunto de actividades o medidas adoptadas en todas las fases de actividad de la empresa para evitar o disminuir los riesgos del trabajo","El conjunto de medidas adoptadas tras un accidente para evitar que se repita","La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo"],0,"n"],
+  ["Según el art. 4 LPRL, ¿cómo se valora la gravedad de un riesgo?",["Valorando conjuntamente la probabilidad de que se produzca el daño y la severidad del mismo","Valorando el coste económico del daño y su duración","Valorando el número de trabajadores expuestos y su antigüedad"],0,"n"],
+  ["Riesgo laboral es la posibilidad de que un trabajador sufra un…",["Daño derivado del trabajo","Accidente no laboral","Perjuicio económico","Despido"],0,"d"],
+  ["La Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, define en su artículo 4, a efectos de esta Ley y de las normas que la desarrollen, qué se entiende por prevención:",["El conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo.","Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.","La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo."],0,"n","B26-92"]]},
+
+{"t":"Art. 4. Definiciones (II)",
+ "x":"<b>Potencialmente peligrosos</b>: procesos, equipos o productos que, sin medidas preventivas específicas, originan riesgos.<br><b>Equipo de trabajo</b>: cualquier máquina, aparato, instrumento o instalación usada en el trabajo.<br><b>Condición de trabajo</b>: característica del trabajo con influencia significativa en los riesgos (locales y equipos, agentes físicos, químicos y biológicos, procedimientos y organización).<br><b>EPI</b>: equipo destinado a ser llevado o sujetado por el trabajador para protegerle de uno o varios riesgos, incluidos complementos y accesorios.",
+ "q":[
+  ["Según la Ley 31/1995, una máquina, aparato, instrumento o instalación usada en el trabajo es un…",["Equipo de trabajo","Equipo de protección individual","Producto peligroso"],0],
+  ["Un equipo destinado a ser llevado o sujetado por el trabajador para protegerle es un…",["EPI","Equipo de trabajo","Medio de protección colectiva"],0],
+  ["Según el art. 4 LPRL, ¿qué se entiende por equipo de trabajo?",["Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo","Cualquier equipo destinado a ser llevado por el trabajador para protegerle","Cualquier máquina o instalación fija de la empresa, excluidas las herramientas"],0,"n"],
+  ["Según el art. 4 LPRL, ¿qué es un equipo de protección individual?",["Cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos","Cualquier medida técnica que protege simultáneamente a varios trabajadores","Cualquier máquina, aparato o instalación utilizada en el trabajo"],0,"n"]]}]},
+
+{"nv":1,"t":"Inspección y participación (arts. 9 y 12)","c":[
+{"t":"Art. 9. Inspección de Trabajo",
+ "x":"Corresponde a la <b>Inspección de Trabajo y Seguridad Social</b> la vigilancia y control de la normativa de prevención. Funciones: vigilar y proponer sanciones, asesorar a empresas y trabajadores, informar a los <b>Juzgados de lo Social</b> en accidentes y enfermedades profesionales, informar a la autoridad laboral de accidentes <b>mortales, muy graves o graves</b>, comprobar los servicios de prevención y <b>ordenar la paralización inmediata</b> de trabajos ante riesgo grave e inminente.<br>En la AGE, el asesoramiento técnico lo presta el <b>INSST</b> (antes INSHT).",
+ "q":[
+  ["¿Quién puede ordenar la paralización inmediata de trabajos por riesgo grave e inminente según el art. 9?",["El inspector de Trabajo","El delegado de prevención","El comité de seguridad y salud"],0],
+  ["La vigilancia y control de la normativa de prevención corresponde a…",["La Inspección de Trabajo y Seguridad Social","El servicio de prevención","La mutua"],0],
+  ["Según el art. 9 LPRL, corresponde a la Inspección de Trabajo y Seguridad Social:",["Ordenar la paralización inmediata de trabajos cuando advierta un riesgo grave e inminente","Imponer directamente las penas por los delitos contra la seguridad de los trabajadores","Las dos son correctas"],0,"n"],
+  ["La Inspección informa a los Juzgados de lo Social en…",["Los accidentes de trabajo y las enfermedades profesionales","Los despidos y las sanciones disciplinarias","Los conflictos colectivos y las huelgas"],0,"n"]]},
+
+{"t":"Art. 12. Participación",
+ "x":"La participación de empresarios y trabajadores, a través de las organizaciones <b>empresariales y sindicales más representativas</b>, en la planificación, programación, organización y control de la prevención es <b>principio básico</b> de la política de prevención.",
+ "q":[
+  ["La participación de empresarios y trabajadores en la política preventiva se hace a través de…",["Las organizaciones empresariales y sindicales más representativas","Los Delegados de Prevención y los Comités de Seguridad y Salud","Las Mutuas Colaboradoras con la Seguridad Social"],0],
+  ["La participación en prevención se hace a través de las organizaciones empresariales y sindicales…",["Más representativas","Mayoritarias","Locales","Públicas"],0,"n"],
+  ["Según el art. 12 LPRL, la participación de empresarios y trabajadores en las actuaciones preventivas es:",["Principio básico de la política de prevención","Una facultad discrecional de la autoridad laboral","Obligatoria solo en empresas de más de 50 trabajadores"],0,"n"],
+  ["Según el art. 12 LPRL, la participación de empresarios y trabajadores alcanza a la planificación, la programación, la organización y:",["El control de la prevención","La sanción de los incumplimientos","La fijación de los salarios"],0,"n"]]}]},
+
+{"nv":1,"t":"Derecho a la protección y principios (arts. 14–15)","c":[
+{"t":"Art. 14. Derecho a la protección",
+ "x":"Los trabajadores tienen derecho a una <b>protección eficaz</b>, con el correlativo <b>deber del empresario</b> (y de las Administraciones con su personal).<br>Incluye: información, consulta y participación, formación, <b>paralización</b> ante riesgo grave e inminente y <b>vigilancia de la salud</b>.<br>Las obligaciones de los trabajadores o el concierto con entidades especializadas <b>no eximen</b> al empresario.<br>El coste de las medidas de seguridad <b>no recaerá en modo alguno</b> sobre los trabajadores.",
+ "q":[
+  ["El coste de las medidas de seguridad y salud en el trabajo…",["No puede recaer en modo alguno sobre los trabajadores","Se reparte al 50 %","Lo paga el trabajador si es su EPI"],0],
+  ["Concertar la prevención con una entidad especializada, ¿exime al empresario de su deber?",["No","Sí, totalmente","Sí, si es una mutua"],0],
+  ["Según el art. 14 LPRL, el derecho de los trabajadores a una protección eficaz incluye:",["Las dos son correctas","La información, consulta y participación, y la formación en materia preventiva","La paralización de la actividad en caso de riesgo grave e inminente y la vigilancia de su estado de salud"],0,"n"],
+  ["El deber de protección también corresponde a las Administraciones respecto de…",["Su personal","Los ciudadanos","Los contratistas","Los visitantes"],0,"n"]]},
+
+{"t":"Art. 15. Principios de la acción preventiva",
+ "x":"a) <b>Evitar</b> los riesgos · b) <b>evaluar</b> los que no se puedan evitar · c) <b>combatirlos en su origen</b> · d) <b>adaptar el trabajo a la persona</b> (atenuar el trabajo monótono y repetitivo) · e) tener en cuenta la <b>evolución de la técnica</b> · f) <b>sustituir</b> lo peligroso por lo que entrañe poco o ningún peligro · g) <b>planificar</b> la prevención · h) anteponer la <b>protección colectiva a la individual</b> · i) dar las debidas <b>instrucciones</b>.<br>Las medidas deben prever las <b>distracciones o imprudencias no temerarias</b> del trabajador.",
+ "q":[
+  ["¿Cuál es el primer principio de la acción preventiva?",["Evitar los riesgos","Evaluar los riesgos","Dar instrucciones"],0],
+  ["Según el art. 15 LPRL, ¿qué prioridad tiene la protección colectiva?",["Se antepone a la individual","Es posterior a la individual","Es equivalente a la individual"],0],
+  ["Según el art. 15 LPRL, ¿qué imprudencias deben prever las medidas preventivas?",["No temerarias","Temerarias","Dolosas"],0],
+  ["Según el art. 15 LPRL, ¿cuál de estos es un principio general de la acción preventiva?",["Anteponer la protección colectiva a la individual","Anteponer la protección individual a la colectiva","Evaluar todos los riesgos antes de intentar evitarlos"],0,"n"],
+  ["Adaptar el trabajo a la persona implica atenuar el trabajo…",["Monótono y repetitivo","Peligroso","Nocturno","A turnos"],0,"n"],
+  ["Sustituir lo peligroso por lo que entrañe poco o ningún peligro es el principio…",["f)","e)","d)","g)"],0,"d"],
+  ["Combatir los riesgos en su origen y evitar los riesgos corresponden a los apartados…",["c) y a)","b) y a)","d) y b)","e) y c)"],0,"d"],
+  ["Según el artículo 15 de la Ley 31/1995, de Prevención de Riesgos Laborales, ¿cuál de los siguientes NO es un principio de la acción preventiva?",["Anteponer la protección individual a la colectiva","Combatir los riesgos en su origen","Tener en cuenta la evolución de la técnica"],0,"d"]]}]},
+
+{"nv":2,"t":"Plan, evaluación, equipos, información y formación (arts. 16–19)","c":[
+{"t":"Art. 16. Plan de prevención y evaluación",
+ "x":"La prevención se integra en la gestión de la empresa mediante un <b>plan de prevención</b> (estructura, responsabilidades, funciones, procedimientos y recursos).<br>Instrumentos esenciales: <b>evaluación de riesgos</b> y <b>planificación de la actividad preventiva</b>.<br>La <b>evaluación inicial</b> tiene en cuenta la actividad, los puestos y los trabajadores, y se actualiza cuando cambian las condiciones y tras daños para la salud.<br>La planificación incluye <b>plazo, responsables y recursos</b>. Si hay un daño, el empresario lleva a cabo una <b>investigación</b>.",
+ "q":[
+  ["¿Cuáles son los instrumentos esenciales para aplicar el plan de prevención?",["La evaluación de riesgos laborales y la planificación de la actividad preventiva","La vigilancia de la salud y la formación de los trabajadores","El concierto con un servicio de prevención ajeno y la auditoría"],0],
+  ["Según el art. 16 LPRL, ¿qué debe incluir la planificación de cada actividad preventiva?",["Plazo, responsables y recursos","Solo el presupuesto","La firma del inspector"],0],
+  ["Según el art. 16 LPRL, ¿en qué integra la prevención el plan de prevención?",["La gestión de la empresa","El convenio","El Comité","La Inspección"],0,"n"],
+  ["Según el art. 16 LPRL, la evaluación inicial de riesgos se actualizará:",["Cuando cambien las condiciones de trabajo","Solo cuando lo requiera expresamente la Inspección de Trabajo y Seguridad Social","Las dos son correctas"],0,"n"],
+  ["Según el artículo 16.1 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, la integración de la actividad preventiva en la empresa:",["Se limitará a los puestos de trabajo identificados como de riesgo grave e inminente en la evaluación inicial, sin perjuicio de las medidas de coordinación que deban adoptarse cuando concurran varios empresarios en un mismo centro de trabajo.","Deberá producirse en el sistema general de gestión de la empresa, tanto en el conjunto de sus actividades como en todos los niveles jerárquicos de esta, a través de la implantación y aplicación de un plan de prevención de riesgos laborales.","Corresponderá al servicio de prevención propio o ajeno designado por el empresario, que será el responsable exclusivo de la elaboración, aplicación y seguimiento del plan de prevención en todos los niveles de la organización."],1,"n","B26-12"]]},
+
+{"t":"Art. 17. Equipos de trabajo y EPI",
+ "x":"Los equipos deben ser adecuados. Si tienen un riesgo específico, su uso se reserva a los <b>encargados</b> y la reparación y mantenimiento a trabajadores <b>específicamente capacitados</b>.<br>El empresario proporciona los <b>EPI adecuados</b> y vela por su uso. Los EPI se usan cuando los riesgos <b>no se puedan evitar o limitar</b> suficientemente con protección colectiva u organización del trabajo.",
+ "q":[
+  ["Según el art. 17 LPRL, ¿cuándo deben utilizarse los EPI?",["Cuando los riesgos no se puedan evitar o no puedan limitarse suficientemente por medios de protección colectiva u organización del trabajo","Siempre, como primera medida preventiva y antes de estudiar cualquier medio de protección colectiva u organizativo","Cuando el trabajador o sus representantes lo soliciten por escrito al empresario, aunque haya protección colectiva suficiente"],0],
+  ["Según el art. 17 LPRL, cuando un equipo de trabajo pueda presentar un riesgo específico, su utilización:",["Quedará reservada a los encargados de dicha utilización","Podrá realizarla cualquier trabajador con los EPI adecuados","Requerirá autorización previa de la Inspección de Trabajo"],0,"n"],
+  ["La reparación de equipos con riesgo específico solo la hacen trabajadores…",["Específicamente capacitados","Cualquiera","Externos","Designados por sorteo"],0,"n"]]},
+
+{"t":"Arts. 18 y 19. Información y formación",
+ "x":"<b>Art. 18</b>: el empresario informa de los riesgos, las medidas de protección y las medidas de emergencia. Si hay representantes, se informa a través de ellos, pero los <b>riesgos específicos del puesto</b> se informan <b>directamente a cada trabajador</b>. Debe consultar y permitir la participación.<br><b>Art. 19</b>: formación <b>teórica y práctica, suficiente y adecuada</b>, al contratar (cualquier modalidad), al cambiar de funciones o introducir nuevas tecnologías o equipos. Se imparte <b>dentro de la jornada</b> o descontando el tiempo, y <b>su coste nunca recae</b> en el trabajador.",
+ "q":[
+  ["Los riesgos específicos del puesto de trabajo se informan…",["Directamente a cada trabajador","Exclusivamente a través de los representantes de los trabajadores","Mediante el tablón de anuncios del centro de trabajo"],0],
+  ["Según los arts. 18 y 19 LPRL, ¿cuándo debe impartirse la formación preventiva?",["Dentro de la jornada de trabajo o, en su defecto, en otras horas pero con descuento del tiempo invertido","Fuera de la jornada de trabajo, sin coste para el trabajador","Dentro de la jornada solo para los trabajadores con contrato indefinido"],0],
+  ["Según el art. 19 LPRL, la formación en materia preventiva debe impartirse:",["Las dos son correctas","En el momento de la contratación, cualquiera que sea su modalidad o duración","Cuando se produzcan cambios en las funciones o se introduzcan nuevas tecnologías o cambios en los equipos"],0,"n"],
+  ["Según los arts. 18 y 19 LPRL, además de consultarles, ¿qué permite el empresario a los trabajadores?",["Participación de los trabajadores","Elección de EPI","Fijación de salarios","Contratación"],0,"n"],
+  ["A fin de dar cumplimiento al deber de protección establecido en la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, según el artículo 18, el empresario adoptará las medidas adecuadas para que los trabajadores reciban todas las informaciones necesarias en relación con:",["Los procedimientos de contratación y las modalidades de jubilación.","Los riesgos para la seguridad y la salud de los trabajadores en el trabajo, tanto aquellos que afecten a la empresa en su conjunto como a cada tipo de puesto de trabajo o función.","Las condiciones económicas del contrato de trabajo y las retribuciones salariales."],1,"n","B26-16"],
+  ["Según el artículo 19 de la Ley 31/1995, la formación en materia preventiva:",["Se impartirá dentro de la jornada de trabajo o, en su defecto, en otras horas pero descontando de aquella el tiempo invertido, y su coste no recaerá nunca sobre los trabajadores","Se impartirá fuera de la jornada de trabajo, salvo acuerdo con los representantes, y la empresa asumirá la mitad de su coste","Se impartirá dentro de la jornada de trabajo o en otras horas, sin descontar el tiempo invertido, y su coste podrá repartirse con los trabajadores"],0,"d"]]}]},
+
+{"nv":2,"t":"Riesgo grave e inminente y salud (arts. 21–22)","c":[
+{"t":"Art. 21. Riesgo grave e inminente",
+ "x":"El empresario debe <b>informar</b> lo antes posible, permitir <b>interrumpir la actividad</b> y abandonar el lugar, y no exigir reanudarla mientras persista el peligro.<br>El trabajador tiene <b>derecho a interrumpir</b> su actividad y abandonar el lugar si considera que hay riesgo grave e inminente para su vida o salud.<br>Si el empresario no actúa, los <b>representantes</b> pueden acordar <b>por mayoría</b> la <b>paralización</b> (o los Delegados de Prevención si no es posible reunirlos). Se comunica a la empresa y a la <b>autoridad laboral</b>, que en <b>24 horas</b> la anula o ratifica.<br>No hay perjuicio para ellos salvo <b>mala fe o negligencia grave</b>.",
+ "q":[
+  ["¿En qué plazo debe la autoridad laboral anular o ratificar la paralización acordada por los representantes?",["24 horas","48 horas","72 horas"],0],
+  ["¿Cómo acuerdan los representantes la paralización de la actividad?",["Por mayoría de sus miembros","Por unanimidad","Lo decide uno solo"],0],
+  ["El trabajador que paraliza por riesgo grave e inminente puede sufrir perjuicio si actuó con…",["Mala fe o negligencia grave","Cualquier error","Prisas"],0],
+  ["Según el art. 21 LPRL, ¿qué puede hacer el trabajador ante un riesgo grave e inminente?",["Interrumpir su actividad y abandonar el lugar","Seguir trabajando siempre","Pedir autorización","Esperar al jefe"],0,"n"],
+  ["El empresario no puede exigir reanudar la actividad mientras…",["Persista el peligro","Pase una hora","No se avise a la Inspección","No se pida informe"],0,"n"]]},
+
+{"t":"Art. 22. Vigilancia de la salud",
+ "x":"Es <b>periódica</b>, según los riesgos, y <b>voluntaria</b>: requiere el consentimiento del trabajador.<br><b>Excepciones</b> (previo informe de los representantes): cuando sea imprescindible para evaluar los efectos del trabajo en la salud, cuando su estado pueda ser un peligro para él o para otros, o cuando lo diga una ley.<br>Respeta la <b>intimidad, dignidad y confidencialidad</b>. Los resultados se comunican al trabajador. El empresario solo conoce las <b>conclusiones sobre la aptitud</b>, no los datos médicos.<br>Puede prolongarse <b>tras terminar la relación laboral</b>. La realiza personal sanitario con competencia acreditada.",
+ "q":[
+  ["Con carácter general, la vigilancia de la salud es…",["Voluntaria","Obligatoria siempre","Anual y obligatoria"],0],
+  ["¿Qué información de la vigilancia de la salud recibe el empresario?",["Las conclusiones sobre la aptitud para el puesto","El historial médico completo","Ninguna"],0],
+  ["Según el art. 22 LPRL, la vigilancia de la salud es voluntaria. Para imponerla en los casos excepcionales que prevé la ley hace falta informe previo de…",["Los representantes de los trabajadores","El servicio de prevención ajeno","La Inspección de Trabajo y Seguridad Social"],0],
+  ["Según el art. 22 LPRL, ¿cómo es la vigilancia de la salud?",["Periódica y voluntaria","Obligatoria siempre","Anual obligatoria","Solo inicial"],0,"n"],
+  ["Se puede imponer el reconocimiento (previo informe de los representantes) cuando el estado del trabajador pueda ser peligro para…",["El mismo trabajador, para los demás trabajadores o para otras personas relacionadas con la empresa","El propio trabajador, pero nunca para otras personas ni para los demás trabajadores de la empresa","La productividad de la empresa o el cumplimiento de los plazos acordados con sus clientes"],0,"d"]]}]},
+
+{"nv":2,"t":"Obligaciones de los trabajadores (art. 29)","c":[
+{"t":"Art. 29",
+ "x":"Cada trabajador vela por <b>su propia seguridad</b> y la de otras personas a las que afecte su actividad.<br>Debe: usar adecuadamente máquinas, herramientas y sustancias · usar correctamente los <b>medios y EPI</b> · <b>no anular</b> los dispositivos de seguridad · <b>informar de inmediato</b> a su superior directo y a los designados o al servicio de prevención · contribuir y <b>cooperar</b> con el empresario.<br>Incumplirlas es <b>incumplimiento laboral</b> (art. 58.1 ET) o <b>falta disciplinaria</b> para los funcionarios.",
+ "q":[
+  ["Ante una situación de riesgo, el trabajador debe informar de inmediato a…",["Su superior jerárquico directo y los trabajadores designados o, en su caso, el servicio de prevención","La Inspección de Trabajo y Seguridad Social y, en su caso, la autoridad laboral de la Comunidad","El Delegado de Prevención, la mutua y, en su caso, el sindicato más representativo"],0],
+  ["Para un funcionario, incumplir sus obligaciones preventivas se considera…",["Falta, de conformidad con su normativa sobre régimen disciplinario","Incumplimiento laboral sancionable conforme al Estatuto de los Trabajadores","Infracción administrativa sancionable por la Inspección de Trabajo"],0],
+  ["Según el art. 29 LPRL, los trabajadores deberán, de acuerdo con su formación y las instrucciones del empresario:",["Utilizar correctamente los medios y equipos de protección facilitados por el empresario","Desconectar los dispositivos de seguridad cuando dificulten el ritmo de trabajo","Las dos son correctas"],0,"n"],
+  ["Según el art. 29 LPRL, ¿qué está prohibido anular?",["Los dispositivos de seguridad existentes en los medios relacionados con su actividad","Las instrucciones del servicio de prevención ajeno","Las evaluaciones de riesgos de su puesto de trabajo"],0,"n"]]}]},
+
+{"nv":3,"t":"Servicios de prevención (arts. 30–32 bis)","c":[
+{"t":"Art. 30. Modalidades",
+ "x":"El empresario: <b>designa trabajadores</b>, constituye un <b>servicio de prevención propio</b> o lo <b>concierta con una entidad ajena</b>.<br>Los designados no sufren perjuicio, tienen garantías de representantes y deben guardar <b>sigilo profesional</b>.<br>El <b>empresario puede asumirlo personalmente</b> en empresas de <b>hasta 10 trabajadores</b>, o hasta <b>25</b> si hay un <b>único centro</b>, si trabaja habitualmente en él y tiene capacidad.<br>Si no concierta un servicio ajeno, se somete a <b>auditoría externa</b>. Si la autorización de auditoría no se resuelve en plazo, se entiende <b>desestimada</b>.",
+ "q":[
+  ["¿Hasta cuántos trabajadores puede el empresario asumir personalmente la prevención, con carácter general?",["10","25","50"],0],
+  ["El empresario con un único centro puede asumir la prevención hasta…",["25 trabajadores","50 trabajadores","100 trabajadores"],0],
+  ["El empresario que no concierta un servicio de prevención ajeno debe someterse a…",["Una auditoría externa","Una inspección mensual","Nada más"],0],
+  ["El empresario puede asumir personalmente la prevención en empresas de hasta…",["10 trabajadores","25 trabajadores","50 trabajadores","5 trabajadores"],0,"n"],
+  ["Según el art. 30 LPRL, el empresario organizará los recursos para las actividades preventivas:",["Designando trabajadores, constituyendo un servicio de prevención propio o concertándolo con una entidad especializada","Designando trabajadores, sin posibilidad de concertar el servicio con una entidad ajena","Concertándolo en todo caso con una mutua colaboradora con la Seguridad Social"],0,"n"],
+  ["Según el art. 30 LPRL, ¿qué deber tienen los trabajadores designados?",["Sigilo profesional","Reserva política","Silencio sindical","Secreto de sumario"],0,"d"]]},
+
+{"t":"Art. 31. Servicios de prevención",
+ "x":"Conjunto de <b>medios humanos y materiales</b> para las actividades preventivas. Asesora en: plan de prevención, evaluación de riesgos, planificación, información y formación, <b>primeros auxilios y planes de emergencia</b> y <b>vigilancia de la salud</b>.<br>Es <b>interdisciplinario</b>; sus medios dependen del tamaño de la empresa, los tipos de riesgo y su distribución.<br>Las entidades ajenas necesitan <b>acreditación única</b> de la autoridad laboral, válida en toda España, y un <b>seguro</b>. El silencio en la acreditación es <b>desestimatorio</b>.",
+ "q":[
+  ["Según el art. 31 LPRL, ¿qué carácter tiene el servicio de prevención?",["Interdisciplinario","Exclusivamente médico","Exclusivamente técnico"],0],
+  ["Si la acreditación de un servicio de prevención ajeno no se resuelve en plazo, se entiende…",["Desestimada","Estimada","Prorrogada"],0],
+  ["Según el art. 31 LPRL, el servicio de prevención:",["Tendrá carácter interdisciplinario","Tendrá carácter exclusivamente sanitario","Estará formado por un único técnico de prevención"],0,"n"],
+  ["La acreditación de una entidad que actúa como servicio de prevención ajeno es:",["Única y válida en toda España","Distinta en cada Comunidad Autónoma","Necesaria solo para empresas de construcción"],0,"n"]]},
+
+{"t":"Arts. 32 y 32 bis",
+ "x":"<b>Art. 32</b>: las <b>Mutuas Colaboradoras</b> con la Seguridad Social <b>no pueden</b> actuar como servicios de prevención ajenos.<br><b>Art. 32 bis. Recursos preventivos</b>: su presencia es necesaria cuando los riesgos se agravan por <b>operaciones concurrentes</b>, en actividades <b>peligrosas o con riesgos especiales</b>, o cuando lo requiera la <b>Inspección</b>. Pueden ser trabajadores designados, miembros del servicio propio o del ajeno, o trabajadores con formación de <b>nivel básico</b> como mínimo. Permanecen en el centro mientras dure la situación.",
+ "q":[
+  ["¿Pueden las Mutuas Colaboradoras actuar como servicio de prevención ajeno?",["No","Sí","Solo en empresas pequeñas"],0],
+  ["Un trabajador asignado como recurso preventivo sin ser designado necesita formación preventiva, como mínimo, de nivel…",["Básico","Intermedio","Superior"],0],
+  ["Según el art. 32 bis LPRL, la presencia de recursos preventivos es necesaria:",["Las dos son correctas","Cuando los riesgos puedan verse agravados por la concurrencia de operaciones diversas","Cuando se realicen actividades o procesos considerados peligrosos o con riesgos especiales"],0,"n"],
+  ["Los recursos preventivos son necesarios cuando los riesgos se agravan por…",["Operaciones concurrentes","Presión social","El horario","La formación"],0,"n"]]}]},
+
+{"nv":3,"t":"Consulta y participación (arts. 33–36)","c":[
+{"t":"Arts. 33 y 34",
+ "x":"<b>Art. 33</b>: el empresario consulta <b>con la debida antelación</b>: planificación y organización del trabajo y nuevas tecnologías, organización de la prevención (incluido el servicio externo), designación de trabajadores para <b>emergencias</b>, procedimientos de información y documentación, la formación y cualquier acción con efectos sustanciales. Si hay representantes, se consulta con ellos.<br><b>Art. 34</b>: en empresas o centros de <b>6 o más trabajadores</b>, la participación se canaliza a través de los representantes y la representación especializada.",
+ "q":[
+  ["¿Desde cuántos trabajadores la participación se canaliza a través de representantes?",["6 o más","10 o más","50 o más"],0],
+  ["El empresario consulta con la debida antelación la designación de trabajadores para…",["Emergencias","Vacaciones","Turnos","Ascensos"],0,"n"],
+  ["Según el artículo 34 de la Ley 31/1995, en las empresas o centros de trabajo que cuenten con seis o más trabajadores, la participación de estos se canalizará:",["A través de sus representantes y de la representación especializada","Directamente por cada trabajador","A través del servicio de prevención ajeno"],0,"d"]]},
+
+{"t":"Art. 35. Delegados de Prevención",
+ "x":"Representantes con funciones específicas en prevención, designados <b>por y entre los representantes</b> del personal.<br>Hasta <b>30</b> trabajadores: el <b>Delegado de Personal</b>. De <b>31 a 49</b>: <b>1</b>, elegido entre los Delegados de Personal.<br>50–100: <b>2</b> · 101–500: <b>3</b> · 501–1.000: <b>4</b> · 1.001–2.000: <b>5</b> · 2.001–3.000: <b>6</b> · 3.001–4.000: <b>7</b> · más de 4.000: <b>8</b>.<br>Contratos de más de un año cuentan como fijos. Los de hasta un año: cada <b>200 días</b> trabajados o fracción = un trabajador.",
+ "q":[
+  ["¿Cuántos Delegados de Prevención corresponden a una empresa de 300 trabajadores?",["3","2","4"],0],
+  ["En una empresa de 25 trabajadores, el Delegado de Prevención es…",["El Delegado de Personal","Elegido por la empresa","No existe"],0],
+  ["¿Cuál es el número máximo de Delegados de Prevención?",["8","10","6"],0],
+  ["Para contratos de hasta un año, cada cuántos días trabajados se computa un trabajador más?",["200","365","100"],0],
+  ["Según el art. 35 LPRL, en las empresas de 31 a 49 trabajadores habrá:",["Un Delegado de Prevención, elegido por y entre los Delegados de Personal","Dos Delegados de Prevención, elegidos por y entre los Delegados de Personal","El propio Delegado de Personal, sin necesidad de elección"],0,"f"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 31 a 49 trabajadores?",["1 Delegado de Prevención","2","3","Ninguno"],0,"n"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 50 a 100 trabajadores?",["2 Delegados","1","3","4"],0,"n"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 101 a 500 trabajadores?",["3 Delegados","2","4","5"],0,"d"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 501 a 1.000 trabajadores?",["4 Delegados","3","5","6"],0,"d"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 1.001 a 2.000 trabajadores?",["5 Delegados","4","6","7"],0,"d"],
+  ["Según el art. 35 LPRL, ¿cuántos Delegados de Prevención hay de 2.001 a 3.000 trabajadores?",["6 Delegados","5","7","8"],0,"d"],
+  ["En una empresa de 1000 trabajadores se elegirán…",["2 Delegados de Prevención","3 Delegados de Prevención","4 Delegados de Prevención"],2,"n","E26-14"]]},
+
+{"t":"Art. 36. Competencias de los Delegados",
+ "x":"Colaborar con la dirección, promover la cooperación, <b>ser consultados</b> antes de las decisiones del art. 33 y <b>vigilar y controlar</b> el cumplimiento. Si no hay Comité, asumen sus competencias.<br>Facultades: acompañar a técnicos e inspectores, acceder a información, presentarse en el lugar de un daño <b>aun fuera de su jornada</b>, visitar los lugares de trabajo, proponer medidas y proponer la <b>paralización</b>.<br>Sus informes: en <b>15 días</b> (o el tiempo imprescindible si el riesgo es inminente). La negativa del empresario a sus propuestas debe ser <b>motivada</b>.",
+ "q":[
+  ["¿En qué plazo deben emitir sus informes los Delegados de Prevención?",["15 días","10 días","1 mes"],0],
+  ["La decisión negativa del empresario a las medidas propuestas por el Delegado debe ser…",["Motivada","Verbal","Comunicada a la Inspección"],0],
+  ["Según el art. 36 LPRL, ¿qué hacen los Delegados de Prevención si no hay Comité de Seguridad y Salud?",["Asumen sus competencias","No pueden actuar","Pasan a la empresa","Pasan a la Mutua"],0,"n"],
+  ["Según el art. 36 LPRL, ¿a quiénes pueden acompañar los Delegados de Prevención?",["Técnicos e inspectores","Concejales","Periodistas","Auditores"],0,"n"]]}]},
+
+{"nv":3,"t":"Comité de Seguridad y Salud y fabricantes (arts. 38–41)","c":[
+{"t":"Art. 38. Comité de Seguridad y Salud",
+ "x":"Órgano <b>paritario y colegiado</b> de participación para la consulta regular de la prevención.<br>Obligatorio en empresas o centros de <b>50 o más trabajadores</b>. Lo forman los <b>Delegados de Prevención</b> y el empresario o sus representantes <b>en igual número</b>.<br>Con <b>voz pero sin voto</b>: delegados sindicales, responsables técnicos de prevención y, si se pide, trabajadores cualificados y técnicos externos.<br>Se reúne <b>trimestralmente</b> y cuando lo pida una de las partes. Puede crearse un <b>Comité Intercentros</b>.",
+ "q":[
+  ["¿A partir de cuántos trabajadores se constituye el Comité de Seguridad y Salud?",["50","30","100"],0],
+  ["¿Con qué periodicidad se reúne el Comité de Seguridad y Salud?",["Trimestralmente","Mensualmente","Semestralmente"],0],
+  ["Según el art. 38 LPRL, ¿cómo participan los delegados sindicales en el Comité de Seguridad y Salud?",["Con voz pero sin voto","Con voz y voto","No participan"],0],
+  ["El Comité de Seguridad y Salud es obligatorio en centros de…",["50 o más trabajadores","25 o más","100 o más","10 o más"],0,"n"],
+  ["Según el art. 38 LPRL, ¿qué tipo de órgano es el Comité de Seguridad y Salud?",["Paritario y colegiado","Unipersonal","Jerárquico","Consultivo externo"],0,"n"],
+  ["En el Comité participan con voz pero sin voto…",["Delegados sindicales y responsables técnicos de prevención","Los Delegados de Prevención","El empresario","Los trabajadores designados con voto"],0,"d"],
+  ["El Comité se compone de los Delegados de Prevención y…",["El empresario o sus representantes en igual número","Un número menor de empresarios","Los sindicatos","La Inspección"],0,"d"],
+  ["Señale la opción CORRECTA en relación con el Comité de Seguridad y Salud regulado en la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales:",["Se constituirá un Comité de Seguridad y Salud en todas las empresas o centros de trabajo que cuenten con 30 o más trabajadores","El Comité de Seguridad y Salud es el órgano paritario y colegiado de participación destinado a la consulta regular y periódica de las actuaciones de la empresa en materia de prevención de riesgos","El Comité de Seguridad y Salud se reunirá mensualmente y siempre que lo solicite alguna de las representaciones en el mismo"],1,"n","E26-13"]]},
+
+{"t":"Art. 39. Competencias del Comité",
+ "x":"Participar en la elaboración, puesta en práctica y evaluación de los planes y programas de prevención, y <b>promover iniciativas</b> de mejora.<br>Facultades: conocer la situación con <b>visitas</b>, conocer documentos e informes, analizar los <b>daños a la salud</b> y conocer e informar la <b>memoria y programación anual</b> de los servicios de prevención.",
+ "q":[
+  ["¿Qué documento de los servicios de prevención conoce e informa el Comité de Seguridad y Salud?",["La memoria y programación anual","El balance económico","Los contratos"],0],
+  ["Según el art. 39 LPRL, en el ejercicio de sus competencias el Comité de Seguridad y Salud está facultado para:",["Conocer directamente la situación relativa a la prevención de riesgos en el centro de trabajo, realizando las visitas oportunas","Paralizar las actividades de la empresa en caso de riesgo grave e inminente","Las dos son correctas"],0,"n"],
+  ["Según el art. 39 LPRL, el Comité de Seguridad y Salud analiza los daños producidos en la salud de los trabajadores para:",["Valorar sus causas y proponer medidas preventivas","Imponer sanciones al empresario","Fijar las indemnizaciones que correspondan"],0,"n"]]},
+
+{"t":"Art. 41. Fabricantes, importadores y suministradores",
+ "x":"Deben asegurar que máquinas, equipos y productos <b>no sean fuente de peligro</b> si se usan como recomiendan.<br>Los productos químicos se <b>envasan y etiquetan</b> identificando su contenido y riesgos.<br>Los de <b>elementos de protección</b> aseguran su efectividad e informan del tipo de riesgo, el nivel de protección y el uso y mantenimiento.<br>El empresario debe dar esa información a los trabajadores <b>en términos comprensibles</b>.",
+ "q":[
+  ["Los fabricantes de EPI deben informar del tipo de riesgo, del nivel de protección y…",["De la forma correcta de uso y mantenimiento","Del precio","De la fecha de fabricación únicamente"],0],
+  ["El empresario debe facilitar a los trabajadores la información de los fabricantes…",["En términos que resulten comprensibles para los mismos","Por escrito y con firma de recepción de cada trabajador","Solo cuando el trabajador lo solicite expresamente"],0],
+  ["Según el art. 41 LPRL, los fabricantes, importadores y suministradores de maquinaria están obligados a asegurar que esta no constituya una fuente de peligro:",["Siempre que sea instalada y utilizada en las condiciones, forma y para los fines recomendados por ellos","En cualquier condición de uso, aunque no se respeten sus recomendaciones","Durante el periodo de garantía legal del equipo"],0,"n"],
+  ["Según el art. 41 LPRL, ¿cómo deben presentarse los productos químicos?",["Envasarse y etiquetarse de forma que se identifique claramente su contenido y se determinen sus riesgos","Suministrarse con ficha de seguridad, sin necesidad de etiquetado en el envase","Almacenarse en recipientes metálicos homologados por la autoridad laboral"],0,"n"]]}]}]}

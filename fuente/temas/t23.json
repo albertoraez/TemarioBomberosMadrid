@@ -1,0 +1,176 @@
+{
+"id":23,"b":2,"n":"Mecánica: escape, lubricación, refrigeración y electricidad","s":"Manual VIII DGT: sistema de escape y contaminación, catalizadores, conducción económica, lubricación y aceites, refrigeración y sistemas eléctricos",
+"L":[
+{"nv":1,"t":"Escape y contaminación","c":[
+{"t":"El sistema de escape",
+ "x":"Recoge los gases de la combustión y los lleva al exterior sin perjudicar a personas ni medio ambiente: a <b>temperatura no peligrosa y baja velocidad</b>.<br>Partes: colector, tubería intermedia, <b>catalizador</b>, <b>sonda Lambda</b> y <b>silenciosos</b> (tabiques o tubos agujereados donde los gases pierden velocidad).",
+ "q":[
+  ["¿Cómo reducen el ruido los silenciosos?",["Haciendo que los gases choquen con tabiques o pasen por tubos agujereados y pierdan velocidad","Enfriando los gases con un circuito de refrigeración hasta que se condensa el vapor","Filtrando las partículas y el hollín en la cerámica porosa del catalizador"],0],
+  ["El escape expulsa los gases a temperatura no peligrosa y…",["Baja velocidad","Alta velocidad","Alta presión","Alto ruido"],0,"n"],
+  ["¿Cuál de estos elementos forma parte del sistema de escape?",["La sonda Lambda","El intercooler","El termostato"],0,"n"]]},
+
+{"t":"Gases de escape",
+ "x":"<b>No contaminantes</b>: nitrógeno (<b>78 %</b> del aire), oxígeno (<b>21 %</b>), vapor de agua e hidrógeno.<br><b>Contaminante no tóxico</b>: <b>CO₂</b> (efecto invernadero; cuanto más, mejor combustión).<br><b>Tóxicos</b> (~<b>1 %</b>): <b>CO</b> (mortal por encima del <b>0,3 %</b>), <b>HC</b>, <b>NOx</b> (smog fotoquímico) y <b>SO₂</b> (principal responsable de la <b>lluvia ácida</b>).",
+ "q":[
+  ["¿Qué gas es el principal responsable de la lluvia ácida?",["SO₂","CO₂","CO"],0],
+  ["¿Cómo se clasifica el CO₂ entre los gases de escape?",["Contaminante no tóxico","Tóxico","No contaminante"],0],
+  ["¿Qué concentración de CO resulta mortal?",["Superior al 0,3 %","Superior al 10 %","Cualquiera inferior al 0,01 %"],0],
+  ["¿Qué tipo de contaminante es el CO₂ en los gases de escape?",["Un contaminante no tóxico, que contribuye al efecto invernadero","Un gas tóxico, mortal por encima del 0,3 %","Un gas no contaminante, como el nitrógeno"],0,"n"],
+  ["¿Qué porcentaje de los gases de escape son tóxicos?",["1 %","10 %","30 %","50 %"],0,"n"],
+  ["De los gases de escape, el principal responsable de la lluvia ácida es:",["El dióxido de azufre (SO₂)","El monóxido de carbono (CO)","El dióxido de carbono (CO₂)"],0,"d"]]},
+
+{"t":"Catalizador y EGR",
+ "x":"Cerca del motor para estar caliente; rendimiento óptimo entre <b>400 y 700 ºC</b>. Monolito cerámico en panal (~70 celdillas/cm²). Reduce más del <b>95 %</b> de los gases tóxicos. Vida media de unos <b>150.000 km</b>.<br>El <b>catalizador de reducción</b> disminuye los <b>NOx</b> (típicos del diésel).<br>La válvula <b>EGR</b> recircula parte de los gases de escape a la admisión.",
+ "i":"img/t23-catalizador.webp",
+ "ic":"Catalizador",
+ "q":[
+  ["¿A qué temperatura rinde de forma óptima el catalizador?",["Entre 400 y 700 ºC","Entre 100 y 200 ºC","Por encima de 1.000 ºC"],0],
+  ["¿Qué válvula recircula gases de escape hacia la admisión?",["EGR","Lambda","Wastegate"],0],
+  ["¿Qué vida media tiene un catalizador?",["Unos 150.000 km","Unos 20.000 km","Toda la vida del vehículo"],0],
+  ["¿Entre qué temperaturas es óptimo el rendimiento del catalizador?",["400 y 700 ºC","100 y 200 ºC","1.000 y 1.500 ºC","50 y 100 ºC"],0,"n"],
+  ["¿Qué porcentaje de gases tóxicos reduce el catalizador?",["95 % de los gases tóxicos","50 %","70 %","20 %"],0,"n"],
+  ["¿Cuál es la vida media de un catalizador?",["150.000 km","50.000 km","300.000 km","15.000 km"],0,"n"],
+  ["¿Cuál es la razón por la que el catalizador debe instalarse cerca del motor?",["Para facilitar su sustitución, este protegido y pueda recoger los gases","Porque necesita de una alta presión para que tenga un óptimo rendimiento","Porque requiere alta temperatura para que tenga un óptimo rendimiento"],2,"n","E26-46"]]},
+
+{"t":"Conducción económica",
+ "x":"El motor produce contaminación <b>química, acústica, térmica y electromagnética</b>.<br>Conducción económica: <b>no derrochar carburante</b>. Frenazos, patinazos y acelerones queman combustible cuya potencia no se aprovecha.",
+ "q":[
+  ["¿Qué cuatro tipos de contaminación produce el motor?",["Química, acústica, térmica y electromagnética","Química, lumínica, visual y térmica","Solo química"],0],
+  ["Además de química, acústica y térmica, ¿qué otra contaminación produce el motor?",["Electromagnética","Visual","Lumínica","Radiactiva"],0,"n"],
+  ["Según el temario, los frenazos, patinazos y acelerones:",["Queman combustible cuya potencia no se aprovecha","Reducen el consumo si son breves","Solo afectan al desgaste de los neumáticos"],0,"n"],
+  ["Conducir de forma económica consiste, según el temario, en:",["No derrochar carburante","Circular siempre por debajo de 50 km/h","Llevar el motor siempre al máximo de vueltas"],0,"n"]]}]},
+
+{"nv":1,"t":"Lubricación","c":[
+{"t":"Necesidad y reparto de la energía",
+ "x":"Las piezas siempre tienen rugosidades: hay que lubricarlas.<br>Energía del carburante: <b>40 % aprovechable</b>, <b>27 % gases de escape</b>, <b>25 % refrigeración</b>, <b>8 % rozamientos</b>.<br>Lubricación a presión: mínimo unos <b>2 bar</b>, máximo unos <b>8 bar</b> (válvula limitadora). El aceite pasa por un <b>filtro</b>: con partículas sería abrasivo.",
+ "q":[
+  ["¿Qué porcentaje de la energía del carburante se aprovecha?",["Un 40 %","Un 80 %","Un 25 %"],0],
+  ["¿Qué porcentaje de la energía elimina el sistema de refrigeración?",["Un 25 %","Un 8 %","Un 40 %"],0],
+  ["¿Qué presión mínima debe tener el aceite?",["Unos 2 bar","Unos 8 bar","Unos 0,2 bar"],0],
+  ["¿Qué parte de la energía del carburante se pierde sumando escape, refrigeración y rozamientos?",["El 60 %","El 40 %","El 27 %","El 25 %"],0,"n"],
+  ["¿Qué porcentaje de la energía del carburante va a los gases de escape?",["27 %","40 %","25 %","8 %"],0,"n"],
+  ["¿Qué presión máxima suele alcanzar la lubricación a presión, limitada por una válvula?",["Unos 8 bar","Unos 2 bar","Unos 20 bar","Unos 0,8 bar"],0,"n"],
+  ["¿Qué porcentaje de la energía se pierde en rozamientos?",["8 %","25 %","27 %","40 %"],0,"n"]]},
+
+{"t":"Clasificación de aceites",
+ "x":"<b>Viscosidad SAE</b>: de 0 a 70; del 80 al 120 son <b>valvulinas</b> (cajas de cambio y diferenciales). Índice alto = más viscoso.<br><b>SAE 10W-40</b>: «W» = <b>invierno</b>; 10 en frío, 40 en caliente.<br><b>ACEA</b>: A gasolina, <b>B diésel &lt;4.000 cm³</b>, <b>C diésel &gt;4.000 cm³</b>, E con tratamiento de gases. <b>API</b>: 1ª letra <b>S</b> gasolina, <b>C</b> diésel.",
+ "q":[
+  ["¿Qué significa la W en un aceite SAE 10W-40?",["Invierno (winter)","Agua (water)","Peso (weight)"],0],
+  ["¿Cómo se llaman los aceites de grado SAE 80 a 120?",["Valvulinas","Multigrados","Sintéticos"],0],
+  ["En la clasificación API, la primera letra C indica motores…",["Diésel","De gasolina","Comerciales ligeros"],0],
+  ["¿Qué viscosidad SAE tienen las valvulinas?",["80 a 120","0 a 70","10 a 40","150 a 200"],0,"n"],
+  ["Según la clasificación ACEA de aceites, la letra C corresponde a:",["Motores diésel de más de 4.000 cm³","Motores diésel de menos de 4.000 cm³","Motores de gasolina"],0,"n"],
+  ["¿Para qué motores es la clasificación de aceites ACEA A?",["Gasolina","Diésel","Gas","Híbridos"],0,"n"],
+  ["Según la clasificación ACEA de los aceites, la letra B corresponde a:",["Motores diésel de menos de 4.000 cm³","Motores de gasolina","Motores diésel de más de 4.000 cm³"],0,"d"]]},
+
+{"t":"Mantenimiento del aceite",
+ "x":"Comprobar el nivel con la <b>varilla cada día</b> y reponer con aceite de las mismas características.<br>Cambio: unos <b>15.000 km</b> (mineral) o hasta <b>60.000 km</b> (sintético), según el fabricante.<br><b>Filtro</b>: cada <b>2 cambios</b> de aceite; con sintético, en cada cambio.<br>El aceite usado se lleva a un <b>punto limpio</b>.",
+ "q":[
+  ["¿Cada cuánto se cambia el filtro de aceite con aceite mineral?",["Cada 2 cambios de aceite","En cada cambio","Cada 5 cambios"],0],
+  ["¿Hasta cuántos kilómetros puede durar un aceite sintético?",["60.000 km","15.000 km","5.000 km"],0],
+  ["El nivel de aceite se comprueba con la varilla…",["Cada día","Cada mes","Cada año","Cada 10.000 km"],0,"n"],
+  ["¿Cada cuántos kilómetros se cambia aproximadamente el aceite mineral?",["15.000 km","60.000 km","100.000 km","5.000 km"],0,"n"]]}]},
+
+{"nv":2,"t":"Refrigeración","c":[
+{"t":"Componentes",
+ "x":"Mantiene el motor a su temperatura óptima y la alcanza pronto. Lo que más refrigeración necesita: la <b>culata</b> (junto a la válvula de escape), las <b>válvulas</b> y los <b>cilindros</b>.<br>Elementos: <b>cámaras de agua</b>, manguitos, <b>radiador</b>, <b>bomba</b> (en un punto bajo, siempre en carga), <b>ventilador</b>, <b>termostato</b> y elementos de control.<br>Circuito presurizado: sube el <b>punto de ebullición</b>.",
+ "i":"img/t23-refrigeracion.webp",
+ "ic":"Sistema de refrigeración",
+ "q":[
+  ["¿Dónde se sitúa la bomba de refrigeración?",["En un punto bajo del circuito, para estar siempre en carga","En el punto más alto del circuito, junto al vaso de expansión","Dentro del radiador"],0],
+  ["¿Por qué se presuriza el circuito de refrigeración?",["Para aumentar el punto de ebullición","Para enfriar más rápido","Para ahorrar líquido"],0],
+  ["¿Qué partes del motor necesitan más refrigeración?",["La culata y las válvulas","El cárter","La caja","La batería"],0,"n"]]},
+
+{"t":"Termostato y averías",
+ "x":"La temperatura óptima del líquido está entre <b>85 y 100 ºC</b>. El <b>termostato</b> regula hacia los <b>90 ºC</b>: cerrado en frío, se abre al dilatarse su líquido volátil y deja pasar el refrigerante al radiador. Evita que baje de unos 85 ºC.<br>Una <b>correa defectuosa</b> causa sobrecalentamiento y puede descargar la batería (mueve bomba y alternador).<br>Si un indicador marca peligro: <b>parar el motor</b> al instante.<br>El agua sola se congela bajo 0 ºC: se usan <b>anticongelantes</b>.",
+ "q":[
+  ["¿A qué temperatura regula el termostato el líquido refrigerante?",["Sobre los 90 ºC","Sobre los 60 ºC","Sobre los 120 ºC"],0],
+  ["Una correa de la bomba de agua defectuosa también puede afectar a…",["La batería","Los frenos","La dirección"],0],
+  ["¿Cuál es la temperatura óptima del líquido refrigerante?",["85-100 ºC","50-60 ºC","120-140 ºC","30-40 ºC"],0,"n"],
+  ["¿A qué temperatura regula el termostato?",["90 ºC","50 ºC","120 ºC","70 ºC"],0,"n"],
+  ["¿Cómo está el termostato cuando el motor está frío?",["Cerrado","Abierto","Averiado","Parcial"],0,"n"]]}]},
+
+{"nv":3,"t":"Sistemas eléctricos","c":[
+{"t":"Batería",
+ "x":"Turismos: <b>12 V</b>. Vehículos industriales: <b>dos de 12 V en serie = 24 V</b>.<br>Cada vaso da <b>2 V</b>: una de 12 V tiene <b>6 vasos en serie</b>. Electrolito: <b>ácido sulfúrico</b> diluido en agua destilada, unos <b>1 cm por encima de las placas</b>; reponer solo con <b>agua destilada</b>.<br><b>12V 150Ah 420A</b>: tensión, capacidad (10 A durante 15 h) y corriente de arranque en frío. En serie la capacidad no cambia; en paralelo se dobla.<br>Antes de trabajar en el sistema, desembornar el <b>polo negativo</b>. El positivo tiene mayor diámetro.",
+ "q":[
+  ["¿Cuántos vasos tiene una batería de 12 V?",["6","12","4"],0],
+  ["¿Qué se añade si baja el nivel de electrolito?",["Agua destilada","Ácido sulfúrico","Electrolito nuevo"],0],
+  ["Al conectar dos baterías en serie, la capacidad del conjunto…",["Es la misma","Se dobla","Se reduce a la mitad"],0],
+  ["¿Qué polo se desemborna antes de trabajar en el sistema eléctrico?",["El negativo","El positivo","Ambos a la vez"],0],
+  ["Si se conectan dos baterías de 12 V en paralelo:",["La tensión se mantiene en 12 V y la capacidad se dobla","La tensión sube a 24 V y la capacidad se mantiene","La tensión sube a 24 V y la capacidad se dobla"],0,"n"],
+  ["¿Cuántos voltios da cada vaso de una batería?",["2 V","12 V","6 V","1 V"],0,"n"],
+  ["¿Cómo se conectan las dos baterías de 12 V de los vehículos industriales?",["Serie (24 V)","Paralelo","Cruz","Estrella"],0,"n"],
+  ["Si se conectan en paralelo dos baterías de 12 V y 150 Ah, el conjunto tendrá:",["12 V y 300 Ah","24 V y 150 Ah","24 V y 300 Ah"],0,"d"]]},
+
+{"t":"Arranque y desconectador",
+ "x":"No insistir más de <b>20 segundos</b> con el motor de arranque; esperar <b>1 minuto</b> antes de repetir. El frío reduce la capacidad.<br>El <b>motor de arranque</b> hace girar el motor a unas <b>50 rpm</b>, puede consumir hasta <b>350 A</b> y engrana con la corona del volante (relación ~20/1). El <b>relé o solenoide</b> conecta a distancia.<br>El <b>desconectador de baterías</b> corta todo menos el <b>tacógrafo</b>, luces de estacionamiento y de emergencia; solo para paradas largas.",
+ "q":[
+  ["¿Cuánto tiempo seguido como máximo se acciona el motor de arranque?",["20 segundos","5 segundos","1 minuto"],0],
+  ["¿A cuántas rpm hace girar el motor de arranque al motor térmico?",["Unas 50","Unas 500","Unas 1.000"],0],
+  ["¿Qué sigue funcionando con el desconectador de baterías accionado?",["El tacógrafo y las luces de estacionamiento y de emergencia","Ningún circuito del vehículo","La radio y la iluminación interior"],0],
+  ["Si el motor no arranca, ¿cuánto se espera antes de volver a accionar el motor de arranque?",["1 minuto","5 segundos","5 minutos"],0,"n"],
+  ["¿Cuánta corriente puede llegar a consumir el motor de arranque?",["Hasta 350 A","Hasta 20 A","Hasta 50 A","Hasta 1.000 A"],0,"n"]]},
+
+{"t":"Alternador",
+ "x":"Movido por el motor con una <b>correa</b>. Al mover un conductor en un campo magnético se genera corriente <b>alterna</b>, que el <b>puente rectificador de diodos</b> convierte en <b>continua</b>. El <b>regulador</b> mantiene estable la tensión.<br>Si se enciende el testigo de carga: avería en alternador, regulador o instalación.",
+ "q":[
+  ["¿Qué elemento convierte la corriente alterna del alternador en continua?",["El puente rectificador de diodos","El regulador de tensión","El relé o solenoide"],0],
+  ["Si se enciende el testigo de carga del alternador, hay una avería en:",["El alternador, el regulador o la instalación","El motor de arranque o el relé","La batería, exclusivamente"],0,"n"],
+  ["¿Qué magnitud mantiene estable el regulador del alternador?",["La tensión","La velocidad","El caudal","La presión"],0,"n"]]},
+
+{"t":"Fusibles, climatización e indicadores",
+ "x":"<b>Fusibles</b>: protegen los circuitos; se funden si la intensidad supera su valor nominal. <b>Climatización</b>: el compresor del aire acondicionado comprime el refrigerante, que se enfría en el condensador. <b>Indicadores</b>: en el cuadro de instrumentos informan de temperatura, presión de aceite, carga de la batería y nivel de combustible.",
+ "q":[
+  ["¿Qué ocurre con un fusible cuando la intensidad que circula supera su valor nominal?",["Se funde y corta el circuito","Se calienta y limita la intensidad","Desvía la corriente hacia la masa","Aumenta su resistencia sin cortar el paso"],0,"n"],
+  ["En el sistema de climatización, ¿qué elemento comprime el refrigerante?",["El compresor","El condensador","El evaporador","El termostato"],0,"n"],
+  ["¿Qué informa el indicador de presión de aceite del cuadro de instrumentos?",["La presión del circuito de lubricación","El nivel de refrigerante","La tensión de la batería","La temperatura de los gases de escape"],0,"n"]]},
+
+{"t":"Limpiaparabrisas",
+ "x":"El <b>equipo motor de limpiaparabrisas</b> es un motor eléctrico que mueve los brazos mediante un sistema de varillaje. Se alimenta desde la batería a través de un fusible y se controla con un mando en el habitáculo.",
+ "q":[
+  ["¿De dónde se alimenta el equipo motor del limpiaparabrisas?",["De la batería, a través de un fusible","Directamente del alternador, sin protección","Del motor de arranque","De un generador hidráulico"],0,"n"],
+  ["¿Cómo transmite el motor eléctrico del limpiaparabrisas el movimiento a los brazos?",["Mediante un sistema de varillaje","Mediante una correa trapezoidal","Mediante un circuito hidráulico"],0,"n"],
+  ["El limpiaparabrisas deja de funcionar de golpe y el resto del equipo eléctrico va bien. ¿Qué se revisa primero, según su circuito?",["Su fusible","El alternador","El relé de arranque"],0,"n"]]}]},
+
+{"nv":2,"t":"Ampliación: gases, aceites, refrigeración y electricidad","c":[
+{"t":"Gases de escape: clasificación",
+ "x":"<b>No contaminantes</b>: nitrógeno (≈78 %, el más abundante), oxígeno (≈21 %), vapor de agua e hidrógeno.<br><b>Contaminante no tóxico</b>: <b>CO₂</b> (combustión completa; efecto invernadero).<br><b>Tóxicos</b> (≈1 % del total): <b>CO</b> (combustión incompleta; más del <b>0,3 %</b> en volumen es mortal), <b>HC</b> sin quemar, <b>NOx</b> y <b>SO₂</b> (azufre del carburante; principal responsable de la <b>lluvia ácida</b>).<br>Mezcla <b>demasiado rica</b>: falta oxígeno → más <b>monóxido de carbono</b>.<br>Contaminación del motor: química, acústica, térmica y electromagnética.",
+ "q":[
+  ["¿Qué efecto tiene una mezcla aire-combustible demasiado rica?",["Genera más monóxido de carbono","Aumenta el dióxido de carbono","Baja la temperatura de combustión"],0],
+  ["¿Qué gas de escape es el principal responsable de la lluvia ácida?",["El dióxido de azufre (SO₂)","El dióxido de carbono (CO₂)","Los óxidos de nitrógeno (NOx)"],0],
+  ["¿Cómo se clasifica el CO₂ de los gases de escape?",["Contaminante no tóxico","Contaminante tóxico","No contaminante"],0],
+  ["¿A partir de qué concentración resulta mortal el CO?",["0,3 % en volumen","3 %","0,03 %"],0],
+  ["¿Cuál es el efecto de una mezcla aire-combustible demasiado rica en la emisión de gases?",["Aumenta la producción de dióxido de carbono","Disminuye la temperatura de combustión","Genera más monóxido de carbono"],2,"n","E26-47"]]},
+
+{"t":"Aceites: SAE, API y ACEA",
+ "x":"Tres características: <b>viscosidad, detergencia y estabilidad química</b>. SAE de <b>0 a 70</b> (60 muy viscoso, 10 muy fluido); de <b>80 a 120 = valvulinas</b> (cajas de cambio y diferenciales).<br><b>SAE 10W-40</b>: W = invierno; 10 en frío, 40 en caliente (multigrado).<br><b>API</b>: 1.ª letra <b>S gasolina</b>, <b>C diésel</b>; 2.ª letra, exigencia creciente desde la A.<br>Nivel con varilla <b>cada día</b>. Cambio: unos <b>15.000 km</b> minerales y hasta <b>60.000 km</b> sintéticos. Humo <b>blanco azulado</b> = consume aceite. El aceite usado al <b>punto limpio</b>.",
+ "q":[
+  ["¿Cuáles son las tres características de un aceite de motor?",["Viscosidad, detergencia y estabilidad química","Densidad, color y olor","Octanaje, cetanaje y viscosidad"],0,"n"],
+  ["Humo de escape de color blanco azulado indica que el motor:",["Consume aceite","Está frío pero en buen estado","Tiene el filtro de aire obstruido"],0,"n"],
+  ["En la clasificación API, ¿qué indica la letra C?",["Motores diésel","Motores de gasolina","Cajas de cambio"],0],
+  ["En un aceite SAE 10W-40, el número 40 indica:",["La viscosidad en caliente","La viscosidad en frío","La temperatura mínima de uso"],0,"d"]]},
+
+{"t":"Refrigeración y anticongelante",
+ "x":"Elementos: cámaras de agua, manguitos, <b>radiador</b> (enfría el líquido), <b>bomba</b> (en un punto bajo, siempre en carga), <b>ventilador</b>, <b>termostato</b> (regula sobre los <b>90 ºC</b>; temperatura de trabajo 85-100 ºC) y elementos de control.<br><b>Correa</b> destensada o desgastada: <b>sobrecalentamiento del motor</b> (y puede descargar la batería, porque mueve bomba y alternador). Con dos correas en paralelo se cambian las dos.<br><b>Anticongelante</b> con agua destilada: no congela hasta unos <b>−30 ºC</b> y hace hervir por encima de 100 ºC. Nunca llenar del todo el depósito. Termostato atascado abierto: ventilador siempre en marcha.",
+ "q":[
+  ["¿Qué ocurre si la correa de la bomba de refrigeración está destensada?",["Se sobrecalienta el motor","Se congela el líquido","Se sobrecalienta el alternador"],0],
+  ["¿Dónde se coloca la bomba de refrigeración?",["En un punto bajo del circuito, siempre en carga","En lo más alto del circuito","Dentro del radiador"],0],
+  ["¿A qué temperatura regula aproximadamente el termostato?",["Sobre los 90 ºC","Sobre los 60 ºC","Sobre los 120 ºC"],0],
+  ["¿Qué ocurre si la correa que acciona la bomba de refrigeración está destensada o desgastada?",["El alternador se sobrecalienta","Se produce un sobrecalentamiento del motor","El líquido refrigerante se congela"],1,"n","E26-48"]]},
+
+{"t":"Batería: designación y cuidados",
+ "x":"Turismos <b>12 V</b>; vehículos industriales: dos de 12 V <b>en serie = 24 V</b> (en serie la capacidad es la misma; en paralelo se dobla).<br><b>12V 150Ah 420A</b>: tensión · capacidad (150 Ah = 10 A durante 15 h) · corriente de descarga <b>en frío</b>.<br>Electrolito: ácido sulfúrico en agua destilada, <b>1 cm</b> por encima de las placas; rellenar con <b>agua destilada</b>, nunca ácido. Borne positivo <b>más grueso</b>. Antes de trabajar, <b>desembornar el negativo</b>. Arranque: no más de <b>20 s</b> seguidos, esperar <b>1 minuto</b>. Puentear: primero los positivos, luego el negativo (mejor a masa).<br><b>Desconectador</b>: corta todo excepto <b>tacógrafo, luces de estacionamiento y de emergencia</b>; solo para paradas largas.",
+ "q":[
+  ["¿Qué indica el valor 420 A en una batería 12V 150Ah 420A?",["La corriente de descarga en frío","La capacidad de la batería","La tensión máxima de carga"],0],
+  ["¿Con qué se rellena el electrolito de la batería?",["Con agua destilada","Con ácido sulfúrico","Con agua del grifo"],0],
+  ["¿Qué circuitos no corta el desconectador de baterías?",["El tacógrafo y las luces de estacionamiento y de emergencia","Ninguno, corta todos los circuitos","Solo el tacógrafo"],0],
+  ["Para puentear una batería descargada, ¿qué bornes se conectan primero?",["Los positivos","Los negativos","Da igual el orden"],0,"n"]]},
+
+{"t":"Alternador, arranque y alumbrado",
+ "x":"<b>Alternador</b>: movido por correa; genera alterna que el <b>puente rectificador</b> (diodos de silicio) convierte en <b>continua</b>; el <b>regulador</b> limita la tensión. Testigo encendido: avería en alternador, regulador o instalación.<br><b>Motor de arranque</b>: da unas <b>50 rpm</b>; consume hasta <b>350 A</b>; engrana con la corona del volante (≈20/1); el <b>relé o solenoide</b> conecta a distancia.<br><b>Lámparas</b>: convencionales 40-55 W; <b>halógenas</b> ≈70 W (cuarzo, no tocar con la mano); <b>xenón</b>: más del doble de luz con un tercio de energía. Haz de cruce <b>convergente</b>, de carretera <b>paralelo</b>.<br><b>Fusible</b> fundido: sustituirlo por otro de <b>igual intensidad</b>. <b>Amperímetro</b>: corriente hacia o desde la batería.",
+ "q":[
+  ["¿Qué convierte la corriente alterna del alternador en continua?",["El puente rectificador de diodos de silicio","El regulador de tensión","El relé o solenoide"],0],
+  ["¿Qué haz luminoso tiene la luz de cruce?",["Convergente","Paralelo","Divergente"],0],
+  ["¿Cómo se sustituye un fusible fundido?",["Por otro de igual intensidad","Por uno de mayor intensidad","Por un cable"],0],
+  ["¿Cuántos amperios puede consumir el motor de arranque?",["Hasta 350 A","Hasta 50 A","Hasta 1.000 A"],0]]}]}]}

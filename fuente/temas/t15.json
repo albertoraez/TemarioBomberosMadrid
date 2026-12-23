@@ -1,0 +1,259 @@
+{
+"id":15,"b":2,"n":"Riesgo eléctrico","s":"Conceptos básicos, redes eléctricas, instalaciones de enlace, grado de electrificación, medidas de seguridad, efectos en el organismo e intervención en alta y baja tensión",
+"L":[
+{"nv":1,"t":"Conceptos básicos","c":[
+{"t":"Intensidad, tensión y resistencia",
+ "x":"<b>Intensidad (I)</b>: cantidad de carga que circula por unidad de tiempo; en <b>amperios</b>; el amperímetro se conecta <b>en serie</b>.<br><b>Tensión o diferencia de potencial (V)</b>: en <b>voltios</b>; el voltímetro se conecta <b>en paralelo</b>.<br><b>Resistencia (R)</b>: dificultad al paso de la corriente; en <b>ohmios</b>.<br><b>Ley de Ohm</b>: <b>I = V / R</b>.",
+ "q":[
+  ["¿Cómo se conecta un voltímetro para medir la tensión?",["En paralelo con el circuito","En serie con el circuito","En serie con la resistencia"],0],
+  ["Según la Ley de Ohm, ¿cuánto vale la intensidad?",["I = V / R","I = V × R","I = R / V"],0],
+  ["¿En qué unidad se mide la intensidad de corriente?",["Amperios","Voltios","Ohmios","Vatios"],0,"n"],
+  ["¿Cómo se conecta un amperímetro en un circuito?",["Serie","Paralelo","Derivación","Estrella"],0,"n"],
+  ["¿Cómo se conecta un voltímetro en un circuito?",["Paralelo","Serie","Triángulo","Cascada"],0,"n"],
+  ["¿Cómo se denomina la cantidad de carga eléctrica que pasa por una determinada sección del conductor por unidad de tiempo?",["Tensión","Intensidad","Resistencia"],1,"n","E26-28"]]},
+
+{"t":"Resistividad y materiales",
+ "x":"La resistencia es <b>proporcional a la longitud</b> e <b>inversamente proporcional a la sección</b>. La resistividad es la inversa de la conductividad.<br><b>Superconductores</b> (sin resistencia bajo su temperatura crítica), <b>conductores</b> (metales, grafito, agua salada), <b>semiconductores</b> (silicio) y <b>dieléctricos</b> (vidrio, plástico, goma, madera seca).<br>El <b>aluminio</b> conduce un <b>60 %</b> de lo que el cobre, pero es más ligero: se usa en líneas de alta.",
+ "q":[
+  ["¿Cómo varía la resistencia de un conductor con su sección?",["Es inversamente proporcional a la sección","Es directamente proporcional a la sección","No depende de la sección"],0],
+  ["¿Qué conductividad tiene aproximadamente el aluminio respecto al cobre?",["Un 60 %","Un 90 %","Un 30 %"],0],
+  ["La resistencia es proporcional a la longitud e inversamente proporcional a…",["La sección","La temperatura","La tensión","La frecuencia"],0,"n"],
+  ["¿Cuál de los siguientes materiales es conductor?",["El agua salada","El vidrio","El caucho","La porcelana"],0,"n"]]},
+
+{"t":"Carga y fuerza eléctrica",
+ "x":"Entre dos cuerpos cargados existe una <b>fuerza eléctrica</b>: <b>repulsiva</b> entre cargas del <b>mismo signo</b> y <b>atractiva</b> entre cargas de <b>signo opuesto</b>.<br>Un cuerpo con exceso de electrones los cede hacia donde hay menos carga negativa, buscando el equilibrio.",
+ "q":[
+  ["¿Cómo es la fuerza eléctrica entre dos cargas del mismo signo?",["Repulsiva","Atractiva","Nula"],0],
+  ["¿Qué ocurre entre cargas eléctricas del mismo signo?",["Se repelen","Se atraen","No interactúan","Se anulan"],0,"n"],
+  ["¿Cómo se denomina la fuerza que existe entre dos cuerpos con distinta carga eléctrica y cómo reaccionan entre ellas?",["Entre las cargas eléctricas de dos cuerpos existe una fuerza de campo que es repulsiva para las cargas de signos opuestos y atractiva para las cargas del mismo signo. Esta fuerza se denomina fuerza eléctrica.","Entre las cargas eléctricas de dos cuerpos existe una fuerza eléctrica que es repulsiva para las cargas de signos opuestos y atractiva para las cargas del mismo signo. Esta fuerza se denomina fuerza de campo.","Entre las cargas eléctricas de dos cuerpos existe una fuerza eléctrica que es repulsiva para las cargas del mismo signo y atractiva para las cargas de signos opuestos. Esta fuerza se denomina fuerza de campo."],2,"n","E21-16"],
+  ["Un cuerpo con exceso de electrones, en contacto con otro con menos carga negativa:",["Le cede electrones, buscando el equilibrio","Le quita protones","Mantiene su carga sin cambios"],0,"n"]]},
+
+{"t":"Circuitos en serie y en paralelo",
+ "x":"<b>Serie</b>: los receptores van uno tras otro; la <b>intensidad es la misma</b> y la tensión se reparte (divisores de tensión). Si uno se rompe, <b>todo el circuito se abre</b>. Baterías en serie: se suman las tensiones (2 × 12 V = 24 V).<br><b>Paralelo</b>: cada receptor tiene su línea; la <b>tensión es la misma</b> y la intensidad se reparte (divisores de intensidad). Si uno se rompe, el resto sigue.",
+ "q":[
+  ["En un circuito en serie, ¿qué magnitud es igual en todos los receptores?",["La intensidad","La tensión","La potencia"],0],
+  ["En un circuito en serie, ¿cómo es la intensidad?",["Es la misma","Se reparte","Se duplica","Es nula"],0,"n"],
+  ["En un circuito serie, si un receptor se rompe…",["Todo el circuito se abre","Los demás siguen","Se duplica la tensión","Nada"],0,"n"],
+  ["¿Qué tensión dan dos baterías de 12 V conectadas en serie?",["24 V","12 V","6 V","144 V"],0,"n"],
+  ["¿Si nuestro vehículo dispone de voltímetro y de amperímetro, cómo están estos conectados al circuito eléctrico?",["El voltímetro en paralelo y el amperímetro en serie","El voltímetro en serie y el amperímetro en paralelo.","Tanto el voltímetro como el amperímetro se instalan en serie."],0,"n","E21-70"]]},
+
+{"t":"Continua, alterna y trifásica",
+ "x":"<b>Continua</b>: no cambia de sentido. <b>Alterna</b>: magnitud y sentido varían cíclicamente (sinusoidal).<br><b>Trifásica</b>: tres ondas desfasadas <b>120º</b>; conexión en <b>estrella</b> (con neutro) o en <b>triángulo</b>.<br>En España: <b>230 V</b> fase-neutro y <b>400 V</b> entre fases (antes 220/380), a <b>50 Hz</b>.",
+ "i":"img/t15-trifasica.webp",
+ "ic":"Conexión en estrella y en triángulo",
+ "q":[
+  ["¿Con qué desfase están las tres ondas de la corriente trifásica?",["120º","90º","180º"],0],
+  ["¿Cuál es la frecuencia de la red eléctrica española?",["50 Hz","60 Hz","100 Hz"],0],
+  ["En la conexión trifásica:",["Puede conectarse en estrella, con neutro, o en triángulo","Las tres ondas están desfasadas 90º","Las dos son correctas"],0,"n"],
+  ["En España la tensión es 230 V fase-neutro y… entre fases",["400 V","380 V","220 V","500 V"],0,"n"],
+  ["En España la red eléctrica de baja tensión funciona a:",["230 V fase-neutro y 400 V entre fases, a 50 Hz","220 V fase-neutro y 380 V entre fases, a 60 Hz","230 V fase-neutro y 400 V entre fases, a 60 Hz"],0,"n"]]},
+
+{"t":"Potencia eléctrica",
+ "x":"Rapidez con que se transfiere la energía: <b>P = W / t</b>. En continua: <b>P = V × I</b>; con la Ley de Ohm: <b>P = I² × R</b> = V² / R.<br>En alterna: P = V·I·cos φ (factor de potencia). Triángulo de potencias: <b>activa</b> (W), <b>reactiva</b> (VAr) y <b>aparente</b> (VA). Se factura la activa, en kWh.",
+ "i":"img/t15-potencia.webp",
+ "ic":"Triángulo de potencias",
+ "q":[
+  ["Aplicando la Ley de Ohm a P = V × I, ¿qué expresión se obtiene?",["P = I² × R","P = V × R","P = V² / I"],0],
+  ["¿En qué se mide la potencia reactiva?",["Voltiamperios reactivos (VAr)","Vatios (W)","Voltiamperios (VA)"],0],
+  ["Además de P = I² × R, ¿con qué otra fórmula se calcula la potencia eléctrica?",["V² / R","V / R","V × R","I / V"],0,"n"],
+  ["¿Cuál es la fórmula de la potencia en corriente alterna?",["V·I·cos φ","V·I","V/I","I²/R"],0,"n"],
+  ["En todo circuito eléctrico se puede definir a la potencia eléctrica como la rapidez con que la energía eléctrica se transfiere por el mismo, es decir, P = W / t. Si a ésta le aplicamos la Ley de Ohm (I = V / R), tenemos que:",["P = I² × R","P = V x R","P = V2 / I"],0,"n","E21-17"]]}]},
+
+{"nv":1,"t":"Redes eléctricas","c":[
+{"t":"Alta y baja tensión",
+ "x":"<b>Alta tensión</b>: más de <b>1.000 V en alterna</b> y <b>1.500 V en continua</b>.<br><b>Baja tensión</b>: por debajo de esos valores.<br>Las centrales generan a unos <b>20 kV</b> y un transformador elevador sube a <b>66–380 kV</b> para el transporte.",
+ "q":[
+  ["¿A partir de qué tensión en corriente alterna se considera alta tensión?",["1.000 V","1.500 V","400 V"],0],
+  ["Se considera alta tensión la superior a:",["1.000 V en corriente alterna y 1.500 V en corriente continua","1.500 V en corriente alterna y 1.000 V en corriente continua","1.000 V tanto en corriente alterna como en continua"],0,"n"],
+  ["¿A partir de qué tensión se considera alta tensión en corriente continua?",["1.500 V","1.000 V","500 V","2.000 V"],0,"n"],
+  ["¿A qué tensión aproximada generan las centrales?",["20 kV","380 kV","66 kV","1 kV"],0,"n"]]},
+
+{"t":"Líneas de transporte",
+ "x":"<b>&gt;66 kV</b>: de las centrales a las grandes subestaciones; torres de celosía, <b>hilo de guarda</b> (pararrayos), más de 6 aisladores (~10.000 V por aislador); <b>reenganches automáticos</b> en máximo 3 minutos.<br><b>30–66 kV</b>: a subestaciones medianas; 4 a 6 aisladores; subterráneas con cable <b>rojo</b> (marrón las antiguas de aceite).<br><b>1–30 kV</b>: a los centros de transformación; sin hilo de guarda; menos de 3 aisladores.",
+ "i":"img/t15-red.webp",
+ "ic":"De la generación al consumo",
+ "q":[
+  ["¿Cómo se llama el conductor superior de menor sección de las líneas de más de 66 kV que hace de pararrayos?",["Hilo de guarda","Embarrado","Neutro"],0],
+  ["¿Qué es un reenganche automático?",["El cierre automático de la línea un tiempo después de su apertura","La conexión a tierra de la línea tras una avería","El corte definitivo del suministro tras una avería"],0],
+  ["Líneas de más de 66 kV llevan más de… aisladores",["6","4","10","2"],0,"n"],
+  ["¿En cuánto tiempo máximo se realizan los reenganches automáticos en líneas de transporte?",["3 minutos","1 minuto","10 minutos","30 segundos"],0,"n"],
+  ["Una línea eléctrica aérea con torres de celosía, hilo de guarda y más de 6 aisladores por cadena corresponde a una tensión:",["Superior a 66 kV","Entre 30 y 66 kV","Entre 1 y 30 kV"],0,"d"]]},
+
+{"t":"Subestaciones",
+ "x":"<b>Grandes</b>: reciben 66–380 kV y pasan a media tensión (10–45 kV); telemandadas.<br><b>Elevadoras</b>: junto a las centrales, hasta 132, 220 o 400 kV. <b>Reductoras</b>: a 15, 20, 45 o 66 kV.<br>La apertura de interruptores puede crear <b>arcos eléctricos</b>; los interruptores blindados cortan en <b>hexafluoruro de azufre (SF₆)</b>.",
+ "i":"img/t15-subestacion.webp",
+ "ic":"Subestación",
+ "q":[
+  ["¿Qué gas usan los interruptores blindados para impedir la formación de arcos?",["Hexafluoruro de azufre (SF₆)","Nitrógeno","Dióxido de carbono"],0],
+  ["¿Dónde están situadas las subestaciones elevadoras?",["Las centrales","Las ciudades","Los CT","Las viviendas"],0,"n"],
+  ["¿Qué tensiones reciben las grandes subestaciones?",["66-380 kV","10-20 kV","1 kV","230 V"],0,"n"]]},
+
+{"t":"Centros de transformación",
+ "x":"Reducen la media tensión (<b>11 o 20 kV</b>) a <b>baja tensión</b>: <b>400/230 V</b> (antes 380/220). Es donde los bomberos intervienen <b>con más frecuencia</b>.<br>Por ubicación: intemperie, prefabricado de hormigón, obra civil, subterráneo. Por la red: <b>de paso</b>, <b>de punta</b> (al final de la línea) y <b>de anillo</b> (alimentado por los dos extremos; el más usado en ciudades).",
+ "i":"img/t15-ct.webp",
+ "ic":"Centros de transformación",
+ "q":[
+  ["¿Qué hacen los centros de transformación situados en el casco urbano?",["Reducen la media tensión, de 11 o 20 kV, a baja tensión de 400/230 V","Reducen la alta tensión de transporte, de 66 kV, a media tensión","Elevan la tensión de generación para el transporte"],0],
+  ["¿Qué tipo de centro de transformación, alimentado por los dos extremos, es el más usado en ciudades?",["De anillo","De punta","De paso"],0],
+  ["Los centros de transformación reducen media tensión de… a baja tensión",["11 o 20 kV","66 kV","132 kV","380 kV"],0,"n"],
+  ["¿Cuál es la tensión actual en baja tensión?",["400/230 V","380/220 V","230/120 V","500/300 V"],0,"n"],
+  ["¿En qué instalación eléctrica intervienen más los bomberos?",["El centro de transformación","La subestación","La línea de 220 kV","La central"],0,"n"],
+  ["Los centros de transformación ubicados en el interior del casco urbano:",["Reducen la tensión de distribución hasta la tensión de consumo a 400/230 voltios.","Reducen desde 45.000 hasta 15.000 voltios para asegurar el abastecimiento.","Están prohibidos y sólo se pueden ubicar en la periferia."],0,"n","E21-43"]]}]},
+
+{"nv":2,"t":"Instalaciones de enlace y vivienda","c":[
+{"t":"Instalaciones de enlace",
+ "x":"Unen la red de distribución con las instalaciones interiores:<br><b>Acometida</b> (de la compañía, una por cada <b>160 kW</b>) → <b>Caja General de Protección (CGP)</b>: inicio de la propiedad del usuario; fusibles; el <b>neutro no lleva fusible</b> → <b>Línea General de Alimentación (LGA)</b> → <b>Contadores centralizados</b> (más de 16 contadores requieren cuarto con puerta cortafuegos) → <b>Derivación individual</b>.",
+ "i":"img/t15-enlace.webp",
+ "ic":"Instalación de enlace",
+ "q":[
+  ["¿Qué elemento señala el inicio de la propiedad del usuario en la instalación de enlace?",["La Caja General de Protección","La acometida","La centralización de contadores"],0],
+  ["¿Lleva fusible el conductor neutro en la caja general de protección?",["No","Sí","Solo en trifásica"],0],
+  ["La Caja General de Protección es el inicio de…",["La propiedad del usuario","La red de transporte","La acometida","El CT"],0,"n"],
+  ["En la CGP, ¿qué ocurre con el conductor neutro?",["No lleva fusible","Lleva fusible","Se corta primero","No existe"],0,"n"]]},
+
+{"t":"Cuadro de mando y protección",
+ "x":"Obligatorio en viviendas y locales, junto a la entrada.<br><b>ICP</b>: limita a la potencia contratada (lo pone la compañía).<br><b>IGA</b>: protege la derivación de sobrecargas y cortocircuitos.<br><b>Diferencial</b>: corta ante <b>fugas a tierra</b>; alta sensibilidad de <b>30 mA</b>.<br><b>PIA</b>: magnetotérmicos de cada circuito.",
+ "i":"img/t15-cuadro.webp",
+ "ic":"Cuadro general de mando y protección",
+ "q":[
+  ["¿Qué dispositivo corta la corriente cuando hay una fuga a tierra?",["El interruptor diferencial","El interruptor de control de potencia","El pequeño interruptor automático"],0],
+  ["¿Qué sensibilidad tienen los diferenciales de alta sensibilidad de las viviendas?",["30 mA","300 mA","10 mA"],0],
+  ["¿Qué limita el ICP?",["La potencia contratada","La fuga a tierra","El cortocircuito","La sobretensión"],0,"n"],
+  ["En el cuadro de mando y protección de una vivienda, el ICP:",["Limita la potencia a la contratada y lo pone la compañía","Corta la corriente ante fugas a tierra","Protege cada circuito de sobrecargas y cortocircuitos"],0,"n"],
+  ["¿Ante qué situación corta el interruptor diferencial?",["Fugas a tierra","Sobrecargas","Cortocircuitos","Subidas de tensión"],0,"n"]]},
+
+{"t":"Grado de electrificación",
+ "x":"Se calcula <b>sumando las potencias</b> de todos los receptores y aplicando una <b>reducción del 40 %</b> (no se usan todos a la vez).<br><b>Básico</b>: no inferior a <b>5.750 W</b> a 230 V; circuitos C1 a C5 (iluminación, tomas generales, cocina y horno, lavadora, baño).<br><b>Elevado</b>: no inferior a <b>9.200 W</b>; añade C6 a C12 (calefacción, aire acondicionado, secadora, domótica…).",
+ "q":[
+  ["¿Por qué se aplica una reducción del 40 % al calcular el grado de electrificación?",["Porque no se usan todos los receptores a la vez","Porque se pierde potencia en los conductores","Porque la compañía limita la potencia contratada"],0,"n"],
+  ["¿Qué potencia mínima corresponde al grado de electrificación básico?",["5.750 W","9.200 W","3.450 W"],0],
+  ["En el cálculo del grado de electrificación se aplica una reducción del…",["40 %","10 %","60 %","25 %"],0,"n"],
+  ["¿Cuál es la potencia mínima del grado de electrificación elevado?",["9.200 W a 230 V","5.750 W a 230 V","3.450 W a 230 V","14.490 W a 230 V"],0,"n"],
+  ["¿Cómo se calcula el grado de electrificación de una vivienda?",["Sumando las potencias de todos los elementos electrodomésticos que tiene el usuario.","Sumando las potencias de todos los electrodomésticos que tiene el usuario y aplicando un coeficiente reductor del 40 por ciento.","Sumando las potencias de todos los elementos electrodomésticos que tiene el usuario y aplicando un coeficiente multiplicados del 40 por ciento."],1,"n","E21-36"]]}]},
+
+{"nv":2,"t":"Medidas de seguridad","c":[
+{"t":"Contacto directo e indirecto",
+ "x":"<b>Directo</b>: se toca una parte activa (un cable, una base de enchufe rota).<br><b>Indirecto</b>: se toca una <b>masa</b> puesta en tensión por un defecto (carcasa de un electrodoméstico con un cable suelto).<br>Contra el directo: alejar partes activas (elevar a <b>2,5 m</b> o enterrar a <b>1 m</b>), obstáculos, balizar y aislar.",
+ "q":[
+  ["Tocar la carcasa de un electrodoméstico con un fallo de aislamiento es un contacto…",["Indirecto","Directo","Por arco"],0],
+  ["¿Qué es un contacto eléctrico directo?",["Se toca una parte activa","Se toca una masa en tensión","Se toca tierra","Se toca el neutro"],0,"n"],
+  ["¿Qué es un contacto eléctrico indirecto?",["Tocar una masa puesta en tensión por un defecto, como la carcasa de un electrodoméstico","Tocar una parte activa de la instalación, como un cable pelado","Tocar una base de enchufe rota"],0,"n"]]},
+
+{"t":"Medidas de clase A y B",
+ "x":"<b>Clase A</b> (impiden el paso de corriente): separación de circuitos, <b>pequeñas tensiones de seguridad</b>, aislamiento, alfombras aislantes, <b>conexiones equipotenciales</b> (obligatorias en baños).<br><b>Clase B</b> (corte automático): <b>puesta a tierra</b> de las masas e <b>interruptores diferenciales</b>.",
+ "q":[
+  ["¿En qué se basan las medidas de protección de clase B contra contactos indirectos?",["En el corte automático de la corriente ante un defecto","En impedir el paso de corriente con aislamientos","En separar los circuitos"],0],
+  ["¿En qué estancias son obligatorias las conexiones equipotenciales?",["Baños","Cocinas","Garajes","Salones"],0,"n"],
+  ["En las medidas de protección de clase B (corte automático), ¿qué acompaña a la puesta a tierra?",["Interruptores diferenciales","Aislamiento","Pequeñas tensiones","Alfombras aislantes"],0,"n"]]},
+
+{"t":"Las cinco reglas de oro",
+ "x":"1. <b>Abrir con corte visible</b> todas las fuentes de tensión.<br>2. <b>Enclavar</b> los aparatos de corte.<br>3. <b>Comprobar la ausencia de tensión</b>.<br>4. <b>Poner a tierra y en cortocircuito</b>.<br>5. <b>Señalizar</b> la zona de trabajo.<br>En alta tensión todas son obligatorias.",
+ "q":[
+  ["¿Cuál es la primera de las cinco reglas de oro?",["Abrir con corte visible todas las fuentes de tensión","Comprobar la ausencia de tensión","Poner a tierra y en cortocircuito"],0],
+  ["¿Cuál es la segunda de las cinco reglas de oro?",["Enclavar los aparatos de corte","Comprobar la ausencia de tensión","Señalizar la zona de trabajo"],0,"n"],
+  ["¿Cuál es la tercera de las cinco reglas de oro?",["Comprobar la ausencia de tensión","Enclavar los aparatos de corte","Poner a tierra y en cortocircuito"],0,"n"],
+  ["¿Cuál es la cuarta de las cinco reglas de oro?",["Poner a tierra y en cortocircuito","Comprobar la ausencia de tensión","Señalizar la zona de trabajo"],0,"n"]]},
+
+{"t":"Distancias de seguridad",
+ "x":"Con grúas o elementos móviles: <b>5 m</b> si la tensión supera <b>66.000 V</b>; <b>3 m</b> si es inferior.<br>Instalaciones subterráneas: <b>0,5 m</b> con herramientas manuales y <b>1 m</b> con útiles mecánicos.<br>Trabajos en tensión: 0,5 m hasta 1 kV; 1,4 m hasta 66 kV; 1,8 m hasta 110 kV.",
+ "i":"img/t15-distancias.webp",
+ "ic":"Distancias de seguridad",
+ "q":[
+  ["¿Qué distancia mínima deben guardar los elementos móviles respecto a una línea de más de 66.000 V?",["5 metros","3 metros","1 metro"],0],
+  ["En trabajos junto a instalaciones subterráneas con herramientas manuales, ¿qué distancia mínima se mantiene?",["0,5 metros","1 metro","3 metros"],0],
+  ["¿Qué distancia de seguridad se mantiene con grúas si la tensión supera 66.000 V?",["5 m","3 m","1 m","10 m"],0,"n"],
+  ["¿Qué distancia de seguridad se mantiene con grúas si la tensión es inferior a 66.000 V?",["3 m","5 m","1,8 m","0,5 m"],0,"n"],
+  ["¿Qué distancia de seguridad se exige en trabajos en tensión hasta 1 kV?",["0,5 m","1,4 m","1,8 m","3 m"],0,"d"],
+  ["¿Qué distancia de seguridad se exige en trabajos en tensión hasta 66 kV?",["1,4 m","0,5 m","1,8 m","3 m"],0,"d"],
+  ["¿Qué distancia se mantiene en instalaciones subterráneas con útiles mecánicos?",["1 m","0,5 m","1,5 m","3 m"],0,"d"]]}]},
+
+{"nv":3,"t":"Efectos en el organismo","c":[
+{"t":"Intensidad: la que mata",
+ "x":"<b>\"La intensidad es la que mata\"</b>. <b>Umbral de seguridad</b>: <b>30 mA</b>.<br><b>Umbral de no soltar</b>: <b>10 mA</b> (contracción muscular).<br>Para fibrilación ventricular hace falta al menos <b>1 segundo</b> de contacto. Por debajo de <b>2.000 V</b> se suele producir fibrilación; con tensiones altas, sobre todo <b>quemaduras</b>.",
+ "i":"img/t15-curvas.webp",
+ "ic":"Efectos de la corriente según intensidad y tiempo",
+ "q":[
+  ["¿Cuál es el umbral de seguridad de intensidad para el cuerpo humano?",["30 mA","10 mA","100 mA"],0],
+  ["¿Qué valor tiene el \"umbral de no soltar\"?",["10 mA","30 mA","1 mA"],0],
+  ["Según el temario, para que se produzca fibrilación ventricular:",["Hace falta al menos 1 segundo de contacto","Solo se produce con tensiones superiores a 10.000 V","Las dos son correctas"],0,"n"],
+  ["Según el temario, el umbral de no soltar se debe a:",["La contracción muscular que impide soltar el conductor, a partir de unos 10 mA","La fibrilación ventricular, a partir de unos 30 mA","Las quemaduras producidas por tensiones altas"],0,"n"],
+  ["Para fibrilación ventricular hace falta al menos… de contacto",["1 segundo","0,1 segundos","5 segundos","10 segundos"],0,"n"],
+  ["En un accidente eléctrico con corriente alterna (50 Hz), ¿en qué rango aproximado de intensidad se produce el efecto de tetanización?",["Entre 10 A y 30 A, aunque depende del tiempo de exposición.","Entre 10 mA y 30 mA, aunque depende del tiempo de exposición.","A partir de 100 mA."],1,"n","B26-51"]]},
+
+{"t":"Resistencia del cuerpo",
+ "x":"Valores medios a 50 Hz: <b>1.600 Ω en seco</b>, <b>800 Ω en húmedo</b>, <b>200 Ω sumergido</b>. La piel normal: entre 1.000 y 100.000 Ω.<br>La piel resiste más a la continua que a la alterna. Los bomberos pueden bajar de <b>1.000 Ω</b> por el sudor bajo el EPI.<br>Palpar con el <b>dorso de la mano</b>: con la palma, la tetanización la cierra sobre el conductor.",
+ "q":[
+  ["¿Qué resistencia media tiene el cuerpo humano en medio húmedo?",["800 ohmios","1.600 ohmios","200 ohmios"],0],
+  ["¿Por qué se palpa con el dorso de la mano en rastreos sin visibilidad?",["Porque con la palma la tetanización cerraría la mano sobre el conductor","Porque el dorso de la mano tiene más resistencia eléctrica","Porque la palma es menos sensible al calor"],0],
+  ["¿Qué resistencia media tiene el cuerpo humano en seco?",["1.600 Ω","800 Ω","200 Ω","100 Ω"],0,"n"],
+  ["¿Qué resistencia media tiene el cuerpo humano en húmedo?",["800 Ω","1.600 Ω","200 Ω","5.000 Ω"],0,"n"],
+  ["¿Qué resistencia media tiene el cuerpo humano sumergido?",["200 Ω","800 Ω","1.600 Ω","50 Ω"],0,"n"]]},
+
+{"t":"Tensión de seguridad",
+ "x":"Norma UNE 20460, en alterna: <b>50 V</b> en locales <b>secos</b>; <b>25 V</b> en locales <b>húmedos</b>; <b>12 V</b> en locales <b>mojados</b> (obras en el exterior).",
+ "q":[
+  ["¿Cuál es la tensión límite de seguridad en un local húmedo?",["25 V","50 V","12 V"],0],
+  ["¿Cuál es la tensión de seguridad en alterna en locales secos?",["50 V","25 V","12 V","24 V"],0,"n"],
+  ["Según la UNE 20460, la tensión de seguridad en alterna en locales mojados es de:",["12 V","25 V","50 V"],0,"n"],
+  ["¿Cuál es la tensión de seguridad en alterna en locales mojados?",["12 V","25 V","50 V","6 V"],0,"n"]]},
+
+{"t":"Frecuencia y forma de la corriente",
+ "x":"Por encima de <b>100 Hz</b>: menos fibrilación, más quemaduras. Por encima de <b>1.000 Hz</b>: solo efecto térmico.<br>La <b>continua</b> es unas <b>4 veces menos peligrosa</b> que la alterna de 50 Hz: es más fácil soltarse y el umbral de fibrilación es mayor.<br>Trayectos más peligrosos: mano–mano, cabeza–manos, cabeza–pies.",
+ "q":[
+  ["¿Cuántas veces menos peligrosa es aproximadamente la corriente continua que la alterna de 50 Hz?",["Unas 4 veces","Unas 2 veces","Unas 10 veces"],0],
+  ["La corriente continua es… menos peligrosa que la alterna de 50 Hz",["4 veces","10 veces","2 veces","Igual"],0,"n"],
+  ["¿Qué efecto produce la corriente por encima de 1.000 Hz?",["Térmico","De fibrilación","De parálisis","Químico"],0,"n"],
+  ["Por encima de 100 Hz, la corriente alterna produce, en comparación con la de 50 Hz:",["Menos fibrilación y más quemaduras","Más fibrilación y menos quemaduras","Los mismos efectos"],0,"n"]]}]},
+
+{"nv":3,"t":"Intervención","c":[
+{"t":"Incendio en alta tensión: pasos",
+ "x":"1. Valoración. 2. <b>Solicitar el corte</b> a la compañía (datos de la placa). 3. Respetar la distancia de seguridad. 4. Zonificar y balizar. 5. <b>Verificar el corte</b> (instalación <b>en descargo</b>: a tierra y en cortocircuito). 6. Controlar la propagación. 7. Extinción. 8. Vuelta a la normalidad.<br>Con tensión: <b>chorro discontinuo</b> de espuma o agua; en subestaciones, monitores a un mínimo de <b>5 m</b>.",
+ "q":[
+  ["¿Qué significa que una instalación está \"en descargo\"?",["Que está fuera de servicio y la compañía la ha puesto a tierra y en cortocircuito","Que funciona con tensión reducida para permitir la intervención","Que se le han retirado los fusibles de baja tensión"],0],
+  ["Tras valorar, en incendio de alta tensión se solicita…",["El corte a la compañía","La extinción","El rescate","La ventilación"],0,"n"],
+  ["En un incendio con alta tensión todavía presente, ¿cómo se aplica el agua o la espuma?",["En chorro discontinuo","En chorro sólido y continuo","No se puede aplicar nunca"],0,"n"]]},
+
+{"t":"Transformadores",
+ "x":"En poste metálico fuera de población: distancia de al menos <b>vez y media la altura del poste</b> y agua solo tras cortar la alimentación.<br>En casetas: <b>no usar agua</b> hasta verificar el corte; si hay que intervenir con tensión, chorro discontinuo de espuma.<br>Riesgo de <b>rotura violenta</b> de equipos con aceite por sobrepresión.",
+ "q":[
+  ["¿Qué distancia de seguridad se mantiene ante un transformador incendiado en poste metálico?",["Al menos vez y media la altura del poste","Al menos la altura del poste","Al menos 5 metros, sea cual sea la altura"],0],
+  ["Ante un incendio en un transformador sobre poste metálico fuera de población, ¿a qué distancia mínima hay que mantenerse?",["1,5 veces la altura del poste","La altura del poste","3 veces","10 m"],0,"n"],
+  ["Ante el incendio de un transformador en caseta, si hay que intervenir con tensión se usará:",["Un chorro discontinuo de espuma","Un chorro continuo de agua","Agua a la mayor presión posible"],0,"n"]]},
+
+{"t":"Rescate con presencia eléctrica",
+ "x":"El <b>rescate es prioritario</b> sobre la extinción. Medios en AT: pértiga aislante, detector de tensión, pértiga y gancho de rescate, banqueta y alfombrilla, guantes dieléctricos.<br>Maquinista con la máquina en contacto con AT: debe <b>quedarse dentro</b> (<b>jaula de Faraday</b>). Si arde y no hay corte, <b>saltar lejos</b> sin tocarla y alejarse con <b>pasos cortos o saltando con los pies juntos</b>.",
+ "q":[
+  ["¿Qué debe hacer el maquinista de una grúa en contacto con una línea de alta tensión si la máquina no arde?",["Permanecer en su interior, protegido por el efecto jaula de Faraday","Bajar inmediatamente caminando","Tocar el suelo con una mano para descargar"],0],
+  ["Si una máquina toca una línea de alta tensión y arde sin que se haya cortado la corriente, ¿cómo debe abandonarla el maquinista?",["Saltando lejos sin tocarla y alejándose con pasos cortos o saltos con los pies juntos","Bajando con cuidado, apoyando primero una mano en la máquina","Corriendo con zancadas largas para alejarse cuanto antes"],0],
+  ["En un rescate con presencia eléctrica:",["El rescate es prioritario sobre la extinción","La extinción es prioritaria sobre el rescate","Hay que esperar siempre al corte antes del rescate"],0,"n"],
+  ["¿Qué debe hacer un maquinista cuyo vehículo está en contacto con alta tensión?",["Quedarse dentro, que actúa como jaula de Faraday","Saltar inmediatamente con los pies separados","Bajar tocando a la vez la máquina y el suelo"],0,"n"]]},
+
+{"t":"Baja tensión",
+ "x":"Cortar el suministro: retirar los <b>fusibles de la CGP</b> (rápido, para evitar el arco); si no, el interruptor general del cuarto de contadores; si no, los elementos del cuadro de la vivienda.<br>Cable trenzado: cortar conductores <b>uno a uno, el neutro el último</b>, con cizalla dieléctrica.<br>Con tensión: <b>CO₂</b> o <b>polvo ABC</b>; agua pulverizada o espuma solo sin corriente.",
+ "q":[
+  ["Al cortar un cable trenzado de baja tensión, ¿qué conductor se corta el último?",["El neutro","La fase L1","Cualquiera"],0],
+  ["En una centralización de contadores con tensión, ¿qué extintor se usa preferentemente?",["CO₂","Agua a chorro","Espuma"],0],
+  ["En baja tensión se corta retirando los fusibles de…",["La CGP","El cuadro","La acometida","El contador"],0,"n"],
+  ["En un cable trenzado de baja tensión, ¿cuándo se corta el neutro?",["El último","El primero","Con el resto","Nunca"],0,"n"]]}]},
+
+{"nv":2,"t":"Ampliación: generación, inducción e intervención","c":[
+{"t":"Generación y alta/baja tensión",
+ "x":"Las centrales (renovables y no renovables) tienen alternadores que producen <b>corriente alterna trifásica a unos 20 kV</b>; un transformador elevador la sube a <b>66-380 kV</b> para el transporte.<br><b>Alta tensión</b>: más de <b>1.000 V en alterna</b> o <b>1.500 V en continua</b> (habitual de 11 a 380 kV). <b>Baja tensión</b>: por debajo (380, 220 y 125 V).<br>Potencia en alterna: P = V·I·cos φ.",
+ "q":[
+  ["¿Desde qué tensión es alta tensión en corriente alterna?",["Más de 1.000 V","Más de 380 V","Más de 1.500 V"],0],
+  ["¿A qué tensión producen los alternadores de las centrales?",["Unos 20 kV","380 kV","230 V"],0],
+  ["Se considera alta tensión en corriente continua la superior a:",["1.500 V","1.000 V","380 V"],0,"n"]]},
+
+{"t":"Inducción electromagnética",
+ "x":"Una espira (conductor cerrado) en un campo magnético solo tiene corriente inducida si <b>varía el flujo magnético</b> que la atraviesa (ley de Faraday):<br>· Espira <b>inmóvil</b> en campo <b>constante</b>: <b>no</b> hay corriente.<br>· Espira que <b>se mueve o cambia de orientación</b> en un campo constante: <b>sí</b> se induce corriente.<br>· Espira inmóvil en campo <b>variable</b>: sí se induce.<br>Así funcionan el alternador y el <b>transformador</b>: el primario crea un campo variable que induce tensión en el secundario; relación de transformación = espiras del primario ÷ espiras del secundario.",
+ "q":[
+  ["Una espira se mueve cambiando su orientación dentro de un campo magnético constante. ¿Qué ocurre?",["Se induce una corriente en la espira","No pasa nada","Solo se induce si el campo es variable"],0],
+  ["¿Se induce corriente en una espira inmóvil dentro de un campo magnético constante?",["No","Sí","Solo en alterna"],0],
+  ["¿Cómo se define la relación de transformación de un transformador?",["Espiras del primario entre espiras del secundario","Espiras del secundario por espiras del primario","Tensión del secundario por su intensidad"],0,"n"]]},
+
+{"t":"Intervención en centros de transformación",
+ "x":"Confirmar el <b>corte del suministro</b> y pedir puesta a tierra y cortocircuito (instalación en <b>descargo</b>). En CT a la intemperie se puede cortar la BT retirando fusibles o con el interruptor de la CGP, pero quedan con tensión las bornas de entrada: hay que pedir el corte a la compañía.<br>Transformadores en <b>postes</b>: distancia de al menos <b>vez y media la altura del poste</b>; agua solo tras cortar. En casetas: no usar agua hasta verificar el corte; si hay que actuar con tensión, chorro discontinuo de espuma.<br>Transformadores de aceite antiguos pueden llevar <b>piraleno</b> (humos tóxicos y cancerígenos); los secos (resina epoxi) son autoextinguibles.",
+ "q":[
+  ["¿Qué distancia se mantiene en un transformador en poste?",["Al menos vez y media la altura del poste","Al menos la altura del poste","Al menos 5 metros, sea cual sea la altura"],0],
+  ["¿Qué sustancia tóxica pueden contener los transformadores de aceite antiguos?",["Piraleno","Amianto","Mercurio"],0],
+  ["Un transformador seco, con resina epoxi, se caracteriza por ser:",["Autoextinguible","Tóxico, porque contiene piraleno","Explosivo en contacto con agua"],0,"n"]]}]}]}

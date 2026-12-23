@@ -1,0 +1,292 @@
+{
+"id":31,"b":2,"n":"Soporte vital básico","s":"SVB en adultos y en edad pediátrica, DEA, OVACE, cánula de Guedel, oxigenoterapia, situaciones especiales (4H y 4T, entornos y pacientes especiales) y registro Utstein",
+"L":[
+{"nv":1,"t":"Parada y cadena de supervivencia","c":[
+{"t":"Qué es el SVB",
+ "x":"Maniobras estandarizadas para dar soporte a la <b>vía aérea, respiración y circulación</b> sin más equipo que un dispositivo de <b>barrera</b> y el <b>DEA o DESA</b>. Incluye la desobstrucción de la vía aérea (<b>OVACE</b>) y la <b>posición lateral de seguridad</b> (PLS).<br>Se basa en las recomendaciones del <b>ILCOR</b>, que se revisan cada <b>5 años</b>.",
+ "q":[
+  ["¿Qué equipo se usa en el soporte vital básico?",["Solo un dispositivo de barrera y el DEA o DESA","Fármacos y material de intubación","Cualquier material sanitario disponible"],0],
+  ["¿Cada cuánto se revisan las recomendaciones del ILCOR?",["Cada 5 años","Cada año","Cada 10 años"],0],
+  ["¿Qué significa la sigla DEA?",["Desfibrilador externo automatizado","Detector de arritmias","Dispositivo de asistencia","Defibrilador de adultos"],0,"f"],
+  ["¿Qué incluye el soporte vital básico, además de la RCP?",["La desobstrucción de la vía aérea (OVACE) y la posición lateral de seguridad","La intubación orotraqueal y la canalización de vía venosa","La administración de adrenalina y oxígeno a alto flujo"],0,"f"]]},
+
+{"t":"Parada cardiorrespiratoria y curva de Drinker",
+ "x":"PCR: cese <b>súbito, inesperado y potencialmente reversible</b> de la respiración y la circulación espontáneas.<br>En España, unas <b>16.000</b> muertes al año por infarto sin asistencia adecuada. En el <b>75 %</b> de las paradas el ritmo es <b>fibrilación ventricular</b> (FV): por eso hace falta un DESA accesible.<br><b>Curva de Drinker</b>: si la RCP empieza en los <b>4 primeros minutos</b>, la supervivencia ronda el <b>80 %</b>, y cae un <b>10 % por cada minuto</b> de retraso.<br>Las paradas no cardiacas suelen ser <b>respiratorias</b> (ahogamiento, atragantamiento, asfixia).",
+ "i":"img/t31_drinker.webp",
+ "ic":"Curva de Drinker: supervivencia según los minutos sin RCP",
+ "q":[
+  ["Según la curva de Drinker, ¿cuánto cae la supervivencia por cada minuto de retraso en la RCP?",["Un 10 %","Un 5 %","Un 25 %"],0],
+  ["¿Qué ritmo presentan el 75 % de las paradas en el momento de la parada?",["Fibrilación ventricular","Asistolia","Bradicardia"],0],
+  ["Si se empieza la RCP en los 4 primeros minutos, la probabilidad de reanimación ronda el…",["80 %","50 %","30 %"],0],
+  ["¿En qué porcentaje de las paradas cardiorrespiratorias el ritmo inicial es fibrilación ventricular?",["75 %","10 %","30 %","50 %"],0,"n"],
+  ["¿Qué es una parada cardiorrespiratoria (PCR)?",["El cese súbito, inesperado y potencialmente reversible de la respiración y la circulación espontáneas","El cese progresivo e irreversible de la actividad del cerebro, con pulso conservado","La pérdida brusca de la consciencia, con respiración y pulso normales y recuperación espontánea"],0,"n"],
+  ["En víctimas en las que se haya diagnosticado erróneamente una PCR y se inicien maniobras de RCP por error:",["Normalmente se van a provocar daños graves a nivel cardíaco y del sistema respiratorio.","Se provocarán daños graves en el esternón.","Muy raramente se van a provocar daños graves en la víctima."],2,"n","B26-69"],
+  ["Según la curva de Drinker, si la RCP se inicia en los 4 primeros minutos, la supervivencia ronda:",["El 80 %, y cae un 10 % por cada minuto de retraso","El 50 %, y cae un 5 % por cada minuto de retraso","El 95 %, y cae un 20 % por cada minuto de retraso"],0,"d"]]},
+
+{"t":"La cadena de supervivencia",
+ "x":"1 <b>Reconocimiento precoz y pedir ayuda</b>: no responde y no respira o no lo hace con normalidad.<br>2 <b>RCP precoz por testigos</b>: puede triplicar o cuadruplicar la supervivencia. Si el testigo no está formado, el operador le guía para hacer <b>solo compresiones</b>.<br>3 <b>Desfibrilación precoz</b>: en los <b>3-5 primeros minutos</b>, supervivencia del <b>50-70 %</b>.<br>4 <b>Soporte vital avanzado</b> y cuidados postresucitación.<br>Es secuencial: sin un eslabón no se pasa al siguiente.",
+ "i":"img/t31_cadena.webp",
+ "ic":"Los cuatro eslabones de la cadena de supervivencia",
+ "q":[
+  ["¿Qué supervivencia puede lograr la desfibrilación en los 3-5 primeros minutos?",["50-70 %","10-20 %","90-100 %"],0],
+  ["Si el testigo no está formado, el operador telefónico le indica que haga…",["Solo compresiones torácicas","Solo ventilaciones","Nada hasta que llegue la ambulancia"],0],
+  ["¿Cuál es el primer eslabón de la cadena de supervivencia?",["Reconocimiento precoz y pedir ayuda","Desfibrilación precoz","RCP precoz"],0],
+  ["La RCP precoz por testigos puede… la supervivencia",["Triplicar o cuadruplicar","Duplicar","Reducir","Mantener"],0,"n"],
+  ["Según la cadena de supervivencia, la desfibrilación en los 3-5 primeros minutos consigue una supervivencia de:",["50-70 %","10-20 %","80-90 %"],0,"n"]]},
+
+{"t":"El papel de los testigos",
+ "x":"En España, la ayuda tarda de mediana <b>5-8 minutos</b> en llegar, y la primera descarga, <b>8-11 minutos</b> desde la activación.<br>Como a partir del minuto 4 la supervivencia cae mucho, todo depende de que los testigos <b>inicien la RCP y usen un DEA</b> cuanto antes.",
+ "q":[
+  ["¿Cuánto tarda de mediana la llegada de los servicios de emergencia en España?",["5 a 8 minutos","1 a 3 minutos","15 a 20 minutos"],0],
+  ["¿Cuánto tarda de mediana en llegar la ayuda especializada a una parada cardiorrespiratoria?",["5-8 minutos","1-2 minutos","15-20 minutos","30 minutos"],0,"d"],
+  ["¿A partir de qué minuto cae mucho la supervivencia en una parada cardiorrespiratoria?",["4","1","10","15"],0,"d"]]}]},
+
+{"nv":1,"t":"SVB en el adulto","c":[
+{"t":"Seguridad: conducta PAS",
+ "x":"Antes de acercarse, comprobar que la escena es <b>segura</b>. Al traumatizado <b>no se le mueve</b> salvo que sea imprescindible para su seguridad.<br><b>P</b>roteger · <b>A</b>visar · <b>S</b>ocorrer.<br>Consciencia: sacudir suavemente los hombros y preguntar en voz alta «¿Se encuentra bien?». Si responde, dejarlo como está (salvo peligro), averiguar qué pasa y reevaluar a menudo.",
+ "i":"img/t31_pas.webp",
+ "ic":"Conducta PAS",
+ "q":[
+  ["¿Qué significa PAS?",["Proteger, Avisar, Socorrer","Parar, Asegurar, Salvar","Pedir ayuda, Abrir vía aérea, Socorrer"],0],
+  ["Si la víctima responde, ¿qué se hace?",["Dejarla en la posición en que está, salvo peligro, averiguar qué ocurre y reevaluarla a menudo","Colocarla siempre en posición lateral de seguridad y marcharse a buscar ayuda","Iniciar inmediatamente las compresiones torácicas hasta que llegue el 112"],0],
+  ["En la conducta PAS (Proteger, Avisar, …), ¿qué significa la S?",["Socorrer","Salvar","Sanar","Seguir"],0,"f"],
+  ["Antes de acercarse, hay que comprobar que la escena es…",["Segura","Ruidosa","Pública","Visible"],0,"n"],
+  ["Al traumatizado no se le mueve salvo que sea…",["Imprescindible para su seguridad","Posible sin ayuda de otra persona","Más cómodo para la valoración"],0,"n"]]},
+
+{"t":"A: abrir la vía aérea",
+ "x":"El inconsciente pierde el tono y la <b>lengua</b> puede obstruir la vía aérea: muchos parecen no respirar hasta que se abre.<br><b>Frente-mentón</b>: una mano en la frente, otra en el mentón, cabeza hacia atrás <b>hiperextendiendo</b> el cuello.<br><b>Tracción mandibular</b> en <b>traumatizados</b> (no mueve el cuello): talones de las manos en los arcos cigomáticos, dedos en el ángulo de la mandíbula, tracción hacia arriba. Más difícil: para personal experto.",
+ "i":"img/t31_frente.webp",
+ "ic":"Maniobra frente-mentón",
+ "q":[
+  ["¿Qué maniobra se usa para abrir la vía aérea en un traumatizado?",["Tracción mandibular","Frente-mentón","Heimlich"],0],
+  ["¿Qué suele obstruir la vía aérea del paciente inconsciente?",["La lengua","La epiglotis","Las secreciones siempre"],0],
+  ["En la maniobra frente-mentón, ¿hacia dónde se inclina la cabeza?",["Hacia atrás","Hacia delante","De lado","Neutra"],0,"n"],
+  ["En un paciente inconsciente, ¿qué puede hacer la lengua?",["Obstruir la vía aérea","Tragarse","Hincharse","Morderse"],0,"n"]]},
+
+{"t":"B: ¿respira? Ver, oír, sentir",
+ "x":"Maniobra <b>VOS</b>: cara sobre la del paciente mirando al tórax. <b>Ver</b> si se expande, <b>oír</b> la respiración, <b>sentir</b> el aliento en la mejilla.<br><b>Máximo 10 segundos</b>; si no, se asume que no respira.<br>Las respiraciones <b>agónicas (gasping, «boqueadas»)</b> no son eficaces: se actúa como si no respirara.<br>Si no responde pero <b>respira</b> normal → <b>PLS</b>. Si no responde y <b>no respira</b> → avisar al 112, iniciar RCP y pedir un DESA.",
+ "q":[
+  ["¿Cuánto tiempo como máximo se dedica a valorar la respiración?",["10 segundos","5 segundos","30 segundos"],0],
+  ["Un paciente inconsciente con respiraciones agónicas (gasping) se trata como…",["Si no respirara","Si respirara normal","Un paciente consciente"],0],
+  ["Si no responde pero respira con normalidad, se coloca…",["En posición lateral de seguridad","Boca arriba con las piernas elevadas","Sentado"],0],
+  ["¿Qué significa VOS al comprobar si respira?",["Sentir","Soplar","Saber","Saturar"],0,"f"],
+  ["En la valoración de la respiración, si no se percibe respiración normal en un máximo de 10 segundos:",["Se asume que no respira, se avisa al 112, se inicia la RCP y se pide un DESA","Se coloca a la víctima en posición lateral de seguridad","Se espera otros 10 segundos antes de actuar"],0,"n"],
+  ["¿Qué son las boqueadas (gasping)?",["Respiraciones agónicas no eficaces: se actúa como si no respirara","Una respiración normal que indica que el paciente se recupera","Un signo de vida que contraindica la RCP"],0,"n"]]},
+
+{"t":"Posición lateral de seguridad",
+ "x":"Decúbito lateral, con la <b>pierna flexionada</b> de tope y el cuello en hiperextensión para que, si vomita, no aspire.<br>Colocarse en el lado hacia el que se va a voltear. Brazo cercano a <b>90º</b> con la palma hacia arriba; el otro, sobre la <b>mejilla contraria</b>; doblar la pierna lejana y tirar de ella y del hombro.<br>Si la ayuda tarda, cambiarle de lado cada <b>20-30 minutos</b>. Reevaluar constantemente.",
+ "i":"img/t31_pls.webp",
+ "ic":"Pasos para colocar en PLS",
+ "q":[
+  ["¿Cada cuánto se moviliza a un paciente en PLS si la ayuda tarda?",["Cada 20-30 minutos","Cada 5 minutos","Cada 2 horas"],0],
+  ["¿Dónde se coloca el brazo cercano al rescatador en la PLS?",["A 90º con la palma hacia arriba","Bajo el cuerpo","Sobre la mejilla contraria"],0],
+  ["En la posición lateral de seguridad, ¿cómo está el cuello?",["Hiperextensión","Flexión","Rotación","Posición neutra"],0,"n"],
+  ["¿En qué decúbito se coloca al paciente en la posición lateral de seguridad?",["Lateral","Supino","Prono","Sentado"],0,"n"]]},
+
+{"t":"C: circulación y pulso",
+ "x":"Las recomendaciones actuales <b>no evalúan el pulso</b>: si no responde y no respira, se inicia la RCP. Solo el personal experto lo busca.<br>Se toma en la <b>carótida</b> (las periféricas se colapsan en hipotensión), <b>nunca con el pulgar</b> (tiene pulso propio). Máximo <b>10 s</b>.<br>Con pulso pero sin respiración: <b>12-16 ventilaciones por minuto</b>. Las hemorragias importantes se controlan en este punto.<br>Teléfono de emergencias europeo: <b>112</b>, gratuito, funciona sin cobertura.",
+ "q":[
+  ["¿Por qué no se toma el pulso con el pulgar?",["Porque el pulgar tiene pulso propio y se puede confundir","Porque es menos sensible al frío","Porque lo prohíbe el protocolo PAS"],0],
+  ["Si el paciente tiene pulso pero no respira, se dan…",["12-16 ventilaciones por minuto","30 compresiones y 2 ventilaciones","5 ventilaciones de rescate y se espera"],0],
+  ["¿En qué arteria se busca el pulso en un adulto?",["Carótida","Radial","Pedia"],0],
+  ["¿Qué recomiendan las guías actuales para legos sobre el pulso?",["No evalúan el pulso","Exigen pulso","Piden pulso radial","Piden pulso femoral"],0,"n"],
+  ["Según el temario, el pulso no se toma con el pulgar porque:",["El pulgar tiene pulso propio","El pulgar es menos sensible al tacto","Se necesita presionar con más fuerza"],0,"n"],
+  ["A una víctima con pulso pero sin respiración se le administrarán:",["De 12 a 16 ventilaciones por minuto","30 compresiones y 2 ventilaciones","6 ventilaciones por minuto"],0,"d"]]}]},
+
+{"nv":1,"t":"RCP de calidad en el adulto","c":[
+{"t":"Compresiones torácicas",
+ "x":"Se empieza por las <b>compresiones</b>: la sangre de pulmones y arterias sigue oxigenada unos minutos.<br>Manos en el <b>centro del tórax, línea intermamilar</b>: talón de una mano, la otra encima, dedos entrelazados.<br>Profundidad de unos <b>5 cm, sin pasar de 6</b>. Frecuencia <b>110-120 por minuto</b>.<br>Dejar que el tórax <b>se reexpanda</b> por completo, sin levantar las manos. Brazos rectos como un pistón, fuerza desde la zona lumbar. Superficie firme. Mínimas pausas.",
+ "i":"img/t31_compr.webp",
+ "ic":"Posición para las compresiones",
+ "q":[
+  ["¿Qué profundidad deben tener las compresiones en un adulto?",["Unos 5 cm, sin superar los 6 cm","Unos 3 cm, sin superar los 4 cm","Unos 7 cm, sin superar los 8 cm"],0],
+  ["En la RCP del adulto, ¿a qué frecuencia se hacen las compresiones torácicas?",["110-120 por minuto","60-80 por minuto","140-160 por minuto"],0],
+  ["En la RCP del adulto, ¿dónde se colocan las manos para las compresiones torácicas?",["En el centro del tórax, en la línea intermamilar","En el apéndice xifoides","En el lado izquierdo del pecho"],0],
+  ["¿Por qué se empieza la RCP?",["Las compresiones","Las ventilaciones","El DEA","El pulso"],0,"f"],
+  ["Las manos se colocan en el centro del tórax, línea…",["Intermamilar","Axilar","Esternal alta","Subcostal"],0,"n"],
+  ["¿Qué profundidad deben tener las compresiones torácicas en el adulto?",["Unos 5 cm sin pasar de 6","2-3 cm","8 cm","10 cm"],0,"n"]]},
+
+{"t":"Ventilaciones y relación 30:2",
+ "x":"Volumen de <b>500-600 ml (6-7 ml/kg)</b> en <b>1 segundo</b>, lo de una respiración normal: no coger aire de más (barotrauma).<br>Boca a boca: tapar la nariz, sellar los labios, y tomar aire lejos de la boca del paciente.<br>Interrumpir las compresiones <b>como máximo 10 s</b>. Si dos ventilaciones no son eficaces, seguir comprimiendo y reintentar en el siguiente ciclo.<br>Relación <b>30:2</b>. Si no sabe o no quiere ventilar: <b>solo compresiones</b> (mejor que nada). Existen dispositivos de barrera.",
+ "q":[
+  ["¿Cuál es la relación compresiones/ventilaciones en el adulto?",["30:2","15:2","5:1"],0],
+  ["¿Qué volumen se insufla en cada ventilación de un adulto?",["500-600 ml","1.000-1.200 ml","200-300 ml"],0],
+  ["¿Cuánto tiempo máximo se interrumpen las compresiones para ventilar?",["10 segundos","30 segundos","2 segundos"],0],
+  ["En la RCP del adulto, si dos ventilaciones no son eficaces:",["Se siguen las compresiones y se reintenta en el siguiente ciclo","Se repiten las ventilaciones hasta conseguir que el pecho se eleve","Se interrumpen las compresiones hasta lograr ventilar"],0,"n"],
+  ["En la RCP del adulto, ¿cuánto debe durar cada ventilación?",["1 segundo","5 segundos","0,2 segundos","3 segundos"],0,"n"],
+  ["Cada ventilación en el adulto debe durar:",["1 segundo","3 segundos","0,5 segundos"],0,"n"]]},
+
+{"t":"Desarrollo y fin de la RCP",
+ "x":"No parar para evaluar salvo <b>signos evidentes de vida</b> (movimiento, respiración, apertura de ojos).<br>Relevar al que comprime cada <b>2 minutos o 4 ciclos</b>.<br>Se suspende por: <b>signos de vida</b>, <b>llegada de los servicios de emergencia</b> o <b>agotamiento</b> de los reanimadores.<br>Iniciar RCP por error casi nunca causa daños graves: no hay que dudar.",
+ "q":[
+  ["¿Cada cuánto se releva al reanimador que comprime?",["Cada 2 minutos o 4 ciclos","Cada 5 minutos","Cada 10 ciclos"],0],
+  ["¿Cuál NO es un motivo para suspender la RCP?",["Que hayan pasado 10 minutos","El agotamiento del reanimador","La llegada de los servicios de emergencia"],0],
+  ["Durante la RCP, ¿cada cuánto se releva al que hace las compresiones?",["2 minutos o 4 ciclos","30 s","5 minutos","10 ciclos"],0,"n"],
+  ["¿Cuál de estos es un motivo para suspender la RCP?",["El agotamiento de los reanimadores","Haber completado cinco ciclos","La llegada de un familiar"],0,"n"]]},
+
+{"t":"El desfibrilador (DEA y DESA)",
+ "x":"<b>DEA</b>: descarga automáticamente. <b>DESA</b>: indica la descarga y el reanimador pulsa el botón. Seguros incluso sin formación; guían por voz.<br>Seguir con la RCP mientras se trae, se enciende y se pegan los parches; parar solo cuando lo indique.<br>Analiza el ritmo cada <b>2 minutos</b>: momento para relevar.<br>DEA estándar: niños de <b>más de 8 años</b>. De <b>1 a 8 años</b>: parches pediátricos con atenuador o modo pediátrico.<br>El Cuerpo de Bomberos de la Comunidad de Madrid usa el <b>LIFEPAK 1000</b>.",
+ "i":"img/t31_lifepak.webp",
+ "ic":"DESA LIFEPAK 1000",
+ "q":[
+  ["¿Qué diferencia al DESA del DEA?",["En el DESA el reanimador pulsa el botón de descarga; el DEA la da automáticamente","El DESA no analiza el ritmo y el DEA sí","El DEA solo sirve para niños y el DESA para adultos"],0],
+  ["¿A partir de qué edad se usa un DEA estándar?",["Más de 8 años","Más de 1 año","Más de 14 años"],0],
+  ["¿Cada cuánto analiza el ritmo el DEA?",["Cada 2 minutos","Cada 30 segundos","Cada 5 minutos"],0],
+  ["¿Cómo realiza la descarga el DEA?",["Automáticamente","Pulsando el reanimador","Nunca","Manual"],0,"f"],
+  ["Para usar un desfibrilador en niños de 1 a 8 años:",["Se usan parches pediátricos con atenuador o el modo pediátrico","Se usan los parches de adulto sin ningún cambio","No se puede usar desfibrilador"],0,"n"],
+  ["¿Qué se sigue haciendo mientras se prepara el DEA?",["La RCP","Nada","El pulso","La PLS"],0,"n"]]},
+
+{"t":"Acceso público a la desfibrilación",
+ "x":"Poner un DEA donde se espere <b>una parada cada 5 años</b> es coste-efectivo.<br>Registrar los DEA públicos permite al 112 guiar al testigo. Funcionan muy bien en paradas en lugares públicos; menos en domicilios (donde ocurren la mayoría).<br>Existe un símbolo internacional del <b>ILCOR</b> que señala dónde hay un DEA. Hay drones que llevan el DEA.",
+ "i":"img/t31_dea.webp",
+ "ic":"Símbolo internacional del DEA",
+ "q":[
+  ["¿Cuándo es coste-efectivo instalar un DEA en una zona?",["Si se espera una parada cada 5 años","Si se espera una parada al mes","Solo en hospitales"],0],
+  ["¿Qué permite al 112 el registro de los DEA de acceso público?",["Guiar al testigo","Cobrar","Mantenerlos","Contarlos"],0,"n"],
+  ["¿Dónde es menos eficaz el acceso público a la desfibrilación?",["En los domicilios, donde ocurren la mayoría de las paradas","En los aeropuertos","En los centros deportivos"],0,"n"]]}]},
+
+{"nv":2,"t":"Obstrucción de la vía aérea (OVACE)","c":[
+{"t":"OVACE en el adulto",
+ "x":"Suele pasar <b>comiendo o bebiendo</b>; la víctima se lleva las manos al cuello.<br><b>Incompleta</b> (tose, habla, respira): solo <b>animar a toser</b>. Ni golpes, ni comida ni bebida.<br><b>Completa</b> y consciente: <b>5 golpes interescapulares</b> con la víctima inclinada hacia delante, después <b>5 compresiones abdominales (Heimlich)</b>: por detrás, puño en la boca del estómago, hacia dentro y arriba. Alternar hasta que expulse el objeto o pierda la consciencia.<br><b>Inconsciente</b>: al suelo, avisar al 112 e iniciar RCP.",
+ "i":"img/t31_heimlich.webp",
+ "ic":"Maniobra de Heimlich",
+ "q":[
+  ["Si la víctima de un atragantamiento tose y habla, ¿qué se hace?",["Animarla a toser","Dar golpes en la espalda","Hacer la maniobra de Heimlich"],0],
+  ["En una obstrucción completa en un adulto consciente, ¿qué se hace primero?",["5 golpes interescapulares","5 compresiones abdominales","RCP"],0],
+  ["Si la víctima de una OVACE pierde la consciencia…",["Se la pone en el suelo, se avisa y se inicia la RCP","Se siguen dando golpes en la espalda","Se la coloca en PLS"],0],
+  ["¿Qué se hace ante una OVACE incompleta?",["Anima a toser","Dan golpes","Da agua","Hacen compresiones"],0,"n"],
+  ["En una OVACE completa en un adulto consciente:",["Se alternan 5 golpes interescapulares y 5 compresiones abdominales","Se dan solo compresiones abdominales hasta que expulse el objeto","Se le da agua para ayudar a tragar el objeto"],0,"n"],
+  ["Si presencias una obstrucción de la vía aérea por cuerpo extraño (OVACE) en un adulto que debes hacer si la persona presenta una obstrucción completa (tos ineficaz) y está consciente:",["Animarle a que tosa ya que esta acción genera presiones en la vía aérea alta que pueden expulsar el objeto","Realizar 5 golpes interescapulares seguidos de 5 compresiones abdominales","Lo colocaremos sobre el suelo, activaremos a los servicios de emergencia médica e iniciaremos inmediatamente las maniobras de RCP"],1,"n","E26-66"]]}]},
+
+{"nv":2,"t":"SVB pediátrico","c":[
+{"t":"Diferencias en niños y lactantes",
+ "x":"En los niños la PCR suele ser de origen <b>respiratorio</b>, no cardiaco. Los niños no son adultos pequeños.<br>Consciencia: al <b>lactante</b>, mover ligeramente o golpear los <b>talones</b>; al niño, sacudir con cuidado.<br>Vía aérea: <b>lactante en posición neutra</b> (si se hiperextiende, se cierra); <b>niño, hiperextensión moderada</b>. Traumatizado: tracción mandibular.",
+ "q":[
+  ["¿Cómo se abre la vía aérea de un lactante?",["Con la cabeza en posición neutra","Con hiperextensión máxima","Con la cabeza flexionada sobre el pecho"],0],
+  ["¿Cuál es el origen más frecuente de la parada en niños?",["Respiratorio","Cardiaco","Traumático"],0],
+  ["¿Cómo se estimula a un lactante para valorar la consciencia?",["Moviéndolo ligeramente o golpeando sus talones","Sacudiéndolo con fuerza por los hombros","Pellizcándole el lóbulo de la oreja"],0],
+  ["¿Cómo se abre la vía aérea de un niño o lactante traumatizado?",["Con tracción mandibular","Con hiperextensión completa del cuello","Girando la cabeza hacia un lado"],0,"n"],
+  ["¿Por qué no se hiperextiende el cuello de un lactante al abrir la vía aérea?",["Porque la vía aérea se cierra","Porque puede vomitar","Porque se dispara la frecuencia cardiaca","Porque se enfría con más rapidez"],0,"n"]]},
+
+{"t":"5 ventilaciones de rescate",
+ "x":"Si <b>no respira</b>, antes de nada: <b>5 ventilaciones de rescate</b>.<br>Con <b>un solo reanimador</b>: <b>1 minuto de RCP</b> antes de llamar al 112 (o llamar con el manos libres mientras se reanima). Con dos: uno reanima y otro avisa.<br>Pulso: <b>braquial</b> en el lactante y <b>carotídeo</b> en el niño.<br>Lactante: <b>boca a boca-nariz</b>, con el aire que cabe en las mejillas del reanimador.",
+ "i":"img/t31_bbn.webp",
+ "ic":"Ventilación boca a boca-nariz en el lactante",
+ "q":[
+  ["¿Qué se hace en primer lugar si un niño no respira?",["5 ventilaciones de rescate","30 compresiones","Llamar al 112 y esperar"],0],
+  ["Con un solo reanimador, ¿cuándo se llama al 112 en una RCP pediátrica?",["Tras 1 minuto de RCP","Antes de empezar","Tras 10 minutos"],0],
+  ["¿Dónde se toma el pulso a un lactante?",["En la arteria braquial","En la carótida","En la radial"],0],
+  ["En la RCP pediátrica con un solo reanimador:",["Se hace 1 minuto de RCP antes de llamar al 112, o se llama con manos libres mientras se reanima","Se llama al 112 antes de iniciar cualquier maniobra","Se hacen 5 minutos de RCP antes de llamar al 112"],0,"n"],
+  ["Con un solo reanimador se hace… antes de llamar",["1 minuto de RCP","5 minutos","Nada","3 ciclos"],0,"n"],
+  ["¿Dónde se toma el pulso en un lactante?",["Braquial","Carotídeo","Radial","Femoral"],0,"n"]]},
+
+{"t":"Compresiones y relación 15:2",
+ "x":"Centro del tórax, deprimiendo <b>un tercio</b> de su profundidad, a <b>110-120 por minuto</b>.<br><b>Lactantes: con 2 dedos</b>. Niños: una o dos manos según el tamaño.<br>Relación <b>15:2</b>. Termina por los mismos motivos que en el adulto.",
+ "i":"img/t31_lact_compr.webp",
+ "ic":"Compresiones en el lactante con uno y dos reanimadores",
+ "q":[
+  ["¿Qué relación compresiones/ventilaciones se usa en pediatría?",["15:2","30:2","5:1"],0],
+  ["¿Cómo se hacen las compresiones en un lactante?",["Con dos dedos","Con el talón de una mano","Con las dos manos entrelazadas"],0],
+  ["¿Cuánto se deprime el tórax de un niño?",["Un tercio de su profundidad","5 cm siempre","La mitad de su profundidad"],0],
+  ["En la RCP de un lactante, las compresiones se realizan:",["Con dos dedos, deprimiendo un tercio de la profundidad del tórax","Con el talón de una mano, deprimiendo unos 5 cm","Con las dos manos entrelazadas, deprimiendo la mitad del tórax"],0,"n"],
+  ["¿Qué frecuencia de compresiones se recomienda en la RCP?",["110-120/min","60/min","80-90/min","150/min"],0,"n"],
+  ["¿Qué profundidad deben tener las compresiones en niños?",["Un tercio del tórax","Dos tercios","Medio tórax","5 cm fijos"],0,"n"]]},
+
+{"t":"OVACE en niños y lactantes",
+ "x":"Incompleta: incorporarlo y estimular la tos.<br><b>Lactante</b> consciente: <b>5 golpes interescapulares</b> con la cabeza más baja que el tronco, después <b>5 compresiones torácicas</b> (como en la RCP). <b>NUNCA compresiones abdominales</b> al lactante: sus vísceras son prominentes.<br><b>Niño</b>: golpes y compresiones abdominales como en el adulto.<br>Inconsciente: 5 insuflaciones, 1 minuto de RCP, avisar y seguir 15:2.",
+ "i":"img/t31_lact_golpes.webp",
+ "ic":"Golpes interescapulares en el lactante",
+ "q":[
+  ["¿Qué maniobra está prohibida en un lactante atragantado?",["Las compresiones abdominales","Los golpes interescapulares","Las compresiones torácicas"],0],
+  ["Al dar golpes interescapulares a un lactante, su cabeza debe estar…",["Más baja que el tronco","Más alta que el tronco","A la misma altura"],0],
+  ["En un lactante con OVACE, ¿qué no se hace nunca?",["Compresiones abdominales","Golpes interescapulares","Compresiones torácicas","Maniobras de rescate"],0,"n"]]}]},
+
+{"nv":2,"t":"Cánula de Guedel y oxigenoterapia","c":[
+{"t":"Cánula orofaríngea (Guedel)",
+ "x":"Mantiene abierta la vía aérea evitando que la <b>lengua</b> caiga hacia atrás; tiene luz central para aspirar. <b>No</b> protege de la aspiración.<br>Medida: del <b>lóbulo de la oreja a la comisura bucal</b> (o del ángulo de la mandíbula a los incisivos). Tamaños del <b>000</b> (lactante) al <b>5</b> (adulto grande), cada uno con un color.<br>Se introduce con la curvatura <b>hacia el paladar</b> y, a mitad de camino, se <b>gira 90º</b>.",
+ "i":"img/t31_guedel.webp",
+ "ic":"Cánulas de Guedel por tamaños",
+ "q":[
+  ["¿Cómo se mide la cánula de Guedel?",["Del lóbulo de la oreja a la comisura de la boca","De la punta de la nariz a la barbilla","Del ángulo del ojo al lóbulo de la oreja"],0],
+  ["¿Cuánto se gira la cánula al introducirla?",["90º","180º","45º"],0],
+  ["¿Protege la cánula de Guedel de la aspiración?",["No, solo mantiene la vía aérea abierta evitando que caiga la lengua","Sí, protege totalmente de la aspiración","Solo en niños menores de 8 años"],0],
+  ["La cánula de Guedel se mide del lóbulo de la oreja a…",["La comisura bucal","La nariz","El mentón","La barbilla"],0,"n"],
+  ["¿Qué característica tiene la cánula orofaríngea (Guedel)?",["No protege de la aspiración","Protege de la aspiración","Sustituye intubación","Se usa en conscientes"],0,"n"]]},
+
+{"t":"Hipoxia y pulsioximetría",
+ "x":"Saturación normal: <b>96-100 %</b> (sin EPOC). Signos de hipoxia: frecuencia respiratoria <b>&lt;12 o &gt;20</b>, ritmo irregular, musculatura accesoria, aleteo nasal, cianosis. Inicial: inquietud, taquicardia. Tardía: baja la consciencia.<br>El pulsioxímetro normal <b>no distingue la carboxihemoglobina</b>: no vale en intoxicaciones por humo. Los bomberos de la CM usan el <b>Rad-57</b>, que mide ambas.<br>Falsean la lectura: frío, hipotensión, vendajes, movimiento, <b>esmalte de uñas</b>.",
+ "q":[
+  ["¿Por qué no sirve el pulsioxímetro convencional en una intoxicación por humo?",["No distingue la oxihemoglobina de la carboxihemoglobina","Se estropea con el calor","Solo mide la frecuencia cardiaca"],0],
+  ["¿Qué saturación de oxígeno se considera normal?",["96-100 %","85-90 %","70-80 %"],0],
+  ["Según el temario, son signos de hipoxia:",["El uso de la musculatura accesoria y el aleteo nasal","Una frecuencia respiratoria entre 12 y 20 por minuto","Las dos son correctas"],0,"n"],
+  ["¿Qué frecuencia respiratoria indica hipoxia?",["<12 o >20","12-20","20-30 solo","<5"],0,"n"]]},
+
+{"t":"Dispositivos de oxígeno",
+ "x":"El oxígeno es un <b>fármaco</b>: con prescripción o protocolo (RDL 1/2015, ley del medicamento). El Cuerpo de Bomberos de la CM tiene un protocolo que habilita a sus bomberos.<br><b>Bajo flujo</b>: <b>gafas nasales</b> 24-36 % (<b>1-4 l/min</b>), mascarilla simple 40-60 %, <b>reservorio 60-100 %</b> (más de 6 l/min, bolsa siempre inflada).<br><b>Alto flujo</b>: <b>Venturi</b>, FiO₂ constante del <b>24 al 50 %</b>.<br>Seguridad: abrir despacio, sin fuego ni <b>vaselina</b>, botella sujeta, almacenar separada de otros gases a menos de <b>50 ºC</b>.",
+ "i":"img/t31_o2tabla.webp",
+ "ic":"Flujo y concentración de oxígeno por dispositivo",
+ "q":[
+  ["¿Qué concentración de oxígeno aporta la mascarilla con reservorio?",["60-100 %","24-36 %","40-60 %"],0],
+  ["¿Qué flujo máximo tiene sentido con gafas nasales?",["4 l/min","10 l/min","15 l/min"],0],
+  ["¿Qué dispositivo aporta una FiO₂ constante entre 24 y 50 %?",["La mascarilla Venturi","Las gafas nasales","El balón autoinflable"],0],
+  ["¿Qué no se debe aplicar a un paciente con oxigenoterapia?",["Vaselina","Agua","Una manta"],0],
+  ["¿Cómo se considera el oxígeno?",["Un fármaco","Un gas inocuo","Un alimento","Un EPI"],0,"n"],
+  ["¿Qué flujo se administra con gafas nasales?",["1-4 l/min","15 l/min","10-15 l/min","20 l/min"],0,"n"],
+  ["De los sistemas de administración de oxígeno, sin tener en cuenta el patrón respiratorio del paciente, ¿cuál de ellos es capaz de administrar una FiO2 más elevada?",["Sistema de bajo flujo con mascarilla con reservorio","Sistema de alto flujo con mascarilla tipo venturi","Sistema de bajo flujo con gafas nasales"],0,"n","E26-67"],
+  ["De los sistemas de administración de oxígeno, ¿cuál aporta todo el gas inspirado a una concentración constante, independientemente del patrón ventilatorio del paciente?",["Sistema de bajo flujo con gafas nasales.","Sistema de bajo flujo con mascarilla con reservorio.","Sistema de alto flujo con mascarilla tipo Venturi."],2,"n","B26-73"]]},
+
+{"t":"Balón autoinflable",
+ "x":"Ventila al paciente en parada con oxígeno al <b>100 %</b>: mascarilla, balón y bolsa reservorio, conectado a <b>15 l/min</b>.<br>Sellar con pulgar e índice (técnica en «C») y traccionar de la mandíbula; ventilar lo justo para que se eleve el pecho.<br>Complicaciones: <b>broncoaspiración</b> si se ventila con mucha presión (entra aire al estómago) y <b>fugas</b> por mal sellado.",
+ "i":"img/t31_balon.webp",
+ "ic":"Balón autoinflable con reservorio",
+ "q":[
+  ["¿A qué flujo se conecta el balón autoinflable?",["15 l/min","5 l/min","2 l/min"],0],
+  ["Ventilar con presiones muy altas con el balón puede provocar…",["Broncoaspiración, por el paso de aire al estómago","Hipotermia por el oxígeno frío","Neumonía inmediata"],0],
+  ["El balón autoinflable se conecta a… l/min",["15","5","30","2"],0,"n"],
+  ["¿Qué técnica de sellado se usa con el balón autoinflable?",["«C»","«V»","«T»","«L»"],0,"n"]]}]},
+
+{"nv":3,"t":"Situaciones especiales","c":[
+{"t":"Las 4 H",
+ "x":"Causas reversibles que hay que buscar:<br><b>Hipoxia</b>: asfixia; prioridad a ventilar con oxígeno.<br><b>Hipovolemia</b>: hemorragia o vasodilatación (anafilaxia, sepsis).<br><b>Hipo/hiperpotasemia</b> y otros trastornos electrolíticos.<br><b>Hipo/hipertermia</b>: hipotermia por debajo de <b>35 ºC</b>; cada grado menos reduce el consumo de O₂ un <b>6 %</b> y a 18 ºC el cerebro tolera la parada <b>10 veces</b> más. Recalentar. En hipertermia, enfriar hasta <b>39 ºC</b>.",
+ "q":[
+  ["¿Por debajo de qué temperatura central hay hipotermia?",["35 ºC","37 ºC","32 ºC"],0],
+  ["¿Cuánto reduce el consumo de oxígeno cada grado menos de temperatura?",["Un 6 %","Un 1 %","Un 20 %"],0],
+  ["¿Cuál de estas es una de las 4 H?",["Hipovolemia","Hipertensión","Hiperglucemia"],0],
+  ["Según el temario, en la hipertermia que causa una parada hay que:",["Enfriar hasta los 39 ºC","Enfriar hasta los 35 ºC","No modificar la temperatura"],0,"d"],
+  ["En las 4 H, ¿cuál es la prioridad ante una hipoxia?",["Ventilar con oxígeno","Comprimir","Desfibrilar","Hidratar"],0,"d"]]},
+
+{"t":"Las 4 T",
+ "x":"<b>Neumotórax a tensión</b>: aire en la pleura que comprime el tórax; en el <b>5 %</b> de los politraumatizados. Se descomprime con aguja.<br><b>Taponamiento cardiaco</b>: sangre entre el corazón y el pericardio; se evacua por punción.<br><b>Tóxicos</b>: antídotos y carbón activado (mejor en la primera hora).<br><b>Trombosis</b> (coronaria o pulmonar): el TEP causa el <b>2-9 %</b> de las paradas extrahospitalarias; con fibrinolítico, seguir RCP <b>60-90 min</b>.",
+ "i":"img/t31_neumo.webp",
+ "ic":"Neumotórax en el pulmón izquierdo",
+ "q":[
+  ["¿Cuál de estas es una de las 4 T?",["Taponamiento cardiaco","Taquicardia","Temblor"],0],
+  ["¿Cómo se trata un neumotórax a tensión?",["Descomprimiéndolo con una aguja en el tórax","Con compresiones abdominales","Con oxígeno al 24 %"],0],
+  ["Si se administra un fibrinolítico por TEP, ¿cuánto se prolonga la RCP?",["60-90 minutos","10 minutos","24 horas"],0],
+  ["Dentro de las 4 T, ¿con qué se descomprime un neumotórax a tensión?",["Aguja","Cuchillo","Vendaje","Suero"],0,"d"],
+  ["Dentro de las 4 T, ¿entre qué estructuras se acumula la sangre en el taponamiento cardiaco?",["El pericardio","La pleura","El pulmón","La aorta"],0,"d"]]},
+
+{"t":"Entornos especiales",
+ "x":"<b>Aviones</b>: 1 parada cada 5-10 millones de vuelos; en helicópteros medicalizados, <b>tres descargas</b> antes de comprimir si el ritmo es desfibrilable.<br><b>Campos deportivos</b>: no mover hasta dar las tres primeras descargas.<br><b>Ahogamiento</b>: mejor pronóstico con inmersión <b>&lt;10 min</b>; prioridad a <b>ventilar</b>.<br><b>Avalancha</b>: muerte por asfixia. <b>Electrocución</b>: cortar la corriente antes. Quemaduras lineales o punteadas al aire libre = <b>fulguración</b>.<br><b>Múltiples víctimas</b>: triaje; sin signos de vida no se asiste.",
+ "q":[
+  ["En un ahogamiento, ¿a qué se da prioridad en la RCP?",["A la ventilación y la oxigenación","A las compresiones sin ventilar","A la desfibrilación"],0],
+  ["Un inconsciente al aire libre con quemaduras lineales o punteadas debe tratarse como víctima de…",["Fulguración (rayo)","Quemadura química","Hipotermia"],0],
+  ["Ante una parada cardiaca en un campo deportivo, no se mueve a la víctima hasta haber dado las…",["Tres primeras descargas","Dos ventilaciones","10 compresiones","Cinco minutos"],0,"d"]]},
+
+{"t":"Pacientes especiales",
+ "x":"<b>Embarazadas</b>: desde la <b>semana 20</b> el útero comprime la cava; desplazarlo manualmente a la <b>izquierda</b> o poner una cuña. La cesárea postmortem en los <b>5 primeros minutos</b> da la mejor supervivencia al feto de más de 24-25 semanas.<br><b>Ancianos</b>: mayor riesgo de fracturas de esternón y costillas.",
+ "q":[
+  ["¿Hacia dónde se desplaza el útero en la RCP de una embarazada?",["Hacia la izquierda","Hacia la derecha","Hacia arriba"],0],
+  ["¿A partir de qué semana de gestación el útero puede comprimir la cava?",["Semana 20","Semana 10","Semana 36"],0],
+  ["En embarazadas, desde la semana… el útero comprime la cava",["20","10","30","36"],0,"d"],
+  ["En una embarazada en parada, ¿hacia qué lado se desplaza manualmente el útero?",["Izquierda","Derecha","Arriba","Abajo"],0,"d"],
+  ["¿En qué plazo es mejor realizar la cesárea postmortem?",["5 minutos","10 minutos","30 minutos","1 hora"],0,"d"]]}]},
+
+{"nv":3,"t":"Registro Utstein","c":[
+{"t":"El estilo Utstein",
+ "x":"Glosario y modelo común para registrar los intentos de reanimación en la parada <b>extrahospitalaria</b> y poder comparar datos entre países.<br>Hay que anotar la <b>hora del primer intento de RCP</b> (testigos y servicios de emergencia) y la <b>hora del primer choque</b>.<br>El <b>ILCOR</b> lo actualizó con datos de 2012-2014. Variables en <b>5 categorías</b>: sistema de emergencias, papel del centro coordinador, paciente, proceso de resucitación y postresucitación, y resultados.",
+ "q":[
+  ["¿Para qué sirve el registro Utstein?",["Para recoger de forma común los datos de las paradas extrahospitalarias","Para clasificar víctimas en un accidente múltiple","Para medir la gravedad de un traumatismo"],0],
+  ["¿En cuántas categorías agrupa las variables el modelo Utstein actualizado?",["5","3","10"],0],
+  ["¿Qué horas hay que anotar con precisión según Utstein?",["La del primer intento de RCP y la del primer choque","Solo la de llegada al hospital","La de la llamada al 112 únicamente"],0],
+  ["¿Para qué sirve el estilo Utstein?",["Registrar los intentos de reanimación extrahospitalaria con un modelo común y comparar datos","Realizar la reanimación en un orden estandarizado","Desfibrilar con una pauta de energía única"],0,"n"]]}]}]}

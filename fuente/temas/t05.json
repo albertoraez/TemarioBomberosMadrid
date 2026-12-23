@@ -1,0 +1,312 @@
+{
+"id":5,"b":1,"n":"EBEP II: acceso, carrera, situaciones y disciplina","s":"RDL 5/2015, TREBEP: arts. 55, 56, 62–68, 72–77, 85–92 y 93–98",
+"L":[
+{"nv":1,"t":"Acceso al empleo público (arts. 55, 56 y 62)","c":[
+{"t":"Art. 55: principios rectores",
+ "x":"Todos los ciudadanos tienen derecho de acceso al empleo público según <b>igualdad, mérito y capacidad</b>.<br>Los procesos selectivos garantizan además: <b>publicidad</b> de convocatorias y bases; <b>transparencia</b>; <b>imparcialidad y profesionalidad</b> de los órganos de selección; <b>independencia y discrecionalidad técnica</b>; <b>adecuación</b> entre el contenido del proceso y las funciones; <b>agilidad</b>, sin perjuicio de la objetividad.",
+ "q":[
+  ["¿Qué principios constitucionales rigen el acceso al empleo público?",["Igualdad, mérito y capacidad","Libertad, justicia y pluralismo","Jerarquía, eficacia y desconcentración"],0],
+  ["¿Qué se exige de los miembros de los órganos de selección?",["Imparcialidad y profesionalidad","Antigüedad en la Administración","Haber sido designados por sorteo"],0],
+  ["¿Qué debe haber entre el contenido del proceso selectivo y las funciones del puesto?",["Adecuación","Identidad","Independencia"],0],
+  ["El acceso al empleo público se rige por los principios de igualdad, mérito y…",["Capacidad","Antigüedad","Confianza","Experiencia"],0,"f"],
+  ["Según el art. 55 TREBEP, además de con imparcialidad, ¿cómo actúan los órganos de selección?",["Profesionalidad","Libre designación","Autonomía política","Confidencialidad"],0,"n"],
+  ["Según el art. 55 TREBEP, ¿de qué garantizan la publicidad los procesos selectivos?",["Convocatorias y bases","Solo los resultados","Los miembros del tribunal únicamente","Las puntuaciones parciales"],0,"n"]]},
+
+{"t":"Art. 56: requisitos generales",
+ "x":"a) <b>Nacionalidad española</b> (salvo art. 57).<br>b) <b>Capacidad funcional</b> para las tareas.<br>c) Tener cumplidos <b>16 años</b> y no exceder la edad máxima de <b>jubilación forzosa</b> (solo por ley puede fijarse otra edad máxima).<br>d) No haber sido <b>separado mediante expediente disciplinario</b> de ninguna Administración ni estar <b>inhabilitado</b> por resolución judicial.<br>e) Poseer la <b>titulación</b> exigida.<br>Se prevé la selección de personal capacitado en CCAA con <b>dos lenguas oficiales</b>. Pueden exigirse otros requisitos específicos con <b>relación objetiva y proporcionada</b> con las funciones, de manera abstracta y general.",
+ "q":[
+  ["¿Qué edad mínima se exige para participar en los procesos selectivos?",["16 años","18 años","21 años"],0],
+  ["¿Quién puede establecer una edad máxima de acceso distinta de la jubilación forzosa?",["Solo una ley","Cada convocatoria","El tribunal de selección"],0],
+  ["Según el art. 56.3 TREBEP, podrá exigirse el cumplimiento de otros requisitos específicos siempre que:",["Guarden relación objetiva y proporcionada con las funciones asumidas y se establezcan de forma abstracta y general","Los apruebe el tribunal calificador antes de la publicación de la convocatoria","Se fijen en cada convocatoria atendiendo a las circunstancias de los aspirantes"],0],
+  ["¿Qué circunstancia impide participar en los procesos selectivos?",["Haber sido separado mediante expediente disciplinario de cualquier Administración o estar inhabilitado por resolución judicial","Haber sido sancionado con apercibimiento por falta leve en los últimos dos años","Encontrarse en situación de suspensión provisional de funciones como cautelar"],0],
+  ["Según el art. 56 TREBEP, para poder participar en los procesos selectivos es necesario:",["Poseer la capacidad funcional para el desempeño de las tareas","Tener cumplidos dieciocho años y no exceder, en su caso, de la edad máxima de jubilación forzosa","Las dos son correctas"],0,"f"],
+  ["Según el art. 56 TREBEP, ¿mediante qué no se debe haber sido separado para acceder al empleo público?",["Expediente disciplinario de ninguna Administración","Sentencia penal condenatoria","Despido improcedente","Excedencia"],0,"n"],
+  ["La edad máxima de acceso es, con carácter general, la de…",["Jubilación forzosa","65 años","60 años","55 años"],0,"n"],
+  ["Para fijar otra edad máxima de acceso distinta de la jubilación forzosa se requiere…",["Una ley","Un decreto","Las bases de la convocatoria","Un acuerdo sindical"],0,"d"],
+  ["Según el art. 56 TREBEP, ¿por qué causa no se debe estar inhabilitado para el empleo público?",["Resolución judicial","Resolución administrativa","Informe médico","Acuerdo del Pleno"],0,"d"],
+  ["Según el artículo 56 del Texto Refundido del Estatuto Básico del Empleado Público, para poder participar en los procesos selectivos será necesario:",["Tener cumplidos dieciséis años y no exceder, en su caso, la edad máxima de jubilación forzosa","Tener cumplidos dieciocho años y no exceder la edad máxima de jubilación forzosa","Tener cumplidos dieciocho años y no superar los sesenta y cinco"],0,"d"]]},
+
+{"t":"Art. 62: adquisición de la condición de funcionario de carrera",
+ "x":"Se adquiere por el cumplimiento <b>sucesivo</b> de: a) <b>superación</b> del proceso selectivo; b) <b>nombramiento</b> por la autoridad competente, publicado en el <b>Diario Oficial</b>; c) <b>acatamiento</b> de la Constitución, del Estatuto de Autonomía y del ordenamiento; d) <b>toma de posesión</b> en el plazo establecido.<br>No podrán ser funcionarios y quedan sin efecto las actuaciones de quienes no acrediten los requisitos exigidos en la convocatoria.",
+ "q":[
+  ["¿Cuántos requisitos sucesivos exige el art. 62 para ser funcionario de carrera?",["Cuatro","Tres","Cinco"],0],
+  ["¿Dónde se publica el nombramiento?",["En el Diario Oficial correspondiente","En el tablón del Ayuntamiento","Solo en la sede electrónica"],0],
+  ["Según el art. 62 TREBEP, para adquirir la condición de funcionario de carrera, ¿qué acto se exige respecto a la Constitución?",["Acatamiento","Juramento religioso","Informe favorable"],0],
+  ["La condición de funcionario de carrera exige, entre otros, el acatamiento de…",["La Constitución y, en su caso, del Estatuto de Autonomía correspondiente y del resto del ordenamiento jurídico","La Constitución y del Estatuto Básico del Empleado Público, únicamente","Las bases de la convocatoria y del Reglamento orgánico de la Administración"],0,"n"],
+  ["El nombramiento de funcionario de carrera se publica en…",["El Diario Oficial","El tablón de anuncios","La sede del Pleno","El boletín del sindicato"],0,"n"],
+  ["El orden sucesivo para ser funcionario de carrera es…",["Proceso selectivo, nombramiento, acatamiento y toma de posesión","Nombramiento, proceso selectivo, toma de posesión y acatamiento","Acatamiento, nombramiento, proceso y toma de posesión","Proceso selectivo, toma de posesión, nombramiento y acatamiento"],0,"d"],
+  ["Conforme al artículo 62.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, la condición de funcionario de carrera se adquiere por el cumplimiento sucesivo de los siguientes requisitos:",["Superación del proceso selectivo, nombramiento por el órgano competente, juramento del cargo y publicación en el Boletín Oficial del Estado.","Superación del proceso selectivo, nombramiento por el órgano competente, acto de acatamiento de la Constitución y, en su caso, del Estatuto de Autonomía, y toma de posesión dentro del plazo establecido.","Nombramiento por el órgano competente, toma de posesión, publicación en el Boletín Oficial del Estado y superación del periodo de prácticas."],1,"n","B26-9"]]}]},
+
+{"nv":1,"t":"Pérdida de la condición (arts. 63 a 68)","c":[
+{"t":"Art. 63: causas de pérdida",
+ "x":"Son causas de pérdida de la condición de funcionario de carrera: a) la <b>renuncia</b>; b) la <b>pérdida de la nacionalidad</b>; c) la <b>jubilación total</b>; d) la sanción disciplinaria de <b>separación del servicio</b> con carácter firme; e) la pena principal o accesoria de <b>inhabilitación absoluta o especial</b> para cargo público con carácter firme.",
+ "q":[
+  ["¿Cuántas causas de pérdida de la condición enumera el art. 63?",["Cinco","Tres","Siete"],0],
+  ["¿Cuál es causa de pérdida de la condición de funcionario?",["La jubilación total","La suspensión de funciones","La excedencia voluntaria"],0],
+  ["¿Qué carácter debe tener la sanción de separación del servicio?",["Firme","Provisional","Cautelar"],0],
+  ["¿Cuál NO es causa de pérdida de la condición de funcionario?",["La excedencia voluntaria","La renuncia","La jubilación total","La pérdida de la nacionalidad"],0,"n"],
+  ["Según el art. 63 TREBEP, son causas de pérdida de la condición de funcionario de carrera:",["La jubilación total y la sanción disciplinaria firme de separación del servicio","La renuncia a la condición de funcionario y el pase a la situación de excedencia voluntaria","Las dos son correctas"],0,"n"]]},
+
+{"t":"Art. 64: renuncia",
+ "x":"La renuncia voluntaria se manifiesta <b>por escrito</b> y la Administración la <b>acepta expresamente</b>.<br><b>No se acepta</b> si el funcionario está sujeto a <b>expediente disciplinario</b> o se ha dictado contra él <b>auto de procesamiento o de apertura de juicio oral</b> por algún delito.<br>No inhabilita para ingresar de nuevo a través del procedimiento de selección.",
+ "q":[
+  ["Según el art. 64 TREBEP, ¿cómo debe manifestarse la renuncia a la condición de funcionario?",["Por escrito","Verbalmente","Por comparecencia ante testigos"],0],
+  ["Según el art. 64 TREBEP, ¿cuándo no puede aceptarse la renuncia de un funcionario a su condición?",["Si está sujeto a expediente disciplinario o se ha dictado contra él auto de procesamiento o de apertura de juicio oral","Si no han transcurrido cinco años desde su toma de posesión como funcionario de carrera","Si tiene pendiente el disfrute de vacaciones o permisos del año en curso"],0],
+  ["Según el art. 64 TREBEP, ¿quien renuncia a la condición de funcionario queda inhabilitado para volver a ingresar?",["No","Sí, durante cinco años","Sí, para siempre"],0],
+  ["Según el art. 64 TREBEP, ¿cómo debe manifestarse la renuncia voluntaria a la condición de funcionario?",["Por escrito y se acepta expresamente","Verbalmente","Tácitamente","Por silencio positivo"],0,"n"],
+  ["Según el art. 64 TREBEP, ¿qué puede hacer el funcionario tras la renuncia?",["Puede volver a ingresar mediante selección","Queda inhabilitado","Pierde derechos pasivos","No puede reingresar nunca"],0,"n"],
+  ["Según el art. 64 TREBEP, la renuncia voluntaria a la condición de funcionario:",["No inhabilita para ingresar de nuevo en la Administración a través del procedimiento de selección establecido","Inhabilita para ingresar de nuevo en la misma Administración durante cinco años","Inhabilita para ingresar de nuevo en cualquier Administración en el mismo cuerpo o escala"],0,"d"]]},
+
+{"t":"Art. 65: pérdida de la nacionalidad",
+ "x":"La pérdida de la nacionalidad española, o de la de otro Estado miembro de la UE o de los Estados con libre circulación de trabajadores, que se tuvo en cuenta para el nombramiento, determina la <b>pérdida de la condición de funcionario</b>, salvo que se adquiera <b>simultáneamente</b> la de alguno de esos Estados.",
+ "q":[
+  ["Según el art. 65 TREBEP, la pérdida de la nacionalidad que se tuvo en cuenta para el nombramiento:",["Determina la pérdida de la condición de funcionario, salvo que simultáneamente se adquiera la de otro de los Estados citados","Determina la suspensión de funciones hasta que se recupere la nacionalidad española","No afecta a la condición de funcionario si se ha completado el periodo de prácticas"],0],
+  ["Según el art. 65 TREBEP, la pérdida de la condición de funcionario por pérdida de nacionalidad se produce respecto de la nacionalidad:",["Española o de otro Estado de la UE o con libre circulación de trabajadores que se tuvo en cuenta para el nombramiento","Española, únicamente, ya que la de otros Estados no se tiene en cuenta para el nombramiento","De cualquier Estado, aunque no se hubiera tenido en cuenta para el nombramiento"],0,"n"],
+  ["Un funcionario pierde la nacionalidad española y adquiere a la vez la francesa. Según el art. 65 TREBEP:",["Conserva la condición de funcionario","Pierde la condición de funcionario en todo caso","Pasa a la situación de servicios especiales"],0,"n"]]},
+
+{"t":"Art. 66: inhabilitación",
+ "x":"<b>Inhabilitación absoluta</b> firme (pena principal o accesoria): pérdida de la condición de funcionario respecto a <b>todos</b> los empleos o cargos que tuviere.<br><b>Inhabilitación especial</b> firme: pérdida solo respecto de los empleos o cargos <b>especificados en la sentencia</b>.",
+ "q":[
+  ["¿Qué efecto tiene la inhabilitación absoluta firme?",["Pérdida de todos los empleos o cargos","Pérdida solo del cargo ocupado","Suspensión temporal"],0],
+  ["Según el art. 66 TREBEP, ¿qué supone para un funcionario la pena firme de inhabilitación especial?",["La pérdida de la condición de funcionario respecto de los empleos o cargos especificados en la sentencia","La pérdida de la condición de funcionario respecto de todos los empleos o cargos que tuviere","La suspensión de funciones durante el tiempo de la condena, sin pérdida de la condición"],0],
+  ["¿Qué artículo del TREBEP regula la pena de inhabilitación absoluta o especial como causa de pérdida de la condición de funcionario?",["El art. 66","El art. 64","El art. 68"],0,"n"],
+  ["Según el art. 66 TREBEP, ¿qué produce la inhabilitación absoluta firme?",["De todos los empleos o cargos que tuviere","Solo del puesto actual","De los cargos electivos","Del último destino"],0,"n"]]},
+
+{"t":"Art. 67: jubilación",
+ "x":"Clases: <b>voluntaria</b> (a solicitud, cumpliendo los requisitos de Seguridad Social), <b>forzosa</b> y por <b>incapacidad permanente</b> (declaración de incapacidad o pensión de incapacidad permanente absoluta o total).<br>La forzosa se declara de oficio a los <b>65 años</b>; se puede solicitar prolongar el servicio activo hasta los <b>70 años</b>, resolviendo la Administración de forma <b>motivada</b>. En el Régimen General de la Seguridad Social, la edad forzosa es la que permita la pensión contributiva sin coeficiente reductor.",
+ "q":[
+  ["¿A qué edad se declara de oficio la jubilación forzosa?",["65 años","67 años","70 años"],0],
+  ["¿Hasta qué edad se puede solicitar la prolongación del servicio activo?",["70 años","68 años","75 años"],0],
+  ["¿Cómo debe resolver la Administración la prolongación?",["De forma motivada","Automáticamente","Sin motivación"],0],
+  ["Según el art. 67 TREBEP, la jubilación de los funcionarios puede ser:",["Voluntaria, forzosa o por incapacidad permanente","Voluntaria, anticipada o forzosa","Forzosa, parcial o por incapacidad temporal"],0,"f"],
+  ["Según el art. 67 TREBEP, la jubilación forzosa se declara de oficio al cumplir:",["65 años, aunque puede solicitarse la prolongación del servicio activo hasta los 70","67 años, aunque puede solicitarse la prolongación del servicio activo hasta los 70","65 años, sin posibilidad de prolongar el servicio activo"],0,"n"],
+  ["Según el art. 67 TREBEP, ¿cómo se resuelve la prolongación del servicio activo?",["La Administración resolverá de forma motivada la aceptación o denegación de la prolongación","La prolongación se concede automáticamente a quien la solicite en plazo","La Administración resolverá sin necesidad de motivación, por ser discrecional"],0,"n"],
+  ["La jubilación por incapacidad permanente se declara cuando exista…",["Declaración de incapacidad o reconocimiento de una pensión de incapacidad permanente absoluta o total","Declaración de incapacidad temporal durante más de doce meses consecutivos","Reconocimiento de una pensión de incapacidad permanente parcial para la profesión"],0,"d"]]},
+
+{"t":"Art. 68: rehabilitación",
+ "x":"Si la relación se extinguió por <b>pérdida de la nacionalidad</b> o por jubilación por <b>incapacidad permanente</b>, desaparecida la causa, el interesado puede solicitar la rehabilitación, que <b>se concede</b>.<br>Si fue por <b>inhabilitación</b>, la rehabilitación es <b>excepcional</b>, la concede el órgano de gobierno atendiendo al delito; si no se resuelve de forma expresa en plazo, se entiende <b>desestimada</b>.",
+ "q":[
+  ["Si se perdió la condición por inhabilitación y no hay resolución expresa en plazo…",["Se entiende desestimada la solicitud","Se entiende estimada","Se archiva sin más"],0],
+  ["¿En qué casos se concede la rehabilitación al desaparecer la causa?",["Pérdida de la nacionalidad o jubilación por incapacidad permanente","Separación del servicio o renuncia voluntaria","Inhabilitación absoluta o jubilación forzosa"],0],
+  ["Según el art. 68 TREBEP, en caso de extinción por pérdida de nacionalidad o jubilación por incapacidad permanente, una vez desaparecida la causa:",["El interesado podrá solicitar la rehabilitación de su condición de funcionario, que le será concedida","La rehabilitación es excepcional y la concede el órgano de gobierno","El interesado debe superar un nuevo proceso selectivo para reingresar"],0,"n"],
+  ["Según el art. 68 TREBEP, ¿cómo es la rehabilitación tras la inhabilitación?",["Excepcional, y la concede el órgano de gobierno atendiendo a las circunstancias y entidad del delito","Automática, una vez cumplida la pena impuesta en la sentencia","Imposible, ya que la inhabilitación firme extingue definitivamente la condición"],0,"n"],
+  ["Si no se resuelve expresamente la rehabilitación tras inhabilitación en plazo…",["Se entiende desestimada","Se entiende estimada","Caduca el procedimiento","Se concede provisionalmente"],0,"d"]]}]},
+
+{"nv":1,"t":"Ordenación de la actividad profesional (arts. 72 a 77)","c":[
+{"t":"Art. 72 y 73: estructuración y desempeño",
+ "x":"<b>Art. 72</b>: las Administraciones estructuran sus recursos humanos en el marco de su <b>autoorganización</b>, según las normas de selección, promoción, movilidad y distribución de funciones.<br><b>Art. 73</b>: derecho al <b>desempeño de un puesto</b>. Pueden asignarse funciones distintas a las del puesto si son <b>adecuadas a su clasificación, grado o categoría</b>, por necesidades del servicio y <b>sin merma en las retribuciones</b>. Los puestos pueden <b>agruparse</b> para ordenar selección, formación y movilidad.",
+ "q":[
+  ["¿Qué requisito se exige para asignar funciones distintas a las del puesto?",["Que sean adecuadas a su clasificación, grado o categoría, por necesidades del servicio y sin merma retributiva","Que lo acepte el funcionario por escrito y lo informen los representantes sindicales","Que sean de categoría superior y se retribuyan como trabajos de superior categoría"],0],
+  ["¿En qué marco de competencias estructuran las Administraciones sus recursos humanos?",["Autoorganización","Coordinación estatal","Tutela autonómica"],0],
+  ["Según el art. 73 TREBEP:",["Las dos son correctas","Los empleados públicos tienen derecho al desempeño de un puesto de trabajo de acuerdo con el sistema de estructuración del empleo público","Las Administraciones pueden asignar a su personal funciones distintas de las del puesto si son adecuadas a su clasificación"],0,"n"],
+  ["¿Qué artículo del TREBEP reconoce el derecho de los empleados públicos al desempeño de un puesto de trabajo?",["El art. 73","El art. 72","El art. 74"],0,"n"]]},
+
+{"t":"Art. 74: ordenación de los puestos de trabajo",
+ "x":"Las Administraciones estructuran su organización mediante <b>relaciones de puestos de trabajo (RPT)</b> u otros instrumentos similares. Comprenden, al menos: la <b>denominación</b> de los puestos, los <b>grupos de clasificación</b>, los <b>cuerpos o escalas</b> a que estén adscritos, los <b>sistemas de provisión</b> y las <b>retribuciones complementarias</b>. Estos instrumentos son <b>públicos</b>.",
+ "q":[
+  ["¿Qué instrumento ordena los puestos de trabajo?",["La relación de puestos de trabajo (RPT)","La oferta de empleo público","El convenio colectivo"],0],
+  ["Según el art. 74 TREBEP, las relaciones de puestos de trabajo comprenderán, al menos:",["La denominación de los puestos, los grupos de clasificación, los cuerpos o escalas, los sistemas de provisión y las retribuciones complementarias","La denominación de los puestos, los titulares, las retribuciones básicas y el horario de cada puesto","Los grupos de clasificación, la antigüedad de los titulares y la evaluación de su desempeño"],0],
+  ["Según el art. 74 TREBEP, ¿son públicas las relaciones de puestos de trabajo (RPT) y demás instrumentos de ordenación de puestos?",["Sí","No","Solo el contenido retributivo"],0],
+  ["Según el art. 74 TREBEP, las Administraciones estructurarán su organización a través de:",["Relaciones de puestos de trabajo u otros instrumentos organizativos similares","Plantillas presupuestarias aprobadas por la Ley de Presupuestos","Ofertas de empleo público anuales aprobadas por el Pleno"],0,"n"],
+  ["Según el art. 74 TREBEP, ¿qué carácter tienen las RPT?",["Públicas","Reservadas","Confidenciales","Secretas"],0,"n"]]},
+
+{"t":"Art. 75: cuerpos y escalas",
+ "x":"Los funcionarios se agrupan en <b>cuerpos, escalas, especialidades</b> u otros sistemas con competencias, capacidades y conocimientos comunes acreditados mediante <b>proceso selectivo</b>.<br>Se <b>crean, modifican y suprimen por ley</b> de las Cortes Generales o de las asambleas legislativas autonómicas.",
+ "q":[
+  ["¿Cómo se crean los cuerpos y escalas de funcionarios?",["Por ley de las Cortes Generales o de las asambleas autonómicas","Por decreto del Gobierno","Por acuerdo de la mesa de negociación"],0],
+  ["Los cuerpos y escalas se crean, modifican y suprimen por…",["Ley","Decreto","Orden","Reglamento orgánico"],0,"n"],
+  ["Según el art. 75 TREBEP, los funcionarios se agrupan en cuerpos, escalas y especialidades con capacidades comunes acreditadas mediante:",["Un proceso selectivo","La antigüedad en el puesto","Un curso de formación interna"],0,"n"],
+  ["¿Qué órgano puede crear cuerpos y escalas de funcionarios en una Comunidad Autónoma?",["Su asamblea legislativa, por ley","Su consejero de función pública, por orden","La mesa de negociación, por acuerdo"],0,"n"]]},
+
+{"t":"Art. 76: grupos de clasificación",
+ "x":"Según la titulación exigida:<br><b>Grupo A</b>: subgrupos <b>A1 y A2</b>, título universitario de <b>Grado</b>; el subgrupo depende del nivel de responsabilidad y de las pruebas.<br><b>Grupo B</b>: <b>Técnico Superior</b>.<br><b>Grupo C</b>: <b>C1</b> (Bachiller o Técnico) y <b>C2</b> (Graduado en ESO).",
+ "q":[
+  ["¿Qué titulación se exige en el Grupo B?",["Técnico Superior","Grado universitario","Bachiller"],0],
+  ["¿Qué titulación se exige en el subgrupo C1?",["Bachiller o Técnico","Graduado en ESO","Técnico Superior"],0],
+  ["Según el art. 76 TREBEP, ¿qué titulación se exige en el subgrupo C2?",["Título de Graduado en Educación Secundaria Obligatoria","Título de Bachiller o Técnico","Título de Técnico Superior"],0],
+  ["Según el art. 76 TREBEP, la clasificación de los cuerpos y escalas del Grupo A en los subgrupos A1 y A2 dependerá de:",["El nivel de responsabilidad de las funciones a desempeñar y las características de las pruebas de acceso","La titulación universitaria exigida, Grado para A2 y Máster para A1","La antigüedad acumulada y la evaluación del desempeño de los funcionarios"],0],
+  ["Según el art. 76 TREBEP, ¿qué titulación exige el subgrupo C2?",["Graduado en ESO","Bachiller","Grado","Técnico Superior"],0,"f"],
+  ["Según el art. 76 TREBEP, para el acceso al Grupo C:",["Al subgrupo C1 se exige el título de Bachiller o Técnico","Al subgrupo C2 se exige el título de Bachiller o Técnico","Las dos son correctas"],0,"n"],
+  ["Según el art. 76 TREBEP, para el acceso a los cuerpos o escalas del Grupo B se exige el título de:",["Técnico Superior","Bachiller o Técnico","Grado universitario"],0,"n"],
+  ["El grupo A se divide en A1 y A2 según…",["El nivel de responsabilidad y las pruebas","La edad","La titulación únicamente","La antigüedad"],0,"d"],
+  ["Según el art. 76 TREBEP, ¿qué título se exige para el Grupo A?",["Universitario de Grado","De Técnico Superior","De Bachiller","De Máster"],0,"d"]]},
+
+{"t":"Art. 77: personal laboral",
+ "x":"El personal laboral se clasifica de conformidad con la <b>legislación laboral</b>.",
+ "q":[
+  ["¿Con qué normativa se clasifica el personal laboral?",["La legislación laboral","El Estatuto Básico del Empleado Público","La ley de cada Administración"],0],
+  ["¿Qué artículo del TREBEP establece que el personal laboral se clasificará de conformidad con la legislación laboral?",["El art. 77","El art. 76","El art. 92"],0,"n"],
+  ["Según el art. 77 TREBEP, la clasificación del personal laboral se hace:",["Conforme a la legislación laboral","En los mismos grupos y subgrupos que los funcionarios","Por acuerdo del Pleno de cada entidad"],0,"n"],
+  ["La clasificación del personal laboral conforme a la legislación laboral aparece en el TREBEP dentro del Título dedicado a:",["La ordenación de la actividad profesional","El régimen disciplinario","Las situaciones administrativas"],0,"n"]]}]},
+
+{"nv":1,"t":"Situaciones administrativas (arts. 85 a 92)","c":[
+{"t":"Art. 85: situaciones de los funcionarios de carrera",
+ "x":"a) <b>Servicio activo</b>. b) <b>Servicios especiales</b>. c) <b>Servicio en otras Administraciones Públicas</b>. d) <b>Excedencia</b>. e) <b>Suspensión de funciones</b>.<br>Las leyes de Función Pública pueden regular <b>otras situaciones</b> (p. ej. por imposibilidad transitoria de asignar puesto o por incentivar la cesación en el servicio activo).",
+ "q":[
+  ["¿Cuántas situaciones administrativas básicas establece el art. 85?",["Cinco","Tres","Siete"],0],
+  ["¿Cuál de estas es una situación administrativa?",["Servicios especiales","Licencia retribuida","Reserva de plaza"],0],
+  ["Según el art. 85 TREBEP, ¿pueden las leyes de función pública regular situaciones administrativas distintas de las que enumera el Estatuto?",["Sí, en determinados supuestos","No","Solo las Cortes Generales"],0],
+  ["Según el art. 85 TREBEP, son situaciones administrativas de los funcionarios de carrera:",["Excedencia y suspensión de funciones","Servicio activo, servicios especiales y comisión de servicios","Las dos son correctas"],0,"n"],
+  ["Según el art. 85 TREBEP, ¿cuál de estas NO es una situación administrativa de los funcionarios de carrera?",["La comisión de servicios","Los servicios especiales","La suspensión de funciones"],0,"n"],
+  ["Según el artículo 85.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿en cuál de las siguientes situaciones pueden hallarse los funcionarios de carrera?",["Comisión de trabajo.","Servicio activo.","Expectativa de puesto."],1,"n","B26-13"],
+  ["¿Cuál de las siguientes NO es una situación administrativa de los funcionarios de carrera recogida en el artículo 85 del Texto Refundido del Estatuto Básico del Empleado Público?",["Expectativa de destino","Servicios especiales","Suspensión de funciones"],0,"d"]]},
+
+{"t":"Art. 86: servicio activo",
+ "x":"Están en servicio activo quienes presten servicios como funcionarios <b>en cualquier Administración</b> y no les corresponda otra situación. Tienen <b>todos los derechos</b> de su condición y están sujetos a los deberes y responsabilidades; se rigen por el Estatuto y por la normativa de función pública de la Administración donde presten servicios.",
+ "q":[
+  ["¿Quiénes están en servicio activo?",["Quienes presten servicios como funcionarios en cualquier Administración y no les corresponda otra situación","Quienes presten servicios en su Administración de origen, con exclusión de las demás","Quienes ocupen un puesto obtenido por concurso o libre designación de forma definitiva"],0],
+  ["En servicio activo están quienes presten servicios como funcionarios y…",["No les corresponda otra situación","Estén en comisión","Lo soliciten","Tengan destino definitivo"],0,"n"],
+  ["Un funcionario de carrera en servicio activo:",["Goza de todos los derechos y está sujeto a los deberes de su condición","Tiene los derechos de su condición, pero sin responsabilidad disciplinaria","Se rige solo por la normativa estatal, preste servicio donde lo preste"],0,"n"],
+  ["Un funcionario del Ayuntamiento de Madrid en servicio activo se rige por el Estatuto Básico y por la normativa de función pública:",["De la Administración donde preste servicios","De su Administración de origen, siempre","Del Estado, con carácter exclusivo"],0,"n"]]},
+
+{"t":"Art. 87: servicios especiales",
+ "x":"Se declara, entre otros casos, cuando sean designados <b>miembros del Gobierno</b> o de órganos de gobierno autonómicos, de instituciones de la UE o altos cargos; autorizados para una <b>misión superior a 6 meses</b> en organismos internacionales; adscritos al Tribunal Constitucional o Defensor del Pueblo; <b>Diputados o Senadores</b> con retribución periódica; <b>cargos electivos retribuidos y de dedicación exclusiva</b> en entidades locales; miembros del CGPJ; personal eventual de asesoramiento político si no optan por el servicio activo; asesores de grupos parlamentarios; <b>reservistas voluntarios</b> activados.<br>Perciben las retribuciones del puesto o cargo (más los <b>trienios</b>); el tiempo computa para ascensos, trienios, promoción interna y Seguridad Social; tienen derecho a <b>reingresar</b> al servicio activo en la misma localidad.",
+ "q":[
+  ["Según el art. 87 TREBEP, ¿qué retribuciones perciben los funcionarios en situación de servicios especiales?",["Las del puesto o cargo efectivo que desempeñen y no las de funcionario de carrera, sin perjuicio de los trienios","Las de su puesto de funcionario de carrera más las del cargo que desempeñen","Únicamente las retribuciones básicas de su puesto de funcionario de carrera"],0],
+  ["¿Quién pasa a servicios especiales por cargo electivo local?",["Quien desempeñe un cargo electivo retribuido y de dedicación exclusiva en las entidades locales","Quien sea elegido concejal, con independencia de su dedicación o retribución","Quien desempeñe un cargo electivo local con dedicación parcial y retribución"],0],
+  ["Según el art. 87 TREBEP, ¿a partir de qué duración una misión en organismos internacionales da lugar a la situación de servicios especiales?",["Superior a seis meses","Superior a un año","Superior a tres meses"],0],
+  ["¿Computa el tiempo en servicios especiales para trienios y ascensos?",["Sí","No","Solo para trienios"],0],
+  ["Según el art. 87 TREBEP, ¿quién pasa a la situación de servicios especiales?",["Miembro del Gobierno","Funcionario en prácticas","Excedente voluntario","Suspendido"],0,"n"],
+  ["La misión en organismos internacionales da lugar a servicios especiales si es superior a…",["6 meses","3 meses","1 año","12 meses"],0,"n"],
+  ["Según el art. 87 TREBEP, ¿qué caso no da lugar a servicios especiales?",["Ser funcionario con comisión de servicios inferior a 6 meses","Ser Diputado con retribución periódica","Ser alto cargo","Ser adscrito al Tribunal Constitucional"],0,"d"]]},
+
+{"t":"Art. 88: servicio en otras Administraciones Públicas",
+ "x":"Funcionarios que, por <b>transferencias</b> o por <b>provisión de puestos</b>, obtienen destino en otra Administración. Los <b>transferidos</b> a CCAA se integran plenamente en su función pública, en servicio activo, respetando su grupo o subgrupo y derechos económicos.<br>Los que obtienen puesto por provisión se rigen por la <b>legislación de la Administración de destino</b>, conservan su condición en la de <b>origen</b> y el derecho a participar en sus concursos; el tiempo cuenta como <b>servicio activo</b> en su cuerpo de origen.",
+ "q":[
+  ["¿Por qué legislación se rigen los funcionarios en servicio en otras Administraciones por provisión de puestos?",["La de la Administración en la que estén destinados de forma efectiva","La de la Administración de origen, en la que conservan su condición","La legislación estatal, con independencia de la Administración de destino"],0],
+  ["Según el art. 88 TREBEP, a los funcionarios que obtengan destino en otra Administración por provisión de puestos:",["El tiempo de servicio en ella se les computa como de servicio activo en su cuerpo o escala de origen","El tiempo de servicio en ella no se computa en la Administración de origen","Pasan a la situación de excedencia voluntaria en su Administración de origen"],0],
+  ["Según el art. 88 TREBEP, ¿qué ocurre con los funcionarios transferidos a las CCAA?",["Se integran plenamente en la función pública de la Comunidad Autónoma, hallándose en servicio activo","Pasan a la situación de servicios especiales en su Administración de origen","Quedan en excedencia voluntaria por agrupación familiar en su cuerpo de origen"],0,"n"],
+  ["Quienes obtienen puesto por provisión en otra Administración conservan su condición en…",["La de origen","Ninguna","La del Estado","Ambas por igual"],0,"n"]]},
+
+{"t":"Art. 89: modalidades de excedencia e interés particular",
+ "x":"Modalidades: <b>voluntaria por interés particular</b>; <b>voluntaria por agrupación familiar</b>; <b>por cuidado de familiares</b>; por razón de <b>violencia de género o sexual</b>; por <b>violencia terrorista</b>.<br><b>Interés particular</b>: <b>5 años</b> de servicios efectivos inmediatamente anteriores en cualquier Administración (la ley puede reducirlo); subordinada a las <b>necesidades del servicio</b>; no se concede si hay <b>expediente disciplinario</b>; <b>sin retribuciones</b> ni cómputo del tiempo para ascensos, trienios y Seguridad Social. Se declara de oficio si no se solicita el reingreso en plazo.",
+ "q":[
+  ["¿Cuántos años de servicios previos se exigen para la excedencia por interés particular?",["Cinco","Tres","Diez"],0],
+  ["¿Se concede la excedencia por interés particular a quien tiene expediente disciplinario en instrucción?",["No","Sí","Solo si es leve"],0],
+  ["Según el art. 89 TREBEP, en la excedencia voluntaria por interés particular:",["Las dos son correctas","No se devengan retribuciones","El tiempo no computa a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social"],0],
+  ["Según el art. 89 TREBEP, ¿cuál de estas NO es una modalidad de excedencia de los funcionarios de carrera?",["Excedencia por incompatibilidad","Excedencia por razón de violencia terrorista","Excedencia voluntaria por agrupación familiar"],0],
+  ["La excedencia por interés particular exige servicios efectivos de…",["5 años","3 años","2 años","10 años"],0,"f"],
+  ["Según el art. 89 TREBEP, ¿a qué está subordinada la excedencia por interés particular?",["Las necesidades del servicio","La antigüedad en el grupo","La autorización del Pleno","El estado civil"],0,"n"],
+  ["Los 5 años de servicios exigidos en la excedencia por interés particular deben ser…",["Inmediatamente anteriores, en cualquier Administración","En la misma Administración","Cualquier momento de la carrera","En los últimos 10 años"],0,"d"],
+  ["Los funcionarios de carrera podrán obtener la excedencia voluntaria por interés particular cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de…",["Dos años inmediatamente anteriores","Cinco años inmediatamente anteriores","Diez años inmediatamente anteriores"],1,"n","E26-8"]]},
+
+{"t":"Art. 89: agrupación familiar y cuidado de familiares",
+ "x":"<b>Agrupación familiar</b>: sin exigir los 5 años, si el <b>cónyuge reside en otra localidad</b> por haber obtenido un puesto definitivo (funcionario de carrera o laboral fijo). Sin retribución ni cómputo.<br><b>Cuidado de familiares</b>: hasta <b>3 años</b> por cada hijo (naturaleza, adopción, guarda con fines de adopción o acogimiento permanente), desde el nacimiento o resolución; o para cuidar a un familiar hasta el <b>2.º grado</b> que no pueda valerse por sí mismo y no desempeñe actividad retribuida. Periodo <b>único por sujeto causante</b>. El tiempo cuenta para <b>trienios, carrera y Seguridad Social</b>. El puesto se <b>reserva al menos 2 años</b>; después, a un puesto en la misma localidad y de igual retribución.",
+ "q":[
+  ["¿Cuánto dura como máximo la excedencia por cuidado de cada hijo?",["Tres años","Un año","Cinco años"],0],
+  ["¿Durante cuánto tiempo se reserva el puesto en la excedencia por cuidado de familiares?",["Al menos dos años","Un año","Todo el periodo"],0],
+  ["¿Computa el tiempo de excedencia por cuidado de familiares para trienios y carrera?",["Sí","No","Solo para Seguridad Social"],0],
+  ["Según el art. 89 TREBEP, ¿cuánto puede durar la excedencia por cuidado de hijo?",["3 años por cada hijo","1 año","2 años","5 años"],0,"n"],
+  ["La excedencia por agrupación familiar se concede sin exigir…",["Los 5 años de servicios","El destino definitivo del cónyuge","Informe médico","Tiempo de espera"],0,"n"],
+  ["En la agrupación familiar, el cónyuge reside en otra localidad por haber obtenido…",["Un puesto de trabajo de carácter definitivo como funcionario de carrera o como laboral fijo","Un puesto de trabajo de carácter provisional en cualquier Administración Pública","Un puesto de trabajo en una empresa privada con contrato indefinido"],0,"d"],
+  ["Según el art. 89 TREBEP, ¿qué efectos tiene la excedencia por agrupación familiar?",["Sin retribución ni cómputo de tiempo","Con retribución íntegra","Con computo de antigüedad","Con reserva de puesto"],0,"d"]]},
+
+{"t":"Art. 89: violencia de género, sexual y terrorista",
+ "x":"Las <b>víctimas de violencia de género o sexual</b>: excedencia <b>sin tiempo mínimo de servicios</b> ni plazo de permanencia. Reserva de puesto los <b>6 primeros meses</b> (computan para antigüedad, carrera y Seguridad Social); prorrogable de 3 en 3 meses hasta un máximo de <b>18 meses</b>. Durante los <b>2 primeros meses</b>: retribuciones íntegras y prestaciones familiares.<br><b>Violencia terrorista</b>: en las mismas condiciones, previo reconocimiento del Ministerio del Interior o sentencia firme; se mantiene mientras sea necesaria.",
+ "q":[
+  ["¿Cuánto dura la reserva inicial del puesto en la excedencia por violencia de género?",["Seis meses","Un año","Tres meses"],0],
+  ["En la excedencia por violencia de género o sexual, la reserva del puesto se puede prorrogar de 3 en 3 meses hasta un máximo de…",["Dieciocho meses","Doce meses","Veinticuatro meses"],0],
+  ["En la excedencia por violencia de género o sexual, ¿qué se percibe durante los dos primeros meses?",["Las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo","El 50 % de las retribuciones y, en su caso, las prestaciones familiares por hijo a cargo","Las retribuciones básicas, sin las prestaciones familiares por hijo a cargo"],0],
+  ["En la excedencia por violencia de género o sexual, se reserva el puesto de trabajo durante los primeros…",["6 meses","3 meses","12 meses","18 meses"],0,"n"],
+  ["En la excedencia por violencia de género o sexual, la reserva del puesto es prorrogable de 3 en 3 meses hasta un máximo de…",["18 meses","12 meses","24 meses","6 meses"],0,"n"],
+  ["Durante los 2 primeros meses de excedencia por violencia de género se perciben…",["Retribuciones íntegras y prestaciones familiares","El 50 % de las retribuciones","Solo el sueldo base","Nada"],0,"d"]]},
+
+{"t":"Art. 90: suspensión de funciones",
+ "x":"El suspendido queda <b>privado del ejercicio de sus funciones y de los derechos inherentes</b>; si excede de <b>6 meses</b>, pierde el <b>puesto de trabajo</b>.<br>La suspensión <b>firme</b> se impone por <b>sentencia penal</b> o por <b>sanción disciplinaria</b> (no puede exceder de <b>6 años</b>). No se puede prestar servicios en ninguna Administración durante el cumplimiento. Puede acordarse con carácter <b>provisional</b> durante un procedimiento judicial o expediente disciplinario.",
+ "q":[
+  ["¿Cuándo se pierde el puesto de trabajo en suspensión?",["Cuando la suspensión exceda de seis meses","Cuando la suspensión exceda de tres meses","Cuando la suspensión exceda de un año"],0],
+  ["¿Duración máxima de la suspensión firme por sanción disciplinaria?",["Seis años","Tres años","Doce meses"],0],
+  ["¿Puede el suspendido prestar servicios en otra Administración mientras cumple la sanción?",["No","Sí","Solo en la local"],0],
+  ["La suspensión de funciones superior a 6 meses supone…",["Pérdida del puesto de trabajo","Pérdida de la condición de funcionario","Reducción de sueldo","Traslado forzoso"],0,"n"],
+  ["La suspensión firme por sanción disciplinaria no puede exceder de…",["6 años","3 años","5 años","10 años"],0,"n"],
+  ["Según el art. 90 TREBEP, ¿cuándo puede acordarse la suspensión provisional de funciones?",["Durante la tramitación de un procedimiento judicial o expediente disciplinario","Durante la tramitación de un recurso de alzada contra una sanción leve","Durante la situación de excedencia voluntaria por interés particular"],0,"d"]]},
+
+{"t":"Art. 91 y 92: reingreso y personal laboral",
+ "x":"<b>Art. 91</b>: reglamentariamente se regulan <b>plazos, procedimientos y condiciones</b> del <b>reingreso</b> al servicio activo, respetando la reserva del puesto cuando proceda.<br><b>Art. 92</b>: el <b>personal laboral</b> se rige por el <b>Estatuto de los Trabajadores</b> y los convenios colectivos; estos pueden aplicar el capítulo en lo compatible.",
+ "q":[
+  ["¿Cómo se regulan los plazos y condiciones del reingreso al servicio activo?",["Reglamentariamente","Por ley de presupuestos","Por convenio colectivo"],0],
+  ["Según el art. 92 TREBEP, el personal laboral se regirá en materia de situaciones por:",["El Estatuto de los Trabajadores y los convenios colectivos que le sean de aplicación","Las leyes de Función Pública de cada Administración, como los funcionarios","El Reglamento de situaciones administrativas de los funcionarios civiles"],0],
+  ["Según el art. 91 TREBEP, los plazos, procedimientos y condiciones para el reingreso al servicio activo:",["Se regularán reglamentariamente, respetando el derecho a la reserva del puesto cuando proceda","Se fijarán en cada caso por el órgano competente, sin reserva de puesto","Se establecerán en la Ley de Presupuestos Generales del Estado"],0,"n"],
+  ["En el reingreso al servicio activo se respetará, cuando proceda:",["El derecho a la reserva del puesto de trabajo","El nivel más alto alcanzado por cualquier funcionario","La elección libre de destino"],0,"n"]]}]},
+
+{"nv":2,"t":"Régimen disciplinario (arts. 93 a 98)","c":[
+{"t":"Art. 93: responsabilidad disciplinaria",
+ "x":"<b>Funcionarios y personal laboral</b> quedan sujetos al régimen disciplinario. Incurren en la misma responsabilidad quienes <b>induzcan</b> a otros a cometer una falta, y quienes <b>encubran</b> faltas consumadas <b>muy graves o graves</b> cuando se derive <b>daño grave</b> para la Administración o los ciudadanos. El régimen disciplinario del personal laboral se rige, en lo no previsto, por la <b>legislación laboral</b>.",
+ "q":[
+  ["¿Quién incurre en la misma responsabilidad que el autor de una falta?",["Quien induce a otros a cometerla","Quien la presencia","Quien la denuncia tarde"],0],
+  ["¿Cuándo es responsable quien encubre faltas?",["Si son faltas muy graves o graves consumadas y de ellas se deriva daño grave para la Administración o los ciudadanos","Si son faltas de cualquier clase, aunque no se derive daño para la Administración","Si son faltas leves reiteradas en el plazo de un año"],0],
+  ["Según el art. 93 TREBEP, ¿quiénes incurren en responsabilidad disciplinaria, además de los autores?",["Induzcan a otros a cometer una falta","Denuncien una falta","Colaboren con la inspección","Soliciten un traslado"],0,"n"]]},
+
+{"t":"Art. 94: ejercicio de la potestad disciplinaria",
+ "x":"Principios: <b>legalidad y tipicidad</b>; <b>irretroactividad</b> de lo no favorable y <b>retroactividad</b> de lo favorable; <b>proporcionalidad</b>; <b>culpabilidad</b>; <b>presunción de inocencia</b>.<br>Sin perjuicio de la responsabilidad patrimonial o penal. Si hay <b>indicios fundados de criminalidad</b>, se <b>suspende</b> el procedimiento y se pone en conocimiento del <b>Ministerio Fiscal</b>; los hechos probados por resoluciones judiciales firmes <b>vinculan</b> a la Administración.",
+ "q":[
+  ["Según el art. 94 TREBEP, ¿qué ocurre si durante un procedimiento disciplinario aparecen indicios fundados de criminalidad?",["Se suspende el procedimiento y se pone en conocimiento del Ministerio Fiscal","Se continúa el procedimiento y se impone la sanción más grave","Se archiva el procedimiento sin más trámite"],0],
+  ["Según el art. 94 TREBEP, en el procedimiento disciplinario, ¿qué efecto tienen los hechos declarados probados en una sentencia judicial firme?",["Vinculan a la Administración","No vinculan","Son orientativos"],0],
+  ["¿Qué disposiciones sancionadoras son retroactivas?",["Las favorables al presunto infractor","Las desfavorables al presunto infractor","Las que establezcan sanciones por faltas muy graves"],0],
+  ["Según el art. 94 TREBEP, la potestad disciplinaria se ejerce de acuerdo con los principios de:",["Legalidad y tipicidad de las faltas y sanciones, y culpabilidad","Proporcionalidad y retroactividad de las disposiciones sancionadoras desfavorables","Las dos son correctas"],0,"n"],
+  ["Si hay indicios fundados de criminalidad se pone en conocimiento del…",["Ministerio Fiscal","Alcalde","Pleno","Defensor del Pueblo"],0,"n"]]},
+
+{"t":"Art. 95: faltas muy graves (a - j)",
+ "x":"Las faltas pueden ser <b>muy graves, graves y leves</b>. Son muy graves, entre otras: a) incumplir el respeto a la <b>Constitución</b> y Estatutos; b) toda actuación que suponga <b>discriminación</b> y el <b>acoso</b> moral y sexual; c) <b>abandono del servicio</b>; d) adoptar <b>acuerdos manifiestamente ilegales</b> con perjuicio grave; e) publicación o utilización indebida de <b>información</b> a la que se tuvo acceso; f) negligencia en la custodia de <b>secretos oficiales</b>; g) <b>notorio incumplimiento</b> de funciones esenciales; h) violar la <b>imparcialidad</b> influyendo en procesos electorales; i) <b>desobediencia abierta</b> a órdenes de un superior (salvo infracción manifiesta); j) prevalerse de la condición de empleado público para obtener un <b>beneficio indebido</b>.",
+ "q":[
+  ["¿Cuál es una falta muy grave?",["El abandono del servicio","El retraso en la entrada","La falta de aseo"],0],
+  ["Según el art. 95 TREBEP, es falta muy grave la desobediencia abierta a las órdenes o instrucciones de un superior:",["Salvo que constituyan infracción manifiesta del ordenamiento jurídico","Salvo que se den de forma verbal y sin testigos","En todo caso, aunque constituyan infracción manifiesta del ordenamiento"],0],
+  ["¿Qué falta es la negligencia en la custodia de secretos oficiales que causa su difusión?",["Muy grave","Grave","Leve"],0],
+  ["Según el art. 95 TREBEP, ¿cómo pueden ser las faltas disciplinarias?",["Muy graves, graves y leves","Muy graves y leves","Graves y leves","Muy graves y graves"],0,"n"],
+  ["Según el art. 95 TREBEP, son faltas muy graves, entre otras:",["El abandono del servicio","La falta de puntualidad o de asistencia al trabajo de forma ocasional","Las dos son correctas"],0,"n"],
+  ["Es falta muy grave la publicación o utilización indebida de…",["Información a la que se tenga o haya tenido acceso por razón de su cargo o función","Información publicada en los boletines oficiales de la Administración","Información obtenida en el ejercicio de actividades privadas compatibles"],0,"d"],
+  ["Un funcionario adopta acuerdos manifiestamente ilegales que causan un perjuicio grave a la Administración. Según el artículo 95 del Texto Refundido del Estatuto Básico del Empleado Público, ha cometido una falta:",["Muy grave","Grave","Leve"],0,"d"]]},
+
+{"t":"Art. 95: faltas muy graves (k - p) y graves",
+ "x":"Muy graves (cont.): k) obstaculizar el ejercicio de las <b>libertades públicas y derechos sindicales</b>; l) coartar el derecho de <b>huelga</b>; m) incumplir la atención de los <b>servicios esenciales</b> en huelga; n) incumplir las normas de <b>incompatibilidades</b>; ñ) incomparecencia injustificada en <b>Comisiones de Investigación</b>; o) el <b>acoso laboral</b>; p) las que tipifiquen la ley o los convenios.<br><b>Graves</b>: las establece la ley o los convenios según el <b>grado de vulneración de la legalidad</b>, la <b>gravedad de los daños</b> al interés público y el <b>descrédito</b> para la imagen pública. Las <b>leves</b> las determinan las leyes de Función Pública.",
+ "q":[
+  ["¿Es el acoso laboral una falta muy grave?",["Sí","No, es grave","Solo si es reiterado"],0],
+  ["¿Quién establece las faltas graves?",["Una ley de las Cortes Generales o de la asamblea legislativa autonómica, o los convenios colectivos para el laboral","El reglamento orgánico de cada Administración o los convenios colectivos para el laboral","El órgano de gobierno de cada Administración mediante decreto"],0],
+  ["¿Qué circunstancias se tienen en cuenta para las faltas graves?",["El grado de vulneración de la legalidad, la gravedad de los daños al interés público y el descrédito para la imagen pública","La antigüedad del empleado, su categoría profesional y su historial disciplinario","La reiteración de faltas leves y el número de días de ausencia injustificada"],0],
+  ["Según el art. 95 TREBEP, ¿obstaculizar el ejercicio de qué es falta muy grave?",["El ejercicio de las libertades públicas y derechos sindicales","El ejercicio del derecho de reunión en las dependencias administrativas","La participación en cursos de formación fuera del horario de trabajo"],0,"n"],
+  ["Según el art. 95 TREBEP, ¿cómo se califica el acoso laboral?",["Muy grave","Grave","Leve","No sancionable"],0,"n"]]},
+
+{"t":"Art. 96: sanciones",
+ "x":"a) <b>Separación del servicio</b> (solo faltas muy graves; en interinos, revocación del nombramiento). b) <b>Despido disciplinario</b> del laboral (solo muy graves; inhabilita para nuevo contrato similar). c) <b>Suspensión firme de funciones</b>, o de empleo y sueldo: máximo <b>6 años</b>. d) <b>Traslado forzoso</b>, con o sin cambio de localidad. e) <b>Demérito</b>: penalización en carrera, promoción o movilidad voluntaria. f) <b>Apercibimiento</b>. g) Otras por ley.<br>El alcance depende de la <b>intencionalidad</b>, el daño al interés público, la <b>reiteración o reincidencia</b> y la participación. Readmisión del laboral fijo si el despido es declarado <b>improcedente</b>.",
+ "q":[
+  ["¿Qué faltas pueden sancionarse con la separación del servicio?",["Solo las muy graves","Las graves y muy graves","Todas"],0],
+  ["¿Duración máxima de la suspensión firme de funciones?",["6 años","3 años","10 años"],0],
+  ["¿En qué consiste el demérito?",["En la penalización a efectos de carrera, promoción o movilidad voluntaria","En la pérdida de un trienio y de la paga extraordinaria del año","En el traslado forzoso a otra localidad durante un año"],0],
+  ["¿Qué supone la separación del servicio para un funcionario interino?",["La revocación de su nombramiento","El traslado forzoso","Una suspensión"],0],
+  ["Según el art. 96 TREBEP, ¿por qué faltas procede la separación del servicio?",["Muy graves","Graves","Leves","Graves reiteradas"],0,"n"],
+  ["Según el art. 96 TREBEP, el despido disciplinario del personal laboral:",["Las dos son correctas","Solo puede sancionar la comisión de faltas muy graves","Comporta la inhabilitación para ser titular de un nuevo contrato de trabajo con funciones similares"],0,"n"],
+  ["Según el art. 96 TREBEP, la suspensión firme de funciones, o de empleo y sueldo en el caso del personal laboral, tendrá una duración máxima de:",["6 años","5 años","3 años"],0,"d"],
+  ["Según el art. 96 TREBEP, ¿cuál de estas NO es una sanción disciplinaria?",["La deducción proporcional de haberes","El demérito","El apercibimiento"],0,"d"],
+  ["Por razón de las faltas cometidas podrán imponerse las siguientes sanciones:",["Suspensión firme de funciones o de empleo y sueldo en el caso del personal laboral con una duración máxima de 6 años.","Suspensión firme de funciones con una duración máxima de 5 años. tanto al personal funcionario como al laboral.","Suspensión firme de funciones o de empleo y sueldo en el caso del personal funcionario con una duración máxima de 6 años."],0,"n","E21-5"]]},
+
+{"t":"Art. 97: prescripción",
+ "x":"<b>Faltas</b>: muy graves <b>3 años</b>, graves <b>2 años</b>, leves <b>6 meses</b>.<br><b>Sanciones</b>: muy graves <b>3 años</b>, graves <b>2 años</b>, leves <b>1 año</b>.<br>El plazo de las faltas cuenta desde que se cometieron, o desde el cese de su comisión si son <b>continuadas</b>; el de las sanciones, desde la <b>firmeza</b> de la resolución.",
+ "q":[
+  ["¿En cuánto prescriben las faltas leves?",["Seis meses","Un año","Tres meses"],0],
+  ["¿En cuánto prescriben las sanciones impuestas por faltas leves?",["Un año","Seis meses","Dos años"],0],
+  ["¿Desde cuándo cuentan las sanciones para su prescripción?",["Desde la firmeza de la resolución sancionadora","Desde que se cometió la falta","Desde su notificación"],0],
+  ["¿En cuánto prescriben las faltas graves?",["Dos años","Un año","Tres años"],0],
+  ["¿En cuánto tiempo prescriben las faltas disciplinarias leves?",["6 meses","1 año","3 meses","2 años"],0,"f"],
+  ["¿En cuánto tiempo prescriben las faltas disciplinarias muy graves?",["3 años","2 años","5 años","6 meses"],0,"n"],
+  ["¿En cuánto tiempo prescriben las faltas disciplinarias graves?",["2 años","3 años","1 año","6 meses"],0,"n"],
+  ["¿En cuánto tiempo prescriben las sanciones disciplinarias leves?",["1 año","6 meses","2 años","3 años"],0,"d"],
+  ["Según el art. 97 TREBEP, ¿en qué plazo prescriben las sanciones impuestas por faltas graves?",["2 años","3 años","1 año"],0,"d"],
+  ["El plazo de prescripción de las sanciones cuenta desde…",["La firmeza de la resolución","La comisión de la falta","La incoación","La notificación inicial"],0,"d"]]},
+
+{"t":"Art. 98: procedimiento",
+ "x":"Faltas <b>muy graves y graves</b>: solo mediante el <b>procedimiento previamente establecido</b>. Faltas <b>leves</b>: procedimiento <b>sumario con audiencia al interesado</b>.<br>Principios de <b>eficacia, celeridad y economía procesal</b>, con respeto a la defensa; <b>separación entre fase instructora y sancionadora</b>, en <b>órganos distintos</b>.",
+ "q":[
+  ["¿Cómo se sancionan las faltas leves?",["Por procedimiento sumario con audiencia al interesado","Sin procedimiento","Con el mismo procedimiento que las muy graves"],0],
+  ["Según el art. 98 TREBEP, en el procedimiento disciplinario, ¿cómo deben estar la fase instructora y la sancionadora?",["Separadas, en órganos distintos","Unificadas","En el mismo órgano"],0],
+  ["Según el art. 98 TREBEP, ¿cómo se tramitan las faltas leves?",["Procedimiento sumario con audiencia al interesado","El mismo procedimiento que las muy graves","Resolución verbal","Sin trámite"],0,"n"],
+  ["Según el art. 98 TREBEP, ¿a quién corresponden las fases instructora y sancionadora?",["Órganos distintos","El mismo órgano","El Alcalde","El Pleno"],0,"n"],
+  ["Según el art. 98 TREBEP, ¿para qué faltas hace falta siempre el procedimiento previamente establecido?",["Las graves y muy graves","Solo las muy graves","Las leves"],0,"n"]]},
+
+{"t":"Art. 98: medidas provisionales",
+ "x":"Se pueden adoptar por <b>resolución motivada</b> medidas provisionales que aseguren la eficacia de la resolución final. La <b>suspensión provisional</b> como cautelar en un expediente no puede exceder de <b>6 meses</b> (salvo paralización imputable al interesado); en procedimiento judicial se mantiene mientras dure la prisión provisional u otras medidas y, si excede de 6 meses, <b>no supone pérdida del puesto</b>.<br>Durante ella se perciben las <b>retribuciones básicas</b> y las prestaciones familiares. Si pasa a definitiva, se devuelve lo percibido; si no, la Administración <b>restituye la diferencia</b>. El tiempo <b>se abona</b> a la suspensión firme.",
+ "q":[
+  ["¿Duración máxima de la suspensión provisional como cautelar en un expediente disciplinario?",["Seis meses, salvo en caso de paralización del procedimiento imputable al interesado","Tres meses, salvo en caso de paralización del procedimiento imputable al interesado","Un año, prorrogable por otros seis meses"],0],
+  ["¿Qué retribuciones se perciben durante la suspensión provisional?",["Las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo","Las retribuciones íntegras y las prestaciones familiares por hijo a cargo","El 50 % de las retribuciones complementarias y las básicas"],0],
+  ["Si la suspensión provisional no llega a ser firme, ¿cómo se computa ese tiempo?",["Como servicio activo","Como excedencia","No se computa"],0],
+  ["La suspensión provisional como cautelar no puede exceder de…",["6 meses","3 meses","1 año","2 meses"],0,"n"],
+  ["Si la suspensión provisional de un funcionario se debe a un procedimiento judicial y dura más de 6 meses…",["No supone pérdida del puesto","Supone pérdida del puesto","Se convierte en definitiva","Se extingue la relación"],0,"d"]]}]}]}

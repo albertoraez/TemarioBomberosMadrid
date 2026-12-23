@@ -1,0 +1,249 @@
+{
+"id":24,"b":2,"n":"Mecánica: transmisión, ruedas, dirección y frenos","s":"Manual VIII DGT: sistema de transmisión, ruedas y neumáticos, dirección y suspensión, sistema de frenado y nuevas tecnologías",
+"L":[
+{"nv":1,"t":"Transmisión","c":[
+{"t":"Sistema de transmisión",
+ "x":"Conjunto que lleva la energía del <b>cigüeñal a las ruedas</b> variando la relación de transmisión. Si el cigüeñal gira a 1.000 rpm y el árbol a 500, el <b>par se duplica</b>.<br>Montajes: motor delantero y propulsión trasera, motor trasero y propulsión, y <b>propulsión doble</b> (dos puentes traseros; cada grupo cónico soporta la mitad).<br>Elementos: embrague, caja de velocidades, árbol de transmisión, grupo cónico-diferencial, juntas y <b>palieres</b>.",
+ "q":[
+  ["Si el árbol de transmisión gira a la mitad de rpm que el cigüeñal, el par…",["Se duplica","Se reduce a la mitad","No cambia"],0],
+  ["¿Cómo se llaman los semiárboles que llevan el giro del diferencial a las ruedas?",["Palieres","Bieletas","Manguetas"],0],
+  ["En la propulsión doble, con dos puentes traseros:",["Cada grupo cónico soporta la mitad del esfuerzo","Un solo grupo cónico soporta todo el esfuerzo","El par se duplica en cada puente"],0,"n"]]},
+
+{"t":"Embrague",
+ "x":"Acopla o desacopla el motor del resto de la transmisión, de forma <b>progresiva y elástica</b>. Va entre el <b>volante de inercia</b> y la caja.<br><b>Disco</b> de acero con forros, unido al cubo estriado por <b>muelles helicoidales</b>; su diámetro crece con el esfuerzo. <b>Embrague de diafragma</b>: muelle cónico con cortes radiales.<br>Mando <b>mecánico</b> (cables), <b>hidráulico</b> (menos esfuerzo) o <b>neumático</b> (<b>3,5–4 bar</b>).<br><b>Hidráulico</b> (convertidor): aceite entre bomba y turbina; a muchas rpm resbala apenas un <b>2 %</b>.",
+ "q":[
+  ["¿Dónde se sitúa el embrague?",["Entre el volante de inercia y la caja de velocidades","Entre la caja y el diferencial","En las ruedas"],0],
+  ["¿A qué presión actúa el mando neumático del embrague?",["3,5–4 bar","8–10 bar","1 bar"],0],
+  ["¿Entre qué elementos va colocado el embrague?",["El volante de inercia y la caja","La caja y el diferencial","El motor y la bomba","El cigüeñal y la leva"],0,"n"],
+  ["¿Cómo acopla el embrague?",["Progresiva y elástica","Brusca","Rígida","Instantánea"],0,"n"],
+  ["Un embrague hidráulico (convertidor) que funciona a muchas revoluciones resbala aproximadamente:",["Un 2 %","Un 10 %","Un 20 %"],0,"d"]]},
+
+{"t":"Caja de velocidades y diferencial",
+ "x":"La caja modifica la relación de transmisión y actúa como <b>convertidor de par</b>. Relación R = n1/n2 = z2/z1.<br>Manual, automática, y en vehículos pesados <b>grupo divisor</b> y <b>grupo pospuesto planetario</b>.<br><b>Grupo cónico</b>: desmultiplica y cambia el giro longitudinal del árbol a transversal. <b>Diferencial</b>: permite que las ruedas giren a distinta velocidad en las curvas.<br><b>ASR</b>: regulación del deslizamiento (antipatinaje).",
+ "q":[
+  ["¿Qué mecanismo permite que las ruedas de un eje giren a distinta velocidad en curva?",["El diferencial","El grupo cónico","La caja de velocidades"],0],
+  ["¿Qué sistema regula el deslizamiento de las ruedas motrices?",["ASR","ABS","EGR"],0],
+  ["¿Qué magnitud convierte la caja de velocidades?",["Par","Potencia","Energía","Velocidad angular"],0,"n"],
+  ["¿Cómo se calcula la relación de transmisión R en una caja de velocidades?",["n1/n2 = z2/z1","z1/z2","n2/n1 = z2/z1","n1+n2"],0,"n"]]}]},
+
+{"nv":1,"t":"Ruedas y neumáticos","c":[
+{"t":"La rueda",
+ "x":"Único lazo entre el suelo y el vehículo; absorbe hasta un <b>10 %</b> de las irregularidades.<br><b>Llanta</b>: parte metálica (de disco de acero o aleación ligera). En <b>12J x 22.5</b>, «x» indica una pieza y «–», varias.<br><b>Cubierta</b>: <b>carcasa</b> (estructura que soporta la carga y la presión), <b>cinturón</b> y <b>banda de rodamiento</b> (la de mayor desgaste). Si pone <b>REGROOVABLE</b>, admite regrabado.",
+ "q":[
+  ["¿Qué parte de la cubierta soporta la masa del vehículo y la presión de inflado?",["La carcasa","La banda de rodamiento","La llanta"],0],
+  ["¿Qué significa una cubierta marcada REGROOVABLE?",["Se puede regrabar","Es de invierno","Es recauchutada"],0],
+  ["¿Qué porcentaje de las irregularidades absorbe la rueda?",["Hasta un 10 % de las irregularidades del terreno","Hasta un 50 % de las irregularidades del terreno","Hasta un 90 % de las irregularidades del terreno"],0,"n"],
+  ["¿Qué es la llanta de una rueda?",["La parte metálica (disco de acero o aleación ligera)","La parte de caucho en contacto con el suelo","La capa textil de la carcasa","El embellecedor de plástico"],0,"n"],
+  ["En una llanta de designación 12J X 22.5 quiere decir:",["12-anchura del perfil expresado en pulgadas, J la forma de la pestaña, X que esta formada por una sola pieza, 22.5 el diámetro en pulgadas","12-altura de la pestaña expresada en pulgadas, J la forma de la pestaña, X que dispone de orificios para aligerarlas y ayudar a su refrigeración y 22.5 el ancho en centímetros","12-anchura del perfil expresado en centímetros, J el material del que está hecha la llanta, X que se pueden montar neumáticos radiales y 22.5 el diámetro en pulgadas"],0,"n","E21-77"]]},
+
+{"t":"Marcado del neumático",
+ "x":"<b>295/80 R 22.5 152/146 M</b>: ancho 295 mm · perfil 80 % (altura/ancho) · <b>R radial</b> · llanta de 22,5″ · índice de carga <b>152 simple / 146 gemelo</b> · velocidad <b>M = 130 km/h</b> (N 140, L 120, K 110).<br><b>DOT 1018</b>: semana 10 de 2018. M+S = barro y nieve.<br><b>Montaje gemelo</b> (eje trasero): mismas dimensiones y presión, misma marca y desgaste si es posible.",
+ "i":"img/t24-neumatico.webp",
+ "ic":"Marcado en el flanco",
+ "q":[
+  ["En un neumático, ¿qué velocidad indica la letra M?",["130 km/h","140 km/h","120 km/h"],0],
+  ["En el marcado de un neumático «152/146», el índice de carga más alto corresponde al montaje…",["Simple","Gemelo","Delantero en gemelo"],0],
+  ["¿Qué indica «1018» en el flanco?",["Semana 10 del año 2018","Carga de 1.018 kg","Modelo 10 de 18 pulgadas"],0],
+  ["En el marcado de neumático 295/80 R 22.5, ¿qué indica 295?",["El ancho en mm","El perfil","El diámetro","La carga"],0,"n"],
+  ["En el marcado del neumático, ¿qué indica el número 80?",["Perfil (altura/ancho) %","Ancho","Diámetro","Índice de carga"],0,"n"],
+  ["En el marcado del neumático, ¿qué indica la letra R?",["Radial","Rígido","Remolque","Reforzado"],0,"n"],
+  ["En el marcado 295/80 R 22.5 152/146 M:",["El índice 146 corresponde al montaje gemelo","El 80 indica el diámetro de la llanta en pulgadas","Las dos son correctas"],0,"d"],
+  ["En el marcado de un neumático, ¿qué velocidad máxima indica el índice N?",["140 km/h","130 km/h","120 km/h","110 km/h"],0,"d"],
+  ["En el marcado de un neumático, ¿qué velocidad máxima indica el índice L?",["120 km/h","130 km/h","110 km/h","100 km/h"],0,"d"],
+  ["En el marcado de un neumático, ¿qué velocidad máxima indica el índice K?",["110 km/h","120 km/h","130 km/h","100 km/h"],0,"d"],
+  ["¿Los neumáticos marcados como \"M+S\" son legalmente una alternativa a las cadenas?",["No, porque además deben llevar un pictograma que representa una montaña de tres picos.","Sí, porque el marcado como \"M+S\" significa que es apto para uso en nieve y barro según las normativas europeas.","No, porque en España no hay alternativa a las cadenas cuando son obligatorias."],0,"n","E21-71u"]]},
+
+{"t":"Mantenimiento de neumáticos",
+ "x":"La forma de conducir es lo que más influye en su vida.<br>Presión según el fabricante, comprobada <b>en frío</b>; puede ser distinta delante y detrás. Con poca presión sube el consumo.<br>No sobrecargar; quitar piedras de la banda y revisar el hueco entre gemelas; cambiar si el dibujo no es adecuado aunque legalmente no sea obligatorio.",
+ "q":[
+  ["¿Cuándo se comprueba la presión de los neumáticos?",["En frío","Tras un viaje largo","En caliente"],0],
+  ["Lo que más influye en la vida del neumático es…",["La forma de conducir","La marca","El peso","El tamaño"],0,"n"],
+  ["Según el temario, lo que más influye en la vida de un neumático es:",["La forma de conducir","La marca del neumático","La temperatura ambiente"],0,"n"],
+  ["Circular con los neumáticos con poca presión:",["Aumenta el consumo","Reduce el consumo","No afecta al consumo"],0,"n"]]},
+
+{"t":"Presión de inflado",
+ "x":"Los neumáticos deben ir siempre inflados a la presión que recomienda el fabricante según la masa que soportan, por eso suele ser distinta en el eje delantero y en el trasero. Conviene comprobarla con frecuencia y con los neumáticos <b>fríos</b>; el aumento de presión durante la marcha es normal y no debe corregirse. Con presión <b>baja</b> el neumático se calienta y se desgasta más deprisa por los hombros, aumenta el riesgo de reventón, se pierde estabilidad y se consume más combustible. Con presión <b>alta</b> se reduce la superficie de contacto y la adherencia.",
+ "q":[
+  ["Si la presión de un neumático es inferior a la normal, ¿qué ocurre?",["Se calienta y se desgasta más, sobre todo por los hombros o bordes","Se reduce el consumo de combustible","Aumenta la estabilidad del vehículo","Mejora la adherencia con el pavimento mojado"],0,"n"],
+  ["El aumento de presión que sufre un neumático durante la marcha:",["Es normal y no debe corregirse","Debe corregirse desinflando hasta la presión recomendada","Indica que el neumático está sobrecargado"],0,"n"],
+  ["¿Qué debe hacerse con el aumento de presión que sufre el neumático durante el rodaje?",["No corregirlo, porque es normal","Descargar aire hasta la presión inicial","Reducirlo a la mitad","Revisar la válvula de inmediato"],0,"n"]]}]},
+
+{"nv":2,"t":"Dirección y suspensión","c":[
+{"t":"Dirección",
+ "x":"Orienta las <b>ruedas directrices</b> según el conductor. Camiones rígidos con dos ejes delanteros directrices; autobuses de <b>más de 12 m</b>, con tercer eje trasero directriz.<br>Elementos: volante y columna (ajustable en altura y profundidad), <b>caja de dirección</b> (convierte el giro en movimiento lineal y desmultiplica el esfuerzo), <b>timonería</b>, manguetas y pivotes. <b>Dirección asistida</b>.<br>Geometría de giro: las ruedas interior y exterior giran con radios distintos.<br>Cotas: <b>ángulo de salida</b> (eje del pivote con la vertical), <b>caída</b> y <b>convergencia</b>.",
+ "q":[
+  ["Los autobuses de más de 12 m pueden llevar…",["Un tercer eje trasero directriz","Dirección en las cuatro ruedas siempre","Dos volantes"],0],
+  ["El ángulo que forma el eje del pivote con la vertical es el…",["Ángulo de salida","Ángulo de caída","Ángulo de convergencia"],0],
+  ["¿Qué tienen los autobuses de más de 12 m en la dirección?",["Tercer eje trasero directriz","Dos ejes delanteros","Solo tracción","Ejes rígidos"],0,"n"],
+  ["¿Qué hace la caja de dirección?",["Convierte el giro del volante en movimiento lineal y reduce el esfuerzo","Reparte el par motor entre las ruedas para que giren a distinta velocidad","Mantiene constante la altura de la carrocería cuando cambia la carga"],0,"n"]]},
+
+{"t":"Suspensión",
+ "x":"Conjunto de elementos elásticos entre las masas <b>suspendidas</b> y <b>no suspendidas</b>; absorbe las reacciones de las irregularidades.<br>Elementos: <b>muelles</b> (ballestas, helicoidales…) y <b>amortiguadores</b>, que frenan las oscilaciones de los muelles.<br><b>Suspensión neumática</b>: fuelles de aire comprimido, habitual en autobuses y camiones.",
+ "q":[
+  ["¿Qué elemento frena las oscilaciones de los muelles?",["El amortiguador","La ballesta","El estabilizador"],0],
+  ["La suspensión es el conjunto de elementos elásticos que hay entre las masas suspendidas y…",["Las masas no suspendidas","Las masas fijas","Las masas móviles","Las masas rígidas"],0,"n"],
+  ["¿Qué frenan los amortiguadores?",["Las oscilaciones","Las ruedas","El motor","La dirección"],0,"n"]]}]},
+
+{"nv":3,"t":"Frenos","c":[
+{"t":"Sistema de frenado",
+ "x":"Misión: reducir la velocidad, detener e inmovilizar (freno de estacionamiento).<br>Los vehículos industriales usan freno <b>neumático</b> con tres circuitos: servicio, estacionamiento y <b>emergencia</b> (si falta presión).<br><b>Tambor</b>: el tambor gira con la rueda; zapatas en el plato fijo, con muelle recuperador.<br><b>Disco</b>: <b>mordaza</b> que abraza ~<b>1/5</b> del disco; los pistones empujan las <b>pastillas</b>.",
+ "i":"img/t24-tambor.webp",
+ "ic":"Freno de tambor",
+ "q":[
+  ["En el freno de disco, el elemento que no gira es…",["La pastilla","El disco","El tambor"],0],
+  ["¿Qué parte del disco abraza aproximadamente la mordaza?",["1/5","La mitad","Todo el disco"],0],
+  ["En el freno de tambor:",["El tambor gira con la rueda y las zapatas van en el plato fijo","Las zapatas giran con la rueda y el tambor es fijo","Una mordaza abraza parte del tambor"],0,"n"]]},
+
+{"t":"Accionamiento neumático",
+ "x":"<b>Compresor</b> movido por el motor: aspira aire filtrado y lo manda al calderín a <b>8–10 bar</b>, con <b>regulador de presión</b> y secador.<br><b>Válvula de protección de cuatro vías</b>: distribuye el aire a los calderines y mantiene <b>circuitos independientes</b>.<br>Purgar los calderines <b>cada mes</b> (cada día en invierno) si no hay purga automática.",
+ "q":[
+  ["¿A qué presión manda el compresor el aire a los calderines?",["8–10 bar","2–3 bar","20 bar"],0],
+  ["¿Cada cuánto se purgan los calderines en invierno?",["Cada día","Cada mes","Cada año"],0],
+  ["En el accionamiento neumático de los frenos, la válvula de protección de cuatro vías:",["Distribuye el aire a los calderines y mantiene los circuitos independientes","Regula la presión del compresor a 8-10 bar","Elimina la humedad del aire comprimido"],0,"n"],
+  ["Un vehículo pesado con frenos de accionamiento de neumático dispone de:",["Frenos de tambor, los cuales son frenados mediante pastillas.","Calderines con válvulas de drenaje para retirar el agua acumulada.","Un compresor de aire que genera un máximo de cuatro bares de presión."],1,"n","E21-81"]]},
+
+{"t":"Frenos auxiliares y ABS",
+ "x":"<b>Freno motor en el escape</b>: una mariposa crea una contrapresión de <b>2 a 5 bar</b>; para pendientes.<br><b>Retardador hidráulico</b>: a la salida de la caja, rotor y estator con aceite. <b>Freno eléctrico</b>: corrientes de <b>Foucault</b>; no es freno de parada.<br>En descensos, primero los ralentizadores y después el freno de servicio.<br><b>ABS</b>: ajusta la frenada de cada rueda a su adherencia, mantiene la trayectoria. Reduce algo la distancia en mojado; puede alargarla en grava o nieve. <b>No bombear</b> el pedal.",
+ "i":"img/t24-abs.webp",
+ "ic":"Componentes del ABS",
+ "q":[
+  ["¿Qué contrapresión crea el freno motor en el escape?",["De 2 a 5 bar","De 8 a 10 bar","De 20 bar"],0],
+  ["Con ABS, ¿se debe bombear el pedal de freno?",["No","Sí","Solo en nieve"],0],
+  ["El freno eléctrico genera el par de frenado mediante…",["Corrientes de Foucault","Aceite","Aire comprimido"],0],
+  ["¿Qué contrapresión crea el freno motor?",["2 a 5 bar","10 a 20 bar","0,5 bar","50 bar"],0,"n"],
+  ["¿Qué lleva el retardador hidráulico?",["Un rotor y un estator con aceite, a la salida de la caja de cambios","Electroimanes que generan corrientes de Foucault","Una mariposa en el escape que crea contrapresión"],0,"n"],
+  ["¿Qué corrientes usa el freno eléctrico o ralentizador?",["Foucault","Ohm","Joule","Tesla"],0,"n"]]},
+
+{"t":"Nuevas tecnologías de frenado",
+ "x":"<b>ESP</b> (Electronic Stability Program): mejora el seguimiento de la trayectoria actuando sobre los frenos o el motor para evitar derrapes. <b>BAS</b> (Brake Assistance System): aumenta la presión de frenado en una frenada de urgencia. <b>EBV</b> (Electronic Brake Variation): reparte la frenada entre el eje delantero y el trasero según la masa que recae sobre cada uno. <b>EBS</b> (Electronically controlled Brake System): activa a la vez los cilindros de freno de todos los ejes, de forma inmediata y uniforme.",
+ "q":[
+  ["¿Qué sistema aumenta la presión de frenado en una frenada de urgencia?",["BAS","ESP","EBV","ABS"],0,"d"],
+  ["¿Qué sistema reparte la frenada entre el eje delantero y el trasero según la masa que recae sobre cada uno?",["EBV","ESP","BAS","EBS"],0,"d"],
+  ["¿Qué sistema mejora el seguimiento de la trayectoria actuando sobre los frenos o el motor?",["ESP","BAS","EBV","EBS"],0,"d"],
+  ["Existen distintos sistemas, con funciones diferentes, pero con la misma finalidad para hacer más eficiente la frenada. Uno de estos sistemas es el EBV y su función es…",["Activar, en todos los ejes, los cilindros del sistema de freno de servicio al ser accionado el pedal de freno para que estos reaccionen inmediatamente","Regula la frenada entre el eje delantero y trasero según la masa que recae sobre cada uno, enviando mas o menos presión a las ruedas","Mejora activamente el seguimiento de la trayectoria y la dirección por parte del vehículo, interviniendo en el sistema de frenos o en el control del motor"],1,"n","E21-78"]]}]},
+
+{"nv":2,"t":"Ampliación: transmisión, ruedas, dirección y frenos","c":[
+{"t":"Embrague y caja de cambios",
+ "x":"<b>Embrague</b>: acopla o desacopla el motor del resto de la transmisión. Partes: disco (con forros y cubo estriado), <b>plato de presión</b>, muelles o <b>diafragma</b>, collarín. Mando <b>mecánico, hidráulico o neumático</b>. <b>Hidráulico</b> (turbo-acoplamiento): bomba y turbina con aceite; al ralentí no transmite; a muchas rpm resbala solo un 2 %. Fallo repentino de un embrague mecánico: casi siempre <b>rotura del mando</b>.<br><b>Caja</b>: R = n1/n2 = z2/z1 (piñón de 10 dientes a 3.000 rpm con uno de 60 → 500 rpm). Sincronizadores. Aceite SAE 80 (valvulina).<br><b>Automática</b>: <b>convertidor de par</b>, <b>trenes de engranajes satélites (planetarios)</b> de varias etapas y mando hidráulico. Caja de 4 + grupo antepuesto y pospuesto = <b>16 marchas</b>.",
+ "q":[
+  ["¿Qué caja utiliza convertidor de par y trenes de engranajes satélites de varias etapas?",["La de cambio automático","La manual","La semiautomática"],0],
+  ["Un piñón de 10 dientes a 3.000 rpm engrana con otro de 60. ¿A cuántas rpm gira este?",["500 rpm","18.000 rpm","1.500 rpm"],0],
+  ["¿A qué se debe casi siempre un fallo repentino de un embrague mecánico?",["A la rotura del sistema de mando","Al desgaste del disco","Al aceite"],0],
+  ["¿Qué tipo de caja de velocidades utiliza un convertidor de par y trenes de engranajes satélites de varias etapas?",["Caja de cambio manual","Caja de cambio semiatumático","Caja de cambio automático"],2,"n","E26-49"]]},
+
+{"t":"Árbol de transmisión, diferencial y ASR",
+ "x":"<b>Árbol de transmisión</b>: lleva el movimiento de la caja de velocidades al grupo cónico-diferencial; debe ser <b>articulado y extensible</b> para seguir las oscilaciones de la suspensión. Juntas: <b>cardan</b>, discos de tela engomada, <b>silentblock</b>.<br><b>Grupo cónico</b>: <b>piñón de ataque y corona</b> a <b>90º</b>; desmultiplica de <b>3/1 a 6/1</b>.<br><b>Diferencial</b>: mantiene constante la suma de velocidades de las ruedas motrices y permite que giren distinto en curva (la exterior más rápido). <b>Autoblocante</b>: para pérdida de adherencia.<br><b>Palieres</b>: del diferencial a las ruedas. <b>ASR</b> (Anti-Skid Regulation): regula el deslizamiento usando parte del ABS; se enciende un testigo.",
+ "q":[
+  ["¿Qué características debe tener el árbol de transmisión?",["Ser articulado y extensible","Ser un eje rígido","Ser un eje fijo"],0],
+  ["¿Qué forman el piñón de ataque y la corona?",["El grupo cónico","La caja de velocidades","El embrague"],0],
+  ["¿Qué desmultiplicación da el grupo cónico?",["Entre 3/1 y 6/1","Entre 10/1 y 20/1","1/1"],0],
+  ["¿Cuál es la función principal del árbol de transmisión y qué características debe tener para adaptarse a las oscilaciones de la suspensión?",["Transmitir el movimiento de la caja de velocidades al grupo cónico-diferencial y debe ser un eje rígido","Transmitir el movimiento de la caja de velocidades al grupo cónico-diferencial, de ser un eje articulado","Transmitir el movimiento del motor directamente a las ruedas y debe ser un eje fijo"],1,"n","E26-50"]]},
+
+{"t":"Ruedas: funciones e inscripciones del neumático",
+ "x":"Funciones de la rueda: <b>sostener la masa del vehículo</b>, convertir el giro en avance, resistir el deslizamiento al frenar, dirigir, absorber hasta un <b>10 %</b> de las irregularidades y disipar calor; ser ligeras (poca masa no suspendida).<br><b>M+S</b>: barro (mud) y nieve (snow). Índices de velocidad: F 80 · G 90 · J 100 · K 110 · L 120 · M 130 · N 140. TUBELESS sin cámara; REINFORCED flanco reforzado.",
+ "t0":"Ruedas y neumáticos: funciones y cuidados",
+ "q":[
+  ["¿Qué velocidad máxima corresponde al índice L de un neumático?",["120 km/h","100 km/h","140 km/h","90 km/h"],0,"n"],
+  ["¿Qué elemento sostiene la masa del vehículo?",["El bastidor.","El conjunto formado por el bastidor y la carrocería.","Las ruedas"],2,"n","E21-87"],
+  ["¿Qué significa la inscripción TUBELESS en un neumático?",["Que no lleva cámara","Que tiene el flanco reforzado","Que es apto para barro y nieve"],0,"n"]]},
+
+{"t":"Dirección: cotas",
+ "x":"Orienta las ruedas <b>directrices</b>; camiones con dos ejes delanteros directrices y autobuses de más de <b>12 m</b> con tercer eje trasero directriz. Maniobrabilidad según la <b>batalla</b> (distancia entre ejes).<br><b>Ángulo de salida</b>: el que forma la prolongación del <b>eje del pivote con el eje vertical</b>; reduce el esfuerzo y hace volver las ruedas.<br><b>Ángulo de caída</b> (β, camber): el que forma el <b>eje de simetría de la rueda con el vertical</b>; reduce el empuje lateral sobre los cojinetes.<br><b>Ángulo de avance</b> (γ, caster): pivote respecto al vertical visto en el sentido de marcha; da <b>estabilidad en recta</b> y retorno tras la curva.<br>Cotas: <b>convergencia o divergencia</b> y ángulos de <b>caída, salida y avance</b>. Comprobar la asistida girando el volante unos 15º.",
+ "q":[
+  ["¿Qué cotas debe cumplir la geometría de las ruedas directrices?",["La convergencia o divergencia y los ángulos de caída, salida y avance","La convergencia y el ángulo de caída, únicamente","La batalla, la vía y el radio de giro"],0],
+  ["¿Qué es el ángulo de caída?",["El que forma el eje de simetría de la rueda con el eje vertical","El que forma el eje del pivote con el vertical","El de la rueda con la horizontal en curva"],0],
+  ["¿Qué efecto tiene el ángulo de avance?",["Estabilidad direccional en recta y retorno de las ruedas tras el giro","Mejor adherencia de los apoyos en curva","Menor desgaste del dibujo del neumático"],0],
+  ["¿Cómo se llama la distancia entre ejes?",["Batalla","Vía","Voladizo"],0],
+  ["Dentro de la seguridad activa del vehículo, la correcta alineación del ángulo de avance (caster) y del ángulo de caída (camber) resulta determinante para la estabilidad. ¿qué efecto directo produce un reglaje adecuado de ambos ángulos sobre la conducción?",["El ángulo caster contribuye a la seguridad activa manteniendo la estabilidad direccional en línea recta a altas velocidades, mientras que el camber optimiza la adherencia de los neumáticos durante los apoyos en curva","El ángulo camber asegura el retorno automático de la dirección tras un giro, mientras que el ángulo caster evita el desgaste irregular de los hombros del neumático","El ángulo camber se encarga de mantener la trayectoria en recta sin desviaciones, mientras que el ángulo caster compensa las variaciones de carga en el sistema de amortiguación durante el frenado"],0,"n","E26-60"],
+  ["Termina la frase: Para una correcta geometría de las ruedas directrices de un automóvil, es necesario que las cotas de…",["Convergencia o divergencia y los ángulos de caída, salida y avance sean las correctas.","Convergencia o divergencia y los ángulos de deriva, entrada y avance sean los correctos.","Convergencia o divergencia."],0,"n","E21-72"],
+  ["Las ruedas directrices, para un correcto funcionamiento del sistema de dirección, han de cumplir una serie de cotas geométricas que afectan a la estabilidad del vehículo en recta, en curva y durante la frenada. ¿Qué es el ángulo de salida?",["Es el ángulo que forma la prolongación del eje de simetría de la rueda con el eje vertical que pasa por el centro de apoyo de la rueda","Es el ángulo que forma la prolongación del eje del pivote con el eje de simetría que pasa por el centro de la rueda","Es el ángulo que forma la prolongación del eje del pivote, con el eje vertical"],2,"n","E21-79"]]},
+
+{"t":"Suspensión",
+ "x":"Elementos elásticos entre lo suspendido y lo no suspendido. Elementos básicos: <b>muelles</b> (ballestas, helicoidales, barras de torsión) y <b>amortiguadores</b> (reducen amplitud y frecuencia de las oscilaciones y mantienen el neumático pegado al suelo). <b>Barra estabilizadora</b>: se opone a que la carrocería se incline en curva.<br><b>Neumática</b>: cojines de aire sobre los ejes con <b>válvula de nivelación</b>; el compresor repone el aire.",
+ "q":[
+  ["¿Cuáles son los elementos básicos de toda suspensión?",["Muelles y amortiguadores","Ballestas y neumáticos","Barras y rótulas"],0],
+  ["¿Qué mantiene la presión de los cojines en la suspensión neumática?",["La válvula de nivelación","El termostato","El calderín de frenos"],0],
+  ["¿Qué función tiene la barra estabilizadora?",["Oponerse a que la carrocería se incline en curva","Reducir la amplitud de las oscilaciones","Mantener el nivel de los cojines de aire"],0,"n"]]},
+
+{"t":"Frenos: circuitos, tambor, disco y mando neumático",
+ "x":"El frenado transforma energía <b>mecánica en calorífica</b>. Tres circuitos: <b>servicio</b> (pedal), <b>estacionamiento</b> (palanca) y <b>emergencia</b> (si falta aire).<br><b>Tambor</b>: zapatas contra el tambor. <b>Disco</b>: pastillas en una mordaza que abraza 1/5 del disco; ventajas: <b>menor distancia, mejor refrigeración y retrasa el fading</b>.<br>Neumático: compresor a <b>8-10 bar</b>, secador, <b>válvula de 4 vías</b>.",
+ "t0":"Frenos: tipos y mejoras",
+ "q":[
+  ["¿Qué ventajas tienen los frenos de disco frente a los de tambor?",["Menor distancia de frenado, mejor refrigeración y retraso del fading","Menor coste, menor desgaste y mayor potencia en frío","Mayor superficie de contacto y menor temperatura de trabajo"],0],
+  ["¿Cuáles son los tres circuitos del freno neumático?",["Servicio, estacionamiento y emergencia","Disco, tambor y escape","Socorro, escape y eléctrico"],0],
+  ["Señale la opción falsa sobre los frenos de disco respecto a los de tambor:",["Tienen peor refrigeración","Consiguen una menor distancia de frenado","Retrasan la aparición del fading"],0,"d"]]},
+
+{"t":"Frenos: sistemas de mejora (freno motor, retardador, ABS, ESP, EBV, EBS)",
+ "x":"Mejoras: freno de socorro, <b>freno motor en el escape</b> (contrapresión 2-5 bar), <b>retardadores</b> hidráulicos (a la salida de la caja), <b>freno eléctrico</b> (no es freno de parada) y <b>ABS</b>. El <b>bloqueo de ruedas</b> no es una mejora. Con ABS no bombear el pedal; si se avería, frena como un sistema clásico.<br><b>ESP</b>: corrige la trayectoria frenando o actuando sobre el motor. <b>EBV</b>: reparte la frenada entre el eje delantero y el trasero <b>según la masa</b> de cada uno. <b>EBS</b>: activa en todos los ejes los cilindros del freno de servicio de forma inmediata, simultánea y uniforme.",
+ "o":5.5,
+ "q":[
+  ["¿Cuál de estos no es un dispositivo que mejora el frenado?",["El bloqueo de ruedas","Los retardadores","El freno en el escape"],0],
+  ["¿Qué hace el EBV?",["Reparte la frenada entre el eje delantero y el trasero según la masa de cada uno","Activa en todos los ejes los cilindros de freno de forma simultánea y uniforme","Corrige la trayectoria frenando ruedas o actuando sobre el motor"],0],
+  ["Existen una serie de elementos y dispositivos que, aplicados al sistema principal de frenos, mejora su rendimiento y aumenta la seguridad. Señala cuál no es uno de ellos:",["Retardadores.","Freno en el escape.","Bloqueo de ruedas."],2,"n","E21-86"],
+  ["Con ABS, en una frenada de emergencia el conductor:",["No debe bombear el pedal","Debe pisar y soltar el pedal varias veces","Debe usar solo el freno de estacionamiento"],0,"n"]]},
+
+{"t":"Neumáticos: presión, apriete tras el cambio, regrabado y cadenas",
+ "x":"<b>Presión</b> en frío; baja: desgaste en los <b>hombros</b>, calentamiento, reventón, más consumo; alta: desgaste en el <b>centro</b>, menos adherencia.<br>Tras cambiar rueda: reapretar a los <b>20-30 km</b> y entre <b>150-250 km</b>. Nunca mezclar neumáticos distintos en un mismo eje. Regrabar con <b>3-4 mm</b>. Cadenas: como mínimo en dos ruedas, las <b>motrices</b>. Gemelas en el eje <b>trasero</b>.",
+ "o":2.5,
+ "q":[
+  ["Con presión inferior a la normal, ¿por dónde se desgasta el neumático?",["Por los hombros o bordes","Por el centro","De forma uniforme"],0],
+  ["Tras cambiar una rueda, ¿cuándo se comprueba el apriete?",["A los 20-30 km y de nuevo entre los 150 y 250 km","A los 100 km y de nuevo a los 1.000 km","Solo al montar la rueda, con llave dinamométrica"],0],
+  ["Si solo hay cadenas para dos ruedas, ¿dónde se ponen?",["En las ruedas motrices","En las delanteras siempre","En las traseras siempre"],0]]}]},
+
+{"nv":2,"t":"Glosario de términos (DGT)","c":[
+{"t":"Glosario: cilindro y medidas del motor",
+ "x":"<b>Carrera</b>: desplazamiento del pistón del PMS al PMI (o al revés).<br><b>PMS</b>: posición del pistón más próxima a la culata. <b>PMI</b>: la más alejada.<br><b>Cilindrada</b>: volumen que genera el pistón del PMS al PMI (cm³ o litros). <b>Cilindrada motor</b>: la de un cilindro por el número de cilindros.<br><b>Volumen de la cámara de compresión (Vc)</b>: el que queda con el pistón en el PMS. <b>Volumen total (Vt)</b>: entre culata y pistón en el PMI.<br><b>Relación de compresión</b>: cociente entre el volumen total y el de la cámara de compresión.",
+ "q":[
+  ["Según el glosario del manual de la DGT, la relación de compresión es:",["El cociente entre el volumen total del cilindro y el volumen de la cámara de compresión","El cociente entre la cilindrada unitaria y el volumen total del cilindro","La diferencia entre el volumen total del cilindro y la cilindrada del motor"],0,"n"],
+  ["¿Cómo se denomina el espacio que queda en el cilindro cuando el pistón está en el P.M.S.?",["Volumen de la cámara de compresión","Volumen total del cilindro","Cilindrada unitaria"],0,"n"],
+  ["El punto muerto inferior (P.M.I.) es:",["La posición del pistón más alejada de la culata","La posición del pistón más próxima a la culata","La mitad de la carrera del pistón en el cilindro"],0,"n"],
+  ["La relación de compresión de un motor es el cociente entre:",["El volumen total y el volumen de la cámara de compresión","La cilindrada unitaria y el número de cilindros","El volumen de la cámara de compresión y el volumen total"],0,"d"]]},
+
+{"t":"Glosario: par, potencia y tipos de motor",
+ "x":"<b>Par motor</b>: esfuerzo de giro medido en el eje del cigüeñal; se mide en <b>newton por metro (Nm)</b>.<br><b>Potencia</b>: trabajo que entrega el motor en un tiempo; se mide en <b>kilovatios (kW)</b>.<br><b>Número de r.p.m.</b>: vueltas del cigüeñal en un minuto (min⁻¹).<br><b>Motor atmosférico</b>: el aire entra solo por la depresión que crean los pistones. <b>Motor híbrido</b>: térmico + eléctrico, para reducir emisiones y consumo <b>sin enchufarse</b> a la red. <b>Motor eléctrico</b>: transforma energía eléctrica en mecánica.",
+ "q":[
+  ["¿En qué unidad se mide el par motor según el glosario de la DGT?",["En newton por metro (Nm)","En kilovatios (kW)","En revoluciones por minuto (min⁻¹)"],0,"n"],
+  ["Un motor atmosférico es aquel en el que:",["El aire es aspirado solamente por la depresión que crean los pistones en los cilindros","El aire entra a presión impulsado por un turbocompresor accionado por los gases de escape","El carburante se mezcla con el aire en una cámara secundaria antes de entrar al cilindro"],0,"n"],
+  ["La finalidad de los motores híbridos, según el glosario de la DGT, es reducir emisiones y consumo:",["Sin necesidad de conectarse a una red eléctrica para recargarse","Siempre que se recarguen a diario en una red eléctrica","Sustituyendo por completo al motor térmico en cualquier régimen"],0,"n"]]},
+
+{"t":"Glosario: alimentación, escape y aerodinámica",
+ "x":"<b>Sistema de alimentación</b>: hace llegar aire y carburante, <b>por separado</b>, al interior de los cilindros.<br><b>Inyección directa</b>: el carburante va directamente a la cámara de compresión; el pistón tiene una <b>concavidad semiesférica</b>. <b>Inyección indirecta</b>: se inyecta en una <b>cámara secundaria</b> y pasa a la principal.<br><b>Catalizador</b>: en el tubo de escape, <b>cerca del motor</b>, donde los gases siguen muy calientes.<br><b>Coeficiente aerodinámico</b>: indica lo aerodinámica que es la carrocería; con él y la superficie frontal se calcula la energía para vencer el aire.",
+ "q":[
+  ["En la inyección directa, el pistón presenta una concavidad semiesférica que, entre otras cosas:",["Impide que el carburante no quemado se diluya en el aceite de lubricación","Permite inyectar el carburante en una cámara secundaria","Aumenta la cilindrada del cilindro en el P.M.I."],0,"n"],
+  ["¿Dónde se instala el catalizador?",["En el tubo de escape, cerca del motor, donde los gases mantienen una temperatura elevada","En el tubo de escape, junto al silencioso final, donde los gases ya se han enfriado","En el colector de admisión, antes de que el aire llegue a los cilindros"],0,"n"],
+  ["El sistema de alimentación es el encargado de hacer llegar al interior de los cilindros:",["El aire y el carburante, por separado","La mezcla de aire y carburante ya formada en el carburador","Solo el carburante, ya que el aire entra por el escape"],0,"n"]]},
+
+{"t":"Glosario: estructura y transmisión",
+ "x":"<b>Bastidor</b>: vigas que forman la base del chasis; aloja ejes y transmisión y soporta cabina y carrocería.<br><b>Carrocería</b>: cierra el conjunto y da la estética.<br><b>Airbag</b>: bolsa que se infla con gas cuando la deceleración es tan grande que el conductor podría chocar con el volante.<br><b>Árbol de transmisión</b>: lleva el movimiento de la <b>caja de velocidades al grupo cónico-diferencial</b>. <b>Junta</b>: hace flexible su unión y absorbe las oscilaciones del puente trasero. <b>Palieres</b> (semiárboles): del diferencial a las ruedas.",
+ "q":[
+  ["El árbol de transmisión transmite el movimiento:",["De la caja de velocidades al grupo cónico-diferencial","Del grupo diferencial a las ruedas motrices","Del motor a la caja de velocidades a través del embrague"],0,"n"],
+  ["¿Qué elementos transmiten el movimiento desde los planetarios del grupo diferencial a las ruedas?",["Los palieres o semiárboles de transmisión","Las juntas del árbol de transmisión","Los satélites del grupo cónico"],0,"n"],
+  ["Según el glosario de la DGT, el bastidor:",["Las dos son correctas","Constituye la base del chasis del vehículo","Aloja los ejes y la transmisión y soporta la cabina y la carrocería"],0,"n"]]},
+
+{"t":"Glosario: ruedas y suspensión",
+ "x":"<b>Ruedas</b>: único lazo de unión entre el suelo y el vehículo. <b>Llanta</b>: parte metálica. <b>Cubierta</b>: elemento elástico exterior que, con la llanta y el aire, forma el neumático.<br><b>Suspensión</b>: elementos elásticos entre órganos suspendidos y no suspendidos.<br><b>Muelle</b>: recoge la irregularidad y la absorbe deformándose. <b>Ballesta</b>: muelle de láminas planas de acero. <b>Amortiguador</b>: absorbe las vibraciones transformando energía mecánica en <b>calorífica</b>, que pasa a un fluido interior.",
+ "q":[
+  ["El amortiguador absorbe las vibraciones transformando la energía mecánica en:",["Energía calorífica, que se transmite a un fluido de su interior","Energía eléctrica, que se almacena en la batería","Energía potencial, que se acumula en las ballestas"],0,"n"],
+  ["¿Qué es una ballesta?",["Un muelle formado por una serie de láminas planas de acero de alto coeficiente de elasticidad","Un muelle helicoidal de acero que trabaja a compresión entre el eje y el bastidor","Un elemento de goma que limita el recorrido de la suspensión"],0,"n"],
+  ["¿Qué nombre recibe el elemento elástico exterior que, montado sobre la llanta y relleno de aire, constituye el neumático?",["Cubierta","Cámara","Talón"],0,"n"]]},
+
+{"t":"Glosario: frenos",
+ "x":"<b>Sistema de frenado</b>: aminora la velocidad, llegando a detener.<br><b>Tambor</b>: parte <b>giratoria</b> unida a la rueda. <b>Zapata</b>: <b>no gira</b>; se aproxima al interior del tambor. <b>Plato de freno</b>: parte <b>fija</b> unida a la estructura (soporte, zapatas, accionamiento).<br><b>Mando neumático</b>: produce la fuerza con aire comprimido; también alimenta la suspensión neumática.<br><b>Freno motor en el escape</b>: limita el paso de gases al silencioso; en <b>pendientes descendentes</b>. <b>Freno eléctrico</b>: freno continuo o retardador que <b>no usa rozamiento</b>.",
+ "q":[
+  ["En un freno de tambor, ¿qué elemento no gira pero se aproxima a la parte interior del tambor?",["La zapata","El plato de freno","El propio tambor"],0,"n"],
+  ["El freno motor en el escape:",["Limita el caudal de gases hacia el silencioso y se emplea en pendientes descendentes","Aumenta el caudal de gases hacia el silencioso para reducir la compresión","Actúa por rozamiento sobre el árbol de transmisión en pendientes descendentes"],0,"n"],
+  ["¿Qué caracteriza al freno eléctrico?",["Es un freno continuo o retardador que no utiliza el rozamiento entre un elemento móvil y uno fijo","Es un freno de estacionamiento que bloquea las ruedas mediante un motor eléctrico","Es un freno de servicio que actúa por rozamiento de pastillas accionadas eléctricamente"],0,"n"]]},
+
+{"t":"Glosario: refrigeración y lubricación",
+ "x":"<b>Sistema de refrigeración</b>: mantiene el motor a su temperatura de óptimo rendimiento y hace que la alcance rápido.<br><b>Cámaras de agua</b>: huecos en bloque y culata por donde circula el refrigerante. <b>Bomba de refrigeración</b>: hace circular el líquido. <b>Radiador</b>: enfría el líquido. <b>Ventilador</b>: hace pasar aire por el radiador.<br><b>Termostato</b>: regula el paso del líquido, sobre los <b>90 °C</b>. <b>Termómetro</b>: indica la temperatura del refrigerante.<br><b>Bomba de lubricación</b>: manda el aceite con presión y cantidad necesarias. <b>Manómetro</b>: mide la presión del aceite.",
+ "q":[
+  ["¿Sobre qué temperatura regula el termostato el paso del líquido refrigerante?",["Sobre los 90 °C","Sobre los 60 °C","Sobre los 120 °C"],0,"n"],
+  ["¿Qué aparato mide en cada momento la presión del aceite en el circuito de lubricación?",["El manómetro","El termómetro","El termostato"],0,"n"],
+  ["Las cámaras de agua son:",["Oquedades practicadas en el bloque motor y en la culata por las que circula el refrigerante","Depósitos de expansión situados junto al radiador para el líquido sobrante","Conductos del radiador por los que pasa el aire del ventilador"],0,"n"]]},
+
+{"t":"Glosario: sistema eléctrico",
+ "x":"<b>Batería</b>: almacena electricidad.<br><b>Alternador</b>: movido por el motor mediante una <b>correa trapezoidal</b>; transforma movimiento en electricidad para <b>recargar la batería</b> y alimentar los aparatos.<br><b>Relé o solenoide</b>: elemento de <b>conexión a distancia</b>; recibe la orden de la llave de contacto y acciona el motor de arranque.",
+ "q":[
+  ["El alternador es arrastrado en rotación por el motor de combustión a través de:",["Una correa trapezoidal","Un engranaje del árbol de levas","El volante de inercia"],0,"n"],
+  ["El relé o solenoide del sistema de arranque es:",["Un elemento de conexión a distancia que acciona el motor de arranque al recibir la orden de la llave","El elemento que transforma la corriente alterna del alternador en continua","El elemento que almacena la energía eléctrica para el arranque"],0,"n"],
+  ["¿Qué elemento transforma movimiento en electricidad para recargar la batería?",["El alternador","El motor de arranque","El relé"],0,"n"]]}]}]}

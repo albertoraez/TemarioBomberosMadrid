@@ -1,0 +1,255 @@
+{
+"id":12,"b":2,"n":"Incendios de interior: técnicas de intervención","s":"Aplicación de agua, elección del caudal, control de la ventilación y trabajo en espacios sin visibilidad",
+"L":[
+{"nv":1,"t":"Técnicas de aplicación de agua","c":[
+{"t":"Las cinco técnicas",
+ "x":"<b>Ataque indirecto</b>: inundar el recinto de vapor.<br><b>Ataque directo</b>: mojar los combustibles que arden.<br><b>Enfriamiento de gases</b>: hacer segura la progresión (no extingue).<br><b>Ataque defensivo contra la propagación</b>: mojar lo que aún no arde.<br><b>Ataque exterior ofensivo</b> o \"ablandado\": bajar la potencia desde fuera.",
+ "q":[
+  ["¿Qué técnica de aplicación de agua NO es una técnica de extinción?",["El enfriamiento de gases","El ataque directo","El ataque indirecto"],0],
+  ["¿Qué técnica busca mojar superficies que todavía no arden para que no se incendien?",["El ataque defensivo contra la propagación","El ataque directo","El enfriamiento de gases"],0],
+  ["¿Qué técnica consiste en inundar el recinto de vapor?",["Ataque indirecto","Ataque directo","Enfriamiento de gases","Ataque defensivo"],0,"n"],
+  ["¿Qué técnica moja los combustibles que arden?",["Ataque directo","Ataque indirecto","Enfriamiento de gases","Ablandado"],0,"n"]]},
+
+{"t":"Ataque indirecto",
+ "x":"Extinción <b>inundando el recinto con vapor de agua</b> desde un punto exterior; el chorro no llega directamente al foco.<br>Ventaja: se ataca desde posición segura. Inconvenientes: se <b>pierde toda la visibilidad</b>, posibles quemaduras por vapor a víctimas y desplazamiento de gases a otras estancias.<br>Nadie del equipo debe estar dentro del recinto que se inunda.",
+ "i":"img/t12-indirecto.webp",
+ "ic":"Ataque indirecto",
+ "q":[
+  ["¿Qué persigue el ataque indirecto?",["La extinción inundando el recinto con vapor de agua desde el exterior","Mojar los combustibles incendiados","Reducir la inflamabilidad del colchón para progresar"],0],
+  ["¿Cuál es un inconveniente del ataque indirecto?",["La pérdida completa de visibilidad en el recinto","Que expone al bombero a las condiciones interiores","Que solo funciona con chorro sólido"],0],
+  ["¿Qué se pierde por completo en el ataque indirecto?",["La visibilidad","La presión","El caudal","La radio"],0,"n"],
+  ["¿Cuál es la principal ventaja del ataque indirecto?",["Que se ataca el incendio desde una posición segura, sin entrar en el recinto","Que se mantiene la visibilidad durante toda la aplicación","Que se emplea muy poca agua y no se generan daños"],0,"n"]]},
+
+{"t":"Ataque directo",
+ "x":"Extinción aplicando una <b>película de agua sobre los combustibles</b> que arden; enfría y <b>corta la pirólisis</b>.<br>Solo debe usarse cuando el foco se ha <b>localizado visualmente</b> y hay certeza de que el agua impactará en él. Entonces es <b>la técnica más efectiva</b>.<br>Hay que evitar la escorrentía.",
+ "i":"img/t12-directo.webp",
+ "ic":"Ataque directo",
+ "q":[
+  ["¿Cuándo debe emplearse el ataque directo?",["Cuando se ha localizado visualmente el foco y hay certeza de que el agua impactará en él","Como primera técnica nada más entrar, aunque no se vea el foco","Cuando no hay visibilidad, para inundar el recinto de vapor"],0],
+  ["Según el temario, el ataque directo:",["Es la técnica más efectiva cuando se ha localizado el foco","Enfría sobre todo el colchón de gases, sin actuar sobre el combustible","Las dos son correctas"],0,"n"],
+  ["¿Qué proceso corta el ataque directo?",["La pirólisis","La radiación","La convección","El humo"],0,"n"]]},
+
+{"t":"Enfriamiento de gases",
+ "x":"Su objetivo es <b>reducir la inflamabilidad del colchón</b> para que el equipo progrese seguro frente a flashover y backdraft.<br><b>No extingue</b>: al localizar el foco hay que pasar a ataque directo o indirecto.<br>Bien hecho, el colchón <b>se contrae</b> más de lo que se expande el vapor y se mantiene la estratificación.",
+ "i":"img/t12-pulsos.webp",
+ "ic":"Enfriamiento de gases con pulsos",
+ "q":[
+  ["¿Cuál es el objetivo del enfriamiento de gases?",["Reducir la inflamabilidad del colchón para que el equipo progrese seguro frente a flashover y backdraft","Extinguir el foco del incendio sin necesidad de localizarlo","Inundar el recinto de vapor desde una posición exterior"],0],
+  ["¿Qué efecto tiene el enfriamiento de gases sobre el incendio?",["No extingue","Extingue","Sustituye al directo","Ventila"],0,"n"],
+  ["Bien realizado el enfriamiento de gases:",["El colchón se contrae más de lo que se expande el vapor y se mantiene la estratificación","El vapor se expande más de lo que se contrae el colchón y se rompe la estratificación","El plano neutro baja hasta el suelo y desaparece el colchón"],0,"n"]]},
+
+{"t":"Ataque defensivo contra la propagación",
+ "x":"Limita la propagación a zonas no afectadas mojando las superficies para <b>dificultar la pirólisis</b>.<br>Útil con recursos o agua limitados, en grandes estructuras o para que lo extinguido no reavive.<br>Durante la progresión se hace el \"<b>pintado de paredes</b>\".",
+ "q":[
+  ["¿Cómo se llama la aplicación de agua sobre paredes durante la progresión para evitar la propagación detrás del equipo?",["Pintado de paredes","Ablandado","Barrido"],0],
+  ["¿Qué superficies moja el ataque defensivo contra la propagación?",["Las superficies que aún no están afectadas, para dificultar su pirólisis","Los combustibles que están ardiendo, para cortar la pirólisis","El colchón de gases, para reducir su inflamabilidad"],0,"n"],
+  ["¿En cuál de estos casos es útil el ataque defensivo contra la propagación?",["Con recursos o agua limitados, o en grandes estructuras","Solo cuando el incendio está en fase incipiente","Cuando se quiere enfriar el colchón de gases desde dentro"],0,"n"]]},
+
+{"t":"Ataque exterior ofensivo (\"ablandado\")",
+ "x":"Reduce la potencia desde fuera con un <b>chorro sólido contra un punto fijo del techo</b> a través de una ventana, sin bloquear la salida de gases. El chorro rompe en gotas finas.<br>No extingue: después hace falta progresión interior. Estudios de <b>UL, NIST y FDNY</b> muestran que baja la temperatura también en estancias conectadas y aumenta la supervivencia.",
+ "q":[
+  ["En el ataque exterior ofensivo, ¿cómo se aplica el agua?",["Con chorro sólido contra un punto fijo del techo a través de una ventana, sin bloquear la salida de gases","Con cono abierto en barrido a través de la ventana, cubriendo toda la apertura","Con pulsaciones cortas de 1 a 5 segundos dirigidas a las esquinas del fondo"],0],
+  ["¿Por qué no se usa cono abierto en el ataque exterior ofensivo?",["Porque bloquearía la salida de gases y los desplazaría hacia el interior","Porque tiene poco alcance y no llega al foco","Porque consume demasiada agua para el resultado que da"],0],
+  ["Según los estudios de UL, NIST y FDNY, el ataque exterior ofensivo:",["Las dos son correctas","Baja la temperatura también en estancias conectadas","Aumenta la supervivencia de las posibles víctimas"],0,"n"],
+  ["Después del ablandado, que no extingue, ¿qué hace falta?",["Progresión interior","Ventilación","Cortina","Retirada"],0,"n"]]}]},
+
+{"nv":2,"t":"Parámetros de cada técnica","c":[
+{"t":"Ataque indirecto: parámetros",
+ "x":"Caudal <b>medio a alto (100–500 lpm)</b>. Cono <b>15º a 30º</b>.<br>Pulsaciones de <b>media a larga duración (3\" a 20\")</b>, con pausas largas de <b>15\" a 45\"</b>.<br>Movimiento en \"<b>T</b>\" (primeras pulsaciones o fuerte gradiente térmico) o en \"<b>O</b>\" (grandes volúmenes o aplicaciones sucesivas), empezando arriba.",
+ "q":[
+  ["En el ataque indirecto, el patrón de pulsaciones empleado es de…",["Media a larga duración (3\" a 20\")","Media a larga duración (10\" a 20\")","Media a larga duración (10\" a 30\")"],0],
+  ["¿Cuándo es preferible el patrón en \"T\" en el ataque indirecto?",["En las primeras pulsaciones o cuando hay un fuerte gradiente térmico","En recintos de gran volumen o con aplicaciones sucesivas","Cuando el foco se ha localizado visualmente"],0],
+  ["¿Qué caudal se emplea en el ataque indirecto?",["100-500 lpm","50-100 lpm","500-1.000 lpm","20-50 lpm"],0,"n"],
+  ["¿Qué ángulo de cono se usa en el ataque indirecto?",["15º a 30º","0º a 15º","30º a 60º","90º"],0,"n"],
+  ["¿Cómo son las pulsaciones del ataque indirecto?",["De media a larga duración, de 3 a 20 segundos, con pausas largas de 15 a 45 segundos","Cortas, de 1 a 5 segundos, con pausas breves","Continuas, con la lanza en movimiento a velocidad constante"],0,"d"],
+  ["En el \"ataque indirecto\" descrito en las técnicas de intervención de incendios de interior, el patrón de pulsaciones empleado será de:",["Media a larga duración (10” a 20”)","Media a larga duración (3” a 20”)","Media a larga duración (10” a 30”)"],1,"n","E26-21"]]},
+
+{"t":"Ataque directo: parámetros",
+ "x":"Caudal <b>medio (100–250 lpm)</b>. Cono <b>0º a 15º</b> (puede llegar a chorro sólido).<br>Aplicaciones de <b>larga duración (&gt;20\")</b>, hasta continuas, con la lanza en movimiento a velocidad constante.",
+ "q":[
+  ["¿Qué ángulo de cono se emplea en el ataque directo?",["0º a 15º","15º a 30º","45º"],0],
+  ["¿Qué caudal se emplea en el ataque directo?",["100-250 lpm","50-100 lpm","250-500 lpm","20-50 lpm"],0,"n"],
+  ["En el ataque directo, las aplicaciones de agua son:",["De larga duración, de más de 20 segundos, hasta continuas, con la lanza en movimiento","Cortas, de 1 a 5 segundos, dirigidas a las esquinas superiores","De 3 a 20 segundos con pausas de 15 a 45 segundos"],0,"n"]]},
+
+{"t":"Enfriamiento de gases: parámetros",
+ "x":"Caudal <b>bajo-medio (50–250 lpm)</b>. Cono <b>30º</b>. Pulsaciones cortas de <b>1\" a 5\"</b>, dirigidas a las <b>esquinas superiores del fondo</b>, con ángulo de unos 30º sobre la horizontal y barrido de 1–5 m.<br>Antes se usaban pulsaciones &lt;1\" con cono de 45º y 75º de inclinación; enfriaban solo junto al bombero.<br>Un cono cerrado y lejano aleja del bombero la zona donde se expande el vapor.",
+ "q":[
+  ["¿Por qué es mejor un cono cerrado (unos 30º) y lejano en el enfriamiento de gases?",["Porque mejora las condiciones hacia donde va el bombero y aleja de él la zona donde se expande el vapor","Porque enfría mejor las paredes y el techo cercanos al bombero","Porque inunda el recinto de vapor y extingue el foco"],0],
+  ["¿Hacia dónde se dirigen las pulsaciones en el enfriamiento de gases actual?",["Hacia las esquinas superiores del fondo del recinto","Verticalmente al techo sobre el bombero","Al suelo, delante del bombero"],0],
+  ["¿Qué ángulo de cono se emplea en el enfriamiento de gases?",["30º","15º","60º","0º"],0,"n"],
+  ["¿Cuánto duran las pulsaciones en el enfriamiento de gases?",["1 a 5 s","20 a 30 s","Continuas","10 a 15 s"],0,"n"],
+  ["¿Qué caudal se emplea en el enfriamiento de gases?",["50-250 lpm","100-500 lpm","20-50 lpm","500-1.000 lpm"],0,"d"],
+  ["En el enfriamiento de gases, ¿hacia dónde se dirigen las pulsaciones?",["A las esquinas superiores del fondo del recinto","A la parte alta de la puerta de entrada","Al suelo, delante del bombero","Al techo, justo encima de la entrada"],0,"d"],
+  ["Señale la opción verdadera acerca de la aplicación de conos abiertos o cerrados de agua en la salida de agua desde la lanza:",["En el ataque exterior ofensivo o ablandado el objetivo será contener en el interior del recinto los gases procedentes de la evaporación del agua de extinción mediante la aplicación de un chorro sólido desde el exterior","La ventilación hidráulica por flujo de manguera desde el interior de un recinto se realizará con un chorro sólido que permita el arrastre de los gases de incendio","La utilización para enfriamiento de gases de un cono cerrado (unos 30º) y lejano permite mejorar las condiciones en el lugar a donde se dirige el bombero y además aumenta la distancia con el lugar donde se produce la evaporación y expansión del vapor"],2,"n","E26-22"]]},
+
+{"t":"Defensivo y ablandado: parámetros",
+ "x":"<b>Defensivo contra propagación</b>: caudal <b>bajo (50–100 lpm)</b>, cono 0–15º, aplicaciones largas o continuas.<br><b>Ataque exterior ofensivo</b>: caudal <b>medio (100–250 lpm)</b>, chorro sólido, pulsaciones de <b>5\" a 30\"</b>, lanza <b>fija</b>, pausas de 15\" a 45\".",
+ "q":[
+  ["¿Qué caudal se emplea en el ataque defensivo contra la propagación?",["Bajo, de 50 a 100 lpm","Alto, de 300 a 500 lpm","Medio, de 100 a 250 lpm"],0],
+  ["¿Qué caudal se emplea en el ataque defensivo?",["50-100 lpm","100-250 lpm","250-500 lpm","20-30 lpm"],0,"n"],
+  ["¿Qué caudal se emplea en el ablandado?",["100-250 lpm","50-100 lpm","500 lpm","20 lpm"],0,"n"],
+  ["En el ataque exterior ofensivo o ablandado, ¿qué tipo de chorro se usa?",["Chorro sólido, con la lanza fija","Cono de 60º en movimiento circular","Agua nebulizada de forma continua"],0,"n"]]},
+
+{"t":"Efectividad en el colchón",
+ "x":"Si el agua se evapora en el colchón entre un <b>30 % y un 100 %</b>, el volumen final es igual o menor y se conserva la estratificación.<br>Por debajo del <b>30 %</b> el colchón se expande y se rompe el equilibrio térmico.<br>Las gotas que chocan contra las paredes enfrían paredes, no gases, y hacen bajar el plano neutro.",
+ "q":[
+  ["¿Por debajo de qué porcentaje de evaporación en el colchón se produce una expansión que rompe el equilibrio térmico?",["30 %","70 %","10 %"],0],
+  ["Si el agua se evapora en el colchón entre un 30 % y 100 %…",["Se conserva la estratificación","El colchón se expande","Se rompe el equilibrio","Se enciende"],0,"n"],
+  ["Si se evapora menos del 30 % del agua en el colchón de gases, ¿qué ocurre?",["El colchón se expande","Se contrae","No cambia","Se apaga"],0,"n"]]}]},
+
+{"nv":2,"t":"Acceso y caudal","c":[
+{"t":"Acceso a través de puerta",
+ "x":"Toda puerta en zona de incendio puede ocultar gases. El procedimiento debe ser <b>único</b> y tener dos fases: <b>evaluar</b> las condiciones y <b>reducir el riesgo</b> enfriando y diluyendo el colchón.<br>Pulsación sobre el <b>tercio superior</b> de la puerta cerrada; se abre, se observa por encima y por debajo del plano neutro; si hay colchón, <b>dos pulsaciones profundas</b> a las esquinas superiores del fondo; se cierra y se espera.",
+ "i":"img/t12-puerta.webp",
+ "ic":"Entrada por puerta",
+ "q":[
+  ["En el procedimiento de acceso por puerta, ¿dónde se realiza la primera pulsación?",["Sobre el tercio superior de la puerta cerrada","En la cerradura","En la parte baja de la puerta"],0],
+  ["En el acceso por puerta, la pulsación se da sobre el…",["Tercio superior de la puerta cerrada","Tercio inferior de la puerta cerrada","Picaporte o cerradura de la puerta"],0,"n"],
+  ["¿Cuántas fases tiene el procedimiento de acceso a través de puerta?",["Dos fases","Tres fases","Una fase","Cuatro fases"],0,"n"],
+  ["En el acceso por puerta, si se observa colchón de gases, se dan dos pulsaciones:",["Profundas, a las esquinas superiores del fondo","Cortas, al suelo de la entrada","Continuas, hacia el foco"],0,"n"]]},
+
+{"t":"Tipos de caudal",
+ "x":"<b>Disponible</b>: el máximo en punta de lanza en cada momento.<br><b>Crítico</b>: el <b>mínimo</b> con el que se consigue la extinción. Por debajo, el incendio solo decae cuando se agota el combustible.<br><b>Óptimo</b>: el que extingue con el <b>mínimo gasto de agua</b>.<br>\"Los incendios se apagan con <b>mucho caudal y poca agua</b>\".",
+ "q":[
+  ["¿Qué es el caudal crítico?",["El mínimo caudal con el que se consigue la extinción","El caudal que extingue con el mínimo gasto de agua","El máximo caudal en punta de lanza"],0],
+  ["¿Qué es el caudal óptimo?",["El que consigue la extinción con el mínimo gasto de agua","El máximo disponible en punta de lanza en cada momento","El mínimo con el que se consigue la extinción"],0],
+  ["¿Qué se entiende por caudal crítico?",["El mínimo caudal disponible con el que se consigue la extinción","El máximo caudal disponible en punta de lanza","El caudal que extingue con el mínimo gasto de agua"],0,"n"],
+  ["Según el temario, si el caudal disponible es inferior al caudal crítico:",["El incendio solo decaerá cuando se agote el combustible","El incendio se extinguirá, aunque con más gasto de agua","El incendio se extinguirá en menos tiempo"],0,"n"]]},
+
+{"t":"Caudales mínimos y criterios",
+ "x":"Francia fijó por ley <b>500 lpm</b> para la progresión interior; la norma <b>NFPA 1410</b> exige <b>378 lpm</b>.<br>Grimwood y Barnett: <b>24 lpm/MW</b> en vivienda y <b>5 lpm/m²</b> en superficies amplias (&gt;100 m²).<br>Las lanzas actuales logran gota óptima a <b>6–7 bar</b> sin alta presión.",
+ "q":[
+  ["¿Qué caudal mínimo exige la NFPA 1410 para la progresión interior?",["378 lpm","500 lpm","250 lpm"],0],
+  ["Según Grimwood, ¿qué caudal se necesita por MW en incendios de vivienda?",["24 lpm/MW","5 lpm/MW","100 lpm/MW"],0],
+  ["Según el temario, ¿qué caudal fijó Francia por ley para la progresión interior?",["500 lpm","378 lpm","250 lpm"],0,"n"],
+  ["¿Qué caudal fijó Francia por ley para la progresión interior?",["500 lpm","378 lpm","250 lpm","1.000 lpm"],0,"n"],
+  ["Según Grimwood y Barnett, ¿qué caudal se necesita en superficies amplias?",["5 lpm/m²","24 lpm/m²","24 lpm/MW","10 lpm/m²"],0,"d"]]}]},
+
+{"nv":2,"t":"Control de la ventilación","c":[
+{"t":"Antiventilación o confinamiento",
+ "x":"Privar al incendio de aire fresco para limitar su crecimiento; especialmente útil en <b>ILV</b>. Evita que los gases inunden escaleras y pasillos comunes, que deben protegerse con prioridad.<br>Se cierran puertas y ventanas o se usan <b>cortinas de bloqueo de humo</b>. Inconveniente: el plano neutro baja hasta el suelo.",
+ "q":[
+  ["¿Qué espacios deben protegerse con prioridad mediante el confinamiento?",["La caja de escalera y los pasillos comunes","El recinto del incendio y su ventilación","La cubierta y los patios interiores"],0],
+  ["¿En qué tipo de incendios es especialmente útil la antiventilación?",["ILV","ILC","Exteriores","Forestales"],0,"n"],
+  ["¿Cuál es un inconveniente de la antiventilación o confinamiento?",["El plano neutro baja hasta el suelo","El incendio recibe más aire fresco","Los gases inundan escaleras y pasillos comunes"],0,"n"]]},
+
+{"t":"Control de puerta de acceso",
+ "x":"Un bombero en el exterior mantiene la puerta <b>entornada al ancho de la manguera</b> y la va dando a medida que avanza el equipo.<br>La <b>cortina de bloqueo de humo</b> bloquea la parte superior, deja pasar la manguera por abajo y permite prescindir de ese bombero.",
+ "q":[
+  ["En el control de puerta de acceso, ¿cómo debe quedar la puerta?",["Entornada al ancho de paso de la manguera","Completamente abierta","Cerrada con la manguera pillada"],0],
+  ["En el control de puerta el bombero exterior mantiene la puerta entornada al ancho de…",["La manguera","El cuerpo","El equipo","La lanza"],0,"n"],
+  ["¿Qué ventaja tiene la cortina de bloqueo de humo en la puerta de acceso?",["Permite prescindir del bombero que controla la puerta","Aumenta la entrada de aire al recinto","Evita tener que usar equipo de respiración"],0,"n"]]},
+
+{"t":"Ventilación natural",
+ "x":"Evacuar gases con las diferencias de presión del <b>propio incendio</b>; puede expulsar hasta un <b>50 %</b> de la atmósfera combustible.<br><b>Vertical</b>: entrada y salida a distinto nivel, flujo <b>unidireccional</b>. <b>Horizontal</b>: al mismo nivel, flujo <b>bidireccional</b>, menos eficaz.<br>Hoy su efectividad es limitada por la rápida reacción de los combustibles modernos.",
+ "q":[
+  ["¿Qué tipo de flujo genera la ventilación natural horizontal?",["Bidireccional","Unidireccional","Nulo"],0],
+  ["¿Qué proporción de la atmósfera combustible puede expulsar la ventilación natural?",["Hasta un 50 % de la atmósfera combustible","Hasta un 10 % de la atmósfera combustible","La totalidad de la atmósfera combustible"],0,"n"],
+  ["¿Qué tipo de flujo tiene la ventilación vertical?",["Unidireccional","Bidireccional","Nulo","Turbulento"],0,"n"]]},
+
+{"t":"Relación entrada / salida",
+ "x":"La entrada debe ser <b>al menos igual a la salida</b> (r = 1) y es muy recomendable que sea <b>el doble</b> (r = 0,5), con un rendimiento del 90 % frente al 71 % con r = 1.<br>Nunca reducir la salida para conseguir r = 0,5. La salida, <b>cerca del foco</b> y mejor alargada en vertical.",
+ "q":[
+  ["¿Qué relación entre entrada y salida de gases es muy recomendable?",["Entrada al menos el doble que la salida","Salida el doble que la entrada","Entrada y salida exactamente iguales siempre"],0],
+  ["En ventilación, ¿qué tamaño debe tener como mínimo la entrada respecto a la salida?",["Igual que la salida","La mitad","El triple","Menor"],0,"n"],
+  ["Una relación entrada/salida de 0,5 da un rendimiento de…",["90 %","71 %","50 %","100 %"],0,"n"],
+  ["¿Qué rendimiento tiene la ventilación con una relación entrada/salida r = 1?",["71 %","90 %","50 %","100 %"],0,"d"],
+  ["Para conseguir una relación r = 0,5, ¿qué no hay que hacer nunca?",["Reducir la salida","Ampliar la entrada","Abrir otra entrada","Doblar la entrada"],0,"d"],
+  ["En ventilación por presión positiva, se considera muy recomendable que la relación entre la superficie de entrada y la de salida sea:",["La entrada el doble que la salida (r = 0,5)","La salida el doble que la entrada (r = 2)","La entrada la mitad que la salida"],0,"d"]]},
+
+{"t":"Ventilación forzada: VPP y VPN",
+ "x":"<b>VPP</b> (presión positiva): ventilador en el exterior, en la puerta de acceso; presuriza todo el interior. El ventilador nunca queda expuesto a los gases.<br><b>VPN</b> (presión negativa o extracción): extractores en la salida; expone el equipo a los gases, rinde menos y no admite motores de explosión. Se limita a <b>túneles y garajes</b>.",
+ "q":[
+  ["¿En qué situaciones se limita el uso de la ventilación por presión negativa?",["Túneles y garajes","Viviendas unifamiliares","Cajas de escalera"],0],
+  ["¿Dónde se coloca el ventilador en la ventilación por presión positiva (VPP)?",["En el exterior, en la puerta de acceso","En el interior, junto al foco del incendio","En la salida de gases, como extractor"],0,"n"],
+  ["¿Qué utiliza la ventilación por presión negativa (VPN)?",["Extractores en la salida","Ventiladores en la entrada","Cortinas","Ninguno"],0,"n"],
+  ["Hablando del uso combinado de ventiladores para realizar la VPP en el interior de un recinto, es falso que:",["Dos ventiladores colocados en paralelo con ambos flujos dirigidos al centro de la apertura aportan un aumento del caudal efectivo de hasta un 35 %.","Dos ventiladores colocados en serie en la entrada aportan un aumento del caudal efectivo entre el 20 % y el 30 %.","Existen diferentes motivos para realizar un uso combinado de ventiladores, como hueco de entrada grande y pérdidas de flujo."],1,"n","B26-25"]]},
+
+{"t":"Tipos de ventiladores",
+ "x":"<b>Térmicos</b> (3 a 150 CV): autónomos y ligeros, pero ruidosos, meten gases de escape y no son ATEX ni sirven como extractores. Son los más usados.<br><b>Eléctricos</b>: silenciosos, ATEX, sirven de extractor; dependen del cable.<br><b>Batería</b>: solo auxiliares. <b>Hidráulicos</b>: turbina con agua de la bomba.<br><b>Flujo de manguera</b>: cono de agua de dentro afuera por la salida; poco rendimiento, para ventilación final.",
+ "q":[
+  ["¿Qué inconveniente tienen los ventiladores térmicos?",["Introducen gases de escape, son ruidosos y no sirven como extractores","Dependen de un cable eléctrico y tienen poca potencia","Necesitan agua de la bomba para funcionar"],0],
+  ["En la ventilación hidráulica por flujo de manguera, el cono de agua se dirige…",["Desde dentro hacia fuera por la salida de gases","Desde fuera hacia dentro por la entrada","Al techo del recinto"],0],
+  ["Los ventiladores eléctricos, a diferencia de los térmicos:",["Son silenciosos, ATEX y pueden usarse como extractores, pero dependen del cable","Son autónomos y ligeros, pero no son ATEX","Funcionan con una turbina movida por el agua de la bomba"],0,"n"],
+  ["¿Qué características tienen los ventiladores eléctricos?",["Son silenciosos y ATEX","Son ruidosos","Meten gases de escape","Son térmicos"],0,"n"]]}]},
+
+{"nv":3,"t":"VPP en detalle","c":[
+{"t":"Defensiva y ofensiva",
+ "x":"<b>Defensiva</b>: el flujo <b>no atraviesa el foco</b>; se basa en el confinamiento del incendio y limpia pasillos y escaleras. La decide el Mando.<br><b>Ofensiva</b>: el flujo <b>atraviesa el foco</b>; abre una ventana temporal para avanzar rápido. En ILV hace crecer el incendio: hay que coordinarla con agua.",
+ "q":[
+  ["¿Qué diferencia a la VPP defensiva de la ofensiva?",["En la defensiva el flujo no atraviesa el foco del incendio","En la defensiva se usa extractor","En la ofensiva el incendio está confinado"],0],
+  ["¿Qué ocurre con el flujo en la ventilación defensiva?",["No atraviesa el foco","Atraviesa el foco","Es nulo","Es horizontal"],0,"n"],
+  ["¿Quién decide la ventilación defensiva?",["El Mando","El bombero de puerta","El conductor","El jefe de dotación"],0,"n"],
+  ["Se observa un incendio en un recinto y colocamos un ventilador para actuar sobre la entrada de gases. Si se quiere conseguir la táctica de ventilación defensiva, ¿cuál de las afirmaciones es la correcta?",["El flujo de gases atraviesa el foco del incendio y no hay aporte adicional de oxígeno al mismo.","El flujo de gases no entra en el recinto del incendio y no hay aporte adicional de oxígeno.","El flujo de gases entra en el recinto, y no hay aporte de calor ni oxígeno."],1,"n","B26-20"]]},
+
+{"t":"Pasos de la VPP ofensiva",
+ "x":"1. <b>Abrir la salida de gases</b>. 2. Abrir la entrada. 3. Iniciar la ventilación. 4. Valorar. 5. Progresión interior rápida. 6. Control del incendio.<br>Debe ser <b>muy rápida</b> para que el aire frío empuje al caliente como un pistón (cuña de avance) sin mezclarse.<br>No usar con <b>backdraft inminente</b> ni con combustibles en polvo o muy volátiles.",
+ "q":[
+  ["¿Qué se hace primero en una VPP ofensiva?",["Abrir la salida de gases","Arrancar el ventilador","Abrir la entrada de aire"],0],
+  ["¿En qué caso no debe emplearse la VPP ofensiva?",["Con backdraft inminente","En viviendas unifamiliares","Con viento a favor"],0],
+  ["El primer paso de la VPP ofensiva es abrir…",["La salida de gases","La entrada","El ventilador","La cortina"],0,"n"],
+  ["¿Por qué debe ser muy rápida la progresión en la VPP ofensiva?",["Para que el aire frío empuje al caliente como un pistón, sin mezclarse","Para aprovechar la inversión térmica del colchón","Para evitar que el ventilador se quede sin combustible"],0,"n"]]},
+
+{"t":"Presurización de recintos",
+ "x":"Usa ventiladores VPP para crear sobrepresión en <b>zonas anexas</b> al incendio y protegerlas de la propagación y del humo (ej. <b>cajas de escalera</b>).<br>Protege frente a la <b>convección</b>, no frente a radiación ni conducción.<br>Para presurizar: reducir la entrada, suprimir salidas y acercar el ventilador.",
+ "i":"img/t12-presurizacion.webp",
+ "ic":"Presurización de un edificio",
+ "q":[
+  ["¿Frente a qué mecanismo de propagación protege la presurización de recintos?",["La convección","La radiación","La conducción"],0],
+  ["¿Frente a qué protege la presurización de recintos?",["Convección","Radiación","Conducción","Combustión"],0,"n"],
+  ["Para presurizar la caja de escalera de un edificio conviene:",["Reducir la entrada, suprimir las salidas y acercar el ventilador","Abrir varias salidas y alejar el ventilador","Abrir la puerta del recinto incendiado"],0,"n"],
+  ["Presurizar una caja de escalera NO la protege frente a:",["La radiación","La entrada de humo","La convección"],0,"n"]]},
+
+{"t":"Colocación del ventilador",
+ "x":"Huella: <b>dardo</b> de alta velocidad + <b>bulbo</b> de aire arrastrado.<br>Para 18\"–20\" y puerta estándar (2 × 0,9 m), distancia óptima <b>1,8 a 5 m</b>. Ante la duda, <b>mejor más alejado</b>. Demasiado cerca produce \"<b>cortocircuito</b>\".<br>Un ventilador de 18\"–20\" (25.000–30.000 m³/h AMCA240) sirve para una vivienda unifamiliar en ofensiva o un bloque de 4–6 plantas en defensiva.",
+ "i":"img/t12-cono.webp",
+ "ic":"Cono de aire del ventilador",
+ "q":[
+  ["¿Qué ocurre si el ventilador VPP se coloca demasiado cerca de la puerta?",["Se produce un cortocircuito: el aire entra y vuelve a salir","Aumenta mucho la presión interior","El flujo es más laminar"],0],
+  ["En caso de duda sobre la distancia del ventilador a la puerta, conviene…",["Colocarlo más alejado","Colocarlo pegado a la puerta","Inclinarlo hacia el suelo"],0],
+  ["¿A qué distancia óptima de la puerta se coloca un ventilador de 18-20 pulgadas?",["1,8 a 5 m","0,5 m","10 m","8 m"],0,"n"],
+  ["¿Qué produce un ventilador colocado demasiado cerca del hueco?",["Cortocircuito","Presión","Cavitación","Ruido"],0,"n"],
+  ["Para un ventilador de 18 a 20 pulgadas y una puerta estándar (2 × 0,9 m), la distancia óptima de colocación respecto al hueco de entrada es:",["Entre 1,8 y 5 m","Entre 0,5 y 1 m","Entre 6 y 10 m"],0,"d"]]},
+
+{"t":"Barómetro de entrada y viento",
+ "x":"<b>Barómetro de entrada</b>: dirigir el flujo un poco bajo (~15 % de la altura) para que salga humo por arriba de la puerta; si esa salida no disminuye, la ventilación no funciona.<br><b>Viento</b>: se debe valorar no usar VPP con viento en contra <b>superior a 4 m/s</b>.",
+ "q":[
+  ["¿Con qué viento en contra debe valorarse no emplear la VPP?",["Superior a 4 m/s","Superior a 15 m/s","Cualquier viento"],0],
+  ["El barómetro de entrada dirige el flujo bajo, a un…",["15 % de la altura","50 %","30 %","75 %"],0,"n"],
+  ["Usando el barómetro de entrada, el humo que sale por la parte alta de la puerta no disminuye. Eso indica que:",["La ventilación no está funcionando","El incendio está extinguido","El ventilador está demasiado lejos y hay que apagarlo"],0,"n"]]}]},
+
+{"nv":3,"t":"Trabajo sin visibilidad","c":[
+{"t":"Medios de orientación",
+ "x":"Siempre que se pueda, al menos <b>dos</b> medios:<br>• <b>Paramento de referencia</b>: pared siempre a la misma mano; para salir, se cambia de mano y se deshace el camino.<br>• <b>Tendido de manguera</b>: marca la ruta de escape.<br>• <b>Cámara térmica</b>: siempre complementaria (humo denso, baterías).<br>• <b>Cuerda guía</b>: espacios amplios y fríos, normalmente fuera del recinto de incendio.",
+ "q":[
+  ["¿Cuántos medios de orientación debe disponer como mínimo el bombero sin visibilidad?",["Al menos dos","Uno, la cámara térmica","Al menos cuatro"],0],
+  ["¿Por qué la cámara térmica debe ser siempre un medio complementario?",["Porque con humo denso y alta temperatura pierde definición y puede agotar la batería","Porque no permite detectar víctimas detrás de obstáculos","Porque está prohibida en recintos con atmósfera inflamable"],0],
+  ["¿Cuántos medios de orientación deben llevarse como mínimo?",["Dos","Uno","Tres","Cuatro"],0,"n"],
+  ["Al salir guiándose por un paramento de referencia, ¿qué se hace?",["Se cambia de mano y se deshace el camino","Se sigue con la misma mano hasta encontrar una salida","Se abandona la pared y se sigue la manguera"],0,"n"]]},
+
+{"t":"Métodos de rastreo",
+ "x":"<b>Método de barrido</b>: tomar una pared de referencia, rastrear el perímetro sin perderla y al volver a la puerta completar la zona central.<br><b>Método francés</b>: el punta de lanza avanza a la siguiente puerta y queda estático; el bombero de apoyo rastrea el perímetro hasta cruzarse con la manguera; luego se repite por el otro lado.<br>En recintos de más de <b>30 m²</b>, cuerda guía para la zona central.",
+ "i":"img/t12-rastreo.webp",
+ "ic":"Rastreo",
+ "q":[
+  ["En el método francés de rastreo, ¿qué hace el punta de lanza al llegar a la siguiente puerta?",["Permanece estático mientras el bombero de apoyo rastrea el perímetro hasta cruzarse con la manguera","Rastrea él mismo el perímetro mientras el apoyo queda en la puerta","Sale al exterior para cambiar de acceso"],0],
+  ["¿En qué consiste el método de rastreo de barrido?",["Tomar una pared de referencia, rastrear el perímetro sin perderla y completar después la zona central","Rastrear primero la zona central en línea recta y completar después el perímetro del recinto","Avanzar por el recinto siguiendo la manguera, con el resto del equipo quieto en la puerta"],0,"n"],
+  ["¿A partir de qué superficie se recomienda la cuerda guía para rastrear la zona central de un recinto?",["Más de 30 m²","Más de 10 m²","Más de 100 m²"],0,"n"]]},
+
+{"t":"Rescate por el exterior (VEIS)",
+ "x":"Principal modo en Norteamérica. 1. Acceso por ventana con vehículo de altura o escalera corredera. 2. <b>Cerrar inmediatamente la puerta</b> del recinto. 3. Rastrear con referencia y herramienta. 4. Salir <b>por la misma ventana</b>.",
+ "i":"img/t12-veis.webp",
+ "ic":"Rescate por el exterior (VEIS)",
+ "q":[
+  ["En el rescate VEIS, ¿qué hace el bombero nada más entrar por la ventana?",["Cierra la puerta del recinto para no crear un flujo de gases hacia la ventana","Abre todas las ventanas para ventilar el recinto","Busca la salida principal de la vivienda"],0],
+  ["En la técnica VEIS, ¿por dónde se accede primero?",["Ventana","Puerta","Cubierta","Escalera"],0,"n"],
+  ["En la técnica VEIS, ¿por dónde se sale con la víctima?",["Por la misma ventana por la que se accedió","Por la puerta principal de la vivienda","Por la caja de escalera"],0,"n"],
+  ["En la técnica VEIS, ¿para qué se cierra la puerta del recinto al entrar?",["Para no crear un flujo de gases hacia la ventana","Para que la víctima no salga","Para que la dotación localice el foco"],0,"n"],
+  ["VEIS es el principal modo de rescate por el exterior en:",["Norteamérica","Francia","España"],0,"n"]]},
+
+{"t":"Rastreo con VPP defensiva",
+ "x":"En vez de sacar a la víctima del peligro, se <b>retira el peligro</b> de donde está la víctima:<br>1. Confinar el incendio. 2. VPP para ganar visibilidad en escaleras y pasillos. 3. Ventilación secuencial de los recintos con humo buscando víctimas.<br>Útil en edificios complejos, muchas víctimas o poco personal.",
+ "q":[
+  ["¿Cuál es el primer paso del rastreo con técnicas de VPP defensiva?",["Confinar el incendio","Ventilar todos los recintos a la vez","Entrar por la ventana"],0],
+  ["El rastreo con VPP defensiva es útil en:",["Las dos son correctas","Edificios complejos o con muchas víctimas","Situaciones con poco personal disponible"],0,"n"],
+  ["En el rastreo con VPP defensiva, tras confinar el incendio se usa el ventilador para:",["Ganar visibilidad en escaleras y pasillos","Avivar el foco y localizarlo","Presurizar el recinto incendiado"],0,"n"]]}]}]}
