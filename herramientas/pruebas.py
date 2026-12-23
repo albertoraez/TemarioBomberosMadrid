@@ -95,6 +95,33 @@ async def sesion(p):
     await p.wait_for_timeout(300); await cap(p, 'hoy-final')
     await p.click('#cele-x')
 
+async def repesca(p):
+    """Lo fallado vuelve una sola vez, al final del bloque y con 15 cosas en medio; si no cabe, no se repite y vuelve mañana."""
+    r = await p.evaluate("""()=>{const copia=JSON.stringify(S),res=[];
+      for(const N of [10,40])for(const nueva of [0,1]){SES=null;const cs0=CARDS.filter(c=>nueva?!cs(c.id):cs(c.id)).slice(0,N);
+        buildSession({items:cs0.map(c=>({card:c,qi:0}))});SES.free=false;SES.Q.forEach(it=>it.rev=nueva?0:1);Object.values(SES.st).forEach(x=>x.nw=nueva);
+        document.body.classList.add('studying');showView('study');renderItem();const pos={},mal=[];let g=0,avisos=0;
+        while(SES&&g++<900){const i=SES.i,it=SES.Q[i];if(!it)break;(pos[it.card.id]=pos[it.card.id]||[]).push(i);
+          it.hyOk=1;renderItem();const f=document.querySelector('#fc-show');if(f)f.click();
+          const bs=[...document.querySelectorAll('#st-panel .opt')],falla=i%3===0||it.retry; // la repesca también se falla: no debe volver
+          let b;if(it.form==='mc')b=bs.find(x=>(+x.dataset.i===it.Qi.corr)!==falla);else if(it.form==='vf')b=bs.find(x=>((x.dataset.v==='1')===it.Qi.truth)!==falla);else b=bs.find(x=>x.dataset.v===(falla?'0':'1'));
+          b.click();if(/al final del bloque/.test(document.querySelector('.fb-box').textContent))avisos++;
+          if(falla)mal.push(it.card.id);document.querySelector('#go').click()}
+        const v=Object.values(pos),rep=v.filter(x=>x.length>1),M=[...new Set(mal)];
+        res.push({N,nueva,rep:rep.length,max:Math.max(...v.map(x=>x.length)),gap:rep.length?Math.min(...rep.map(x=>x[1]-x[0])):null,avisos,falladas:M.length,manana:M.filter(id=>S.cards[id]&&S.cards[id].due===today()+1).length});
+        document.querySelector('#cele').hidden=true}
+      const t=JSON.parse(copia);Object.keys(S).forEach(k=>delete S[k]);Object.assign(S,t);SES=null;saveSES();save();document.body.classList.remove('studying');go('home');return res}""")
+    si('bloque corto: lo fallado no se repite', all(x['rep'] == 0 and x['avisos'] == 0 for x in r if x['N'] == 10), r)
+    si('bloque largo: se repite una vez y con 15 en medio', all(x['rep'] > 5 and x['max'] == 2 and x['gap'] > 15 and x['avisos'] == x['rep'] for x in r if x['N'] == 40), r)
+    si('todo lo fallado vuelve mañana', all(x['manana'] == x['falladas'] for x in r), r)
+    print('  repesca:', r)
+    # así se ve
+    await p.evaluate("""()=>{buildSession({items:CARDS.filter(c=>cs(c.id)).slice(0,30).map(c=>({card:c,qi:0}))});SES.Q[0].hyOk=1;document.body.classList.add('studying');showView('study');renderItem();
+      const it=SES.Q[0];document.querySelectorAll('#st-panel .opt')[(it.Qi.corr+1)%3].click()}""")
+    await p.wait_for_timeout(500); await cap(p, 'fallo')
+    await p.evaluate("()=>{SES.i=SES.Q.length-1;SES.ans=null;renderItem()}"); await p.wait_for_timeout(200); await cap(p, 'repesca')
+    await p.evaluate(f"()=>{{SES=null;saveSES();document.body.classList.remove('studying');go('home')}}")
+
 async def teclado(p):
     await p.evaluate("""()=>{const c=CARDS.find(c=>cs(c.id));SES=null;buildSession({items:[{card:c,qi:0}]});SES.Q[0].form='tc';document.body.classList.add('studying');showView('study');renderItem()}""")
     await cap(p, 'tarjeta-completa')
@@ -222,7 +249,7 @@ async def main():
     async with async_playwright() as pw:
         nav = await pw.chromium.launch(channel='chrome')
         p = await pagina(nav)
-        for f in (contenido, motor, sesion, teclado, tests, atras, dias, teclas, nube):
+        for f in (contenido, motor, sesion, repesca, teclado, tests, atras, dias, teclas, nube):
             try: await f(p)
             except Exception as e: mal.append(f'{f.__name__}: {str(e)[:300]}')
         await pantallas(p, 'movil'); si('sin errores en móvil', not p.errores, p.errores[:3])

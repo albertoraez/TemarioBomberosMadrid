@@ -284,6 +284,13 @@ function revQi(c){const s=cs(c.id);if(!s)return 0;const n=(s.st||0)<2?Math.min(2
 // segunda pregunta de una tarjeta nueva: otro dato distinto del de la primera
 function secondQi(c){for(let i=1;i<c.q.length;i++)if(factOf(c.id,i)!==factOf(c.id,0))return i;return c.q.length>1?1:0}
 // pregunta para volver a comprobar lo que acabas de fallar: el mismo dato, con otras palabras si las hay
+// Lo fallado se repregunta una sola vez, al final del bloque y con al menos RGAP cosas en medio (unos 5 minutos): antes solo mediría
+// la memoria de lo recién leído. Si no hay sitio, no se repite: la tarjeta vuelve mañana. No cambia la nota de la tarjeta, que ya es un fallo.
+const RGAP=15;
+function pushRetry(it){if(it.retry||SES.Q.length-1-SES.i<RGAP)return false;const c=it.card,q0=it.qi%c.q.length,qi=retryQi(c,q0),q=c.q[qi];
+  // si no hay otra forma de preguntar ese dato, sin opciones, para que no baste con reconocer la respuesta
+  const fc=qi===q0&&it.form!=='tc'&&(S.set.rf||'auto')!=='mc'&&!optDep(q.p)&&q.o[q.c].length<=70&&!q.o.some(o=>REFOP.test(o.trim()));
+  SES.Q.push({k:'q',card:c,qi,form:fc?'fc':'mc',rev:it.rev,retry:1});return true}
 function retryQi(c,qi){const n=c.q.length,b=qi%n,f=factOf(c.id,b);for(let j=1;j<n;j++){const x=(b+j)%n;if(factOf(c.id,x)===f)return x}return b}
 function resumeStudy(){
   // si la pregunta actual ya estaba contestada, se pasa a la siguiente para no contarla dos veces
@@ -376,7 +383,7 @@ function renderItem(){
     return}
   it.t0=Date.now();
   REPCUR={id:c.id,t:c.t,q:null,mode:'',detail:''};
-  const ctx=(it.hdr?`<div class="tm-hd"><b>Tema ${c.tema}</b> · ${it.hdr} repasos seguidos<span>${esc(TM[c.tema].n)}</span></div>`:'')+`<div class="ctx"><span class="tag ${it.pre?'pre':it.rev?'rev':(it.k==='learn'?'new':'')}">${it.pre?'Antes de leer':it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema}: ${esc(c.lt)}</span><span class="tag n${c.nv}">Nivel ${c.nv}</span>${it.k==='learn'?pdfLink(c):''}${repLink()}</div>`;
+  const ctx=(it.hdr?`<div class="tm-hd"><b>Tema ${c.tema}</b> · ${it.hdr} repasos seguidos<span>${esc(TM[c.tema].n)}</span></div>`:'')+`<div class="ctx"><span class="tag ${it.pre?'pre':it.rev?'rev':(it.k==='learn'?'new':'')}">${it.pre?'Antes de leer':it.retry?'La fallaste antes':it.rev?'Repaso':(it.k==='learn'?'Nueva':'Pregunta')}</span><span>Tema ${c.tema}: ${esc(c.lt)}</span><span class="tag n${c.nv}">Nivel ${c.nv}</span>${it.k==='learn'?pdfLink(c):''}${repLink()}</div>`;
   if(it.k==='learn'){
     REPCUR.mode='Ficha (tarjeta)';REPCUR.detail=`Tema ${c.tema} · ${c.lt}\nTexto que se veía: ${plainTxt(c.x).slice(0,600)}`;
     stage.innerHTML=ctx+`<div class="ficha pop"><h3>${esc(c.t)}</h3>${figH(c)}<div class="tx">${c.x}</div>${memH(c)}</div>`;
@@ -406,7 +413,7 @@ function renderItem(){
     panel.innerHTML=`<div class="vf"><button class="opt" data-v="1"><span class="k">V</span>Verdadero</button><button class="opt" data-v="0"><span class="k">F</span>Falso</button></div><button class="idk" type="button">No lo sé</button><p class="hint keys">Teclas V y F; 0 para «No lo sé».</p>`;
     $$('#st-panel .opt').forEach(b=>b.onclick=()=>answer(b.dataset.v==='1'===Qi.truth,b));
     $('#st-panel .idk').onclick=()=>answer(false,$('#st-panel .idk'),true);
-  }else if(it.rev&&!it.retry&&S.set.hy!==0&&!it.hyOk&&!optDep(Qi.q.p)){
+  }else if((it.rev||it.retry)&&S.set.hy!==0&&!it.hyOk&&!optDep(Qi.q.p)){
     // primero intenta recordar la respuesta sin opciones; luego eliges
     stage.innerHTML=ctx+`<div class="qq">${trapQ(Qi.q.p)}</div><p class="note hy-n">Piensa la respuesta antes de ver las opciones.</p>`;
     panel.innerHTML=`<button class="btn primary block" id="hy-show">Ver opciones</button><p class="hint keys">Espacio para ver las opciones</p>`;
@@ -436,20 +443,20 @@ function answer(ok,btn,idk,val){
     // pregunta previa: no cuenta, solo enseña la respuesta y pasa a la tarjeta
     fbBox.innerHTML=`<div class="fb ${ok?'ok':'pre'}">${ok?'¡Bien visto!':'Respuesta correcta: '+esc(right)}</div>${exTag(Qi.q)}<p class="note">Ahora lee la tarjeta. Te lo volverá a preguntar dentro de un rato.</p>`;
   }else{
-    r.left--;
+    if(!it.retry)r.left--;let rt=false;
     if(r.first==null){r.first=ok?1:0;r.f1=it.form;r.q1=it.qi;r.ms=Date.now()-(it.t0||Date.now());if(idk)r.idk=1;else if(!ok)r.ce=1;
       if(it.rev&&!it.retry){const dd=today();const x=S.rs[dd]||(S.rs[dd]=[0,0]);x[0]++;if(ok)x[1]++;
         const v=val!=null?val:(ok?1:0),f=S.fs[it.form]||(S.fs[it.form]=[0,0]);f[0]=+(f[0]*.97+1).toFixed(3);f[1]=+(f[1]*.97+v).toFixed(3)}}
     const qs=tc?{}:S.qs[Qi.q.qid]||(S.qs[Qi.q.qid]={ok:0,ko:0}); // en «tarjeta completa» no se ha visto ninguna pregunta
     if(ok){SES.ok++;qs.ok++;btn.classList.add('pop')}
     else{SES.ko++;qs.ko++;r.fail++;if(!idk)btn.classList.add('shake');
-      if(r.fail<=3){const at=Math.min(SES.Q.length,SES.i+6);SES.Q.splice(at,0,{k:'q',card:c,qi:retryQi(c,it.qi),form:'mc',rev:it.rev,retry:1});r.left++}}
+      rt=pushRetry(it)}
     save();
     if(r.left<=0)SES.pf=c.id; // se cierra al pasar a la siguiente, por si marcas "Lo he dudado"
     const fb=ok?`<div class="fb ok">${pick(['¡Bien!','¡Correcto!','¡Eso es!','¡Perfecto!','¡Muy bien!'])}${vfFalse?' Lo correcto es: '+esc(right):''}</div>`
-      :`<div class="fb bad">${idk?'Sin problema. ':''}${it.form==='fc'?'Te la vuelvo a preguntar en un momento.':tc?'Léela otra vez: te pregunto por ella en un momento.':right.length>170?'No es esa. La correcta está en verde, abajo.':'Correcta: '+esc(right)}</div>`;
+      :`<div class="fb bad">${idk?'Sin problema. ':''}${it.form==='fc'?'Fíjate bien en la respuesta.':tc?'Léela otra vez con calma.':right.length>170?'No es esa. La correcta está en verde, abajo.':'Correcta: '+esc(right)}</div>`;
     const key=ok||tc?'':keySentence(c,right);
-    const nh=r.left<=0?nextHint(c.id,r):'';
+    const nh=rt?'Te la vuelvo a preguntar al final del bloque.':r.left<=0?nextHint(c.id,r):'';
     fbBox.innerHTML=fb+(tc?'':exTag(Qi.q))+(nh?`<p class="next-r" id="next-r">${nh}</p>`:'')+(tc?'':key?`<div class="key-s">${key}</div><details class="more-card"><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`:`<details class="more-card"${ok?'':' open'}><summary>Ver tarjeta completa</summary>${cardHTML(c)}</details>`);
   }
   $('#st-stage').appendChild(fbBox);
@@ -499,7 +506,7 @@ function streakN(hoy){const t=today(),D=studyDays(),k=S.streak||{last:0,n:0};if(
 function pick(a){return a[Math.floor(Math.random()*a.length)]}
 function next(){if(SES.pf){finishCard(SES.pf);SES.pf=null}SES.i++;if(!SES.free&&vuCheck())renderHome();renderItem();$('.stage').scrollTop=0;saveSES()}
 function endStudy(){
-  Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&r.left<=0)finishCard(id)});
+  Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&(r.left<=0||r.fail))finishCard(id)});
   const d=today();
   S.streak={n:Math.max(1,streakN(1)),last:d};
   save();document.body.classList.remove('studying');showView('home');
@@ -513,7 +520,7 @@ function endStudy(){
 // Cierra una sesión a medias: lo terminado se guarda, lo fallado queda como fallado (aunque no diera tiempo a repreguntarlo)
 // y las nuevas ya leídas quedan como vistas. dd: día en que se hizo, si no es hoy.
 function closeOut(dd){if(!SES)return;const d=dd||today();
-  Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&(r.left<=0||(r.first===0&&r.fail)))finishCard(id,d)});
+  Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(!r.done&&(r.left<=0||r.fail))finishCard(id,d)});
   const leidas=new Set(SES.Q.slice(0,SES.i+1).filter(x=>x.k==='learn').map(x=>x.card.id));
   Object.keys(SES.st).forEach(id=>{const r=SES.st[id];if(r.nw&&!r.done&&!cs(id)&&leidas.has(id)){S.cards[id]={st:0,due:today(),seen:d,ok:0,ko:0,qi:0,at:Date.now()};if(d===today())S.daily.nw++;r.done=1}});
   save()}
