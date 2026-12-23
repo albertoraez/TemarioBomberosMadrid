@@ -90,6 +90,7 @@ async def sesion(p):
 async def teclado(p):
     await p.evaluate("""()=>{const c=CARDS.find(c=>cs(c.id));SES=null;buildSession({items:[{card:c,qi:0}]});SES.Q[0].form='tc';document.body.classList.add('studying');showView('study');renderItem()}""")
     await cap(p, 'tarjeta-completa')
+    await p.wait_for_function("document.activeElement===document.body")  # el botón recién ocultado suelta el foco en el siguiente fotograma
     await p.keyboard.press('Space'); si('espacio destapa la tarjeta completa', await p.evaluate("!document.querySelector('.tc-a').hidden"))
     await p.keyboard.press('s'); si('tecla S contesta', await p.evaluate('SES.ans!==null'))
     await p.evaluate("()=>{SES=null;saveSES();document.body.classList.remove('studying');go('home')}")
